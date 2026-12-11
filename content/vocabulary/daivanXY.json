@@ -1,0 +1,365 @@
+[
+  {
+    "id": "daivanXY-00001",
+    "sh": "xoàn",
+    "it": "xxx",
+    "en": "xxx",
+    "faukon": [],
+    "pinji": "prima incognita",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanXY"
+  },
+  {
+    "id": "daivanXY-00002",
+    "sh": "xobàin",
+    "it": "ttt",
+    "en": "ttt",
+    "faukon": [],
+    "pinji": "quarta incognita",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanXY"
+  },
+  {
+    "id": "daivanXY-00003",
+    "sh": "xosuàn",
+    "it": "zzz",
+    "en": "zzz",
+    "faukon": [],
+    "pinji": "terza incognita",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanXY"
+  },
+  {
+    "id": "daivanXY-00004",
+    "sh": "xovìn",
+    "it": "yyy",
+    "en": "yyy",
+    "faukon": [],
+    "pinji": "seconda incognita",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanXY"
+  },
+  {
+    "id": "daivanXY-00005",
+    "sh": "yaban",
+    "it": "selvaggio",
+    "en": "savage",
+    "faukon": [],
+    "pinji": "en verun peva kuan as an yaban - non potevo credere che fosse un selvaggio - I could not believe it was a savage",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanXY"
+  },
+  {
+    "id": "daivanXY-00006",
+    "sh": "ya",
+    "it": "su!",
+    "en": "come on!",
+    "faukon": [],
+    "pinji": "vaune ya! - andiamo! - let's go!",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanXY"
+  },
+  {
+    "id": "daivanXY-00007",
+    "sh": "yabane",
+    "it": "selvaggio",
+    "en": "wild",
+    "faukon": [
+      682,
+      713
+    ],
+    "pinji": "yàbane\n yabane enbakon - sciopero selvaggio - wildcat strike\n yabane nekon - gatto selvatico - wildcat",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanXY"
+  },
+  {
+    "id": "daivanXY-00008",
+    "sh": "yabane kebi",
+    "it": "cinghiale",
+    "en": "wild boar",
+    "faukon": [],
+    "pinji": "yàbane kèbi",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanXY"
+  },
+  {
+    "id": "daivanXY-00009",
+    "sh": "yado",
+    "it": "locanda",
+    "en": "inn",
+    "faukon": [
+      636
+    ],
+    "pinji": "vaune pan yado, tenpùz - stasera andiamo alla locanda - we're going to the inn tonight",
+    "falsevion": "yado",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanXY"
+  },
+  {
+    "id": "daivanXY-00010",
+    "sh": "yanfon",
+    "it": "stufo",
+    "en": "fed up",
+    "faukon": [],
+    "pinji": "say yanfon benkatan - sono stufo di studiare - I'm fed up of studying\n sàl jo yanfon? - sei già stufa? - are you fed up already?",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanXY"
+  },
+  {
+    "id": "daivanXY-00011",
+    "sh": "yanfonais",
+    "it": "stufare",
+    "en": "to fed up",
+    "faukon": [],
+    "pinji": "yanfonàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanXY"
+  },
+  {
+    "id": "daivanXY-00012",
+    "sh": "yasumais",
+    "it": "riposare",
+    "en": "rest",
+    "faukon": [
+      984,
+      1508
+    ],
+    "pinji": "yasumàis",
+    "falsevion": "yassumàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanXY"
+  },
+  {
+    "id": "daivanXY-00013",
+    "sh": "yasùmi",
+    "it": "riposo",
+    "en": "rest",
+    "faukon": [],
+    "pinji": "olan anja a yasùmi al mo pan tain - solo tranquillità e riposo d'ora in poi - it's all relaxation and rest from here on out",
+    "falsevion": "yassùmi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanXY"
+  },
+  {
+    "id": "daivanXY-00014",
+    "sh": "yayà hinvènne",
+    "it": "(esclamazione)",
+    "en": "(an exclamation)",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "jajà hinvènne",
+    "grammarTypes": [
+      "esc"
+    ],
+    "source": "daivanXY"
+  },
+  {
+    "id": "daivanXY-00015",
+    "sh": "yen",
+    "it": "yen",
+    "en": "yen",
+    "faukon": [],
+    "pinji": "vimun shay kon tizon yen pan dollar - voglio cambiare diecimila yen in dollari - I want to change ten thousand yen to dollars",
+    "falsevion": "yen",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanXY"
+  },
+  {
+    "id": "daivanXY-00016",
+    "sh": "yo (sain)",
+    "it": "lettera y",
+    "en": "letter y",
+    "faukon": [],
+    "pinji": "yò",
+    "falsevion": "yò",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanXY"
+  },
+  {
+    "id": "daivanXY-00017",
+    "sh": "yoda",
+    "it": "giunco",
+    "en": "reed, rush",
+    "faukon": [],
+    "pinji": "i daiman shinna as keman an yoda - il cuore di una fanciulla è come un giunco - a girl's heart is like a reed",
+    "falsevion": "yoda",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanXY"
+  },
+  {
+    "id": "daivanXY-00018",
+    "sh": "yo",
+    "it": "ipsilon",
+    "en": "y",
+    "faukon": [],
+    "pinji": "yò",
+    "falsevion": "yò",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanXY"
+  },
+  {
+    "id": "daivanXY-00019",
+    "sh": "yogoron",
+    "it": "yoghurt",
+    "en": "yoghurt",
+    "faukon": [],
+    "pinji": "yògoron",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanXY"
+  },
+  {
+    "id": "daivanXY-00020",
+    "sh": "Yoor",
+    "it": "York",
+    "en": "York",
+    "faukon": [],
+    "pinji": "Yòr",
+    "falsevion": "Yoor",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanXY"
+  },
+  {
+    "id": "daivanXY-00021",
+    "sh": "yubin",
+    "it": "posta",
+    "en": "post",
+    "faukon": [
+      87
+    ],
+    "pinji": "yùbin\n yubin kaban - borsa del postino - mailbag\n yubin pezi - ufficio postale - post office",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanXY"
+  },
+  {
+    "id": "daivanXY-00022",
+    "sh": "yubinvauka",
+    "it": "postino",
+    "en": "postman",
+    "faukon": [
+      757
+    ],
+    "pinji": "yubinvàuka, da yubin (posta) vauka (persona)",
+    "falsevion": "yubinvàuka",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanXY"
+  },
+  {
+    "id": "daivanXY-00023",
+    "sh": "x-(un)flais",
+    "it": "continuare a x",
+    "en": "go on",
+    "faukon": [],
+    "pinji": "vì pan e hoka a kumitun flì - vai alle colline e continua a combattere - go to the hills and continue to fight",
+    "falsevion": "x-(un)flais",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanXY"
+  },
+  {
+    "id": "daivanXY-00024",
+    "sh": "yujais",
+    "it": "inviare",
+    "en": "to send, dispatch",
+    "faukon": [],
+    "pinji": "yujun paune mel panji taskatan dan rendoratan i per - possiamo inviare più pattuglie per aiutarti a vigilare la casa - we can send more patrol over to help you watch the house",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanXY"
+  },
+  {
+    "id": "daivanXY-00025",
+    "sh": "yuji",
+    "it": "invio",
+    "en": "sent, dispatch",
+    "faukon": [],
+    "pinji": "i tanachuma vestiùs i puresar val duzion un turi yuji - il Consiglio informerà il cittadino in questione di tale invio - the Council will inform the citizen in question of such dispatch",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanXY"
+  },
+  {
+    "id": "daivanXY-00026",
+    "sh": "yukon",
+    "it": "efficace",
+    "en": "effective",
+    "faukon": [],
+    "pinji": "ten gisha su yukon -  questa tecnica è efficace  - this technique is effective",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanXY"
+  },
+  {
+    "id": "daivanXY-00027",
+    "sh": "yukona",
+    "it": "efficacia",
+    "en": "effectiveness",
+    "faukon": [],
+    "pinji": "yùkona",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanXY"
+  }
+]

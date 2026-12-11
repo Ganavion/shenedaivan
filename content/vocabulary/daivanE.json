@@ -1,0 +1,4963 @@
+[
+  {
+    "id": "daivanE-00001",
+    "sh": "e",
+    "it": "i, gli, le",
+    "en": "the",
+    "faukon": [],
+    "pinji": "e avimàtur un e kemi - i compleanni degli amici - the birthdays of one's friends",
+    "falsevion": "",
+    "grammarTypes": [
+      "art"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00002",
+    "sh": "e (sain)",
+    "it": "lettera e",
+    "en": "letter e",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "è sain",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00003",
+    "sh": "eburais",
+    "it": "ammucchiare",
+    "en": "pile up",
+    "faukon": [],
+    "pinji": "eburàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00004",
+    "sh": "eburi",
+    "it": "mucchio",
+    "en": "pile",
+    "faukon": [
+      713
+    ],
+    "pinji": "èburi",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00005",
+    "sh": "eburon",
+    "it": "ammucchiata",
+    "en": "line-up",
+    "faukon": [],
+    "pinji": "èburon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00006",
+    "sh": "efalànta",
+    "it": "parossismo",
+    "en": "paroxysm",
+    "faukon": [],
+    "pinji": "efalànta",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00007",
+    "sh": "efalànte",
+    "it": "parossistico",
+    "en": "fierce",
+    "faukon": [],
+    "pinji": "efalànte",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00008",
+    "sh": "effais",
+    "it": "sforzarsi",
+    "en": "try to do",
+    "faukon": [],
+    "pinji": "effàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00009",
+    "sh": "effon",
+    "it": "sforzo",
+    "en": "effort",
+    "faukon": [],
+    "pinji": "fais an effon - fare uno sforzo - to make an effort",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00010",
+    "sh": "eforian",
+    "it": "fiscale",
+    "en": "fiscal, tax",
+    "faukon": [],
+    "pinji": "èforian\n eforian fonta - anno fiscale - tax year\n eforian ishan - medico fiscale - Social Security doctor\n eforian korishi - scontrino fiscale - (shop) receipt\n eforian mervèni - ricevuta fiscale - official receipt\n eforian tobon - evasione fiscale - tax evasion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00011",
+    "sh": "eforion",
+    "it": "fisco",
+    "en": "tax (authorities)",
+    "faukon": [],
+    "pinji": "èforion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00012",
+    "sh": "egor",
+    "it": "vigore",
+    "en": "vigo(u)r",
+    "faukon": [],
+    "pinji": "menais egor - perdere vigore - to lose strength_impetus",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00013",
+    "sh": "egre",
+    "it": "vigoroso",
+    "en": "vigourous",
+    "faukon": [],
+    "pinji": "an egre shall gina - una vigorosa stretta di mano - a firm handshake",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00014",
+    "sh": "ehen",
+    "it": "non",
+    "en": "not",
+    "faukon": [
+      101,
+      547,
+      1764,
+      1883
+    ],
+    "pinji": "fare una piccola pausa dopo ehen\n al fi, an ehen en lon pochekeva - da lui un no non me l'aspettavo - I didn't expect him to say no\n lon delàl? Ehen, lon en delay - ti piace? No - do you like it? No, I don't",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv",
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00015",
+    "sh": "eki",
+    "it": "stazione",
+    "en": "station",
+    "faukon": [],
+    "pinji": "pushe eki - stazione radio - radio station",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00016",
+    "sh": "ekken",
+    "it": "udienza",
+    "en": "audience, hearing",
+    "faukon": [],
+    "pinji": "ekken gi mona zarvàr - udienza a porte chiuse - hearing in camera\n ekken teren - sala delle udienze - courtroom\n gevais ekken u - dare udienza a - to grant an audience to",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00017",
+    "sh": "ekon",
+    "it": "vedi: kon",
+    "en": "see: kon",
+    "faukon": [],
+    "pinji": "dion ekon lupion - altri dieci omicidi - ten more murders",
+    "falsevion": "",
+    "grammarTypes": [
+      "num"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00018",
+    "sh": "eksedais",
+    "it": "divorare",
+    "en": "devour",
+    "faukon": [],
+    "pinji": "eksedàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00019",
+    "sh": "eksitian",
+    "it": "esiziale",
+    "en": "fatal",
+    "faukon": [],
+    "pinji": "èksitian",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00020",
+    "sh": "eksùva",
+    "it": "armata",
+    "en": "army_fleet",
+    "faukon": [],
+    "pinji": "kusaniàr an eksùva - raduneremo un'armata - we'll raise an army",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00021",
+    "sh": "eksuvais",
+    "it": "armare",
+    "en": "arm",
+    "faukon": [],
+    "pinji": "eksuvàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00022",
+    "sh": "eksuvan",
+    "it": "arma bianca",
+    "en": "armour",
+    "faukon": [],
+    "pinji": "èksuvan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00023",
+    "sh": "eksuvàr",
+    "it": "armato",
+    "en": "armed",
+    "faukon": [],
+    "pinji": "eksuvàr - armato - armed\n eksuvemàr - che è stato armato - armed\n tantor eksuvàr - armato di coltello - armed with a knife",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00024",
+    "sh": "eksùvi",
+    "it": "arma",
+    "en": "weapon",
+    "faukon": [],
+    "pinji": "paur eksùvi - arma da fuoco - gun\n vanji eksùvi - armi giocattolo - dummy weapons",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00025",
+    "sh": "eksuvifan",
+    "it": "armeria",
+    "en": "hunting equipment, armo(u)ry, gun shop",
+    "faukon": [],
+    "pinji": "ferì ten lauta pan eksuvifan - porta questa gente all'armeria - run these people up to the Armory",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00026",
+    "sh": "eksùvion",
+    "it": "armamento",
+    "en": "armament",
+    "faukon": [],
+    "pinji": "eksùvion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00027",
+    "sh": "elfan",
+    "it": "elfo",
+    "en": "elf",
+    "faukon": [],
+    "pinji": "hay bizàr doksatan i elfan - ho provato a salvare l'elfo - I tried to save the elf",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00028",
+    "sh": "elfena",
+    "it": "elemento",
+    "en": "element",
+    "faukon": [
+      1212
+    ],
+    "pinji": "èlfena",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00029",
+    "sh": "elfene",
+    "it": "elemento, dell’",
+    "en": "element",
+    "faukon": [],
+    "pinji": "èlfene",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00030",
+    "sh": "elfeni",
+    "it": "elementare",
+    "en": "elementary",
+    "faukon": [],
+    "pinji": "èlfeni",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00031",
+    "sh": "ellan",
+    "it": "isola",
+    "en": "island",
+    "faukon": [],
+    "pinji": "as i mel sulon sheri un i ellan - è il posto più bello dell'isola - it's the prettiest place on the island",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00032",
+    "sh": "ellanvar",
+    "it": "arcipelago",
+    "en": "archipelago",
+    "faukon": [],
+    "pinji": "èllanvar, da ellan (isola) e var (indica pluralità)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00033",
+    "sh": "ellaton",
+    "it": "sprovvista, alla",
+    "en": "off guard",
+    "faukon": [],
+    "pinji": "èllaton",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00034",
+    "sh": "ellen",
+    "it": "contro",
+    "en": "against",
+    "faukon": [
+      561,
+      961,
+      1696,
+      1889,
+      1912
+    ],
+    "pinji": "fais an zumin ellen chere - fare_muovere un’accusa a qn - to make an accusation against sb",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "pre",
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00035",
+    "sh": "ellèna",
+    "it": "controllo",
+    "en": "control",
+    "faukon": [],
+    "pinji": "duvan bekan zigemiùs an ellèna - domani mattina verrà svolto un controllo - we'll have a field crew check it out in the morning",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00036",
+    "sh": "ellenais",
+    "it": "controllare",
+    "en": "check",
+    "faukon": [
+      878,
+      1894
+    ],
+    "pinji": "ellenàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00037",
+    "sh": "ellenakkais",
+    "it": "reagire",
+    "en": "react",
+    "faukon": [],
+    "pinji": "ellenakkàis, da ellen (contro) e akkais (agire)",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00038",
+    "sh": "ellenakkàma",
+    "it": "reattivo",
+    "en": "reactive",
+    "faukon": [],
+    "pinji": "da ellen (contro), akkais (agire) e àma (suffisso che indica propensione)",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00039",
+    "sh": "ellenakkùza",
+    "it": "reazione",
+    "en": "reaction",
+    "faukon": [],
+    "pinji": "ellenakkùza",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00040",
+    "sh": "ellenakker",
+    "it": "reazionario",
+    "en": "reactionary",
+    "faukon": [],
+    "pinji": "ellenàkker",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00041",
+    "sh": "ellendongi",
+    "it": "contromossa",
+    "en": "countermove",
+    "faukon": [],
+    "pinji": "ellendòngi, da ellen (contro) e dongi (mossa)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00042",
+    "sh": "ellène",
+    "it": "di controllo",
+    "en": "control",
+    "faukon": [],
+    "pinji": "su aute kanari kepais an yukon ellène gushi - è però necessario mantenere un sistema di controllo efficace - however, it should be ensured that an effective control system is maintained",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00043",
+    "sh": "ellenerian",
+    "it": "controllore",
+    "en": "controller",
+    "faukon": [],
+    "pinji": "ellènerian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00044",
+    "sh": "ellenfais",
+    "it": "opporre",
+    "en": "object",
+    "faukon": [],
+    "pinji": "ellenfàis, da ellen (contro) e fais (fare)",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00045",
+    "sh": "ellenfion",
+    "it": "opposto",
+    "en": "opposite",
+    "faukon": [],
+    "pinji": "su val it ellenfion tesa - è nella direzione opposta - it's in the opposite direction",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00046",
+    "sh": "ellensais",
+    "it": "opporsi",
+    "en": "oppose",
+    "faukon": [],
+    "pinji": "ellensàis, da ellen (contro) e sais (essere)",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00047",
+    "sh": "ellenser",
+    "it": "oppositore",
+    "en": "opponent",
+    "faukon": [],
+    "pinji": "èllenser",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00048",
+    "sh": "ellensevais",
+    "it": "contraddire",
+    "en": "contradict",
+    "faukon": [],
+    "pinji": "ellensevàis, da ellen (contro) e sevais (dire)",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00049",
+    "sh": "ellensèvan",
+    "it": "antipatico",
+    "en": "unpleasant, obnoxious",
+    "faukon": [],
+    "pinji": "shomà, dan en sàl toven ellensèvan - grazie, Lei non è del tutto antipatico - thanks, you're not entirely unlikable",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00050",
+    "sh": "ellensève",
+    "it": "antipatico",
+    "en": "unpleasant",
+    "faukon": [],
+    "pinji": "dan sàl ellensève a duvan avuàr alikemìan - voi siete antipatico e domani vi faccio impiccare - you are obnoxious, and tomorrow I will have you hanged",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00051",
+    "sh": "ellensèvi",
+    "it": "contraddittorio",
+    "en": "contradictory",
+    "faukon": [],
+    "pinji": "lon gemay matteven ellensèvi a zetteven vibàr - lo trovo estremamente contradittorio e assolutamente sbagliato - I find that so contradictory and so utterly wrong",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00052",
+    "sh": "ellensevion",
+    "it": "antipatia",
+    "en": "antipathy",
+    "faukon": [],
+    "pinji": "ellensèvion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00053",
+    "sh": "ellensevur",
+    "it": "contraddizione",
+    "en": "contradiction",
+    "faukon": [],
+    "pinji": "ellensèvur",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00054",
+    "sh": "ellension",
+    "it": "opposizione",
+    "en": "opposition",
+    "faukon": [],
+    "pinji": "èllensiòn",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00055",
+    "sh": "ellentaipe",
+    "it": "contro natura",
+    "en": "unnatural",
+    "faukon": [],
+    "pinji": "ellentàipe",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00056",
+    "sh": "ellentanachemàr",
+    "it": "controindicato",
+    "en": "contraindicated",
+    "faukon": [],
+    "pinji": "ellentanachemàr",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00057",
+    "sh": "ellènva",
+    "it": "contrasto",
+    "en": "contrast",
+    "faukon": [],
+    "pinji": "an velemion ellènva - un contrasto di opinioni - a difference of opinion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00058",
+    "sh": "ellenvais",
+    "it": "contrastare",
+    "en": "to combat, counter, tackle",
+    "faukon": [],
+    "pinji": "ellenvàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00059",
+    "sh": "ellenur",
+    "it": "contropiede",
+    "en": "fast break, breakaway, counter-attack, drop on",
+    "faukon": [],
+    "pinji": "èllenur",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00060",
+    "sh": "ellenùre",
+    "it": "in contropiede",
+    "en": "off guard, the drop on",
+    "faukon": [],
+    "pinji": "ellenùre\n a mo, tomaune sen ya ellenùre - e adesso, prendiamoli in contropiede - now, let's throw them off guard",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg",
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00061",
+    "sh": "ellin",
+    "it": "ostile",
+    "en": "hostile, unfriendly",
+    "faukon": [],
+    "pinji": "at on fuvashun paune u an ellin flita - e possiamo adattarci ad un ambiente ostile - and we can adapt to a hostile environment",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00062",
+    "sh": "ellon",
+    "it": "ostilità",
+    "en": "hostility",
+    "faukon": [],
+    "pinji": "assu tuan ellon val i vifan - c'è molta ostilità nell'equipaggio - there's a lot of hostility among the crew",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00063",
+    "sh": "elufais",
+    "it": "sibilare",
+    "en": "",
+    "faukon": [],
+    "pinji": "elufàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00064",
+    "sh": "elufon",
+    "it": "sibilo",
+    "en": "",
+    "faukon": [],
+    "pinji": "èlufon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00065",
+    "sh": "elukais",
+    "it": "offrire",
+    "en": "",
+    "faukon": [],
+    "pinji": "elukàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00066",
+    "sh": "elukon",
+    "it": "offerta",
+    "en": "",
+    "faukon": [],
+    "pinji": "èlukon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00067",
+    "sh": "elutais",
+    "it": "partire",
+    "en": "to leave",
+    "faukon": [
+      869,
+      962,
+      1611,
+      1789,
+      1882
+    ],
+    "pinji": "elutàis\n i gos su kuan evi hu jo elutàr - il guaio è che è già partita - the trouble is that she has already left",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00068",
+    "sh": "elutarion",
+    "it": "sala partenze",
+    "en": "departure lounge",
+    "faukon": [],
+    "pinji": "elutàrion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00069",
+    "sh": "elùtion",
+    "it": "partenza",
+    "en": "departure",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00070",
+    "sh": "eme",
+    "it": "come",
+    "en": "how",
+    "faukon": [
+      5,
+      83,
+      170,
+      525,
+      531,
+      842,
+      858,
+      995,
+      1178,
+      1594,
+      1806
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00071",
+    "sh": "emensais",
+    "it": "percorrere",
+    "en": "",
+    "faukon": [],
+    "pinji": "emensàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00072",
+    "sh": "emense",
+    "it": "percorso, di",
+    "en": "",
+    "faukon": [],
+    "pinji": "èmense",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00073",
+    "sh": "emensi",
+    "it": "percorso",
+    "en": "",
+    "faukon": [],
+    "pinji": "èmensi",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00074",
+    "sh": "emènsia",
+    "it": "traiettoria",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00075",
+    "sh": "emènsion",
+    "it": "rotta",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00076",
+    "sh": "emeritain",
+    "it": "pensione, in",
+    "en": "",
+    "faukon": [],
+    "pinji": "emeritàin",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00077",
+    "sh": "emeritais",
+    "it": "pensionare",
+    "en": "",
+    "faukon": [],
+    "pinji": "emeritàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00078",
+    "sh": "emeritàr",
+    "it": "pensione",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00079",
+    "sh": "emeritòne",
+    "it": "pensione, della",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00080",
+    "sh": "emeritunpor",
+    "it": "pensionabile",
+    "en": "",
+    "faukon": [],
+    "pinji": "emeritùnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00081",
+    "sh": "emi",
+    "it": "cliente",
+    "en": "customer_client",
+    "faukon": [
+      1847
+    ],
+    "pinji": "i fan sevin kama un emi - il negozio era pieno di clienti - the shop was full of customers",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00082",
+    "sh": "emikon",
+    "it": "asino",
+    "en": "donkey",
+    "faukon": [],
+    "pinji": "èmikon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00083",
+    "sh": "emikonvaza",
+    "it": "raglio",
+    "en": "bray",
+    "faukon": [],
+    "pinji": "emikonvàza, da emikon (asino) e vaza (voce)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00084",
+    "sh": "emikonvazais",
+    "it": "ragliare",
+    "en": "bray",
+    "faukon": [],
+    "pinji": "emikonvazàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00085",
+    "sh": "emivar",
+    "it": "clientela",
+    "en": "customers_clients",
+    "faukon": [],
+    "pinji": "chunte dishi kozatan it emivar - brutto modo di trattare la clientela - a hell of a way to treat a customer",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00086",
+    "sh": "emivàre",
+    "it": "clientelare",
+    "en": "crony",
+    "faukon": [],
+    "pinji": "dioneven, ene jendeven su moner u emivàre sikinayma - del resto, nessuno è davvero a favore del capitalismo clientelare - after all, no one is actually in favor of crony capitalism",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00087",
+    "sh": "emmais",
+    "it": "starci",
+    "en": "to stay_fit",
+    "faukon": [],
+    "pinji": "emmàis\n verì san, melvauti din emmais supun kuan jame - credimi, meglio starci sopra che dentro - trust me, it's better to be on one than in one",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00088",
+    "sh": "EMS",
+    "it": "DNA",
+    "en": "DNA",
+    "faukon": [],
+    "pinji": "e me se\n entauanimannika suppa - acido desossiribonucleico - DeoxyriboNucleic Acid",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00089",
+    "sh": "en",
+    "it": "no",
+    "en": "no",
+    "faukon": [],
+    "pinji": "varon en? perché no? - why not?\n ventàl okon en? - vieni o no? - are you coming or not?",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00090",
+    "sh": "enais",
+    "it": "annullare",
+    "en": "to cancel, annul, quash, declare void",
+    "faukon": [],
+    "pinji": "enàis\n da en (no)\n hey enàr i vadion - hanno annullato il viaggio - they cancelled the trip",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00091",
+    "sh": "enadavais",
+    "it": "assolvere",
+    "en": "to absolve sb (from), acquit sb (of)",
+    "faukon": [],
+    "pinji": "enadavàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00092",
+    "sh": "enadàvia",
+    "it": "assoluzione",
+    "en": "absolution, acquittal",
+    "faukon": [],
+    "pinji": "enadàvia\n gevais it enadàvia u chere - dare l'assoluzione a qn - to give sb absolution\n skunais it enadàvia u chere - concedere l'assoluzione a qn - to acquit sb",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00093",
+    "sh": "enadavemàr",
+    "it": "assolto",
+    "en": "absolved, acquitted",
+    "faukon": [],
+    "pinji": "hu enadavemàr al i lupion zumin - è stato assolto dall'accusa di omicidio - he was acquitted of murder",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00094",
+    "sh": "enaditunpor",
+    "it": "inaccessibile",
+    "en": "inaccessible, prohibitive",
+    "faukon": [],
+    "pinji": "enaditùnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00095",
+    "sh": "enal",
+    "it": "per nessun motivo",
+    "en": "under no circumstances, for no_any reason",
+    "faukon": [],
+    "pinji": "kin enal che ledemais - qui non si viene picchiati per nessun motivo - you don't get hit for no reason here",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00096",
+    "sh": "enàne",
+    "it": "mai",
+    "en": "never",
+    "faukon": [],
+    "pinji": "enàne_nane hay fa_lon senàr - non l'ho mai visto - I've never seen him_it",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00097",
+    "sh": "enbakais",
+    "it": "scioperare",
+    "en": "strike",
+    "faukon": [],
+    "pinji": "enbakàis\n kais enbakatan - entrare in sciopero - to go_(come out) on strike",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00098",
+    "sh": "enbakon",
+    "it": "sciopero",
+    "en": "strike",
+    "faukon": [
+      1021
+    ],
+    "pinji": "enbàkon\n dian enbakon - sciopero bianco - slowdown_work-to-rule\n enbakon gi chudan - sciopero a singhiozzo - on-off strike\n fun sey goda enbakon - stanno facendo lo sciopero della fame - they are on hunger strike\n sais val enbakon - (essere in)_fare sciopero - to be on strike\n yabane enbakon - sciopero selvaggio - wildcat strike",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00099",
+    "sh": "enbante",
+    "it": "imparziale",
+    "en": "impartial, unbiased",
+    "faukon": [],
+    "pinji": "shetaune an enbante dishi telezatan - abbiamo un modo imparziale per scegliere - we have a fair way of doing it",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00100",
+    "sh": "enbantion",
+    "it": "imparzialità",
+    "en": "impartiallity",
+    "faukon": [],
+    "pinji": "enbàntion\n shomay i Thinga pon kaman enbantion - ringrazio il tribunale per la sua imparzialità - I'd like to thank the court for its fairness",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00101",
+    "sh": "enbonas",
+    "it": "celibe",
+    "en": "single",
+    "faukon": [],
+    "pinji": "enbònas\n enbones - nubile - single\n enbonis - celibe - single",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00102",
+    "sh": "enchapenunpor",
+    "it": "inaccettabile",
+    "en": "unacceptable",
+    "faukon": [],
+    "pinji": "enchapenùnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00103",
+    "sh": "encherevais",
+    "it": "non fondare",
+    "en": "not to base",
+    "faukon": [
+      1857
+    ],
+    "pinji": "encherevàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00104",
+    "sh": "enchorokais",
+    "it": "scontentare",
+    "en": "to displease, dissatisfy",
+    "faukon": [],
+    "pinji": "enchorokàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00105",
+    "sh": "enchorokan",
+    "it": "scontento",
+    "en": "dissatisfied, displeased",
+    "faukon": [],
+    "pinji": "enchòrokan\n as sanpen enchorokan - è sempre scontento - he's always unhappy",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00106",
+    "sh": "enchorokon",
+    "it": "scontento",
+    "en": "discontent, dissatisfaction",
+    "faukon": [],
+    "pinji": "enchòrokon\n lon taley 'it enchorokon studion' - lo chiamano 'l'inverno dello scontento' - the 'Winter of Discontent', they're calling it",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00107",
+    "sh": "endostovàr",
+    "it": "inadeguato",
+    "en": "inadequate (for), not suitable (for)",
+    "faukon": [],
+    "pinji": "an fizion endostovàr - un compenso inadeguato - an unfair payment",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00108",
+    "sh": "endostòvia",
+    "it": "inadeguatezza",
+    "en": "inadequacy, unsuitability",
+    "faukon": [],
+    "pinji": "no en sheteva juvi un daman tovinne endostòvia - ma non avevo idea della sua totale inadeguatezza - but I had no idea of your utter unsuitability",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00109",
+    "sh": "ene",
+    "it": "nessuno",
+    "en": "nobody",
+    "faukon": [
+      727,
+      870,
+      873,
+      1093,
+      1171,
+      1304,
+      1873,
+      1913
+    ],
+    "pinji": "ene vauka as enmanimunpor - nessun uomo è immortale - no man is immortal",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00110",
+    "sh": "eneme",
+    "it": "in nessun modo",
+    "en": "in no way",
+    "faukon": [],
+    "pinji": "enème",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00111",
+    "sh": "eneradunpor",
+    "it": "irrimediabile",
+    "en": "irremediable",
+    "faukon": [],
+    "pinji": "eneradùnpor\n an eneradunpor keri - un errore irrimediabile - a mistake which cannot be rectified\nn en as eneradunpor! - non è irrimediabile! - we can do something about it\n verendemàr val eneradunpor dishi - danneggiato in modo irreparabile - irreparably-irremediably damaged",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00112",
+    "sh": "enesplùder",
+    "it": "anabbagliante",
+    "en": "dipped",
+    "faukon": [],
+    "pinji": "enespluder chandonà - fari anabbaglianti - dipped headlights",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00113",
+    "sh": "enestèra",
+    "it": "impurità",
+    "en": "impurity",
+    "faukon": [],
+    "pinji": "dan hàl feràr i enestèra pan i kipsi - tu hai portato l'impurità nel mondo - you brought impurity into our world",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00114",
+    "sh": "enestère",
+    "it": "impuro",
+    "en": "impure",
+    "faukon": [],
+    "pinji": "al tenshenna pan tain, sengonemàl enestère - da oggi in poi, siete dichiarato impuro - from this day forward, you are deemed unclean",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00115",
+    "sh": "enestùvon",
+    "it": "indifeso",
+    "en": "undefended, helpless, defenceless",
+    "faukon": [],
+    "pinji": "an puvine kodomon enestùvon - un povero bambino indifeso - a poor defenceless child",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00116",
+    "sh": "eneuprèyan",
+    "it": "indecente",
+    "en": "indecent",
+    "faukon": [
+      814
+    ],
+    "pinji": "val ven vendeglon i tukon as eneuprèyan - in quel ristorante il servizio è indecente - the service is disgraceful at that restaurant\n ven mishe fusti as eneuprèyan - quella minigonna è indecente - that mini skirt is indecent",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00117",
+    "sh": "eneupreyànil",
+    "it": "indecentemente",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00118",
+    "sh": "eneuprèyon",
+    "it": "indecenza",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00119",
+    "sh": "eneven",
+    "it": "niente, per",
+    "en": "at all",
+    "faukon": [],
+    "pinji": "èneven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00120",
+    "sh": "eneven",
+    "it": "affatto",
+    "en": "at all",
+    "faukon": [
+      1344
+    ],
+    "pinji": "èneven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00121",
+    "sh": "enfaler",
+    "it": "muto",
+    "en": "",
+    "faukon": [],
+    "pinji": "enfàler",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00122",
+    "sh": "enfalerian",
+    "it": "muto",
+    "en": "",
+    "faukon": [],
+    "pinji": "enfàlerian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00123",
+    "sh": "enfellin",
+    "it": "infelice",
+    "en": "",
+    "faukon": [],
+    "pinji": "enfèllin",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00124",
+    "sh": "enfellini",
+    "it": "infelicità",
+    "en": "",
+    "faukon": [],
+    "pinji": "enfèllini",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00125",
+    "sh": "enfenayma",
+    "it": "astigmatismo",
+    "en": "astigmatism",
+    "faukon": [],
+    "pinji": "enfenàyma",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00126",
+    "sh": "enfenayman",
+    "it": "astigmatico",
+    "en": "astigmatic",
+    "faukon": [],
+    "pinji": "enfenàyman",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00127",
+    "sh": "enfivenais",
+    "it": "sbottonare",
+    "en": "",
+    "faukon": [],
+    "pinji": "enfivenàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00128",
+    "sh": "enfivenemàr",
+    "it": "sbottonato",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00129",
+    "sh": "enflavima",
+    "it": "noncuranza",
+    "en": "",
+    "faukon": [],
+    "pinji": "enflàvima",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00130",
+    "sh": "enflavimais",
+    "it": "trascurare",
+    "en": "",
+    "faukon": [],
+    "pinji": "enflavimàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00131",
+    "sh": "enflavimer",
+    "it": "noncurante",
+    "en": "",
+    "faukon": [],
+    "pinji": "enflàvimer",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00132",
+    "sh": "enfrentàr",
+    "it": "scapolo",
+    "en": "bachelor",
+    "faukon": [
+      1849
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00133",
+    "sh": "enfuplùna",
+    "it": "scomodità",
+    "en": "",
+    "faukon": [],
+    "pinji": "enfuplùna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00134",
+    "sh": "enfuplùne",
+    "it": "scomodo",
+    "en": "",
+    "faukon": [],
+    "pinji": "enfuplùne",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00135",
+    "sh": "enfuzavan",
+    "it": "inopportuno",
+    "en": "inappropriate, untimely,ill-timed",
+    "faukon": [
+      1850
+    ],
+    "pinji": "enfùzavan\n hu shegàr val an enfuzavan aksi - è arrivato in un momento inopportuno - he arrived at an awkward_inopportune moment",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00136",
+    "sh": "enfuzavanil",
+    "it": "inopportunamente",
+    "en": "inopportunely",
+    "faukon": [],
+    "pinji": "enfuzàvanil\n pinjais enfuzavanil - commentare inopportunamente - to make an ill-timed remark",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00137",
+    "sh": "engamàna",
+    "it": "insofferenza",
+    "en": "",
+    "faukon": [],
+    "pinji": "engamàna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00138",
+    "sh": "engamàner",
+    "it": "insofferente",
+    "en": "",
+    "faukon": [],
+    "pinji": "engamàner",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00139",
+    "sh": "engamanunpor",
+    "it": "insopportabile",
+    "en": "",
+    "faukon": [],
+    "pinji": "engamanùnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00140",
+    "sh": "engodefais",
+    "it": "sfamare",
+    "en": "",
+    "faukon": [],
+    "pinji": "engodefàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00141",
+    "sh": "engokan",
+    "it": "compatibilità",
+    "en": "compatibility",
+    "faukon": [],
+    "pinji": "engòkan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00142",
+    "sh": "engokane",
+    "it": "compatibile",
+    "en": "compatible",
+    "faukon": [],
+    "pinji": "engòkane",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00143",
+    "sh": "engokanil",
+    "it": "compatibilmente",
+    "en": "compatible",
+    "faukon": [],
+    "pinji": "engòkanil",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00144",
+    "sh": "enguìze",
+    "it": "irregolare",
+    "en": "irregular, uneven, fitful",
+    "faukon": [],
+    "pinji": "an enguìze jamanta - un verbo irregolare - an irregular verb",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00145",
+    "sh": "enguìzi",
+    "it": "irregolarità",
+    "en": "irregularity, unevenness, fitfulness",
+    "faukon": [],
+    "pinji": "an shin enguìzi - una piccola irregolarità - a minor irregularity",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00146",
+    "sh": "enhintùnpor",
+    "it": "incomprensibile",
+    "en": "incomprehensible",
+    "faukon": [],
+    "pinji": "enhintunpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00147",
+    "sh": "eni",
+    "it": "niente",
+    "en": "nothing",
+    "faukon": [
+      1089,
+      1491,
+      1511
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00148",
+    "sh": "eni",
+    "it": "nulla",
+    "en": "nothing",
+    "faukon": [
+      1489
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00149",
+    "sh": "enian",
+    "it": "di nessun genere",
+    "en": "",
+    "faukon": [],
+    "pinji": "ènian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00150",
+    "sh": "enìn",
+    "it": "in nessun luogo",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00151",
+    "sh": "enhinta",
+    "it": "incomprensione",
+    "en": "",
+    "faukon": [],
+    "pinji": "enhìnta",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00152",
+    "sh": "enintemàr",
+    "it": "incompreso",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00153",
+    "sh": "enishèter",
+    "it": "nullatenente",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00154",
+    "sh": "enisuter",
+    "it": "nullità",
+    "en": "",
+    "faukon": [],
+    "pinji": "enisùter",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00155",
+    "sh": "eniton",
+    "it": "niente popò di meno (che)",
+    "en": "none other than",
+    "faukon": [],
+    "pinji": "èniton",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00156",
+    "sh": "enjanguanàr",
+    "it": "incustodito",
+    "en": "unattended",
+    "faukon": [
+      1022,
+      1023
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00157",
+    "sh": "enjenfunpor",
+    "it": "indomito",
+    "en": "",
+    "faukon": [],
+    "pinji": "enjenfùnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00158",
+    "sh": "enjenfunpor",
+    "it": "indomabile",
+    "en": "",
+    "faukon": [],
+    "pinji": "enjenfùnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00159",
+    "sh": "enjudenur",
+    "it": "irrilevante",
+    "en": "insignificant",
+    "faukon": [],
+    "pinji": "enjùdenur",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00160",
+    "sh": "enjonguve",
+    "it": "insostenibile",
+    "en": "unbearable",
+    "faukon": [],
+    "pinji": "enjònguve\n e remonta tumin sey enjonguve - le spese di manutenzione sono insostenibili - the maintenance costs are prohibitive\n  i enjonvuve kennes un i ser - l'insostenibile leggerezza dell'essere - the unbearable lightness of being",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00161",
+    "sh": "enjonguvi",
+    "it": "insostenibilità",
+    "en": "unsustainability",
+    "faukon": [],
+    "pinji": "enjònguvi",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00162",
+    "sh": "enkalame",
+    "it": "insipido",
+    "en": "insipid",
+    "faukon": [],
+    "pinji": "enkàlame",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00163",
+    "sh": "enkàle",
+    "it": "insicuro",
+    "en": "insecure",
+    "faukon": [],
+    "pinji": "enkàle",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00164",
+    "sh": "enkàli",
+    "it": "insicurezza",
+    "en": "insecurity",
+    "faukon": [],
+    "pinji": "enkàli",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00165",
+    "sh": "enkatemunpor",
+    "it": "invincibile",
+    "en": "invincible",
+    "faukon": [],
+    "pinji": "enkatemùnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00166",
+    "sh": "enkatemunpora",
+    "it": "invincibilità",
+    "en": "invincibility",
+    "faukon": [],
+    "pinji": "enkatemùnpora",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00167",
+    "sh": "enkava",
+    "it": "disattenzione",
+    "en": "carelessness, lack of attention",
+    "faukon": [],
+    "pinji": "enkàva\n an enkava keri - un errore di disattenzione - a careless mistake",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00168",
+    "sh": "enkave",
+    "it": "disattento_sbadato",
+    "en": "careless_inattentive",
+    "faukon": [],
+    "pinji": "enkàve",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00169",
+    "sh": "enkavenais",
+    "it": "lasciare",
+    "en": "to allow",
+    "faukon": [
+      1771
+    ],
+    "pinji": "enkavenàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00170",
+    "sh": "enkaveuen",
+    "it": "sbadatamente",
+    "en": "carelessly",
+    "faukon": [],
+    "pinji": "enkàveuen",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00171",
+    "sh": "enkepi",
+    "it": "incapace",
+    "en": "incapable",
+    "faukon": [],
+    "pinji": "enkèpi",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00172",
+    "sh": "enkepion",
+    "it": "incapacità",
+    "en": "incapability",
+    "faukon": [],
+    "pinji": "enkèpion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00173",
+    "sh": "enkeshinàr",
+    "it": "irrisolto",
+    "en": "unsolved",
+    "faukon": [],
+    "pinji": "an enkeshinàr lupion, vensu, ven un saman melvaute kemi - un omicidio irrisolto, cioè, quello del mio migliore amico - an unsolved murder, namely that of my best friend",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00174",
+    "sh": "enkiba",
+    "it": "disperazione",
+    "en": "despair",
+    "faukon": [],
+    "pinji": "enkìba",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00175",
+    "sh": "enkibais",
+    "it": "disperare (di)",
+    "en": "to despair (of)",
+    "faukon": [],
+    "pinji": "enkibàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00176",
+    "sh": "enkibe",
+    "it": "disperato",
+    "en": "in despair, hopeless",
+    "faukon": [],
+    "pinji": "enkìbe",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00177",
+    "sh": "enkibeven",
+    "it": "disperatamente",
+    "en": "desperately",
+    "faukon": [],
+    "pinji": "enkìbeven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00178",
+    "sh": "enkotais",
+    "it": "slegare",
+    "en": "to untie, loose",
+    "faukon": [],
+    "pinji": "chere enkotun pu, moni, tena vaska? - qualcuno può, per favore, slegare queste corde? - can someone please untie these ropes?",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00179",
+    "sh": "enkuenais",
+    "it": "inquietare",
+    "en": "to disturb_upset",
+    "faukon": [],
+    "pinji": "enkuenàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00180",
+    "sh": "enkuène",
+    "it": "inquieto",
+    "en": "restless_upset",
+    "faukon": [],
+    "pinji": "enkuène",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00181",
+    "sh": "enkuèneven",
+    "it": "inquietamente",
+    "en": "unquietly",
+    "faukon": [],
+    "pinji": "enkuèneven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00182",
+    "sh": "enkuèni",
+    "it": "inquietudine",
+    "en": "anxiety_worry",
+    "faukon": [],
+    "pinji": "enkuèni",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00183",
+    "sh": "enkushìnpor",
+    "it": "inflessibile",
+    "en": "inflexible",
+    "faukon": [],
+    "pinji": "enkushìnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00184",
+    "sh": "enmanimunpor",
+    "it": "immortale",
+    "en": "immortal",
+    "faukon": [
+      777
+    ],
+    "pinji": "enmanimùnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00185",
+    "sh": "enmanimais",
+    "it": "immortalare",
+    "en": "to immortalize",
+    "faukon": [],
+    "pinji": "enmanimàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00186",
+    "sh": "enmanimunpora",
+    "it": "immortalità",
+    "en": "immortality",
+    "faukon": [],
+    "pinji": "enmanimùnpora",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00187",
+    "sh": "enmirenemàr",
+    "it": "inosservato",
+    "en": "unobserved,not observed",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00188",
+    "sh": "enmolinunpor",
+    "it": "inequivocabile",
+    "en": "unequivocal",
+    "faukon": [],
+    "pinji": "enmolinùnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00189",
+    "sh": "enna",
+    "it": "no",
+    "en": "no",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00190",
+    "sh": "ennavère",
+    "it": "incerto",
+    "en": "uncertain",
+    "faukon": [],
+    "pinji": "i peshi su nuva ennavère - la situazione è ancora incerta - the situation is still uncertain",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00191",
+    "sh": "ennavèrion",
+    "it": "incertezza",
+    "en": "uncertainty",
+    "faukon": [],
+    "pinji": "an aksi un ennavèrion - un momento di incertezza - a moment's uncertainty_hesitation",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00192",
+    "sh": "enneven",
+    "it": "certamente no",
+    "en": "certainly not",
+    "faukon": [],
+    "pinji": "ènneven",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00193",
+    "sh": "enobichan",
+    "it": "insolito",
+    "en": "unusual",
+    "faukon": [
+      728
+    ],
+    "pinji": "enòbichan",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00194",
+    "sh": "enon",
+    "it": "annullamento",
+    "en": "cancellation",
+    "faukon": [],
+    "pinji": "ènon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00195",
+    "sh": "enpanna",
+    "it": "inutilità",
+    "en": "uselessness",
+    "faukon": [],
+    "pinji": "enpànna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00196",
+    "sh": "enpanne",
+    "it": "inutile",
+    "en": "useless",
+    "faukon": [
+      538
+    ],
+    "pinji": "enpànne\n hay fàr an enpanne vadion - ho fatto un viaggio a vuoto - I have had a wasted journey",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00197",
+    "sh": "enpanneven",
+    "it": "inutilmente (a vuoto)",
+    "en": "vainly",
+    "faukon": [],
+    "pinji": "enpànneven\n vais enpanneven - andare a vuoto - to come to nothing (fail)",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00198",
+    "sh": "enpiòna",
+    "it": "impotenza",
+    "en": "impotence",
+    "faukon": [
+      553
+    ],
+    "pinji": "enpiòna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00199",
+    "sh": "enpiòne",
+    "it": "impotente",
+    "en": "impotent",
+    "faukon": [],
+    "pinji": "enpiòne",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00200",
+    "sh": "enpiòner",
+    "it": "privo di sensi",
+    "en": "unconscious",
+    "faukon": [],
+    "pinji": "enpiòne",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00201",
+    "sh": "enpiontùda",
+    "it": "incoscienza",
+    "en": "unconsciousness",
+    "faukon": [],
+    "pinji": "enpiontùda",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00202",
+    "sh": "enpiontùder",
+    "it": "incosciente",
+    "en": "unconscious",
+    "faukon": [],
+    "pinji": "enpiontùder",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00203",
+    "sh": "enpochekàr",
+    "it": "inaspettato",
+    "en": "unexpected",
+    "faukon": [],
+    "pinji": "sevun day kuan as maji enpochekàr - devo dire che è piuttosto inaspettato - I have to say this is quite unexpected",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00204",
+    "sh": "enpochekil",
+    "it": "inaspettatamente",
+    "en": "unexpectedly",
+    "faukon": [],
+    "pinji": "enpòchekil",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00205",
+    "sh": "enpunpor",
+    "it": "impossibile",
+    "en": "impossible",
+    "faukon": [],
+    "pinji": "enpùnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00206",
+    "sh": "enpunpora",
+    "it": "impossibilità",
+    "en": "impossibility",
+    "faukon": [],
+    "pinji": "enpùnpora",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00207",
+    "sh": "enpurgais",
+    "it": "non aprire",
+    "en": "do not open",
+    "faukon": [],
+    "pinji": "enpurgàis\n a chiavi",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00208",
+    "sh": "enpuvunpor",
+    "it": "imperdonabile",
+    "en": "unforgivable",
+    "faukon": [],
+    "pinji": "enpuvùnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00209",
+    "sh": "ensemera",
+    "it": "impudenza",
+    "en": "impudence",
+    "faukon": [],
+    "pinji": "ensèmera",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00210",
+    "sh": "ensemere",
+    "it": "impudenza, di",
+    "en": "impudence",
+    "faukon": [],
+    "pinji": "ensèmere",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00211",
+    "sh": "ensemeril",
+    "it": "impudentemente",
+    "en": "impudently",
+    "faukon": [],
+    "pinji": "ensèmeril",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00212",
+    "sh": "ensemeri",
+    "it": "impudente",
+    "en": "impudent",
+    "faukon": [],
+    "pinji": "ensèmeri",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00213",
+    "sh": "ensèna",
+    "it": "cecità",
+    "en": "blindness",
+    "faukon": [],
+    "pinji": "ensèna\n ensèna al dianna - cecità da neve - snow blindness",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00214",
+    "sh": "ensenais",
+    "it": "accecare",
+    "en": "to blind_dazzle",
+    "faukon": [],
+    "pinji": "ensenàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00215",
+    "sh": "ensener",
+    "it": "cieco",
+    "en": "blind",
+    "faukon": [],
+    "pinji": "ensèner\n saman sabàka as ensener po an glaz - il mio cane è cieco da un occhio - my dog's blind in one eye",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00216",
+    "sh": "ensenerian",
+    "it": "cieco",
+    "en": "blind",
+    "faukon": [],
+    "pinji": "ensènerian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00217",
+    "sh": "enseni",
+    "it": "accecamento",
+    "en": "blindness_blinding",
+    "faukon": [],
+    "pinji": "ensèni",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00218",
+    "sh": "ensenunpor",
+    "it": "invisibile",
+    "en": "invisible",
+    "faukon": [],
+    "pinji": "ensenùnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00219",
+    "sh": "ensenunpora",
+    "it": "invisibilità",
+    "en": "invisibility",
+    "faukon": [],
+    "pinji": "ensenùnpora",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00220",
+    "sh": "ensharime",
+    "it": "sgonfio",
+    "en": "flat",
+    "faukon": [],
+    "pinji": "enshàrime",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00221",
+    "sh": "ensinete",
+    "it": "imprudente",
+    "en": "careless_imprudent",
+    "faukon": [],
+    "pinji": "ensìnete",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00222",
+    "sh": "ensinetil",
+    "it": "imprudentemente",
+    "en": "imprudently",
+    "faukon": [],
+    "pinji": "ensìnetil",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00223",
+    "sh": "ensineti",
+    "it": "imprudenza",
+    "en": "carelessness_imprudence",
+    "faukon": [],
+    "pinji": "ensìneti\n hu sàr an ensineti - è stata un'imprudenza - that was rash, an imprudent thing to do",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00224",
+    "sh": "en sho",
+    "it": "né",
+    "en": "neither",
+    "faukon": [],
+    "pinji": "en sho saman paris, en sho saman mares faley anglèmi - né mio padre né mia madre parlano l'inglese - neither my father nor my mother speaks English",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00225",
+    "sh": "ensokonunpor",
+    "it": "innocuo",
+    "en": "innocuous_harmless",
+    "faukon": [],
+    "pinji": "ensokonùnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00226",
+    "sh": "enskapunpor",
+    "it": "inevitabile",
+    "en": "inevitable",
+    "faukon": [],
+    "pinji": "enskapùnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00227",
+    "sh": "enstamatunpor",
+    "it": "inarrestabile",
+    "en": "irreversible_relentless",
+    "faukon": [],
+    "pinji": "enstamatùnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00228",
+    "sh": "ensunnavian",
+    "it": "insensibile",
+    "en": "insensitive",
+    "faukon": [],
+    "pinji": "ensùnnavian",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00229",
+    "sh": "ensunnavion",
+    "it": "insensibilità",
+    "en": "insensitivity_insensibility",
+    "faukon": [],
+    "pinji": "ensùnnavion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00230",
+    "sh": "ensutàvur",
+    "it": "nullità",
+    "en": "nullity_invalidity",
+    "faukon": [],
+    "pinji": "as an ensuter - è una nullità - he's a nonentlty",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00231",
+    "sh": "ensuter",
+    "it": "nullo",
+    "en": "vain_pointless",
+    "faukon": [],
+    "pinji": "ensùter\n ensuter kapian - scheda nulla - spoiled vote",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00232",
+    "sh": "ensuvanna",
+    "it": "disordine",
+    "en": "untidiness_disorder",
+    "faukon": [],
+    "pinji": "ensuvànna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00233",
+    "sh": "ensuvannais",
+    "it": "mettere in disordine",
+    "en": "to make untidy",
+    "faukon": [],
+    "pinji": "ensuvannàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00234",
+    "sh": "ensuvannemàr",
+    "it": "disordinato",
+    "en": "untidy_disorderly",
+    "faukon": [],
+    "pinji": "an gamar ensuvannemàr - un ragazzo disordinato - an untidy boy",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00235",
+    "sh": "enshanga",
+    "it": "indipendenza",
+    "en": "indipendence",
+    "faukon": [],
+    "pinji": "enshànga\n enshanga sengon - dichiarazione d’indipendenza - declaration of indipendence",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00236",
+    "sh": "enshanger",
+    "it": "indipendente",
+    "en": "",
+    "faukon": [],
+    "pinji": "enshànger",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00237",
+    "sh": "enshàngil",
+    "it": "indipendentemente",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00238",
+    "sh": "enshavanna",
+    "it": "involontario",
+    "en": "involuntary_unintentional",
+    "faukon": [],
+    "pinji": "enshavànna",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00239",
+    "sh": "enshavànnil",
+    "it": "involontariamente",
+    "en": "involuntarily_unintentionally",
+    "faukon": [],
+    "pinji": "suvi, lon hay fàr enshavànnil - scusami, l'ho fatto involontariamente - I'm sorry, I didn't mean to do it",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00240",
+    "sh": "ensutavian",
+    "it": "invalido",
+    "en": "invalid",
+    "faukon": [
+      207
+    ],
+    "pinji": "ensùtavian",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg",
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00241",
+    "sh": "entabunne",
+    "it": "improbabile",
+    "en": "improbable_unlikely",
+    "faukon": [],
+    "pinji": "hopemus al i mel entabunne shehon kuan che sun - fu raccolto dalla creatura più improbabile che ci fosse - it was picked up by the most unlikely creature imaginable",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00242",
+    "sh": "entaipi",
+    "it": "innaturale",
+    "en": "unnatural",
+    "faukon": [],
+    "pinji": "i jungan fin gevus an entaipi nage anka - l’anello gli diede una innaturale lunga vita - the ring brought to him unnatural long life",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00243",
+    "sh": "entizer",
+    "it": "sordo",
+    "en": "deaf",
+    "faukon": [],
+    "pinji": "entìzer",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00244",
+    "sh": "entizerian",
+    "it": "sordo",
+    "en": "deaf",
+    "faukon": [],
+    "pinji": "entìzerian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00245",
+    "sh": "entizerenfaler",
+    "it": "sordomuto",
+    "en": "",
+    "faukon": [],
+    "pinji": "entìzerenfàler, da entizer (sordo) enfaler (muto)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00246",
+    "sh": "entizur",
+    "it": "sordità",
+    "en": "deafness",
+    "faukon": [],
+    "pinji": "entìzur",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00247",
+    "sh": "en tuday",
+    "it": "boh",
+    "en": "I don't know",
+    "faukon": [],
+    "pinji": "en tuday, keman tudun pèan? - boh, e che ne so? - boh, how should I know?",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00248",
+    "sh": "entudais",
+    "it": "ignorare",
+    "en": "to be ignorant, to ignore",
+    "faukon": [],
+    "pinji": "entudàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00249",
+    "sh": "entudemàr",
+    "it": "ignoto",
+    "en": "unknown",
+    "faukon": [
+      623,
+      657
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00250",
+    "sh": "entuder",
+    "it": "ignorante",
+    "en": "ignorant",
+    "faukon": [],
+    "pinji": "entùder",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00251",
+    "sh": "entuder",
+    "it": "ignaro",
+    "en": "unaware",
+    "faukon": [],
+    "pinji": "lubopinte un i kipsi a entuder un e vesel - curioso del mondo e ignaro dei pericoli - curious about the world and unaware of the dangers",
+    "falsevion": "entùder",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00252",
+    "sh": "entuderian",
+    "it": "ignorante",
+    "en": "ignoramus",
+    "faukon": [],
+    "pinji": "entùderian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00253",
+    "sh": "entudi",
+    "it": "ignoranza",
+    "en": "ignorance",
+    "faukon": [],
+    "pinji": "entùdi",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00254",
+    "sh": "entukunpor",
+    "it": "inservibile",
+    "en": "useless",
+    "faukon": [],
+    "pinji": "entukùnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00255",
+    "sh": "entukunpora",
+    "it": "inservibilità",
+    "en": "uselessness",
+    "faukon": [],
+    "pinji": "entukùnpora",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00256",
+    "sh": "enunimer",
+    "it": "inesistente",
+    "en": "non-existent",
+    "faukon": [],
+    "pinji": "enùnimer",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00257",
+    "sh": "enur",
+    "it": "nessuno, di",
+    "en": "nobody's",
+    "faukon": [],
+    "pinji": "ènur",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00258",
+    "sh": "envais",
+    "it": "andare, non",
+    "en": "not to go",
+    "faukon": [],
+    "pinji": "envàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00259",
+    "sh": "envauki",
+    "it": "disumano",
+    "en": "inhuman",
+    "faukon": [],
+    "pinji": "envàuki",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00260",
+    "sh": "envaukur",
+    "it": "disumanità",
+    "en": "inhumanity",
+    "faukon": [],
+    "pinji": "envàukur",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00261",
+    "sh": "envega",
+    "it": "infinito",
+    "en": "infinite",
+    "faukon": [
+      536
+    ],
+    "pinji": "envèga",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00262",
+    "sh": "envegàr",
+    "it": "finito, che non ha",
+    "en": "who didn't finish",
+    "faukon": [],
+    "pinji": "essu an kapion kuan en hu vegàr pion spagetti - c'è un tizio che non ha finito i suoi spaghetti - there is a guy who didn't finish his spaghetti",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00263",
+    "sh": "envegemàr",
+    "it": "finito, che non è stato",
+    "en": "that has not been finished",
+    "faukon": [],
+    "pinji": "an moka envegemàr - un progetto che non è stato finito - a project that hasn't been finished",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00264",
+    "sh": "envellais",
+    "it": "staccare",
+    "en": "to remove",
+    "faukon": [],
+    "pinji": "envellàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00265",
+    "sh": "envenais",
+    "it": "sverginare",
+    "en": "to deflower",
+    "faukon": [],
+    "pinji": "envenàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00266",
+    "sh": "enveras",
+    "it": "incredulo",
+    "en": "incredulous",
+    "faukon": [],
+    "pinji": "envèras\n enveres - incredula - incredulous\n enveris - incredulo - incredulous",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00267",
+    "sh": "enverunpor",
+    "it": "incredibile",
+    "en": "incredible",
+    "faukon": [
+      1512
+    ],
+    "pinji": "enverùnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00268",
+    "sh": "enverunpore",
+    "it": "incredibilmente",
+    "en": "incredibly_unbelievably",
+    "faukon": [],
+    "pinji": "enverùnpore",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00269",
+    "sh": "enverunpori",
+    "it": "incredulità",
+    "en": "incredulity",
+    "faukon": [],
+    "pinji": "enverùnpori",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00270",
+    "sh": "envinshi",
+    "it": "dispari",
+    "en": "odd_uneven_unequal",
+    "faukon": [],
+    "pinji": "envìnshi\n envinshi sami - numeri dispari - odd numbers",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00271",
+    "sh": "envinta",
+    "it": "discolpa",
+    "en": "defence_excuse",
+    "faukon": [],
+    "pinji": "envìnta\n po envinta un chere - a discolpa di qn - in sb's defence",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00272",
+    "sh": "envintais",
+    "it": "discolpare",
+    "en": "to prive sb's innocence",
+    "faukon": [],
+    "pinji": "envintàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00273",
+    "sh": "envonpenunpor",
+    "it": "indubitabile",
+    "en": "indubitable",
+    "faukon": [],
+    "pinji": "envonpenùnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00274",
+    "sh": "envurais",
+    "it": "mancare",
+    "en": "to miss",
+    "faukon": [],
+    "pinji": "hu envuràr i stokon - ha mancato il bersaglio - he missed the target",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00275",
+    "sh": "envuranemàr",
+    "it": "incontaminato",
+    "en": "uncontaminated",
+    "faukon": [],
+    "pinji": "val ten dorìn envuranemàr - in questo giardino incontaminato - in this unspoiled garden",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00276",
+    "sh": "envuzais",
+    "it": "omettere",
+    "en": "to leave out, to omit",
+    "faukon": [],
+    "pinji": "envuzàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00277",
+    "sh": "envuzemaisur",
+    "it": "omissis",
+    "en": "omit_omitted",
+    "faukon": [],
+    "pinji": "envuzemàisur",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00278",
+    "sh": "envuzion",
+    "it": "omissione",
+    "en": "omission",
+    "faukon": [],
+    "pinji": "envùzion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00279",
+    "sh": "enzakònta",
+    "it": "illegalità",
+    "en": "illegality, unlawfulness, lawlessness",
+    "faukon": [],
+    "pinji": "din shetay mane un ten enzakònta - ne ho abbastanza di questa illegalità - I'll have no more of this lawlessness",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00280",
+    "sh": "enzakònte",
+    "it": "illegale",
+    "en": "illegal, illicit, against the law",
+    "faukon": [],
+    "pinji": "klavey an tabunne enzakònte proshatin vataratan i tulon - riferiscono un probabile tentativo di attraversamento illegale di confine - they report a possible illegal attempt to cross the border",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00281",
+    "sh": "enzanne",
+    "it": "spiacente",
+    "en": "sorry",
+    "faukon": [],
+    "pinji": "enzànne",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00282",
+    "sh": "enzhala",
+    "it": "spietatezza",
+    "en": "ruthlessness",
+    "faukon": [],
+    "pinji": "enzhàla",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00283",
+    "sh": "enzhali",
+    "it": "spietato",
+    "en": "ruthless_pitiless",
+    "faukon": [],
+    "pinji": "enzhàli",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00284",
+    "sh": "epenne (pon)",
+    "it": "ingordo (di)",
+    "en": "greedy (for)",
+    "faukon": [],
+    "pinji": "epènne",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00285",
+    "sh": "epenneven",
+    "it": "ingordamente",
+    "en": "greedily",
+    "faukon": [],
+    "pinji": "epènneven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00286",
+    "sh": "epenni (pon)",
+    "it": "ingordigia (di)",
+    "en": "greed (for)",
+    "faukon": [],
+    "pinji": "epènni",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00287",
+    "sh": "epige",
+    "it": "urgente",
+    "en": "urgent",
+    "faukon": [],
+    "pinji": "èpige\n hu maltàr kuan sevin epige - ha detto che era urgente - he said it was urgent",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00288",
+    "sh": "epigeven",
+    "it": "urgentemente",
+    "en": "urgently",
+    "faukon": [
+      1019
+    ],
+    "pinji": "epìgeven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00289",
+    "sh": "epigon",
+    "it": "urgenza",
+    "en": "urgency",
+    "faukon": [],
+    "pinji": "èpigon\n en as epigon - non c'è urgenza - there's no hurry",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00290",
+    "sh": "epulais",
+    "it": "banchettare",
+    "en": "to banquet_feast",
+    "faukon": [],
+    "pinji": "epulàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00291",
+    "sh": "epuler",
+    "it": "invitato al banchetto",
+    "en": "guest",
+    "faukon": [
+      1084
+    ],
+    "pinji": "èpuler",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00292",
+    "sh": "epulon",
+    "it": "banchetto",
+    "en": "banquet",
+    "faukon": [],
+    "pinji": "èpulon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00293",
+    "sh": "erafrède",
+    "it": "genetico",
+    "en": "genetic",
+    "faukon": [],
+    "pinji": "erafrède",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00294",
+    "sh": "erafrèdil",
+    "it": "geneticamente",
+    "en": "genetically",
+    "faukon": [
+      1848
+    ],
+    "pinji": "duà maltay kuan as erafrèdil unpunpor - ti dico che è geneticamente impossibile - I'm telling you it's genetically impossible",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00295",
+    "sh": "erafrèdi",
+    "it": "genetica",
+    "en": "genetics",
+    "faukon": [],
+    "pinji": "an erafrède pelkatacha - una malformazione genetica - a genetic defect",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00296",
+    "sh": "Eraklan",
+    "it": "Ercole",
+    "en": "Hercules",
+    "faukon": [],
+    "pinji": "èraklan\n eraklane bintavar - costellazione di Ercole - constellation of Hercules",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00297",
+    "sh": "eraklane",
+    "it": "di Ercole",
+    "en": "of Hercules",
+    "faukon": [],
+    "pinji": "eraklàne\n eraklane bintavar - costellazione di Ercole - constellation of Hercules",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00298",
+    "sh": "eremais",
+    "it": "risultare",
+    "en": "result",
+    "faukon": [],
+    "pinji": "eremàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00299",
+    "sh": "eremon",
+    "it": "risultato",
+    "en": "result",
+    "faukon": [
+      1662,
+      1663,
+      1664
+    ],
+    "pinji": "èremon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00300",
+    "sh": "erian",
+    "it": "professionista",
+    "en": "professional",
+    "faukon": [],
+    "pinji": "èrian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00301",
+    "sh": "erianayma",
+    "it": "professionismo",
+    "en": "professionalism",
+    "faukon": [],
+    "pinji": "erianàyma",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00302",
+    "sh": "erianayman",
+    "it": "professionista",
+    "en": "professional",
+    "faukon": [],
+    "pinji": "erianàyman",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00303",
+    "sh": "erianais",
+    "it": "professare",
+    "en": "to profess",
+    "faukon": [],
+    "pinji": "erianàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00304",
+    "sh": "eriàne",
+    "it": "professionale",
+    "en": "professional",
+    "faukon": [
+      1067
+    ],
+    "pinji": "eriàne",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00305",
+    "sh": "erianeven",
+    "it": "professionalmente",
+    "en": "",
+    "faukon": [],
+    "pinji": "eriàneven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00306",
+    "sh": "eriàni",
+    "it": "professionalità",
+    "en": "professionalism",
+    "faukon": [],
+    "pinji": "saune tuan komankama un evan sunde eriàni - siamo molto oergogliosi della sua grande professionalità - we are very proud of her stunning professionalism",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00307",
+    "sh": "erion",
+    "it": "professione",
+    "en": "profession",
+    "faukon": [],
+    "pinji": "èrion\n chirane erion - professione medica - medical profession\n erion sekima - orientamento professionale - careers guidance\n lauti erion - libera professione - self employment",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00308",
+    "sh": "ertais",
+    "it": "capire",
+    "en": "understand",
+    "faukon": [
+      932,
+      967
+    ],
+    "pinji": "ertàis\n semma gol akrìvon en ertay dan - certe volte non ti capisco proprio - sometimes I just don’t understand you\n su jandan ertauan - è semplice da capire - it’s easy to understand",
+    "falsevion": "ertàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00309",
+    "sh": "ertesais",
+    "it": "rendersi conto",
+    "en": "to realize",
+    "faukon": [
+      1847
+    ],
+    "pinji": "ertesàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00310",
+    "sh": "erudais",
+    "it": "istruire",
+    "en": "to educate, to drill",
+    "faukon": [],
+    "pinji": "erudàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00311",
+    "sh": "erùdian",
+    "it": "istruttore",
+    "en": "instructor",
+    "faukon": [],
+    "pinji": "fanna sekimatan erùdian - istruttore di scuola guida - driving instructor\n pame erùdian - istruttore di volo - flying instructor\n plave erùdian - istruttore di nuoto - swimming instructor",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00312",
+    "sh": "erùdion",
+    "it": "istruzione (scol)",
+    "en": "Education",
+    "faukon": [],
+    "pinji": "shesti erùdion daijinùma - ministero della Pubblica Istruzione - Department of Education and Science",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00313",
+    "sh": "esh",
+    "it": "ehi",
+    "en": "listen",
+    "faukon": [],
+    "pinji": "vucheven meventay.. esh, no duz fashu kin? - ricordo perfettamente, ehi, ma che succede qui? - I remember distinctly, what's going on around here?",
+    "falsevion": "",
+    "grammarTypes": [
+      "esc"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00314",
+    "sh": "eshan",
+    "it": "anche",
+    "en": "even, also",
+    "faukon": [
+      930,
+      931,
+      1169,
+      1723,
+      1910
+    ],
+    "pinji": "zor duonankais eshan pon an neri vauka - difficile sopravvivere anche per un uomo adulto - difficult even for a grown man to survive such",
+    "falsevion": "éshan",
+    "grammarTypes": [
+      "con"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00315",
+    "sh": "eskàya",
+    "it": "anzianità",
+    "en": "old age, seniority",
+    "faukon": [],
+    "pinji": "tukon eskàya - anzianità di servizio - length of service",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00316",
+    "sh": "eskin",
+    "it": "anziano",
+    "en": "old (person)",
+    "faukon": [],
+    "pinji": "an (sa) eskin - un anziano - an old man\n an va eskin - un'anziana - an old woman\n et eskinà - gli anziani - the elderly ",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00317",
+    "sh": "eskùtian",
+    "it": "lettera",
+    "en": "letter",
+    "faukon": [
+      924,
+      985,
+      1486
+    ],
+    "pinji": "eskùtian kami - carta da lettere - writing paper",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00318",
+    "sh": "espludais",
+    "it": "abbagliare",
+    "en": "to dazzle_delude",
+    "faukon": [],
+    "pinji": "espludàis\n en avì do espluderen - non lasciarti abbagliare - don't let yourself be taken in",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00319",
+    "sh": "esplùder",
+    "it": "abbagliante",
+    "en": "dazzling",
+    "faukon": [],
+    "pinji": "espluder chandonà - fari abbaglianti - headlights on full beam",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00320",
+    "sh": "esplùdi",
+    "it": "abbaglio",
+    "en": "blunder, glare",
+    "faukon": [],
+    "pinji": "che senu kuan hay tomàr an esplùdi - si vede che ho preso un abbaglio - must've got the wrong impression",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00321",
+    "sh": "esplùdor",
+    "it": "bagliore",
+    "en": "glow, glare",
+    "faukon": [],
+    "pinji": "a tain che sus an ensener esplùdor - e poi ci fu un bagliore accecante - and then there was a blinding flash",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00322",
+    "sh": "essais",
+    "it": "esserci",
+    "en": "there be",
+    "faukon": [
+      3,
+      9,
+      63,
+      559,
+      950,
+      951,
+      991,
+      999,
+      1027,
+      1119,
+      1252,
+      1577,
+      1762,
+      1772
+    ],
+    "pinji": "essàis\n en essu an sele tukon - non c’è un servizio notturno - there is no night service\n essu an chera Ganavion i ton kereshu dan - c’è un certo Ganavion che ti cerca - someone called Ganavion is looking for you",
+    "falsevion": "essàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00323",
+    "sh": "essevin cheràne",
+    "it": "c’era una volta",
+    "en": "once upon a time",
+    "faukon": [
+      9,
+      705
+    ],
+    "pinji": "naman, essevin cheràne an tomo sulon laberàla - allora, c'era una volta una bellissima principessa - now, once upon a time there was a beautiful princess",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00324",
+    "sh": "estèra",
+    "it": "purezza",
+    "en": "purity_clarity",
+    "faukon": [],
+    "pinji": "sumay u i estèra un dosha kerever eton i sora - penso alla purezza della pioggia che scende dal cielo - I think of the purity of rain fallen from the heavens",
+    "falsevion": "estèra",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00325",
+    "sh": "esterais",
+    "it": "purificare",
+    "en": "purify, cleanse, purge",
+    "faukon": [],
+    "pinji": "esteràis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00326",
+    "sh": "estère",
+    "it": "puro",
+    "en": "pure",
+    "faukon": [
+      1556
+    ],
+    "pinji": "estère vania leshi - pura lana vergine - pure new wool",
+    "falsevion": "estère",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00327",
+    "sh": "esteril",
+    "it": "puramente",
+    "en": "purely, merely",
+    "faukon": [],
+    "pinji": "èsteril",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00328",
+    "sh": "esterivion",
+    "it": "purificazione",
+    "en": "purification, cleansing",
+    "faukon": [],
+    "pinji": "esterìvion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00329",
+    "sh": "estimin",
+    "it": "centimetro",
+    "en": "centimeter, centimetre",
+    "faukon": [],
+    "pinji": "èstimin\n ellenè tove estimin un ten sheri - controllate ogni centimetro di questo posto - I want every inch of this place processed",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00330",
+    "sh": "estishul",
+    "it": "centilitro",
+    "en": "centiliter",
+    "faukon": [],
+    "pinji": "kin essey sunpu kontauan estishul un Bourbon - qui ci sono forse diciotto centilitri di Bourbon - here's maybe six ounces of Bourbon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00331",
+    "sh": "eston-",
+    "it": "vedi: ston-",
+    "en": "see: ston-",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00332",
+    "sh": "estonàtti",
+    "it": "fermio",
+    "en": "fermium",
+    "faukon": [
+      882
+    ],
+    "pinji": "100",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00333",
+    "sh": "estonur",
+    "it": "centinaio",
+    "en": "hundred",
+    "faukon": [],
+    "pinji": "èstonur",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00334",
+    "sh": "et",
+    "it": "i, gli, le",
+    "en": "the",
+    "faukon": [],
+    "pinji": "say skinni pon et anka un sane tukàna - sono reponsabile delle vite dei miei passeggeri - I'm responsible for the lives of these passengers",
+    "falsevion": "",
+    "grammarTypes": [
+      "art"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00335",
+    "sh": "etin",
+    "it": "chissà",
+    "en": "who knows!, I wonder!",
+    "faukon": [],
+    "pinji": "etin mi fin hu sevàr - chissà chi gliel'ha detto - I wonder who told him",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00336",
+    "sh": "eton",
+    "it": "da",
+    "en": "from",
+    "faukon": [
+      1494,
+      1497,
+      1569,
+      1573,
+      1630,
+      1693,
+      1719
+    ],
+    "pinji": "eton nodòre vakala - per delega notarile - through a solicitor\n eton vakala - per delega - by proxy",
+    "falsevion": "",
+    "grammarTypes": [
+      "pre"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00337",
+    "sh": "eton kol",
+    "it": "dall'inizio",
+    "en": "from scratch, snce the start",
+    "faukon": [],
+    "pinji": "tutivay datan kais al i kol - immagino di dover cominciare dallinizio - I guess I should start at the beginning",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00338",
+    "sh": "etona",
+    "it": "deduzione",
+    "en": "deduction",
+    "faukon": [],
+    "pinji": "ètona\n i linda un etona - la scienza della deduzione - the science of deduction",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00339",
+    "sh": "etonais",
+    "it": "dedurre",
+    "en": "to deduce",
+    "faukon": [],
+    "pinji": "etonàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00340",
+    "sh": "etonpiòn",
+    "it": "autentico",
+    "en": "authentic",
+    "faukon": [],
+    "pinji": "da eton (da) e pion (stesso)",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00341",
+    "sh": "etonpionais",
+    "it": "autenticare",
+    "en": "to authenticate",
+    "faukon": [],
+    "pinji": "etonpionàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00342",
+    "sh": "etonpioneven",
+    "it": "autenticamente",
+    "en": "authentically_genuinely",
+    "faukon": [],
+    "pinji": "etonpiòneven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00343",
+    "sh": "etonpiòni",
+    "it": "autenticità",
+    "en": "authenticity",
+    "faukon": [],
+    "pinji": "teme che spondu i etonpiòni un e paraga - così si garantisce l'autenticità dei prodotti - in this way, the authenticity of the products is guaranteed",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00344",
+    "sh": "etonsais",
+    "it": "discendere",
+    "en": "to come",
+    "faukon": [],
+    "pinji": "etonsay al an norman jur - discendo da un'antica tribù - I come from an ancient clan",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00345",
+    "sh": "etonsur",
+    "it": "discendenza",
+    "en": "descent, lineage",
+    "faukon": [],
+    "pinji": "un haksor_dalin etonsur - di nobile_umile discendenza - of noble_humble descent",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00346",
+    "sh": "etonventa",
+    "it": "provenienza",
+    "en": "origin_source",
+    "faukon": [],
+    "pinji": "etonvènta\n etonventa sheri - luogo di provenienza - place of origin\n ellenì i etonventa un i tayon - controlla la provenienza della notizia - check the source of the news",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00347",
+    "sh": "etonventais",
+    "it": "provenire",
+    "en": "to come from",
+    "faukon": [],
+    "pinji": "etonventàis, da eton (da) e ventais (venire)",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00348",
+    "sh": "etuàn",
+    "it": "istantaneo",
+    "en": "istantaneous",
+    "faukon": [],
+    "pinji": "sun an etuàn melvautifon - sarebbe un miglioramento istantaneo - that would be an instant improvement",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00349",
+    "sh": "etuàne",
+    "it": "istantaneamente",
+    "en": "instantly",
+    "faukon": [
+      1533
+    ],
+    "pinji": "fòan tudaune kuan en lupu etuàne - almeno sappiamo che non uccide istantaneamente - well, at least we know it doesn't kill you instantly",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00350",
+    "sh": "euprèyan",
+    "it": "decente",
+    "en": "decent, proper",
+    "faukon": [],
+    "pinji": "mo en shetay an euprèyan kaban - adesso non ho una borsa decente - now I don't have a decent handbag",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00351",
+    "sh": "eupreyaneven",
+    "it": "decentemente",
+    "en": "decently",
+    "faukon": [],
+    "pinji": "eupreyàneven\n kereshì fatan ten bakon eupreyaneven - cerca di fare questo lavoro decentemente - try and do this job properly",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00352",
+    "sh": "euprèyon",
+    "it": "decenza",
+    "en": "decency_propriety",
+    "faukon": [],
+    "pinji": "shetianna i euprèyon en sahan klamiansevais - abbi la decenza di non mentirmi - have the decency not to lie to me",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00353",
+    "sh": "euritakèton",
+    "it": "ombrellino",
+    "en": "little umbrella",
+    "faukon": [],
+    "pinji": "gi an euritakèton val i staka - con un ombrellino nel bicchiere - with a little umbrella in it",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00354",
+    "sh": "euritàkon",
+    "it": "ombrello",
+    "en": "umbrella",
+    "faukon": [
+      1737
+    ],
+    "pinji": "ushil euritàkon - ombrello da sole - parasol_sunshade",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00355",
+    "sh": "euro",
+    "it": "euro",
+    "en": "euro",
+    "faukon": [],
+    "pinji": "shon euro - cinque euro - five euros",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00356",
+    "sh": "eva",
+    "it": "lei",
+    "en": "her",
+    "faukon": [
+      1190,
+      1569
+    ],
+    "pinji": "compl.ogg",
+    "falsevion": "",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00357",
+    "sh": "evan",
+    "it": "suo",
+    "en": "her, hers",
+    "faukon": [
+      1149,
+      1626,
+      1666,
+      1713,
+      1797
+    ],
+    "pinji": "di lei",
+    "falsevion": "",
+    "grammarTypes": [
+      "pro",
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00358",
+    "sh": "eve",
+    "it": "suoi, sue",
+    "en": "her, hers",
+    "faukon": [],
+    "pinji": "di lei",
+    "falsevion": "",
+    "grammarTypes": [
+      "pro",
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00359",
+    "sh": "even",
+    "it": "a lei",
+    "en": "to her",
+    "faukon": [
+      1147,
+      1158,
+      1338,
+      1628,
+      1911
+    ],
+    "pinji": "en dekèr even shegatan - non riuscirai ad arrivare a lei - you won't be able to get to her",
+    "falsevion": "",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00360",
+    "sh": "everna",
+    "it": "ubriacatura",
+    "en": "piss-up",
+    "faukon": [],
+    "pinji": "èverna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00361",
+    "sh": "evernais",
+    "it": "ubriacare",
+    "en": "to get sb drunk",
+    "faukon": [],
+    "pinji": "evernàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00362",
+    "sh": "everne",
+    "it": "ebbro",
+    "en": "drunk",
+    "faukon": [],
+    "pinji": "èverne",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00363",
+    "sh": "evernes",
+    "it": "ebbrezza",
+    "en": "inebriation",
+    "faukon": [],
+    "pinji": "èvernes",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00364",
+    "sh": "evernètan",
+    "it": "brillo",
+    "en": "inebriated",
+    "faukon": [],
+    "pinji": "sevin chani evernètan - era un po' brillo - he was a bit tipsy",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00365",
+    "sh": "everni",
+    "it": "ubriaco",
+    "en": "drunk_drunkard",
+    "faukon": [
+      1714
+    ],
+    "pinji": "èverni",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00366",
+    "sh": "evi",
+    "it": "lei, ella",
+    "en": "she",
+    "faukon": [
+      1513,
+      1732,
+      1742
+    ],
+    "pinji": "sogg.\n evi su - lei è\n evi funsu - lei sta facendo\n evi sevin - lei era\n evi sus - lei fu\n evi siùs - lei sarà\n evi sùn - lei sarebbe\n evi suìnna - (che) lei sia",
+    "falsevion": "",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanE"
+  },
+  {
+    "id": "daivanE-00367",
+    "sh": "evon",
+    "it": "evo",
+    "en": "times",
+    "faukon": [],
+    "pinji": "bani evon - medio evo - Middle Ages\n danjin_norman evon - evo moderno_antico - modern_ancient times",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanE"
+  }
+]

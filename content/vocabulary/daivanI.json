@@ -1,0 +1,575 @@
+[
+  {
+    "id": "daivanI-00001",
+    "sh": "ia",
+    "it": "lettera i",
+    "en": "letter i",
+    "faukon": [],
+    "pinji": "ia sain fechemu - la lettera i) è soppressa - point (i) is deleted",
+    "falsevion": "ià",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00002",
+    "sh": "iatan",
+    "it": "stagno",
+    "en": "pond",
+    "faukon": [],
+    "pinji": "i neker hu churkàr i tuka doin i iatan - l'assassino ha trascinato il corpo fino allo stagno - killer hauls the body to the pond",
+    "falsevion": "iàtan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00003",
+    "sh": "ichigò",
+    "it": "fragola",
+    "en": "strawberry",
+    "faukon": [],
+    "pinji": "naman olan tomuàr an chokran a ichigò fajivian - allora prenderò solo un gelato cioccolato e fragola -okay then, I'll have a plain chocolate fudge sundae with strawberry ice cream",
+    "falsevion": "icigò",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00004",
+    "sh": "ikrà",
+    "it": "caviale",
+    "en": "caviar",
+    "faukon": [],
+    "pinji": "ikrà a pesko - caviale e champagne - caviar and champagne",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00005",
+    "sh": "ikur",
+    "it": "simbolo",
+    "en": "symbol",
+    "faukon": [],
+    "pinji": "it ikur men hùn dàr fin teuchais - il simbolo che avresti dovuto mostrargli - the symbol you were supposed to be showing him",
+    "falsevion": "ìkur",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00006",
+    "sh": "ikurais",
+    "it": "simboleggiare",
+    "en": "to symbolize",
+    "faukon": [],
+    "pinji": "ikuràis\n ikurun dùn saman lauti tuli - dovrebbe simboleggiare il mio spirito libero - it's supposed to symbolize my free spirit",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00007",
+    "sh": "ikurayma",
+    "it": "simbolismo",
+    "en": "symbolism",
+    "faukon": [],
+    "pinji": "mirì i nure ikurayma val ven stilla - guarda il profondo simbolismo in quella goccia - look at the deep symbolism in that gutter ball",
+    "falsevion": "ikuràyma",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00008",
+    "sh": "ikurayman",
+    "it": "simbolista",
+    "en": "symbolist",
+    "faukon": [],
+    "pinji": "delay eshan e ikurayman - mi piacciono anche i simbolisti - I also like symbolists",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00009",
+    "sh": "ial",
+    "it": "(uno strumento)",
+    "en": "(an instrument)",
+    "faukon": [],
+    "pinji": "suffisso per strumenti\n jungial - ditale - thimble\n kafùppial - spruzzatore - spray\n kemurial - fumaiolo - chimney\n kestial - sveglia - alarm clock\n kubial - collana - necklace\n nikial - inginocchiatoio - prie-dieu\n persial - mestolo - ladle\n raudial - rossetto - lipstick\n sekimial - volante - steering wheel\n shallagrifial - guanto - glove\n travial - uscio - door\n zikial - pennello - brush",
+    "falsevion": "il",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00010",
+    "sh": "ilar",
+    "it": "(uno strumento)",
+    "en": "(an instrument)",
+    "faukon": [],
+    "pinji": "suffisso per strumenti\n kalmilar - lampadario- chandelier\n sekilar - coltello da cucina - kitchen knife",
+    "falsevion": "ìlar",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00011",
+    "sh": "inchon",
+    "it": "one",
+    "en": "big",
+    "faukon": [],
+    "pinji": "(accrescitivo)",
+    "falsevion": "ìncion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00012",
+    "sh": "inka",
+    "it": "mucca",
+    "en": "cow",
+    "faukon": [],
+    "pinji": "i fenkuan inka bukon - l'emergenza mucca pazza - the mad cow crisis",
+    "falsevion": "ìnka",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00013",
+    "sh": "inkàrin",
+    "it": "cowboy",
+    "en": "cowboy",
+    "faukon": [
+      659
+    ],
+    "pinji": "lon tudàl duz jelentu ven inkàrin boshi po i mona - lo sai cosa significa quel cappello da cowboy alla porta - come on, man, you know what that cowboy hat on the door means",
+    "falsevion": "inkàrin",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00014",
+    "sh": "inkàrion",
+    "it": "stalla",
+    "en": "cowshed",
+    "faukon": [],
+    "pinji": "da vacche",
+    "falsevion": "inkàrion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00015",
+    "sh": "inkavàza",
+    "it": "muggito",
+    "en": "lowing, mooing",
+    "faukon": [],
+    "pinji": "e vadallivar inkavàza - i muggiti del bestiame - the lowing of the cattle",
+    "falsevion": "inkavàsa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00016",
+    "sh": "inkavazais",
+    "it": "muggire",
+    "en": "to low, moo, bellow, roar",
+    "faukon": [],
+    "pinji": "inkavazàis",
+    "falsevion": "inkavasàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00017",
+    "sh": "inkon",
+    "it": "bistecca",
+    "en": "beefsteak",
+    "faukon": [],
+    "pinji": " tomo inkon - bistecca alla fiorentina - sirloin steak",
+    "falsevion": "ìnkon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00018",
+    "sh": "inkonna",
+    "it": "muone",
+    "en": "muon",
+    "faukon": [],
+    "pinji": "seberian Jones hu sevàr u toronkanshetauan an shene micha polatan an inkonna lautan - il professor Jones ha detto al simposio di avere un nuovo metodo per calcolare la massa di un muone - professor Jones told the symposium he had a new method for calculating the mass of a muon",
+    "falsevion": "inkònna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00019",
+    "sh": "intìma",
+    "it": "entrata",
+    "en": "entry",
+    "faukon": [],
+    "pinji": "befize intìma - entrata libera - admission free\n stuker intìma - entrata degli artisti - stage door\n tukon intìma - entrata di servizio - service_tradesmen's entrance",
+    "falsevion": "intìma",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00020",
+    "sh": "intimais",
+    "it": "entrarci",
+    "en": "get in there",
+    "faukon": [],
+    "pinji": "an dian shuna nane pu tion intimais - un muso bianco non potrebbe entrarci mai - a white face would never get in there",
+    "falsevion": "intimàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00021",
+    "sh": "intìme",
+    "it": "entrata, d'",
+    "en": "of entry",
+    "faukon": [],
+    "pinji": "intìme kippon - biglietto d'entrata - (entrance) ticket",
+    "falsevion": "intìme",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00022",
+    "sh": "inuitan",
+    "it": "eschimese",
+    "en": "Eskimo",
+    "faukon": [],
+    "pinji": "esan san duà shay vauti, inuitan ruva - anch'io ti voglio bene, fratello Eskimo - I love you, too, Eskimo brother",
+    "falsevion": "ìnuitan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00023",
+    "sh": "inuitan",
+    "it": "inuit",
+    "en": "Inuit",
+    "faukon": [
+      1907
+    ],
+    "pinji": "pon pani vidu, i inuitan fushain shetu semma jano favinà - a quanto pare, l'incantesimo inuit ha alcuni effetti collaterali - so, apparently, the inuit spell has some side effects",
+    "falsevion": "ìnuitan",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00024",
+    "sh": "invèna",
+    "it": "reperto",
+    "en": "exhibit, artifact, find",
+    "faukon": [],
+    "pinji": "hiùs gevàr it invèna u fion sinetian - deve aver dato il reperto al suo complice - she must have passed the artifact off to her co cospirator",
+    "falsevion": "invèna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00025",
+    "sh": "invenais",
+    "it": "reperire",
+    "en": "find",
+    "faukon": [],
+    "pinji": "as uran invenais an shene dishi lon fatan - è importante reperire un nuovo modo per farlo - it is important that we find a new way of doing it",
+    "falsevion": "invenàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00026",
+    "sh": "invenunpor",
+    "it": "reperibile",
+    "en": "available",
+    "faukon": [],
+    "pinji": "invenùnpor\n man chere venu un san, en say invenunpor - se qualcuno chiede di me, non sono reperibile - if anyone asks of me, I'm not available",
+    "falsevion": "invenùnpor",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00027",
+    "sh": "invenunpora",
+    "it": "reperibilità",
+    "en": "availability",
+    "faukon": [],
+    "pinji": "invenùnpora",
+    "falsevion": "invenùnpora",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00028",
+    "sh": "istikàra",
+    "it": "sortilegio",
+    "en": "spell, enchantment",
+    "faukon": [],
+    "pinji": "hay kipàr seta pon an istikàra - sono diventata donna per un sortilegio - I have become a woman because of a curse",
+    "falsevion": "istikàra",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00029",
+    "sh": "itale",
+    "it": "d'Italia",
+    "en": "of Italy",
+    "faukon": [],
+    "pinji": "ìtale",
+    "falsevion": "ìtale",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00030",
+    "sh": "itale pesko",
+    "it": "spumante",
+    "en": "sparkling wine",
+    "faukon": [],
+    "pinji": "ìtale pèsko",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00031",
+    "sh": "italèmi",
+    "it": "italiano",
+    "en": "Italian",
+    "faukon": [],
+    "pinji": "lingua",
+    "falsevion": "italèmi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00032",
+    "sh": "italeven",
+    "it": "italianamente",
+    "en": "Italian-style",
+    "faukon": [],
+    "pinji": "itàleven\n rontuèna, su fara fatan matur, italeven - signori, è ora di far festa, italianamente - gentlemen, it's party time, Italian style",
+    "falsevion": "itàleven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00033",
+    "sh": "itali",
+    "it": "italico",
+    "en": "Italian, italics",
+    "faukon": [],
+    "pinji": "fi as eksuvàr shar it itali morìna - egli è in armi sul territorio italico - he's on Italian soil under arms",
+    "falsevion": "itàli",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00034",
+    "sh": "italian",
+    "it": "italiano",
+    "en": "Italian",
+    "faukon": [],
+    "pinji": "naman, gemaune ya an sulon Italian tal - allora, troviamo un bel nome italiano - so, let's find a nice Italian name",
+    "falsevion": "itàlian",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00035",
+    "sh": "italiani",
+    "it": "italianità",
+    "en": "Italian character",
+    "faukon": [],
+    "pinji": "sunpunna as i italiani - magari è l'italianità - maybe it's just the Italian thing",
+    "falsevion": "italiàni",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00036",
+    "sh": "iukan",
+    "it": "giogo",
+    "en": "yoke",
+    "faukon": [],
+    "pinji": "ker i iukan un - sotto il giogo di - under the yoke of",
+    "falsevion": "iùkan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00037",
+    "sh": "ivion",
+    "it": "luogo",
+    "en": "place",
+    "faukon": [],
+    "pinji": "suffisso che in dica il luogo\n chesivion - giaciglio - bed\n fangivion - carcere - jail\n fenkuanivion - manicomio - lunatic asylum\n lodivion - ghiacciaio - glacier\n sherivion - postazione - location\n silivion - fortezza - fortress\n tanachivion - consiglio - council\n vanjatansherivion - playstation - playstation",
+    "falsevion": "ìvion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00038",
+    "sh": "i",
+    "it": "il, lo, la",
+    "en": "the",
+    "faukon": [],
+    "pinji": "i nekon, sa nekon, va nekon - il gatto, il gatto (m), la gatta - the cat, tomcat, puss",
+    "falsevion": "",
+    "grammarTypes": [
+      "art"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00039",
+    "sh": "it",
+    "it": "il, lo, la",
+    "en": "the",
+    "faukon": [],
+    "pinji": "it anka - la vita - life",
+    "falsevion": "",
+    "grammarTypes": [
+      "art"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00040",
+    "sh": "ichigon",
+    "it": "alla fragola",
+    "en": "strawberry",
+    "faukon": [],
+    "pinji": "ichigon fajivian - gelato alla fragola - strawberry ice cream",
+    "falsevion": "ìcigon",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00041",
+    "sh": "ìn",
+    "it": "luogo",
+    "en": "place",
+    "faukon": [],
+    "pinji": "suffisso che indica un luogo\n cherìn - in qualche luogo - somewhere\n enìn - in nessun luogo - nowhere\n kuìn - dove - where\n penìn - in codesto luogo - in this place\n tenìn - qui - here\n tovìn - in ogni luogo - everywhere\n venìn - là - there",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00042",
+    "sh": "ishan",
+    "it": "dottore",
+    "en": "doc(tor)",
+    "faukon": [
+      69,
+      70,
+      1051,
+      1104,
+      1105
+    ],
+    "pinji": "it ishan sevu kuan bulanun su - il dottore dice che sta peggiorando - the Doctor says her life signs are deteriorating",
+    "falsevion": "ìshan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  },
+  {
+    "id": "daivanI-00043",
+    "sh": "ishan",
+    "it": "medico",
+    "en": "doctor",
+    "faukon": [
+      1895
+    ],
+    "pinji": "derifarkos ishan - medico di bordo - ship's doctor\n vil ishan - medico di famiglia - family doctor",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanI"
+  }
+]

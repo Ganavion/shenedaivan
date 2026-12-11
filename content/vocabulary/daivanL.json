@@ -1,0 +1,2902 @@
+[
+  {
+    "id": "daivanL-00001",
+    "sh": "laba",
+    "it": "regno",
+    "en": "kingdom, reign",
+    "faukon": [],
+    "pinji": "aide i laba un - durante il regno di - during the reign of\n i laba un subarìa - il regno della fantasia - the realm of phantasy\n i fiton laba - il regno vegetale - the vegetable_plant kingdom\n i Laba Tutàr - il Regno Unito - the United Kingdom\n i lama laba - il regno animale - the animal kingdom",
+    "falsevion": "laba",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00002",
+    "sh": "labais",
+    "it": "regnare",
+    "en": "to reign",
+    "faukon": [],
+    "pinji": "labàis",
+    "falsevion": "labàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00003",
+    "sh": "labe",
+    "it": "regio, del regno",
+    "en": "royal",
+    "faukon": [],
+    "pinji": "i labe chayan - il regio erede - the royal heir",
+    "falsevion": "labe",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00004",
+    "sh": "laber",
+    "it": "re",
+    "en": "king",
+    "faukon": [
+      664
+    ],
+    "pinji": "va laber - regina - queen",
+    "falsevion": "làber",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00005",
+    "sh": "laber",
+    "it": "regnante",
+    "en": "ruler",
+    "faukon": [],
+    "pinji": "i anurduna en nonsu olan an laber, no eshan an chayan - alla monarchia non serve solo un regnante, ma un erede - that monarchy needs more than a ruler, it needs an heir",
+    "falsevion": "làber",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00006",
+    "sh": "laberàla",
+    "it": "principessa",
+    "en": "princess",
+    "faukon": [],
+    "pinji": "as uran kuan Rupert frentun i laberàla - è importante che Rupert sposi la principessa - so it's important for Rupert to marry the princess",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00007",
+    "sh": "laberian",
+    "it": "re",
+    "en": "king",
+    "faukon": [
+      798
+    ],
+    "pinji": "làberian",
+    "falsevion": "làberian",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00008",
+    "sh": "laberian",
+    "it": "sovrano",
+    "en": "sovereign",
+    "faukon": [
+      664
+    ],
+    "pinji": "làberian",
+    "falsevion": "làberian",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00009",
+    "sh": "laberklan",
+    "it": "principe",
+    "en": "prince",
+    "faukon": [
+      799
+    ],
+    "pinji": "làberklan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00010",
+    "sh": "labarian",
+    "it": "reale",
+    "en": "royal",
+    "faukon": [],
+    "pinji": "làbarian\n del re",
+    "falsevion": "làbarian",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00011",
+    "sh": "laiba",
+    "it": "lealtà",
+    "en": "loyalty",
+    "faukon": [],
+    "pinji": "làiba",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00012",
+    "sh": "laiban",
+    "it": "leale",
+    "en": "loyal man",
+    "faukon": [],
+    "pinji": "làiban",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00013",
+    "sh": "laibe",
+    "it": "leale",
+    "en": "loyal",
+    "faukon": [],
+    "pinji": "làibe",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00014",
+    "sh": "lama",
+    "it": "animale",
+    "en": "animal",
+    "faukon": [],
+    "pinji": "gaburemus al an lama - è stato aggredito da un animale -  he's been attacked by an animal\n lama pavoska - carro bestiame - animal wagon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00015",
+    "sh": "lamafan",
+    "it": "negozio animali",
+    "en": "pets",
+    "faukon": [],
+    "pinji": "làmafan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00016",
+    "sh": "lamaspur",
+    "it": "zoo",
+    "en": "zoo",
+    "faukon": [],
+    "pinji": "làmaspur",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00017",
+    "sh": "lamaspùre",
+    "it": "zoologico, dello zoo",
+    "en": "zoological",
+    "faukon": [],
+    "pinji": "lamaspùre dorìn - giardino zoologico - zoological garden",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00018",
+    "sh": "lame",
+    "it": "animalesco",
+    "en": "animal",
+    "faukon": [],
+    "pinji": "lame shibo - grasso animale - animal fat",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00019",
+    "sh": "landone",
+    "it": "londinese",
+    "en": "London",
+    "faukon": [],
+    "pinji": "làndone\n landone anka - vita londinese - life in London",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00020",
+    "sh": "landonsar",
+    "it": "londinese",
+    "en": "Londoner",
+    "faukon": [],
+    "pinji": "làndonsar",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00021",
+    "sh": "lame fugon",
+    "it": "addomesticamento degli animali",
+    "en": "domestication of wildlife",
+    "faukon": [],
+    "pinji": "fugon un porine shuron seleksemàr - addomesticamento di specie selvatiche selezionate - domestication of selected wildlife species",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00022",
+    "sh": "lamìshan",
+    "it": "veterinario",
+    "en": "veterinary surgeon",
+    "faukon": [],
+    "pinji": "ferun day saman nekon pan i lamìshan - devo portare il gatto dal veterinario - I have to take my cat to the vet",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00023",
+    "sh": "lamishàne",
+    "it": "veterinario",
+    "en": "veterinary",
+    "faukon": [],
+    "pinji": "kune lamishàne tukon - servizio statle veterinario - State Veterinary Administration",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00024",
+    "sh": "lamishanfan",
+    "it": "veterinario",
+    "en": "vet",
+    "faukon": [],
+    "pinji": "lamìshanfan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00025",
+    "sh": "lanka",
+    "it": "rosa (colore)",
+    "en": "pink",
+    "faukon": [
+      680
+    ],
+    "pinji": "chaui meguàn - rosa dei venti - wind rose",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00026",
+    "sh": "lanpa",
+    "it": "progresso",
+    "en": "progress",
+    "faukon": [],
+    "pinji": "e linde lanpa - i progressi della scienza - scientific progress\n fais lanpa - fare progressi - to make progress ",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00027",
+    "sh": "lanpais",
+    "it": "progredire",
+    "en": "to progress",
+    "faukon": [],
+    "pinji": "tehen jamanu i sengon lanpazan - ciò ostacvola il progredire delal dichiarazione - this is hindering the progress of the declaration",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00028",
+    "sh": "lanparan",
+    "it": "leopardo",
+    "en": "leopard",
+    "faukon": [],
+    "pinji": "ene senun pu i lanparan dune nomu - nessuno può vedere il leopardo mentre beve - no one may see the leopard while he drinks",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00029",
+    "sh": "lanpe",
+    "it": "progredito",
+    "en": "progressed",
+    "faukon": [],
+    "pinji": "sey an lanpe metul - sono un popolo progredito - this is an advanced people",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00030",
+    "sh": "lanpùza",
+    "it": "stravaganza",
+    "en": "extravagance",
+    "faukon": [],
+    "pinji": "daman lanpùza su be tulon - la tua stravaganza è senza confini - your whimsy is boundless",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00031",
+    "sh": "lanpùze",
+    "it": "stravagante",
+    "en": "extravagant",
+    "faukon": [],
+    "pinji": "evi on gitu lanpùze a fi vatu e shennurà val i tojàn - lei veste stravagante e lui passa le giornate in palestra - she dresses up all fancy, and he gets to spend his days at the gym",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00032",
+    "sh": "lanta",
+    "it": "larghezza",
+    "en": "width",
+    "faukon": [],
+    "pinji": "len sumun paune keman takon, lanta a nura - possiamo pensarle come altezza, larghezza e profondità - and you can think about those as height, width and depth",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00033",
+    "sh": "lantais",
+    "it": "allargare",
+    "en": "to extend, widen, broaden, enlarge",
+    "faukon": [],
+    "pinji": "lantàis\n bizun sey lantauan i vil - stanno cercando di allargare la famiglia - they're looking to expand their family",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00034",
+    "sh": "lante",
+    "it": "largo",
+    "en": "wide, broad, large",
+    "faukon": [],
+    "pinji": "dozan en sun du mane lante dozan su chare e skauan - perché non deve essere troppo largo in quanto è vicino alle rocce - because we don't want it to be too wide, 'cause it's up next to rocks",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00035",
+    "sh": "lanteven",
+    "it": "largamente",
+    "en": "largely, widely, broadly",
+    "faukon": [],
+    "pinji": "lànteven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00036",
+    "sh": "lanton",
+    "it": "allargamento",
+    "en": "enlargement",
+    "faukon": [],
+    "pinji": "tain kabun daune i lanton shoron - dopo dobbiamo affrontare il tema dell'allargamento - we shall then also address the subject of enlargement",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00037",
+    "sh": "Laris",
+    "it": "Laris",
+    "en": "Laris",
+    "faukon": [],
+    "pinji": "nome maschile",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00038",
+    "sh": "Lares",
+    "it": "Lares",
+    "en": "Lares",
+    "faukon": [],
+    "pinji": "nome femminile",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00039",
+    "sh": "latain",
+    "it": "latino",
+    "en": "Latin",
+    "faukon": [],
+    "pinji": "tain i latain delèan benkais i hellèmi - dopo il latino mi piacerebbe studiare il greco - after I've Latin, I'd like to learn Greek",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00040",
+    "sh": "latàina",
+    "it": "latinità",
+    "en": "latinity",
+    "faukon": [],
+    "pinji": "telatan, an fal supun Moldòva, i saigon derevan un felizàne latàina duon e tulon un Buràni Annon - per concludere, una parola sulla Moldavia, l'ultimo tratto di latinità continentale oltre i confini dell?Unione Europea - In conclusion, one word on Moldova, the last piece of continetal Latinity outside EU borders",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00041",
+    "sh": "lataine",
+    "it": "latino",
+    "en": "Latin",
+    "faukon": [],
+    "pinji": "kipun pevin i anti lataine dunerian - poteva diventare il primo governatore latino - he could've been our first Latino governor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00042",
+    "sh": "lauka",
+    "it": "bambola",
+    "en": "doll",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00043",
+    "sh": "laukais",
+    "it": "imbambolare",
+    "en": "to get suckered, be dazed_charmed",
+    "faukon": [],
+    "pinji": "fì skor, en avì laukemìan - fai presto, nont i imbambolare - hurry, don't be dazed",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00044",
+    "sh": "laukàr",
+    "it": "imbambolato",
+    "en": "vacant, blank",
+    "faukon": [],
+    "pinji": "a mo on mu tovi laukàr, do tabatan gi e glazà - e ora se ne sta lì tutto imbambolato, a mangiarti con gli occhi - now he's sitting there as if paralyzed",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00045",
+    "sh": "laukor",
+    "it": "imbambolamento",
+    "en": "vacant expression",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00046",
+    "sh": "lauta",
+    "it": "gente",
+    "en": "people",
+    "faukon": [
+      1024,
+      1312,
+      1571,
+      1592,
+      1747
+    ],
+    "pinji": "làuta",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00047",
+    "sh": "lautan",
+    "it": "massa",
+    "en": "",
+    "faukon": [],
+    "pinji": "làutan\n persone",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00048",
+    "sh": "lautais",
+    "it": "liberare",
+    "en": "be rid",
+    "faukon": [
+      334,
+      1038
+    ],
+    "pinji": "lautàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00049",
+    "sh": "laute",
+    "it": "gente, della",
+    "en": "people",
+    "faukon": [
+      1585
+    ],
+    "pinji": "làute",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00050",
+    "sh": "lauteven",
+    "it": "liberamente",
+    "en": "",
+    "faukon": [],
+    "pinji": "làuteven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00051",
+    "sh": "lauti",
+    "it": "libero",
+    "en": "free",
+    "faukon": [
+      0,
+      101,
+      136,
+      430,
+      460,
+      466,
+      1005,
+      1102,
+      1115,
+      1116,
+      1117,
+      1125,
+      1188
+    ],
+    "pinji": "làuti\n lauti erion - libera professione - self-employment\n lauti kereskon - libero scambio - free trade\n lauti shoron - tema libero - free composition\n lauti travan - libera uscita - leave\n lauti vola - libero arbitrio - free will",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00052",
+    "sh": "lautishenna",
+    "it": "vacanza",
+    "en": "holiday",
+    "faukon": [
+      1292,
+      1775
+    ],
+    "pinji": "lautishènna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00053",
+    "sh": "lautishenne",
+    "it": "vacanza, di",
+    "en": "",
+    "faukon": [],
+    "pinji": "lautishènne",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00054",
+    "sh": "lautishennais",
+    "it": "villeggiare",
+    "en": "",
+    "faukon": [],
+    "pinji": "lautishennàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00055",
+    "sh": "lautishenner",
+    "it": "villeggiante",
+    "en": "",
+    "faukon": [],
+    "pinji": "lautishènner",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00056",
+    "sh": "lautishenni",
+    "it": "villeggiatura, di",
+    "en": "",
+    "faukon": [],
+    "pinji": "lautishènni",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00057",
+    "sh": "lautishennon",
+    "it": "vacanze",
+    "en": "",
+    "faukon": [
+      49,
+      235,
+      243,
+      270
+    ],
+    "pinji": "lautishènnon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00058",
+    "sh": "lautishennur",
+    "it": "villeggiatura",
+    "en": "",
+    "faukon": [],
+    "pinji": "lautishènnur",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00059",
+    "sh": "lautian",
+    "it": "liberto",
+    "en": "",
+    "faukon": [],
+    "pinji": "làutian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00060",
+    "sh": "laution",
+    "it": "libertà",
+    "en": "freedom",
+    "faukon": [
+      456,
+      1761
+    ],
+    "pinji": "làution",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00061",
+    "sh": "lazer",
+    "it": "laser",
+    "en": "laser",
+    "faukon": [],
+    "pinji": "lazer shupper - stampante laser - laser printer",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00062",
+    "sh": "ledais",
+    "it": "picchiare_percuotere",
+    "en": "",
+    "faukon": [],
+    "pinji": "ledàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00063",
+    "sh": "ledais",
+    "it": "menare",
+    "en": "",
+    "faukon": [],
+    "pinji": "ledàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00064",
+    "sh": "leder",
+    "it": "picchiatore",
+    "en": "mauler_enforcer",
+    "faukon": [],
+    "pinji": "un bani sinton, as an leder - di medio livello, è un picchiatore - mid-level guy, he's an enforcer",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00065",
+    "sh": "lederian",
+    "it": "picchiatore",
+    "en": "",
+    "faukon": [],
+    "pinji": "lèderian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00066",
+    "sh": "ledifion",
+    "it": "percossa",
+    "en": "blow",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00067",
+    "sh": "ledùza",
+    "it": "picchiata",
+    "en": "knock,bang,(nose-)dive",
+    "faukon": [],
+    "pinji": "staute prinne un i ledùza - subito prima della picchiata - just before the dive",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00068",
+    "sh": "ledùze",
+    "it": "picchiata, in",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00069",
+    "sh": "leduzais",
+    "it": "scendere in picchiata",
+    "en": "to (nose-)dive",
+    "faukon": [],
+    "pinji": "leduzàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00070",
+    "sh": "len",
+    "it": "plurale di lon (ciò)",
+    "en": "them",
+    "faukon": [
+      63,
+      112,
+      145,
+      516,
+      520,
+      1342
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00071",
+    "sh": "lenais",
+    "it": "lenire",
+    "en": "to soothe-relieve",
+    "faukon": [],
+    "pinji": "lenàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00072",
+    "sh": "lenvais",
+    "it": "imbarcare",
+    "en": "to embark_load",
+    "faukon": [
+      412,
+      416
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00073",
+    "sh": "lenvos",
+    "it": "imbarco",
+    "en": "boarding",
+    "faukon": [
+      408,
+      409,
+      413
+    ],
+    "pinji": "lènvos\n lenvos kami - carta di imbarco - boarding card",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00074",
+    "sh": "lenvos ellèna",
+    "it": "check in",
+    "en": "check in",
+    "faukon": [
+      410
+    ],
+    "pinji": "lènvos ellèna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00075",
+    "sh": "leshe",
+    "it": "lana, di",
+    "en": "wool_woollen",
+    "faukon": [],
+    "pinji": "leshe faikon - maglione di lana - wool sweater ",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00076",
+    "sh": "leshi",
+    "it": "lana",
+    "en": "wool",
+    "faukon": [],
+    "pinji": "estère vania leshi - pura lana vergine - pure new wool",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00077",
+    "sh": "letes",
+    "it": "schiavo",
+    "en": "slave",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00078",
+    "sh": "letesur",
+    "it": "schiavistico",
+    "en": "",
+    "faukon": [],
+    "pinji": "lètesur",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00079",
+    "sh": "letòn",
+    "it": "perché",
+    "en": "why",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00080",
+    "sh": "letùza",
+    "it": "schiavitù",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00081",
+    "sh": "leves",
+    "it": "minestra",
+    "en": "soup",
+    "faukon": [
+      1748,
+      1816
+    ],
+    "pinji": "tabì i leves - mangia la minestra - have your soup",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00082",
+    "sh": "levesuan",
+    "it": "ninfomane",
+    "en": "nympho",
+    "faukon": [],
+    "pinji": "lèvesuan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00083",
+    "sh": "li",
+    "it": "lettera l",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00084",
+    "sh": "liàn",
+    "it": "viso, faccia",
+    "en": "face",
+    "faukon": [],
+    "pinji": "shar i liàn un Aulan - sulla faccia della terra - on the face of earth",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00085",
+    "sh": "liansais",
+    "it": "esercitare",
+    "en": "to exercise",
+    "faukon": [],
+    "pinji": "liansàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00086",
+    "sh": "liansi",
+    "it": "esercizio",
+    "en": "exercise",
+    "faukon": [],
+    "pinji": "liànsi\n fais tuan liansi - fare molto esercizio - to practice_practise a lot",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00087",
+    "sh": "lianson",
+    "it": "esercitazione",
+    "en": "practical (class)",
+    "faukon": [],
+    "pinji": "liànson\n deri_sanki lianson - esercitazione navale_militare - naval_military exercise",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00088",
+    "sh": "librais",
+    "it": "orizzontarsi",
+    "en": "to get one's bearings, to find one's way",
+    "faukon": [],
+    "pinji": "libràis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00089",
+    "sh": "libre",
+    "it": "orizzontale",
+    "en": "horizontal",
+    "faukon": [],
+    "pinji": "on vuzì val libre dachi a pochekì - mettersi in posizione orizzontale e aspettare - put yourself in the horizontal, and wait",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00090",
+    "sh": "libron",
+    "it": "orizzonte",
+    "en": "horizon",
+    "faukon": [],
+    "pinji": "po libron - all'orizzonte - on_below the horizon\n repentil tojus an adan po libron - improvviamente comparve un'isola all'orizzonte - suddenly an island appeared on the horizon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00091",
+    "sh": "lichinais",
+    "it": "perseguire",
+    "en": "to pursue, prosecute",
+    "faukon": [],
+    "pinji": "lichinàis\n i duna lichinun du e bunchan challonàr val ten koza - il governo deve perseguire i criminali coinvolti in questo traffico - the government must prosecute the criminals who are involved in this trafficking",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00092",
+    "sh": "liduan",
+    "it": "repubblica",
+    "en": "republic",
+    "faukon": [],
+    "pinji": "lìduan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00093",
+    "sh": "liduanayman",
+    "it": "repubblicano",
+    "en": "republican",
+    "faukon": [],
+    "pinji": "liduanàyman",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00094",
+    "sh": "liduàne",
+    "it": "repubblica, della",
+    "en": "of the Republic",
+    "faukon": [],
+    "pinji": "liduàne",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00095",
+    "sh": "liduàni",
+    "it": "repubblicano",
+    "en": "republican",
+    "faukon": [],
+    "pinji": "liduàni",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00096",
+    "sh": "lifa",
+    "it": "barba",
+    "en": "beard",
+    "faukon": [
+      911,
+      1498
+    ],
+    "pinji": "a dèan avais suà nerùn i lifa - e dovrei farmi crescere la barba - and I'd be expected to grow a beard",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00097",
+    "sh": "lifavauka",
+    "it": "barbuto",
+    "en": "bearded",
+    "faukon": [],
+    "pinji": "lifavàuka, da lifa (barba) vauka (persona)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00098",
+    "sh": "lifan",
+    "it": "barbiere",
+    "en": "barber",
+    "faukon": [
+      912
+    ],
+    "pinji": "chi fa la barba",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00099",
+    "sh": "lifan fan",
+    "it": "barbiere",
+    "en": "barbershop",
+    "faukon": [
+      913
+    ],
+    "pinji": "lifànfan, da lifan (barbiere) fan (negozio)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00100",
+    "sh": "liga",
+    "it": "solco",
+    "en": "furrow, track, rut, wake, groove, wrinkle",
+    "faukon": [],
+    "pinji": "furtun sàl an liga po falagan - stai scavando un solco per terra - you're wearing a groove in the floor",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00101",
+    "sh": "ligais",
+    "it": "solcare",
+    "en": "to plough, plow",
+    "faukon": [],
+    "pinji": "ligàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00102",
+    "sh": "liman",
+    "it": "porto",
+    "en": "harbour",
+    "faukon": [
+      1353
+    ],
+    "pinji": "lìman",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00103",
+    "sh": "limàne",
+    "it": "porto, del",
+    "en": "of the port",
+    "faukon": [],
+    "pinji": "limàne",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00104",
+    "sh": "limi",
+    "it": "prugna",
+    "en": "plum",
+    "faukon": [],
+    "pinji": "suko limi - prugna secca - prune",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00105",
+    "sh": "limipuna",
+    "it": "prugno",
+    "en": "plum tree",
+    "faukon": [],
+    "pinji": "limipùna, da limi (prugna) puna (albero)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00106",
+    "sh": "limipunavar",
+    "it": "prugneto",
+    "en": "plum trees",
+    "faukon": [],
+    "pinji": "limipùnavar, da limi (prugna) puna (albero) var",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00107",
+    "sh": "linda",
+    "it": "scienza",
+    "en": "science",
+    "faukon": [
+      738
+    ],
+    "pinji": "seje she linda - scienze politiche - political sciences",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00108",
+    "sh": "lindais",
+    "it": "scienza, fare",
+    "en": "to do science",
+    "faukon": [],
+    "pinji": "lindàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00109",
+    "sh": "lindamon",
+    "it": "scienza, appassionato di",
+    "en": "",
+    "faukon": [],
+    "pinji": "lìndamon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00110",
+    "sh": "lindamon",
+    "it": "scienza, amante della",
+    "en": "",
+    "faukon": [],
+    "pinji": "lìndamon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00111",
+    "sh": "linde",
+    "it": "scientifico",
+    "en": "scientific",
+    "faukon": [],
+    "pinji": "linde tanacher - consigliere scentifico - scientific advisor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00112",
+    "sh": "linder",
+    "it": "ricercatore",
+    "en": "researcher",
+    "faukon": [],
+    "pinji": "sumeva kuan tomun pèun an linder - pensavo che potremmo prendere un ricercatore - I was thinking we could do with a researcher",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00113",
+    "sh": "linderian",
+    "it": "scienziato",
+    "en": "scientist",
+    "faukon": [],
+    "pinji": "lìnderian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00114",
+    "sh": "linderian",
+    "it": "ricercatore senior",
+    "en": "",
+    "faukon": [],
+    "pinji": "lìnderian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00115",
+    "sh": "lindevais",
+    "it": "ricercare",
+    "en": "to carry out scientific research",
+    "faukon": [],
+    "pinji": "lindevàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00116",
+    "sh": "lindever",
+    "it": "ricercatore",
+    "en": "researcher",
+    "faukon": [],
+    "pinji": "lìndever",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00117",
+    "sh": "lindi",
+    "it": "scientifico",
+    "en": "scientific",
+    "faukon": [],
+    "pinji": "i lindi koban - la (polizia) scientifica - the forensic department",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00118",
+    "sh": "lindian",
+    "it": "accademico",
+    "en": "academic",
+    "faukon": [],
+    "pinji": "lìndian",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00119",
+    "sh": "lindion",
+    "it": "accademia",
+    "en": "academy",
+    "faukon": [],
+    "pinji": "lìndion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00120",
+    "sh": "lindon",
+    "it": "ricerca",
+    "en": "research",
+    "faukon": [],
+    "pinji": "lindon manna - centro ricerche - research centre",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00121",
+    "sh": "linkais",
+    "it": "giurare",
+    "en": "to swear",
+    "faukon": [],
+    "pinji": "linkàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00122",
+    "sh": "linkon",
+    "it": "giuramento",
+    "en": "oath",
+    "faukon": [],
+    "pinji": "hay fàr linkon - ho fatto giuramento - I swore a vow",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00123",
+    "sh": "lipa",
+    "it": "stronzata",
+    "en": "bullshit, shit, crap",
+    "faukon": [],
+    "pinji": "vegì gi e lipa! - smettila di dire stronzate! - cut the crap!, stop shitting around!",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00124",
+    "sh": "lipais",
+    "it": "dire stronzate",
+    "en": "talòking crap_shit, bullshit",
+    "faukon": [],
+    "pinji": "lipàis\n en lipì, heta su daman hati? - non dire stronzate, chi è il tuo capo? - don't bullshit, who is your boss?",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00125",
+    "sh": "lipiza",
+    "it": "vendetta",
+    "en": "vengeance",
+    "faukon": [],
+    "pinji": "hu karevàr on fatan lipiza fi pion - ha deciso di farsi vendetta da solo - he decided to take his revenge",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00126",
+    "sh": "lipizais",
+    "it": "vendicare",
+    "en": "to revenge, avenge",
+    "faukon": [],
+    "pinji": "lipizàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00127",
+    "sh": "lipizer",
+    "it": "vendicatore",
+    "en": "to revenge, avenge",
+    "faukon": [],
+    "pinji": "lìpizer",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00128",
+    "sh": "lisin",
+    "it": "soluzione",
+    "en": "solution",
+    "faukon": [],
+    "pinji": "matematica",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00129",
+    "sh": "listi",
+    "it": "fine",
+    "en": "refined_distinguished",
+    "faukon": [],
+    "pinji": "raffinato",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00130",
+    "sh": "listìra",
+    "it": "raffinatezza",
+    "en": "",
+    "faukon": [],
+    "pinji": "listìra",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00131",
+    "sh": "listirais",
+    "it": "raffinare",
+    "en": "to refine",
+    "faukon": [],
+    "pinji": "listiràis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00132",
+    "sh": "listiran",
+    "it": "raffinato",
+    "en": "",
+    "faukon": [],
+    "pinji": "lìstiran",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00133",
+    "sh": "listirion",
+    "it": "raffineria",
+    "en": "",
+    "faukon": [],
+    "pinji": "lìstirion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00134",
+    "sh": "litiàn",
+    "it": "fuoco d'artificio",
+    "en": "",
+    "faukon": [],
+    "pinji": "litiàn",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00135",
+    "sh": "lition",
+    "it": "cretino",
+    "en": "moron",
+    "faukon": [
+      763
+    ],
+    "pinji": "lìtion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00136",
+    "sh": "litios",
+    "it": "cretinata",
+    "en": "",
+    "faukon": [],
+    "pinji": "lìtios",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00137",
+    "sh": "litishan",
+    "it": "stereofonia",
+    "en": "stereophony",
+    "faukon": [],
+    "pinji": "lìtishan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00138",
+    "sh": "litishàne",
+    "it": "stereofonico",
+    "en": "stereophonic",
+    "faukon": [],
+    "pinji": "litishàne vul - suono stereofonico - stereophonic sound",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00139",
+    "sh": "litishànfan",
+    "it": "stereofonia",
+    "en": "stereophony",
+    "faukon": [],
+    "pinji": "litishànfan\n negozio",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00140",
+    "sh": "liudon",
+    "it": "ambulante",
+    "en": "hawker, pedlar",
+    "faukon": [],
+    "pinji": "liùdon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00141",
+    "sh": "lizais",
+    "it": "ionizzare",
+    "en": "to ionize",
+    "faukon": [],
+    "pinji": "lizàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00142",
+    "sh": "lize",
+    "it": "ionico",
+    "en": "ionic, ionian",
+    "faukon": [],
+    "pinji": "lize ryator - reattore ionico - ion reactor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00143",
+    "sh": "lizi",
+    "it": "ione",
+    "en": "ion",
+    "faukon": [],
+    "pinji": "ancha lizi - ione idrogeno - hydrogen ion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00144",
+    "sh": "lizbur",
+    "it": "diamante",
+    "en": "diamond",
+    "faukon": [],
+    "pinji": "lizbur jungan - anello di diamante - diamond ring",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00145",
+    "sh": "lodais",
+    "it": "ghiacciare",
+    "en": "to freeze",
+    "faukon": [],
+    "pinji": "lodàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00146",
+    "sh": "lodàrion",
+    "it": "ghiacciaia",
+    "en": "icebox",
+    "faukon": [],
+    "pinji": "lodàrion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00147",
+    "sh": "lode",
+    "it": "glaciale",
+    "en": "ice",
+    "faukon": [],
+    "pinji": "lode jidàn - era glaciale - the ice age",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00148",
+    "sh": "loder",
+    "it": "agghiacciante",
+    "en": "chilling",
+    "faukon": [],
+    "pinji": "an loder sena - una vista agghiacciante - a chilling sight",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00149",
+    "sh": "lodi",
+    "it": "ghiaccio",
+    "en": "ice",
+    "faukon": [],
+    "pinji": "lodi kaban - borsa del ghiaccio - ice bag",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00150",
+    "sh": "lodisìa",
+    "it": "igloo",
+    "en": "igloo",
+    "faukon": [],
+    "pinji": "lodisìa",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00151",
+    "sh": "lodishasta",
+    "it": "iceberg",
+    "en": "iceberg",
+    "faukon": [],
+    "pinji": "lodishàsta\n i lodishasta fenur - la punta dell'iceberg - the tip of the iceberg",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00152",
+    "sh": "lodishin",
+    "it": "ghiacciolo",
+    "en": "popcicle",
+    "faukon": [],
+    "pinji": "lòdishin\n an sargon lodishin - a lemon ice lolly",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00153",
+    "sh": "lodivion",
+    "it": "ghiacciaio",
+    "en": "glacier",
+    "faukon": [],
+    "pinji": "lodìvion\n felizàne lodivion - ghiacciao continentale - ice sheet",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00154",
+    "sh": "lokais",
+    "it": "allacciare",
+    "en": "to fasten",
+    "faukon": [
+      401
+    ],
+    "pinji": "lokàis",
+    "falsevion": "lokais",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00155",
+    "sh": "lokandais",
+    "it": "piazzare",
+    "en": "to place",
+    "faukon": [],
+    "pinji": "lokandàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00156",
+    "sh": "loki",
+    "it": "laccio",
+    "en": "lace",
+    "faukon": [],
+    "pinji": "bakan loki - lacci delle scarpe - shoelaces",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00157",
+    "sh": "lon",
+    "it": "ciò",
+    "en": "that",
+    "faukon": [
+      12,
+      50,
+      111,
+      216,
+      257,
+      515,
+      519,
+      542,
+      920,
+      976,
+      985,
+      988,
+      992,
+      1030,
+      1032,
+      1033,
+      1038,
+      1082,
+      1093,
+      1100,
+      1121,
+      1132,
+      1149,
+      1161,
+      1183,
+      1191,
+      1219,
+      1234,
+      1236,
+      1277,
+      1300,
+      1326,
+      1345,
+      1369,
+      1393,
+      1407,
+      1435,
+      1446,
+      1450,
+      1458,
+      1497,
+      1499,
+      1507,
+      1508,
+      1516,
+      1544,
+      1568,
+      1578,
+      1659,
+      1702,
+      1715,
+      1751,
+      1770,
+      1786,
+      1796,
+      1798,
+      1800,
+      1844,
+      1847,
+      1867,
+      1873,
+      1893
+    ],
+    "pinji": "ogg, plurale len",
+    "falsevion": "",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00158",
+    "sh": "longon",
+    "it": "drago",
+    "en": "dragon",
+    "faukon": [],
+    "pinji": "an dore longon - un drago verde - a green dragon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00159",
+    "sh": "lonjais",
+    "it": "avvolgere",
+    "en": "to wrap (up)",
+    "faukon": [
+      1636,
+      1760
+    ],
+    "pinji": "lonjàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00160",
+    "sh": "lonjon",
+    "it": "avvolgimento",
+    "en": "winding",
+    "faukon": [],
+    "pinji": "angol lonjon - singolo avvolgimento - single coil",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00161",
+    "sh": "loni",
+    "it": "ciò",
+    "en": "that",
+    "faukon": [],
+    "pinji": "sogg",
+    "falsevion": "",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00162",
+    "sh": "lordon",
+    "it": "lord",
+    "en": "lord",
+    "faukon": [],
+    "pinji": "ene su nautemàr so talatan lordon - nessuno è obbligato a chiamarmi lord - no one is under obligation to call me lord",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00163",
+    "sh": "Los Angeles",
+    "it": "Los Angeles",
+    "en": "Los Angeles",
+    "faukon": [
+      1097
+    ],
+    "pinji": "Los àngeles",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00164",
+    "sh": "luaze",
+    "it": "esile",
+    "en": "slender",
+    "faukon": [
+      1795
+    ],
+    "pinji": "luàze",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00165",
+    "sh": "lubopinta",
+    "it": "curiosità",
+    "en": "curiosity",
+    "faukon": [
+      1671
+    ],
+    "pinji": "lubopìnta",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00166",
+    "sh": "lubopintais",
+    "it": "curiosare",
+    "en": "to look_wander round",
+    "faukon": [],
+    "pinji": "lubopintàis\n lubopintais val e fan - curiosare nei negozi - to look round, to wander around the shops",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00167",
+    "sh": "lubopinte",
+    "it": "curioso",
+    "en": "curious",
+    "faukon": [],
+    "pinji": "lubopìnte",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00168",
+    "sh": "lubopinteven",
+    "it": "curiosamente",
+    "en": "curiously, starngely, oddly",
+    "faukon": [],
+    "pinji": "lubopìnteven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00169",
+    "sh": "lufais",
+    "it": "bandire",
+    "en": "",
+    "faukon": [],
+    "pinji": "lufàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00170",
+    "sh": "lufànka",
+    "it": "turgido",
+    "en": "swollen, turgid",
+    "faukon": [],
+    "pinji": "tovi vidu neze a lufànka - tutto sembra pesante e turgido - it feels all weighty and turgid",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00171",
+    "sh": "lufànki",
+    "it": "turgidezza",
+    "en": "turgidity",
+    "faukon": [],
+    "pinji": "i vochi kepu nageven kaman darani lufànki - il frutto mantiene a lungo la tipica turgidezza - the fruit maintains its typical turgidity for a long period",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00172",
+    "sh": "lufon",
+    "it": "bando",
+    "en": "notice, ban, call, invitation",
+    "faukon": [
+      1907
+    ],
+    "pinji": "i shindan lufon ",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00173",
+    "sh": "luka",
+    "it": "comando, ordine",
+    "en": "command, order",
+    "faukon": [],
+    "pinji": "steroven luka - comando a distanza - remote control",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00174",
+    "sh": "lukais",
+    "it": "comandare, ordinare",
+    "en": "to order, command",
+    "faukon": [],
+    "pinji": "lukàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00175",
+    "sh": "lukanda",
+    "it": "suora",
+    "en": "nun",
+    "faukon": [],
+    "pinji": "lukànda\n kipun shu lukanda - vuole farsi suora - she wants to become a nun",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00176",
+    "sh": "lukarion",
+    "it": "sala comandi",
+    "en": "control room",
+    "faukon": [],
+    "pinji": "lukàrion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00177",
+    "sh": "luker",
+    "it": "comandante",
+    "en": "commander, commandant, captain",
+    "faukon": [],
+    "pinji": "liman luker - comandante del porto - harbour master\n vinti luker - comandante in seconda - second-in-command",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00178",
+    "sh": "lukerian",
+    "it": "comandante",
+    "en": "commander, commandant, captain",
+    "faukon": [],
+    "pinji": "lùkerian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00179",
+    "sh": "lula",
+    "it": "calamari",
+    "en": "squid",
+    "faukon": [],
+    "pinji": "lula tigàna - frittura di calamari - squid tempura",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00180",
+    "sh": "lumàndi",
+    "it": "impeto",
+    "en": "force, impetus, onslaught",
+    "faukon": [],
+    "pinji": "lumàndi",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00181",
+    "sh": "lumàndian",
+    "it": "impetuoso",
+    "en": "impetuous, raging, strong",
+    "faukon": [],
+    "pinji": "lumàndian\n toppus pan an lumàndian failon - scoppiò in un pianto dirotto - she burst into tears",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00182",
+    "sh": "lumandiàne",
+    "it": "impetuosamente",
+    "en": "impetuously, violently, furiously",
+    "faukon": [],
+    "pinji": "lumandiàne",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00183",
+    "sh": "luna",
+    "it": "azzurro",
+    "en": "blue, azure",
+    "faukon": [],
+    "pinji": "e Luna - gli Azzurri - the Italian team",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00184",
+    "sh": "luncha",
+    "it": "attività",
+    "en": "activity",
+    "faukon": [],
+    "pinji": "luncha grifatan - attività di copertura - cover-up",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00185",
+    "sh": "lunchayma",
+    "it": "attivismo",
+    "en": "activism",
+    "faukon": [],
+    "pinji": "lunchàyma",
+    "falsevion": "lunchàyma",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00186",
+    "sh": "lunchayman",
+    "it": "attivista",
+    "en": "activist",
+    "faukon": [],
+    "pinji": "lunchàyman",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00187",
+    "sh": "lunchais",
+    "it": "attivare",
+    "en": "to activate",
+    "faukon": [],
+    "pinji": "lunchàis\n lunchais i marùni - attivare la circolazione - to stimulate the circulation",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00188",
+    "sh": "lunche",
+    "it": "attivo",
+    "en": "active",
+    "faukon": [],
+    "pinji": "lunche metula - popolazione attiva - working population",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00189",
+    "sh": "lune",
+    "it": "azzurro",
+    "en": "blue, azure",
+    "faukon": [],
+    "pinji": "lune glazà - occhi azzurri - blue eyes",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00190",
+    "sh": "lune sakàna",
+    "it": "pesce azzurro",
+    "en": "bluefish",
+    "faukon": [
+      1837
+    ],
+    "pinji": "keman delàl i lune sakàna? - come ti piace il pesce azzurro? - how do you like your bluefish?",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00191",
+    "sh": "lunebaintal",
+    "it": "acquamarina",
+    "en": "aquamarine",
+    "faukon": [],
+    "pinji": "lunebàintal da lune (azzurro) baintal (berillio)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00192",
+    "sh": "lunebaintale",
+    "it": "acquamarina, di",
+    "en": "aquamarine",
+    "faukon": [],
+    "pinji": "lunebaintàle",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00193",
+    "sh": "lunfàga",
+    "it": "spezzata",
+    "en": "broken line",
+    "faukon": [],
+    "pinji": "fais faràikon lunfagàr - fare orario spezzato - to work a split shift",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00194",
+    "sh": "lunfagais",
+    "it": "spezzare",
+    "en": "to break",
+    "faukon": [],
+    "pinji": "lunfagàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00195",
+    "sh": "lunfagor",
+    "it": "spezzatino",
+    "en": "stew, hotpot, casserole, hash",
+    "faukon": [],
+    "pinji": "an sa inka lunfagor - uno spezzatino di manzo - a beef stew",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00196",
+    "sh": "lunfàgi",
+    "it": "spezzone",
+    "en": "clip",
+    "faukon": [],
+    "pinji": "mo miretaune sho i tainishe lunfàgi - ora diamo uno sguardo al prossimo spezzone - so let’s watch the next clip",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00197",
+    "sh": "lupais",
+    "it": "uccidere",
+    "en": "to kill",
+    "faukon": [
+      665,
+      1786
+    ],
+    "pinji": "lupàis\n lupazan gi an tantor - uccidere con un pugnale - to stab to death",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00198",
+    "sh": "lupàr",
+    "it": "ucciso",
+    "en": "killed",
+    "faukon": [],
+    "pinji": "(che ha)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00199",
+    "sh": "lupemais",
+    "it": "ucciso, essere",
+    "en": "to be killed",
+    "faukon": [
+      1735
+    ],
+    "pinji": "lupemàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00200",
+    "sh": "lupemàr",
+    "it": "ucciso",
+    "en": "victim",
+    "faukon": [],
+    "pinji": "che è stato\n i puvinètan hevin lupemàr - il poveretto era stato ucciso - the poor man had been killed",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00201",
+    "sh": "lupemion",
+    "it": "uccisione",
+    "en": "assassination",
+    "faukon": [],
+    "pinji": "lùpemion\n passiva",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00202",
+    "sh": "lupemiusan",
+    "it": "colui che sarà ucciso",
+    "en": "he who will be killed",
+    "faukon": [],
+    "pinji": "man chere as an lupemiusan al i saula - se qualcuno deve essere ucciso di spada - if anyone is to be killed by the sword",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00203",
+    "sh": "luper",
+    "it": "uccisore, omicida",
+    "en": "killer",
+    "faukon": [],
+    "pinji": "luper vuron - colpo mortale - mortal blow",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00204",
+    "sh": "luperian",
+    "it": "killer",
+    "en": "killer",
+    "faukon": [
+      54
+    ],
+    "pinji": "lùperian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00205",
+    "sh": "lupion",
+    "it": "uccisione",
+    "en": "assassination",
+    "faukon": [
+      1231
+    ],
+    "pinji": "lùpion\n attiva",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00206",
+    "sh": "lupion",
+    "it": "omicidio",
+    "en": "assassination",
+    "faukon": [
+      769
+    ],
+    "pinji": "lùpion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00207",
+    "sh": "lupiusan",
+    "it": "ucciderà, colui che",
+    "en": "he who will kill",
+    "faukon": [],
+    "pinji": "lùpiusan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00208",
+    "sh": "luri",
+    "it": "guinzaglio",
+    "en": "leash, lead",
+    "faukon": [],
+    "pinji": "en rufellun pay i luri neshan an vintion - non posso mollare il guinzaglio neanche un secondo - it's true that I seriously can't let go the leash even for a minute",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00209",
+    "sh": "luvishais",
+    "it": "lezione, far",
+    "en": "teach",
+    "faukon": [],
+    "pinji": "luvishàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanL"
+  },
+  {
+    "id": "daivanL-00210",
+    "sh": "luvishan",
+    "it": "lezione",
+    "en": "lesson",
+    "faukon": [
+      817
+    ],
+    "pinji": "lùvishan\n i shoron un tenshenna luvishan - il tema della lezione di oggi - the subject of today’s lecture\n luvishan sekimatan - lezioni di guida - driving lessons",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanL"
+  }
+]

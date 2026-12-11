@@ -1,0 +1,659 @@
+[
+  {
+    "id": "daivanO-00001",
+    "sh": "o",
+    "it": "oh",
+    "en": "oh",
+    "faukon": [
+      1176,
+      1420,
+      1606
+    ],
+    "pinji": "a val chene shennon, o, lon on keuzèr - e in pochi giorni, oh, te ne pentirai - and in a couple of days' time when it all sinks in, oh, you'll regret that",
+    "falsevion": "",
+    "grammarTypes": [
+      "esc"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00002",
+    "sh": "oberzhìn",
+    "it": "melanzana",
+    "en": "aubergine",
+    "faukon": [],
+    "pinji": "tena oberzhìn sey vaute - queste melanzane sono buone - these eggplants are good",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00003",
+    "sh": "obi",
+    "it": "cintura",
+    "en": "belt",
+    "faukon": [
+      401,
+      1503
+    ],
+    "pinji": "kali obi - cintura di sicurezza - seatbelt",
+    "falsevion": "",
+    "grammarTypes": [
+      "esc"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00004",
+    "sh": "obicheven",
+    "it": "solitamente",
+    "en": "usually",
+    "faukon": [],
+    "pinji": "obìcheven",
+    "falsevion": "obìceven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00005",
+    "sh": "obichil",
+    "it": "di solito",
+    "en": "usually",
+    "faukon": [],
+    "pinji": "òbichil",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00006",
+    "sh": "obùr",
+    "it": "ohibò",
+    "en": "callò, callay",
+    "faukon": [],
+    "pinji": "obùr, no en, bakais en puàr - ohibò, ma no, lavorar non potrò - calloo, callay, no work today",
+    "falsevion": "obùr",
+    "grammarTypes": [
+      "esc"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00007",
+    "sh": "Odin",
+    "it": "Odino",
+    "en": "Odin",
+    "faukon": [],
+    "pinji": "naman, tudun dàl kuan say Odin - allora devi sapere che sono Odino - so you need to know that I'm Odin",
+    "falsevion": "òdin",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00008",
+    "sh": "odòri",
+    "it": "corso",
+    "en": "main street",
+    "faukon": [],
+    "pinji": "via",
+    "falsevion": "odòri",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00009",
+    "sh": "oira",
+    "it": "eternità",
+    "en": "eternity",
+    "faukon": [],
+    "pinji": "pochekun say al an oira - ti aspetto da un'eternità - I've been waiting for you for ages",
+    "falsevion": "oira",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00010",
+    "sh": "oire",
+    "it": "eterno",
+    "en": "eternal, never-ending",
+    "faukon": [],
+    "pinji": "oire koton - storia senza fine - never-ending story",
+    "falsevion": "oire",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00011",
+    "sh": "oireven",
+    "it": "eternamente",
+    "en": "eternally",
+    "faukon": [],
+    "pinji": "as oireven val dore - è eternamente al verde - he's always broke",
+    "falsevion": "òireven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00012",
+    "sh": "oìshan",
+    "it": "prelibatezza",
+    "en": "delicacy",
+    "faukon": [],
+    "pinji": "sey an oìshan val i bani roma - sono una prelibatezza in Medio Oriente - they0're a delicacy in the middle East",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00013",
+    "sh": "oìshi",
+    "it": "prelibato",
+    "en": "dainty, gourmet",
+    "faukon": [],
+    "pinji": "daman tabi as oìshi - il tuo cibo è prelibato - your cooking is delicious",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00014",
+    "sh": "okon",
+    "it": "o, oppure",
+    "en": "or",
+    "faukon": [
+      534,
+      549,
+      869,
+      1010,
+      1225,
+      1236,
+      1817,
+      1891,
+      1913
+    ],
+    "pinji": "su vaute ten stol okon koreshetèl - va bene questo tavolo oppure preferite - is this table all right or do you prefer",
+    "falsevion": "òkon",
+    "grammarTypes": [
+      "con"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00015",
+    "sh": "okonsùn",
+    "it": "ossia",
+    "en": "i.e., namely, which is",
+    "faukon": [],
+    "pinji": "i koli duzion sadu i bainti mon, okonsùn i farvion - il problema principale resta la quarta fase, ossia l'attuazione - the major problem remains the fourth stage, which is implementation",
+    "falsevion": "okonsùn",
+    "grammarTypes": [
+      "con"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00016",
+    "sh": "olan",
+    "it": "solo",
+    "en": "only",
+    "faukon": [
+      65,
+      421,
+      1119,
+      1132,
+      1540,
+      1545,
+      1549,
+      1779
+    ],
+    "pinji": "olan pochekun daune - dobbiamo solo aspettare - just got to wait",
+    "falsevion": "olan",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00017",
+    "sh": "olan",
+    "it": "soltanto",
+    "en": "only",
+    "faukon": [
+      65,
+      540,
+      549,
+      894,
+      1043,
+      1472,
+      1784
+    ],
+    "pinji": "olan suà gevì an punpora timebizatan - dammi soltanto una possibilità di riprovarci - just give me a chance to fiddle with it",
+    "falsevion": "olan",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00018",
+    "sh": "ole",
+    "it": "solo",
+    "en": "alone",
+    "faukon": [
+      923,
+      1074,
+      1046,
+      1327,
+      1514,
+      1534
+    ],
+    "pinji": "olan say yanfon satan ole - sono solo stufo di essere solo - I'm just tired of being alone",
+    "falsevion": "ole",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00019",
+    "sh": "oli",
+    "it": "pagina",
+    "en": "page",
+    "faukon": [],
+    "pinji": "tasho, tovan shar i pion oli - insomma, tutti sulla stessa pagina - you know, everybody's on the same page",
+    "falsevion": "oli",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00020",
+    "sh": "olian",
+    "it": "solista",
+    "en": "soloist_solo player",
+    "faukon": [],
+    "pinji": "dannì i juvi satan an olian - abbandona l’idea di essere un solista - give up the idea of being a soloist",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00021",
+    "sh": "olin",
+    "it": "solitario",
+    "en": "solitary",
+    "faukon": [
+      1842
+    ],
+    "pinji": "an olin vayan, un lupo solitario - a lone wolf",
+    "falsevion": "òlin",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00022",
+    "sh": "olìnpion",
+    "it": "olimpiade",
+    "en": "olympiad, olympics, olympic games",
+    "faukon": [],
+    "pinji": "i saigon olìnpion - l'ultima olimpiade - the last olympics",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00023",
+    "sh": "olìnpian",
+    "it": "olimpionico",
+    "en": "olympic, olympian",
+    "faukon": [],
+    "pinji": "so fus an olìnpian - mi fece un olimpionico - he made me an olympian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00024",
+    "sh": "olìnpin",
+    "it": "olimpico",
+    "en": "olympic, olympian",
+    "faukon": [],
+    "pinji": "hu satekàr an shene olìnpin a kipse jili - ha stabilito un nuovo record olimpico e mondiale - he's got a new world and olympic record",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00025",
+    "sh": "on",
+    "it": "(riflessivo)",
+    "en": "oneself",
+    "faukon": [
+      27,
+      198,
+      234,
+      541,
+      871,
+      997,
+      1039,
+      1051,
+      1146,
+      1171,
+      1177,
+      1306,
+      1325,
+      1360,
+      1391,
+      1406,
+      1426,
+      1443,
+      1452,
+      1468,
+      1471,
+      1535,
+      1589,
+      1631,
+      1636,
+      1669,
+      1725,
+      1753,
+      1780,
+      1823,
+      1856,
+      1857,
+      1891,
+      1906
+    ],
+    "pinji": "on si riferisce al soggetto. Il si impersonale si dice invece ' che '\n si dice - che maltu \n si guardò allo specchio - on mirus u malèna \n si baciarono - diona shainùvon \n diona - l'un l'altro",
+    "falsevion": "",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00026",
+    "sh": "on porchunpor",
+    "it": "deperibile",
+    "en": "perishable",
+    "faukon": [],
+    "pinji": "on porchùnpor\n on porchunpor keros - merce deperibile - perishable goods",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00027",
+    "sh": "on takais",
+    "it": "alzarsi",
+    "en": "get up",
+    "faukon": [],
+    "pinji": "ton fara on takàl bekan-val? - a che ora ti alzi la mattina? - what time do you get up in the morning?",
+    "falsevion": "on takàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00028",
+    "sh": "on takais",
+    "it": "levarsi",
+    "en": "rise",
+    "faukon": [],
+    "pinji": "it ushil on taku supun i libron - il sole si leva sopra l'orizzonte - the sun is coming up above the horizon",
+    "falsevion": "on takàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00029",
+    "sh": "on vindajais",
+    "it": "ficcarsi",
+    "en": "to get into troube",
+    "faukon": [],
+    "pinji": "stin on vindajus? - dove si sarà ficcato? - where can he have got to?",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00030",
+    "sh": "on vindajais",
+    "it": "cacciarsi",
+    "en": "get in trouble",
+    "faukon": [],
+    "pinji": "on vindaju sanpen pan gos - si caccia sempre nei guai - she's always getting into trouble",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00031",
+    "sh": "obichan",
+    "it": "solito",
+    "en": "usual",
+    "faukon": [
+      623,
+      657
+    ],
+    "pinji": "mel uan kuan obichan - più tardi del solito - later than usual",
+    "falsevion": "òbician",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00032",
+    "sh": "oi",
+    "it": "ohi",
+    "en": "oh",
+    "faukon": [],
+    "pinji": "oi, ten as saman staka - ohi, è il mio bicchiere - oi, that's my drink",
+    "falsevion": "òi",
+    "grammarTypes": [
+      "esc"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00033",
+    "sh": "ondakon",
+    "it": "tuttavia",
+    "en": "nevertheless, yet",
+    "faukon": [],
+    "pinji": "òndakon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00034",
+    "sh": "oplata",
+    "it": "canone",
+    "en": "fee, rent, charge",
+    "faukon": [],
+    "pinji": "òplata\n pesha oplata - canone di locazione - rent",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00035",
+    "sh": "oskar",
+    "it": "oscar",
+    "en": "Oscar",
+    "faukon": [],
+    "pinji": "vingol ",
+    "falsevion": "òskar",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00036",
+    "sh": "osòi",
+    "it": "tardo",
+    "en": "late",
+    "faukon": [
+      1879
+    ],
+    "pinji": "val osòi taineban - nel tardo pomeriggio - late in the afternoon",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00037",
+    "sh": "orenjais",
+    "it": "proclamare",
+    "en": "to proclaim, declare, promulgate",
+    "faukon": [],
+    "pinji": "orenjais chere, kater - proclamare qn vincitore - to declare sb the winner",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00038",
+    "sh": "orenji",
+    "it": "proclama",
+    "en": "proclamation",
+    "faukon": [],
+    "pinji": "en sevon dion shogenà u ten orenji? - non c'erano altri testimoni di fronte a questa dichiarazione? - there were no other witnesses to this proclamation? ",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00039",
+    "sh": "orian",
+    "it": "orlo",
+    "en": "hem, (b)rim, brink, edge",
+    "faukon": [
+      785
+    ],
+    "pinji": "hu plannàr i staka doin it orian - ha riempito il bicchiere fino all'orlo - she filled the glass to the brim",
+    "falsevion": "òrian",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00040",
+    "sh": "orianais",
+    "it": "orlare",
+    "en": "to hem, edge, trim",
+    "faukon": [],
+    "pinji": "orianàis",
+    "falsevion": "orianàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00041",
+    "sh": "orianna",
+    "it": "orlatura",
+    "en": "hem(ming)",
+    "faukon": [],
+    "pinji": "zapa orianna - orlatura di fazzoletti - hemming of handkerchiefs",
+    "falsevion": "oriànna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00042",
+    "sh": "orion",
+    "it": "limite",
+    "en": "limit, boundary, border",
+    "faukon": [],
+    "pinji": "aika orion - limite di tempo - time limit\n kineshin orion - limite di velocità - speed limit\n ril orion - limite d'età - age limit",
+    "falsevion": "òrion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00043",
+    "sh": "orionais",
+    "it": "limitare",
+    "en": "to limit, bound",
+    "faukon": [],
+    "pinji": "desanderion po orionàr tohonsami - edizione a tiratura limitata - limited edition\n kereshun daune orianatan e tuminà - dobbiamo cercare di limitare le spese - we must try to control our spending",
+    "falsevion": "orionais",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanO"
+  },
+  {
+    "id": "daivanO-00044",
+    "sh": "osain",
+    "it": "lettera o",
+    "en": "letter o",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "o sain",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanO"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "aaa-00001",
+    "sh": "bione",
+    "it": "li, loro",
+    "en": "",
+    "faukon": [
+      518
+    ],
+    "pinji": "biòne",
+    "falsevion": "",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "aaa"
+  },
+  {
+    "id": "aaa-00002",
+    "sh": "bionna",
+    "it": "a loro",
+    "en": "",
+    "faukon": [
+      520
+    ],
+    "pinji": "biònna",
+    "falsevion": "",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "aaa"
+  }
+]

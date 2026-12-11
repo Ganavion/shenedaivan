@@ -1,0 +1,8410 @@
+[
+  {
+    "id": "daivanS2-00001",
+    "sh": "sìa",
+    "it": "casa",
+    "en": "house",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00002",
+    "sh": "siàlon",
+    "it": "sentiero",
+    "en": "",
+    "faukon": [
+      681
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00003",
+    "sh": "sianfàn",
+    "it": "anzi",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00004",
+    "sh": "sianja",
+    "it": "profezia",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00005",
+    "sh": "sianjais",
+    "it": "profetizzare",
+    "en": "",
+    "faukon": [],
+    "pinji": "sianjàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00006",
+    "sh": "sianje",
+    "it": "della profezia",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00007",
+    "sh": "sianji",
+    "it": "profetico",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00008",
+    "sh": "sianjiseta",
+    "it": "profetessa",
+    "en": "",
+    "faukon": [],
+    "pinji": "sianjisèta, da sianji (profetica) seta (donna)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00009",
+    "sh": "sianjivauka",
+    "it": "profeta",
+    "en": "",
+    "faukon": [],
+    "pinji": "sianjivàuka, da sianji (profetico) vauka (persona)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00010",
+    "sh": "sianjisavauka",
+    "it": "profeta m",
+    "en": "",
+    "faukon": [],
+    "pinji": "sianjisavàuka, da sianji (profetico) sa (maschile) vauka (persona)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00011",
+    "sh": "sianpigan",
+    "it": "cerotto",
+    "en": "plaster",
+    "faukon": [],
+    "pinji": "siànpigan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00012",
+    "sh": "siavais",
+    "it": "metter su casa",
+    "en": "",
+    "faukon": [],
+    "pinji": "siavàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00013",
+    "sh": "sibais",
+    "it": "spremere",
+    "en": "",
+    "faukon": [],
+    "pinji": "sibàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00014",
+    "sh": "sibemon",
+    "it": "spremuta",
+    "en": "",
+    "faukon": [],
+    "pinji": "sìbemon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00015",
+    "sh": "sichais",
+    "it": "commutare",
+    "en": "switch",
+    "faukon": [],
+    "pinji": "sichàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00016",
+    "sh": "sichon",
+    "it": "commutazione",
+    "en": "commutation",
+    "faukon": [],
+    "pinji": "sichàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00017",
+    "sh": "sichon manna",
+    "it": "centralino",
+    "en": "switchboard",
+    "faukon": [],
+    "pinji": "sìchon mànna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00018",
+    "sh": "sichilian",
+    "it": "siciliano",
+    "en": "",
+    "faukon": [
+      718
+    ],
+    "pinji": "sìchilian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00019",
+    "sh": "sidan",
+    "it": "uomini",
+    "en": "men",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00020",
+    "sh": "side",
+    "it": "da uomo, per uomo",
+    "en": "",
+    "faukon": [
+      359
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00021",
+    "sh": "sidi",
+    "it": "uomo",
+    "en": "man",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00022",
+    "sh": "sidor",
+    "it": "àncora",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00023",
+    "sh": "sidora",
+    "it": "ancoraggio",
+    "en": "",
+    "faukon": [],
+    "pinji": "sìdora",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00024",
+    "sh": "sidore",
+    "it": "d’ancoraggio, per l’ancoraggio",
+    "en": "",
+    "faukon": [],
+    "pinji": "sìdore",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00025",
+    "sh": "sidorais",
+    "it": "ancorare",
+    "en": "",
+    "faukon": [],
+    "pinji": "sidoràis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00026",
+    "sh": "sifa",
+    "it": "reputazione",
+    "en": "reputation, good name",
+    "faukon": [],
+    "pinji": "shetais an vaute_pelvaute sifa - avere una buona_cattiva reputazione - to have a good_bad reputation",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00027",
+    "sh": "sifais",
+    "it": "reputare",
+    "en": "to consider_judge",
+    "faukon": [],
+    "pinji": "sifay (kuan) che fun pu - reputo che si possa fare - I think it can be done",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00028",
+    "sh": "siferdais",
+    "it": "moralizzare",
+    "en": "",
+    "faukon": [],
+    "pinji": "siferdàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00029",
+    "sh": "siferdian",
+    "it": "morale",
+    "en": "",
+    "faukon": [],
+    "pinji": "sìferdian",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00030",
+    "sh": "siferdion",
+    "it": "morale",
+    "en": "",
+    "faukon": [],
+    "pinji": "sìferdion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00031",
+    "sh": "Sifìra",
+    "it": "Sifìra",
+    "en": "Sifìra",
+    "faukon": [],
+    "pinji": "nome femminile - female name",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00032",
+    "sh": "Sifiràka",
+    "it": "figlio di Sifira",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00033",
+    "sh": "sikin",
+    "it": "capitale",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00034",
+    "sh": "sikinais",
+    "it": "capitalizzare",
+    "en": "",
+    "faukon": [],
+    "pinji": "sikinàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00035",
+    "sh": "sikinayma",
+    "it": "capitalismo",
+    "en": "",
+    "faukon": [],
+    "pinji": "sikinàyma",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00036",
+    "sh": "sikinayman",
+    "it": "capitalista",
+    "en": "",
+    "faukon": [],
+    "pinji": "sikinàyman",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00037",
+    "sh": "sikinayme",
+    "it": "capitalistico",
+    "en": "",
+    "faukon": [],
+    "pinji": "sikinàyme",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00038",
+    "sh": "siko",
+    "it": "fico",
+    "en": "fig",
+    "faukon": [],
+    "pinji": "suko siko - fico secco - dried fig\n gembe siko - fico d'India - prickly pear",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00039",
+    "sh": "sila",
+    "it": "forte",
+    "en": "fort",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00040",
+    "sh": "silais",
+    "it": "fortificare",
+    "en": "to strengthen, fortify",
+    "faukon": [],
+    "pinji": "silàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00041",
+    "sh": "silànchi",
+    "it": "lavandino",
+    "en": "sink",
+    "faukon": [],
+    "pinji": "assu an milèton val i silànchi - c'è una saponetta nel lavandino - there's a bar of soap in the sink",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00042",
+    "sh": "silavais",
+    "it": "rinforzare",
+    "en": "to strengthen",
+    "faukon": [],
+    "pinji": "silavàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00043",
+    "sh": "silavion",
+    "it": "rinforzo",
+    "en": "reinforcement",
+    "faukon": [],
+    "pinji": "sìlavion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00044",
+    "sh": "sile",
+    "it": "forte",
+    "en": "strong",
+    "faukon": [
+      15,
+      819,
+      1305,
+      1621,
+      1851
+    ],
+    "pinji": "an sile flama - un caffè carico - a strong coffee\n as sile keman an guron - è forte come un toro - he's as strong as an ox",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00045",
+    "sh": "silekenne",
+    "it": "pianoforte",
+    "en": "piano",
+    "faukon": [
+      817
+    ],
+    "pinji": "silekènne",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00046",
+    "sh": "silesevàis",
+    "it": "esclamare",
+    "en": "",
+    "faukon": [],
+    "pinji": "silesevais, da sile (forte) sevais (dire)",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00047",
+    "sh": "silesève",
+    "it": "esclamativo",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00048",
+    "sh": "silesèvi",
+    "it": "esclamazione",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00049",
+    "sh": "sileven",
+    "it": "fortemente",
+    "en": "strongly",
+    "faukon": [
+      1614
+    ],
+    "pinji": "sìleven\n sileven rapinàr - fortemente attratto - strongly attracted",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00050",
+    "sh": "sileshèri",
+    "it": "roccaforte",
+    "en": "",
+    "faukon": [],
+    "pinji": "da sile (forte) sheri (posto)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00051",
+    "sh": "Sill",
+    "it": "Sill",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00052",
+    "sh": "silivion",
+    "it": "fortezza",
+    "en": "fortress",
+    "faukon": [
+      637
+    ],
+    "pinji": "sìlivion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00053",
+    "sh": "silla",
+    "it": "presidenza",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00054",
+    "sh": "sillais",
+    "it": "presiedere",
+    "en": "",
+    "faukon": [],
+    "pinji": "sillàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00055",
+    "sh": "sille",
+    "it": "presidenziale",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00056",
+    "sh": "siller",
+    "it": "presidente",
+    "en": "president",
+    "faukon": [
+      1632
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00057",
+    "sh": "silon",
+    "it": "forza",
+    "en": "strength",
+    "faukon": [
+      1904
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00058",
+    "sh": "silungur",
+    "it": "trota",
+    "en": "trout",
+    "faukon": [],
+    "pinji": "silùngur",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00059",
+    "sh": "sima",
+    "it": "leone",
+    "en": "Leo",
+    "faukon": [],
+    "pinji": "say sima - sono del leone - I am Leo",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00060",
+    "sh": "sin",
+    "it": "(avverbio che indica possibilità, probabilità, irrealtà, ecc.)",
+    "en": "",
+    "faukon": [
+      1903
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00061",
+    "sh": "sina",
+    "it": "sud",
+    "en": "South",
+    "faukon": [
+      1868
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00062",
+    "sh": "sina",
+    "it": "meridione",
+    "en": "southern",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00063",
+    "sh": "sinàz",
+    "it": "teatro",
+    "en": "theatre, theater",
+    "faukon": [],
+    "pinji": "sinàz akkon - agente teatrale - theatrical agent",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00064",
+    "sh": "sinàze",
+    "it": "teatrale",
+    "en": "theatrical",
+    "faukon": [],
+    "pinji": "sinàz akkon - agente teatrale - theatrical agent",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00065",
+    "sh": "sinche",
+    "it": "del muscolo",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00066",
+    "sh": "sinchi",
+    "it": "muscolo",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00067",
+    "sh": "sinchikama",
+    "it": "muscoloso",
+    "en": "",
+    "faukon": [],
+    "pinji": "sinchikàma",
+    "falsevion": "sincikàma",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00068",
+    "sh": "sinchikama",
+    "it": "nerboruto",
+    "en": "",
+    "faukon": [],
+    "pinji": "sinchikàma",
+    "falsevion": "sincikàma",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00069",
+    "sh": "sinda",
+    "it": "grigio",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "sinda",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00070",
+    "sh": "sindan",
+    "it": "ago",
+    "en": "needle",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00071",
+    "sh": "sinde",
+    "it": "grigio",
+    "en": "grey",
+    "faukon": [
+      911
+    ],
+    "pinji": "",
+    "falsevion": "sinde",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00072",
+    "sh": "sindon",
+    "it": "grigi",
+    "en": "grey",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00073",
+    "sh": "sindor",
+    "it": "grigiore",
+    "en": "greyness",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00074",
+    "sh": "sine",
+    "it": "meridionale",
+    "en": "southern",
+    "faukon": [],
+    "pinji": "e sine derian - i mari del sud - the South Seas\n Sine Amerika - l’America del Sud - South America",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00075",
+    "sh": "Sinelodiakan",
+    "it": "Antartide",
+    "en": "Antarctica",
+    "faukon": [],
+    "pinji": "Sinelòdiakan, da Sina (Sud) lodi (ghiaccio) akan (terra)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00076",
+    "sh": "Sinelodiakàni",
+    "it": "antartico",
+    "en": "antarctic",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00077",
+    "sh": "sinepon",
+    "it": "pertanto",
+    "en": "therefore, so",
+    "faukon": [],
+    "pinji": "sìnepon",
+    "falsevion": "",
+    "grammarTypes": [
+      "con"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00078",
+    "sh": "sinete",
+    "it": "prudente",
+    "en": "cautious",
+    "faukon": [
+      1770
+    ],
+    "pinji": "sìnete\n sì sinete - sii prudente - be careful, take care",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00079",
+    "sh": "sineti",
+    "it": "prudenza",
+    "en": "caution",
+    "faukon": [],
+    "pinji": "sìneti",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00080",
+    "sh": "sinetian",
+    "it": "complice",
+    "en": "accomplice",
+    "faukon": [],
+    "pinji": "sìnetian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00081",
+    "sh": "sinetiàne",
+    "it": "complice",
+    "en": "accomplice",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00082",
+    "sh": "sinetion",
+    "it": "complicità",
+    "en": "complicity",
+    "faukon": [],
+    "pinji": "sìnetion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00083",
+    "sh": "sineton",
+    "it": "dal sud",
+    "en": "from the south",
+    "faukon": [],
+    "pinji": "sìneton",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00084",
+    "sh": "sinfèna",
+    "it": "eccitazione",
+    "en": "excitement",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00085",
+    "sh": "sinfenais",
+    "it": "eccitare",
+    "en": "stir",
+    "faukon": [
+      1542
+    ],
+    "pinji": "sinfenàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00086",
+    "sh": "sinferais",
+    "it": "convenire",
+    "en": "to agree upon",
+    "faukon": [],
+    "pinji": "sinferàis\n keman sinferemàr - come convenuto - as agreed\n maranu sinferemàr kuan - resta convenuto che - it is agreed that\n sinferay - ne convengo - I agree\n val sinferatan shenni - in data da convenire - on a date to be agreed\n sinferun dàl kuan ayamachàl - devi convenire che hai torto - you must admit you are in the wrong",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00087",
+    "sh": "sinferan",
+    "it": "conveniente",
+    "en": "",
+    "faukon": [],
+    "pinji": "sìnferan",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00088",
+    "sh": "sinferon",
+    "it": "convenienza",
+    "en": "",
+    "faukon": [],
+    "pinji": "sìnferon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00089",
+    "sh": "sinfon",
+    "it": "concerto",
+    "en": "concert",
+    "faukon": [],
+    "pinji": "en hay pàr vazan pan i sinfon - non ho potuto andare al concerto - I didn't get to go to the concert",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00090",
+    "sh": "singlonais",
+    "it": "sconvolgere",
+    "en": "to upset, disrupt, shock",
+    "faukon": [],
+    "pinji": "singlonàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00091",
+    "sh": "singlonàr",
+    "it": "sconvolto",
+    "en": "upset, shocked, distraught, disrupted",
+    "faukon": [],
+    "pinji": "nefer, ertay kuan sàl singlonàr - ok, capisco che sei sconvolto - okay, I can see have that you are upset",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00092",
+    "sh": "sinna",
+    "it": "verso sud",
+    "en": "southwards",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00093",
+    "sh": "sinneven",
+    "it": "nel sud",
+    "en": "",
+    "faukon": [],
+    "pinji": "sìnneven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00094",
+    "sh": "sinton",
+    "it": "livello",
+    "en": "",
+    "faukon": [
+      41
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00095",
+    "sh": "sintonais",
+    "it": "livellare",
+    "en": "",
+    "faukon": [],
+    "pinji": "sintonàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00096",
+    "sh": "sintuan",
+    "it": "fede",
+    "en": "",
+    "faukon": [],
+    "pinji": "sìntuan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00097",
+    "sh": "sintuàne",
+    "it": "fedele",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00098",
+    "sh": "sintuàni",
+    "it": "fedeltà",
+    "en": "fidelity",
+    "faukon": [],
+    "pinji": "takàn sintuàni - alta fedeltà - HiFi",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00099",
+    "sh": "sionda",
+    "it": "atrocità",
+    "en": "atrocity",
+    "faukon": [],
+    "pinji": "siònda",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00100",
+    "sh": "sionde",
+    "it": "atroce",
+    "en": "terrible",
+    "faukon": [
+      1639,
+      1684
+    ],
+    "pinji": "siònde",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00101",
+    "sh": "sìon",
+    "it": "case",
+    "en": "houses",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00102",
+    "sh": "sippa",
+    "it": "strappo",
+    "en": "tear_rip",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00103",
+    "sh": "sippais",
+    "it": "strappare",
+    "en": "to tear_rip",
+    "faukon": [
+      482
+    ],
+    "pinji": "sippàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00104",
+    "sh": "sir",
+    "it": "formaggio",
+    "en": "cheese",
+    "faukon": [],
+    "pinji": "an teàr gi sir - un panino con il formaggio - a cheese roll",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00105",
+    "sh": "sitakais",
+    "it": "preparare",
+    "en": "prepare",
+    "faukon": [
+      335,
+      997,
+      1406,
+      1852
+    ],
+    "pinji": "sitakàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00106",
+    "sh": "sitàki",
+    "it": "preparativo",
+    "en": "preparation",
+    "faukon": [],
+    "pinji": "fun sey sitàki pon i matur - stanno facendo preparativi per la festa - they're making preparations for the party",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00107",
+    "sh": "sitakon",
+    "it": "preparazione",
+    "en": "preparation, training",
+    "faukon": [],
+    "pinji": "sìtakon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00108",
+    "sh": "siùsan",
+    "it": "colui che sarà",
+    "en": "he who will be",
+    "faukon": [
+      62
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00109",
+    "sh": "skafol",
+    "it": "patibolo",
+    "en": "gallows, scaffold",
+    "faukon": [
+      626
+    ],
+    "pinji": "doin mo, olan vaukon hey var pan skafol - finora sono andati al patibolo solo uomini - until now, only men have gone to the scaffold",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00110",
+    "sh": "skalpi",
+    "it": "scalpo",
+    "en": "scalp",
+    "faukon": [
+      721
+    ],
+    "pinji": "fi tomevin e skalpi al e raudeskùra - lui prendeva lo scalpo agli Indiani - he used to scalp the Indians",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00111",
+    "sh": "skambia",
+    "it": "pistola",
+    "en": "gun",
+    "faukon": [
+      660,
+      1193
+    ],
+    "pinji": "neshan akamun tuday an skambia - non so nemmeno usare una pistola - I don't even know how to fire a gun",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00112",
+    "sh": "skanna",
+    "it": "scansione",
+    "en": "scanning, scansion",
+    "faukon": [],
+    "pinji": "as it eremon un i dainon skanna - è il risultato della scansione cerebrale - this is the result of his brain scan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00113",
+    "sh": "skannais",
+    "it": "scandire",
+    "en": "",
+    "faukon": [],
+    "pinji": "skannàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00114",
+    "sh": "skanner",
+    "it": "scanner",
+    "en": "scanner",
+    "faukon": [],
+    "pinji": "timeferay i skanner gi san pan sallodan - riporto con me lo scanner in hotel - I'll bring back the scanner to the hotel with me",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00115",
+    "sh": "skapais",
+    "it": "evitare",
+    "en": "to avoid",
+    "faukon": [],
+    "pinji": "skapàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00116",
+    "sh": "skapenais",
+    "it": "risparmiare",
+    "en": "to spare",
+    "faukon": [
+      1666,
+      1667
+    ],
+    "pinji": "skapenàis\n dahan skapenay e peron - ti risparmio i particolari - I’ll spare you the details",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00117",
+    "sh": "skapunpor",
+    "it": "evitabile",
+    "en": "avoidable",
+    "faukon": [],
+    "pinji": "skapùnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00118",
+    "sh": "skarfa",
+    "it": "arrampicata",
+    "en": "climb",
+    "faukon": [],
+    "pinji": "lauti skarfa - arrampicata libera - free climbing",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00119",
+    "sh": "skarfais",
+    "it": "arrampicarsi",
+    "en": "to climb (up)",
+    "faukon": [],
+    "pinji": "skarfais e stiklò - arrampicarsi sui vetri_specchi - to clutch at straws",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00120",
+    "sh": "skarferian",
+    "it": "arrampicatore",
+    "en": "climber",
+    "faukon": [],
+    "pinji": "skàrferian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00121",
+    "sh": "skari",
+    "it": "cicatrice",
+    "en": "scar",
+    "faukon": [],
+    "pinji": "ene skari al fanìnjor supun i klimma - nessuna cicatrice da proiettile sul torso - no scar from a bullet on her torso",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00122",
+    "sh": "skaronais",
+    "it": "svuotare",
+    "en": "to empty (out)",
+    "faukon": [],
+    "pinji": "skaronàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00123",
+    "sh": "Skatuan",
+    "it": "Skatuan",
+    "en": "Skatuan",
+    "faukon": [],
+    "pinji": "Skàtuan, nome maschile - male name",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00124",
+    "sh": "skatulla",
+    "it": "cofanetto ",
+    "en": "casket",
+    "faukon": [],
+    "pinji": "skatùlla",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00125",
+    "sh": "skauan",
+    "it": "roccia",
+    "en": "",
+    "faukon": [
+      672
+    ],
+    "pinji": "skauan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00126",
+    "sh": "skauankama",
+    "it": "roccioso",
+    "en": "",
+    "faukon": [],
+    "pinji": "skauankàma, da skauan (roccia) kama (pieno di)",
+    "falsevion": "skauankàma",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00127",
+    "sh": "ski",
+    "it": "luna",
+    "en": "moon",
+    "faukon": [],
+    "pinji": "shene_planne ski - luna nuova_piena - new_full moon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00128",
+    "sh": "skini",
+    "it": "fune",
+    "en": "rope",
+    "faukon": [],
+    "pinji": "skini chovi - tiro alla fune - tug-of-war",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00129",
+    "sh": "skinna",
+    "it": "responsabilità",
+    "en": "responsability, liability",
+    "faukon": [],
+    "pinji": "tirone skinna - responsabilità civile - civil liability",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00130",
+    "sh": "skinne",
+    "it": "responsabile",
+    "en": "responsible",
+    "faukon": [],
+    "pinji": "as an tomo skinne vauka - è un tipo molto responsabile - he's a very responsible person",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00131",
+    "sh": "skinni",
+    "it": "responsabile",
+    "en": "person in charge, manager",
+    "faukon": [],
+    "pinji": "falun shèan gi i skinni - vorrei parlare con il responsabile - I'd like to speak to the person in charge",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00132",
+    "sh": "sklepi",
+    "it": "drogheria",
+    "en": "grocery",
+    "faukon": [],
+    "pinji": "sklepi gamarian - garzone di drogheria - grocery clerk",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00133",
+    "sh": "sko",
+    "it": "blu",
+    "en": "(dark) blue",
+    "faukon": [],
+    "pinji": "dene sko - blue elettrico - electric blue\n tome sko - blu scuro - navy (blue)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00134",
+    "sh": "skobakonna",
+    "it": "blu-jeans",
+    "en": "",
+    "faukon": [],
+    "pinji": "skobakònna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00135",
+    "sh": "skondi",
+    "it": "insetto",
+    "en": "insect",
+    "faukon": [],
+    "pinji": "as an skondi - è un insetto - he's a louse",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00136",
+    "sh": "skondivaza",
+    "it": "brusìo",
+    "en": "buzz",
+    "faukon": [],
+    "pinji": "skondivàza, da skondi (insetto) vaza (voce)",
+    "falsevion": "skondivàsa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00137",
+    "sh": "skondivazais",
+    "it": "brusire",
+    "en": "buzz",
+    "faukon": [],
+    "pinji": "skondivazàis, da skondi (insetto) vaza (voce)",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00138",
+    "sh": "skor",
+    "it": "presto",
+    "en": "soon",
+    "faukon": [
+      69,
+      879,
+      1232,
+      1306,
+      1895
+    ],
+    "pinji": "zarviàr i fan skor, tenshenna - chiuderemo presto il negozio, oggi - we'll close up the shop early tomorrow",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00139",
+    "sh": "skora",
+    "it": "sveltezza",
+    "en": "speed, quick-wittedness",
+    "faukon": [],
+    "pinji": "tovi duzion un skora - tutta questione di sveltezza - auntie's little darling",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00140",
+    "sh": "skorais",
+    "it": "sveltire",
+    "en": "",
+    "faukon": [],
+    "pinji": "skoràis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00141",
+    "sh": "skoràni",
+    "it": "prematuro",
+    "en": "premature",
+    "faukon": [],
+    "pinji": "skoràni rodina - parto prematuro - premature birth",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00142",
+    "sh": "skore",
+    "it": "presto",
+    "en": "soon",
+    "faukon": [],
+    "pinji": "skore diò timeseniàr - ci rivedremo presto - we'll see one another soon",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00143",
+    "sh": "skorfais",
+    "it": "fare presto",
+    "en": "be quick",
+    "faukon": [],
+    "pinji": "skorfàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00144",
+    "sh": "skori",
+    "it": "svelto",
+    "en": "quick, brisk",
+    "faukon": [],
+    "pinji": "skori, ventì kin - svelto, vieni qua - quick, come here",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00145",
+    "sh": "skorin",
+    "it": "lesto",
+    "en": "quick, fast",
+    "faukon": [],
+    "pinji": "shall skorin - lesto di mano - light-fingered",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00146",
+    "sh": "skorineven",
+    "it": "lestamente",
+    "en": "quickly",
+    "faukon": [],
+    "pinji": "skorìneven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00147",
+    "sh": "skotonais",
+    "it": "ammazzare",
+    "en": "to kill, murder",
+    "faukon": [],
+    "pinji": "skotonàis",
+    "falsevion": "skotonàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00148",
+    "sh": "skucha",
+    "it": "noia",
+    "en": "boredom, bother, trouble, nuisance",
+    "faukon": [],
+    "pinji": "manimun sevon al i skucha - stavano morendo di noia - they were dying of boredom",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00149",
+    "sh": "skuchais",
+    "it": "annoiare",
+    "en": "to bore",
+    "faukon": [],
+    "pinji": "skuchàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00150",
+    "sh": "skuchakama",
+    "it": "noioso",
+    "en": "boring, dull, tedious",
+    "faukon": [],
+    "pinji": "skuchakàma",
+    "falsevion": "skuciakàma",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00151",
+    "sh": "skuchakame",
+    "it": "noiosamente",
+    "en": "boringly, tediously",
+    "faukon": [],
+    "pinji": "skuchakàme",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00152",
+    "sh": "skudeban",
+    "it": "ciglia",
+    "en": "eyelash",
+    "faukon": [],
+    "pinji": "skùdeban",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00153",
+    "sh": "skudebais",
+    "it": "accigliarsi",
+    "en": "scowl",
+    "faukon": [],
+    "pinji": "skudebàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00154",
+    "sh": "skuìnia",
+    "it": "squinzia",
+    "en": "girl",
+    "faukon": [],
+    "pinji": "shetàl jo kezi cher dion skuìnia? - hai già pronta qualche altra squinzia? - you got some new trim lined up?",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00155",
+    "sh": "skuna",
+    "it": "concessione",
+    "en": "concession, grant(ing)",
+    "faukon": [],
+    "pinji": "avì sean anne fatan i anti skuna - lasci che sia io a fare la prima concessione - let me be the one to make the first concession",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00156",
+    "sh": "skunais",
+    "it": "concedere",
+    "en": "grant, give",
+    "faukon": [],
+    "pinji": "skunàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00157",
+    "sh": "skunna",
+    "it": "scugnizzo",
+    "en": "street urchin",
+    "faukon": [],
+    "pinji": "en pay do ferais puzan tabatan gitàr keman an skunna - non posso portarti a cena vestito come uno scugnizzo - I can't take you to dinner dressed like a street urchin",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00158",
+    "sh": "skura",
+    "it": "pelle",
+    "en": "skin",
+    "faukon": [],
+    "pinji": "kemasà pon i skura - amici per la pelle - firm_close friends",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00159",
+    "sh": "skuron",
+    "it": "pellame",
+    "en": "leather, hide, fur",
+    "faukon": [],
+    "pinji": "jenga un gitavar a skuron - fabbricazione di vestiario e pellame - manufacturing of clothes and leather",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00160",
+    "sh": "so",
+    "it": "me",
+    "en": "me",
+    "faukon": [
+      617,
+      678,
+      854,
+      856,
+      954,
+      968,
+      1186,
+      1204,
+      1209,
+      1250,
+      1390,
+      1399,
+      1534,
+      1567,
+      1575,
+      1631,
+      1789
+    ],
+    "pinji": "daman meyan, man fanvùn suà karevatan, staute vèan perenna - Vostro Onore, se toccasse a me decidere, me ne andrei subito a casa - Your Honor, if you're leaving it up to me, I'd just as soon go home",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00161",
+    "sh": "soban",
+    "it": "bandiera",
+    "en": "flag",
+    "faukon": [],
+    "pinji": "takais dian soban - alzare bandiera bianca - to show the white flag",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00162",
+    "sh": "sobankàra",
+    "it": "bandito",
+    "en": "bandit, outlaw, rogue",
+    "faukon": [],
+    "pinji": "Ripur en as an guifan sobankàra - Ripur non è un normale bandito - Ripur is not your regular bandit warlord",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00163",
+    "sh": "socha",
+    "it": "organizzazione",
+    "en": "organization, arranging, arrangement, organizing",
+    "faukon": [],
+    "pinji": "an benki socha - un'organizzazione studentesca - a student organization",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00164",
+    "sh": "sochais",
+    "it": "organizzare",
+    "en": "to organise, organize, arrange, plan",
+    "faukon": [],
+    "pinji": "sochàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00165",
+    "sh": "sochi",
+    "it": "organo",
+    "en": "body, organ",
+    "faukon": [],
+    "pinji": "i dainon as an shinpullakama sochi - il cervello è un organo misterioso - the brain is such an interesting organ",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00166",
+    "sh": "sochin",
+    "it": "organico",
+    "en": "organic",
+    "faukon": [],
+    "pinji": "tehen en as an sochin akàshi - questo non è un composto organico - this is not an organic compound",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00167",
+    "sh": "sochon",
+    "it": "organismo",
+    "en": "body, organism, agency",
+    "faukon": [],
+    "pinji": "i sochon neru po tenji jinda - l'organismo cresce a ritmo esponenziale - the organism is growing at a geometric rate",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00168",
+    "sh": "sodi",
+    "it": "manica",
+    "en": "sleeve",
+    "faukon": [],
+    "pinji": "Sodi Channi - canale della Manica - English Channel",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00169",
+    "sh": "sodome",
+    "it": "di Sodoma",
+    "en": "Sodom",
+    "faukon": [
+      735
+    ],
+    "pinji": "sòdome",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00170",
+    "sh": "sogon",
+    "it": "angolo",
+    "en": "corner, angle, nook",
+    "faukon": [],
+    "pinji": "sogon chagi - calcio d'angolo - corner (kick)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00171",
+    "sh": "sogonais",
+    "it": "angolare",
+    "en": "to angle",
+    "faukon": [],
+    "pinji": "sogonàis\n sogonun dì i sindan keban i dare kepsi - devi angolare l'ago vicino alla spalla sinistra - you're going to angle the needle toward the left shoulder",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00172",
+    "sh": "sogone",
+    "it": "angolare",
+    "en": "angular",
+    "faukon": [],
+    "pinji": "sògone\n sogone gondon - pietra angolare - cornerstone",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00173",
+    "sh": "se (sain)",
+    "it": "lettera s",
+    "en": "letter s",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00174",
+    "sh": "soin",
+    "it": "panno",
+    "en": "cloth",
+    "faukon": [],
+    "pinji": "an nende soin - un panno umido - a damp cloth",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00175",
+    "sh": "soke",
+    "it": "pur",
+    "en": "in order to",
+    "faukon": [],
+    "pinji": "gamanuàr un tovi soke vèan des - sopporterò di tutto pur di andarmene - I'll sprint if it means getting the hell out of here",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00176",
+    "sh": "sokò",
+    "it": "pure",
+    "en": "please",
+    "faukon": [
+      923,
+      1283,
+      1378,
+      1565
+    ],
+    "pinji": "en on danshì, vì sokò - non preoccuparti, vai pure - don't you worry, go ahead",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00177",
+    "sh": "sokonais",
+    "it": "nuocere",
+    "en": "to harm, damage, be bad for",
+    "faukon": [],
+    "pinji": "sokonàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00178",
+    "sh": "some",
+    "it": "tanti",
+    "en": "lots of",
+    "faukon": [
+      267,
+      914,
+      1311
+    ],
+    "pinji": "pan ten paul ventey some Johnny, ron - in questo locale vengono tanti Johnny, signore - in this business you meet lots of Johnnies, sir",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00179",
+    "sh": "somo",
+    "it": "tanto",
+    "en": "so much",
+    "faukon": [
+      733,
+      839,
+      840,
+      1404,
+      1530,
+      1539,
+      1892
+    ],
+    "pinji": "hay pochekàr somo aika - ho aspettato per tanto tempo - I waited so long, I waited for such a long time",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg",
+      "pro",
+      "avv",
+      "con"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00180",
+    "sh": "son",
+    "it": "sia",
+    "en": "both.. and",
+    "faukon": [
+      1908
+    ],
+    "pinji": "son.. son - sia.. sia, sia.. che - whether.. or",
+    "falsevion": "",
+    "grammarTypes": [
+      "art"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00181",
+    "sh": "sonzhàne",
+    "it": "complesso",
+    "en": "complex, complicated",
+    "faukon": [],
+    "pinji": "an sonzhàne mondàn - un problema complesso - a complex problem",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00182",
+    "sh": "sonzhàni",
+    "it": "complessità",
+    "en": "complexity",
+    "faukon": [],
+    "pinji": "en kersutenaune i sonzhàni un udan auti - non sottovalutiamo la complessità del nostro compito - we do not understimate the complexity of our task",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00183",
+    "sh": "sohon",
+    "it": "forum",
+    "en": "forum, boards",
+    "faukon": [],
+    "pinji": "e kaivon sohon - i forum di discussione - discussion boards",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00184",
+    "sh": "sohòni",
+    "it": "forumista, utente",
+    "en": "user",
+    "faukon": [],
+    "pinji": "sabashun shay gi saman sohòni - voglio comunicare con il mio utente - I've come to communicate with my user",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00185",
+    "sh": "sora",
+    "it": "cielo",
+    "en": "sky",
+    "faukon": [
+      778,
+      1046
+    ],
+    "pinji": "an lune sora - un cielo azzurro - a blue sky",
+    "falsevion": "sora",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00186",
+    "sh": "soranna",
+    "it": "paradiso",
+    "en": "paradise",
+    "faukon": [
+      726,
+      750
+    ],
+    "pinji": "sorànna",
+    "falsevion": "sorànna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00187",
+    "sh": "sore",
+    "it": "celeste",
+    "en": "pale blue, sky-blue",
+    "faukon": [],
+    "pinji": "an sore fusti - una gonna celeste - a pale blue skirt\n shetu sore glazà - ha gli occhi celesti - she's got blue eyes",
+    "falsevion": "sore",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00188",
+    "sh": "sore",
+    "it": "del cielo",
+    "en": "of the sky",
+    "faukon": [],
+    "pinji": "suvinè, en kemmun pevahan i sore sulion - scusate, non potevamo ignorare la bellezza del cielo - sorry, couldn't keep off the beauty of the sky",
+    "falsevion": "sore",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00189",
+    "sh": "soredèuan",
+    "it": "allora",
+    "en": "well then",
+    "faukon": [
+      832
+    ],
+    "pinji": "soredèuan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00190",
+    "sh": "soredìne",
+    "it": "aerodinamico",
+    "en": "aerodynamic, streamlined",
+    "faukon": [],
+    "pinji": "val i anti pama, be soredìne kensa un i paykachan - nel primo volo, senza controllo aerodinamico del veicolo - in the first flight, no aerodynamic control of the vehicle",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00191",
+    "sh": "sorefàre",
+    "it": "aeronautico",
+    "en": "aeronautical",
+    "faukon": [],
+    "pinji": "sorefàre",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00192",
+    "sh": "sorefàri",
+    "it": "aeronautica",
+    "en": "aeronautics",
+    "faukon": [],
+    "pinji": "sanki sorefàri - aeronautica militare - air force\n tirone sorefàri - aeronautica civile - civil aviation",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00193",
+    "sh": "sorefarkos",
+    "it": "aereo",
+    "en": "airplane",
+    "faukon": [
+      311,
+      793,
+      963,
+      1676
+    ],
+    "pinji": "sorefàrkos, da sora (cielo) farkos (mezzo)\n sorefarkos zikon - incidente aereo - plane crash",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00194",
+    "sh": "sorelain",
+    "it": "aviatore",
+    "en": "aviator, airman",
+    "faukon": [],
+    "pinji": "sorelàin",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00195",
+    "sh": "sorelin",
+    "it": "aviazione",
+    "en": "aviation, air force",
+    "faukon": [],
+    "pinji": "sòrelin\n sevin val sorelin, ehen val derilin - era in aviazione, non in marina - he was in the Air Force, not in the Navy",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00196",
+    "sh": "sorevader",
+    "it": "viaggiatore",
+    "en": "traveller",
+    "faukon": [],
+    "pinji": "sorevàder, da sora (cielo) vader (viaggiatore)\n aereo",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00197",
+    "sh": "sorevadion",
+    "it": "viaggio",
+    "en": "travel",
+    "faukon": [],
+    "pinji": "sorevàdion, da sora (cielo) vadion (viaggio)\n aereo",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00198",
+    "sh": "sorian",
+    "it": "aeroporto",
+    "en": "airport",
+    "faukon": [
+      1527
+    ],
+    "pinji": "sòrian",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00199",
+    "sh": "soro",
+    "it": "pista",
+    "en": "track",
+    "faukon": [
+      1397,
+      1401
+    ],
+    "pinji": "sòro\n skidon soro - pista da sci - ski slope",
+    "falsevion": "soro",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00200",
+    "sh": "sotain",
+    "it": "dall’esterno",
+    "en": "from outside",
+    "faukon": [
+      126
+    ],
+    "pinji": "bakun pùn gi fi sotain - potrebbe lavorare con lui dall'esterno - he could be working with him on the outside",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00201",
+    "sh": "sotain dukonna veda",
+    "it": "parata dall’esterno all’interno",
+    "en": "from outdside to inside block",
+    "faukon": [
+      126
+    ],
+    "pinji": "sotàin dukònna vèda",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00202",
+    "sh": "sotan",
+    "it": "sillaba",
+    "en": "syllable",
+    "faukon": [],
+    "pinji": "upais pan sotanà - dividere in sillabe - to divide into syllables",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00203",
+    "sh": "sote",
+    "it": "esterno",
+    "en": "outside",
+    "faukon": [],
+    "pinji": "i sote rodin - il muro esterno - the outside wall",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00204",
+    "sh": "sotenna",
+    "it": "verso l’esterno",
+    "en": "outwards",
+    "faukon": [
+      127
+    ],
+    "pinji": "sotènna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00205",
+    "sh": "soteven",
+    "it": "all’esterno",
+    "en": "outside, externally",
+    "faukon": [],
+    "pinji": "sòteven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00206",
+    "sh": "spagetti",
+    "it": "spaghetti",
+    "en": "spaghetti",
+    "faukon": [],
+    "pinji": "spagètti\n bolonian spagetti - spaghetti alla bolognese - spaghetti bolognese",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00207",
+    "sh": "spanti",
+    "it": "piatto",
+    "en": "course",
+    "faukon": [
+      1080,
+      1264
+    ],
+    "pinji": "assiette\n an darani albian spanti - un tipico piatto scozzese - a traditional Scottish dish\n gine spanti - piatto d'argento - silver dish\n shenne spanti - piatto del giorno - dish of the day, plat du jour",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00208",
+    "sh": "speyton",
+    "it": "rammarico",
+    "en": "regret",
+    "faukon": [],
+    "pinji": "spèyton\n gi bevèga speyton - con infinito rammarico - with deep regret",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00209",
+    "sh": "spievikan",
+    "it": "lirico",
+    "en": "opera",
+    "faukon": [],
+    "pinji": "spièvikan\n an spievikan va jaller - una cantante lirica - an opera singer",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00210",
+    "sh": "spievikon",
+    "it": "lirica",
+    "en": "opera",
+    "faukon": [],
+    "pinji": "spievikon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00211",
+    "sh": "spillin",
+    "it": "corruzione",
+    "en": "corruption_bribery",
+    "faukon": [],
+    "pinji": "spillin un foàvis_foàves - corruzione di minorenne - corruption of a minor",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00212",
+    "sh": "spillinais",
+    "it": "corrompere",
+    "en": "corrupt",
+    "faukon": [],
+    "pinji": "spillinàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00213",
+    "sh": "spillinàr",
+    "it": "corrotto",
+    "en": "corrupt",
+    "faukon": [],
+    "pinji": "(chi ha)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00214",
+    "sh": "spillinemàr",
+    "it": "corrotto",
+    "en": "corrupt",
+    "faukon": [],
+    "pinji": "(chi è stato)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00215",
+    "sh": "spinarais",
+    "it": "fregarsi",
+    "en": "steal",
+    "faukon": [],
+    "pinji": "spinaràis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00216",
+    "sh": "spoynikon",
+    "it": "infatti",
+    "en": "as a matter of fact",
+    "faukon": [],
+    "pinji": "spòynikon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00217",
+    "sh": "sponda",
+    "it": "garanzia",
+    "en": "guarantee",
+    "faukon": [],
+    "pinji": "i shubiàn nuva su sponda-val - l'orologio è ancora in garanzia - the watch is still under guarantee",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00218",
+    "sh": "spondais",
+    "it": "garantire",
+    "en": "guarantee",
+    "faukon": [
+      1835
+    ],
+    "pinji": "spondàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00219",
+    "sh": "sponderian",
+    "it": "garante",
+    "en": "guarantor",
+    "faukon": [],
+    "pinji": "spònderian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00220",
+    "sh": "spur",
+    "it": "villaggio",
+    "en": "village",
+    "faukon": [],
+    "pinji": "an feije spur - un villaggio africano - an african village\n forgale spur - villaggio turistico - holiday village\n sarian spur - villaggio residenziale - commuter town\n tovanni spur - villaggio globale - global village",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00221",
+    "sh": "spur",
+    "it": "paese",
+    "en": "village",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00222",
+    "sh": "spura",
+    "it": "villaggio",
+    "en": "village",
+    "faukon": [
+      1561
+    ],
+    "pinji": "forgale spura - villaggio turistico - holiday village",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00223",
+    "sh": "spura",
+    "it": "paese",
+    "en": "country",
+    "faukon": [],
+    "pinji": "spura lauta - gente di paese - village people",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00224",
+    "sh": "spuran",
+    "it": "paesano",
+    "en": "peasant, rustic, villager, fellow countryman",
+    "faukon": [],
+    "pinji": "tove spuran a punavar vauka as fion kemas - ogni paesano e ogni boscaiolo è suo amico - every villager and woodcutter's his friend",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00225",
+    "sh": "spuràne",
+    "it": "civico",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00226",
+    "sh": "spuràngor",
+    "it": "sindaco",
+    "en": "mayor",
+    "faukon": [],
+    "pinji": "di paese",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00227",
+    "sh": "spure",
+    "it": "del villaggio",
+    "en": "village",
+    "faukon": [
+      1571
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00228",
+    "sh": "spure",
+    "it": "paesano",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00229",
+    "sh": "stafìle",
+    "it": "d'uva",
+    "en": "of grapes",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00230",
+    "sh": "stafìli",
+    "it": "uva",
+    "en": "grapes",
+    "faukon": [],
+    "pinji": "an stafìli klustur - un grappolo d'uva - a bunch of grapes",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00231",
+    "sh": "stafilipùna",
+    "it": "vite",
+    "en": "(grape)vine",
+    "faukon": [],
+    "pinji": "Kanada stafilipùna - vite del Canada - Virginia creeper",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00232",
+    "sh": "stafìli punavar",
+    "it": "vigna",
+    "en": "vineyard",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00233",
+    "sh": "staka",
+    "it": "bicchiere",
+    "en": "glass",
+    "faukon": [],
+    "pinji": "stakon - bicchieri - glasses\n hay frantàr an staka - ho rotto un bicchiere - I've broken a glass",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00234",
+    "sh": "stain",
+    "it": "da dove",
+    "en": "where from",
+    "faukon": [
+      166,
+      231,
+      434,
+      974,
+      1189
+    ],
+    "pinji": "stàin",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00235",
+    "sh": "stakabàdi",
+    "it": "caparra",
+    "en": "deposit",
+    "faukon": [],
+    "pinji": "stakabàdi",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00236",
+    "sh": "stamatais",
+    "it": "fermare",
+    "en": "stop",
+    "faukon": [
+      909,
+      911,
+      1443,
+      1488
+    ],
+    "pinji": "stamatàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00237",
+    "sh": "stamatais",
+    "it": "arrestare",
+    "en": "",
+    "faukon": [],
+    "pinji": "stamatàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00238",
+    "sh": "stamater",
+    "it": "stopper",
+    "en": "",
+    "faukon": [],
+    "pinji": "stàmater",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00239",
+    "sh": "stamaton",
+    "it": "arresto",
+    "en": "arrest",
+    "faukon": [],
+    "pinji": "stàmaton\n fermata\n shinne stamaton - arresto cardiaco - cardiac arrest",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00240",
+    "sh": "stan",
+    "it": "città",
+    "en": "town",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00241",
+    "sh": "stanavais",
+    "it": "installare",
+    "en": "to install",
+    "faukon": [],
+    "pinji": "stanavàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00242",
+    "sh": "stanavion",
+    "it": "installazione",
+    "en": "installation",
+    "faukon": [],
+    "pinji": "stànaviòn\n tevel stanavion - installazioni di bordo - on-board equipment",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00243",
+    "sh": "stanaver",
+    "it": "installatore",
+    "en": "installer, fitter",
+    "faukon": [],
+    "pinji": "stànaver\n tuene sarishèri a ",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00244",
+    "sh": "stanna",
+    "it": "capelli, chioma",
+    "en": "hair",
+    "faukon": [],
+    "pinji": "stanna jara - attaccatura dei capelli - hairline",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00245",
+    "sh": "stanni",
+    "it": "capello",
+    "en": "hair",
+    "faukon": [],
+    "pinji": "essu stanni val leves - c'è un capello nella minestra - there's a hair in the soup",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00246",
+    "sh": "stauan",
+    "it": "fisso",
+    "en": "fixed_permanent",
+    "faukon": [
+      1722
+    ],
+    "pinji": "an stauan bakon - un lavoro fisso - a permanent job\n an stauan fizon - uno stipendio fisso - a regular income\n be stauan mura - senza fissa dimora - of no fixed address\n pere dior - telefono fisso - landline\n shetais an stauan sa gamar - avere un ragazzo fisso - to have a steady boyfriend\n stauan nedan - prezzo fisso - fixed price",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00247",
+    "sh": "stauanais",
+    "it": "fissare",
+    "en": "to book_reserve",
+    "faukon": [
+      1895
+    ],
+    "pinji": "stauanàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00248",
+    "sh": "stauka",
+    "it": "tasso",
+    "en": "yew",
+    "faukon": [],
+    "pinji": "stàuka\n l'animale",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00249",
+    "sh": "staute",
+    "it": "subito",
+    "en": "at once",
+    "faukon": [
+      1098
+    ],
+    "pinji": "stàute\n staute sendaune an panji - mandiamo subito una pattuglia - we're dispatching a unit right now",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00250",
+    "sh": "staution",
+    "it": "quanto prima",
+    "en": "as soon as possible",
+    "faukon": [],
+    "pinji": "telezun dèun an frambodemàr staution - dovremmo scegliere un candidato quanto prima - we would want to settle a candidate soon",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00251",
+    "sh": "stavandais",
+    "it": "sfuggire",
+    "en": "slip away",
+    "faukon": [
+      1215
+    ],
+    "pinji": "stavandàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00252",
+    "sh": "stavande",
+    "it": "di sfuggita",
+    "en": "",
+    "faukon": [],
+    "pinji": "stàvande",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00253",
+    "sh": "stechanna",
+    "it": "giaccone",
+    "en": "heavy jacket",
+    "faukon": [],
+    "pinji": "stechànna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00254",
+    "sh": "stechi",
+    "it": "giacca",
+    "en": "jacket",
+    "faukon": [
+      1164
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00255",
+    "sh": "stejegais",
+    "it": "frustrare",
+    "en": "to frustrate",
+    "faukon": [],
+    "pinji": "stejegàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00256",
+    "sh": "stejega",
+    "it": "frustrazione",
+    "en": "frustration",
+    "faukon": [],
+    "pinji": "stèjega",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00257",
+    "sh": "stejegemàr",
+    "it": "frustrato",
+    "en": "frustrated (person)",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00258",
+    "sh": "stenfrèdeven",
+    "it": "matematicamente",
+    "en": "",
+    "faukon": [],
+    "pinji": "stenfrèdeven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00259",
+    "sh": "stenfrèdi",
+    "it": "matematica",
+    "en": "maths",
+    "faukon": [
+      1750,
+      1808
+    ],
+    "pinji": "fun su lanpa stenfrèdi val - sta facendo progressi in matematica - he's making progress in maths",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00260",
+    "sh": "stenfrèdian",
+    "it": "matematico",
+    "en": "mathematical",
+    "faukon": [],
+    "pinji": "shetais i stenfrèdian navèrion kuan - avere la certezza matematica che - to be absolutely certain that",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00261",
+    "sh": "stenfrèdian",
+    "it": "matematico",
+    "en": "mathematician",
+    "faukon": [],
+    "pinji": "as an venche fartàne stenfrèdian - è un giovane matematico geniale - he's a brilliant young mathematician",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00262",
+    "sh": "steròva",
+    "it": "distanza",
+    "en": "distance",
+    "faukon": [
+      823
+    ],
+    "pinji": "val chane steròva al kin - a poca distanza da qui - not far from here",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00263",
+    "sh": "sterovais",
+    "it": "distare",
+    "en": "to be far (away)",
+    "faukon": [
+      171
+    ],
+    "pinji": "sterovàis\n pane sterovu? - quanto dista? how far is it?\n sterovu tuan al kin? - dista molto da qui? - is it far (away) from here?",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00264",
+    "sh": "steroven",
+    "it": "a distanza",
+    "en": "at a distance",
+    "faukon": [
+      1427
+    ],
+    "pinji": "stèroven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00265",
+    "sh": "sterover",
+    "it": "distante",
+    "en": "far away",
+    "faukon": [],
+    "pinji": "stèrover",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00266",
+    "sh": "steuveban",
+    "it": "odissea",
+    "en": "Odyssey",
+    "faukon": [
+      704
+    ],
+    "pinji": "stèuveban",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00267",
+    "sh": "stiarna",
+    "it": "uccello",
+    "en": "bird",
+    "faukon": [],
+    "pinji": "stiàrna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00268",
+    "sh": "stiarnavaza",
+    "it": "cinguettìo",
+    "en": "twittering",
+    "faukon": [],
+    "pinji": "stiarnavàza, da stiarna (uccello) vaza (voce)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00269",
+    "sh": "stiarnavazais",
+    "it": "cinguettare",
+    "en": "twitter",
+    "faukon": [],
+    "pinji": "stiarnavazàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00270",
+    "sh": "stiarnètan",
+    "it": "uccellino",
+    "en": "little bird",
+    "faukon": [],
+    "pinji": "diminutivo di stiarna (uccello)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00271",
+    "sh": "stiarnètan",
+    "it": "uccelletto",
+    "en": "little bird",
+    "faukon": [],
+    "pinji": "diminutivo di stiarna (uccello)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00272",
+    "sh": "stida",
+    "it": "costanza",
+    "en": "constancy",
+    "faukon": [],
+    "pinji": "Costanza ziva - lago di Costanza - Lake Constance",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00273",
+    "sh": "stide",
+    "it": "costante",
+    "en": "constant",
+    "faukon": [],
+    "pinji": "u stide kineshin - a velocità costante - at a steady speed",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00274",
+    "sh": "stideven",
+    "it": "costantemente",
+    "en": "constantly",
+    "faukon": [],
+    "pinji": "stìdeven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00275",
+    "sh": "stidi",
+    "it": "costante",
+    "en": "constant",
+    "faukon": [],
+    "pinji": "as an stenfrèdian stidi i ton sutu gro - è una costante matematica che vale circa - it's a mathematical constant that is equal to",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00276",
+    "sh": "stiklain",
+    "it": "vetrata",
+    "en": "panes of glass, glass door_window",
+    "faukon": [
+      1885
+    ],
+    "pinji": "stiklàin",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00277",
+    "sh": "stiklon",
+    "it": "vetrina",
+    "en": "(shop) window",
+    "faukon": [
+      1739
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00278",
+    "sh": "stiklò",
+    "it": "vetro",
+    "en": "glass",
+    "faukon": [
+      1653,
+      1720
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00279",
+    "sh": "stilla",
+    "it": "goccia",
+    "en": "drop",
+    "faukon": [],
+    "pinji": "stilla tain stilla - goccia a goccia - drop by drop",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00280",
+    "sh": "stillais",
+    "it": "gocciolare",
+    "en": "to drip",
+    "faukon": [],
+    "pinji": "stillàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00281",
+    "sh": "stillenais",
+    "it": "sgocciolare",
+    "en": "to drip",
+    "faukon": [],
+    "pinji": "stillenàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00282",
+    "sh": "stillena",
+    "it": "sgoccioli",
+    "en": "nearly finished_over",
+    "faukon": [],
+    "pinji": "stìllena\n saune po stillena - siamo agli sgoccioli - we've nearly finished",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00283",
+    "sh": "stille",
+    "it": "di goccia",
+    "en": "like teardrops",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00284",
+    "sh": "stin",
+    "it": "dove",
+    "en": "where",
+    "faukon": [
+      11,
+      12,
+      13,
+      70,
+      160,
+      161,
+      166,
+      172,
+      233,
+      503,
+      504,
+      917,
+      972,
+      1051,
+      1053,
+      1095,
+      1184,
+      1189,
+      1237,
+      1349,
+      1396,
+      1435,
+      1683
+    ],
+    "pinji": "stato in luogo",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00285",
+    "sh": "stinepon",
+    "it": "per dove",
+    "en": "where to",
+    "faukon": [
+      173
+    ],
+    "pinji": "stìnepon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00286",
+    "sh": "stinna",
+    "it": "dove",
+    "en": "where",
+    "faukon": [
+      174,
+      506,
+      550,
+      932,
+      1096,
+      1211,
+      1586,
+      1683
+    ],
+    "pinji": "moto a luogo",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00287",
+    "sh": "stinne",
+    "it": "di dove",
+    "en": "where from",
+    "faukon": [
+      232
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00288",
+    "sh": "stofònta",
+    "it": "secolo",
+    "en": "century",
+    "faukon": [
+      1845
+    ],
+    "pinji": "shundòn un i stofònta - atleta del secolo - athlete of the century\n vinkon anti stofònta - 21esimo secolo - 21st century",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00289",
+    "sh": "stokon",
+    "it": "bersaglio",
+    "en": "target",
+    "faukon": [],
+    "pinji": "hu envuràr i stokon - ha mancato il bersaglio - he missed the target\n sevin i stokon un tovan sene fantama - era il bersaglio di tutti i loro scherzi - he was the butt of all their jokes\n stokon tonchi - tiro al bersaglio - target shooting\n vurais i stokon - colpire il bersaglio - to hit the target, to reach one's target",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00290",
+    "sh": "stol",
+    "it": "tavolo",
+    "en": "table",
+    "faukon": [
+      364,
+      1613
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00291",
+    "sh": "stola",
+    "it": "tavola",
+    "en": "table",
+    "faukon": [],
+    "pinji": "vimais e kamion stolaval - cambiare le carte in tavola",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00292",
+    "sh": "stole",
+    "it": "della tavola",
+    "en": "of the table",
+    "faukon": [],
+    "pinji": "i shene kemis, po stole hati - l'amico nuovo, a capo della tavola - the new friend, at the head of the table\n stole tennis - tennis da tavolo - table tennis",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00293",
+    "sh": "stoli",
+    "it": "tavoletta",
+    "en": "bar, tablet",
+    "faukon": [],
+    "pinji": "pugan stoli - tavoletta grafica - graphics tablet",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00294",
+    "sh": "stolmauàn",
+    "it": "a tavola",
+    "en": "at the table",
+    "faukon": [],
+    "pinji": "da stol (tavolo) mauàn (intorno)",
+    "falsevion": "stolmauàn",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00295",
+    "sh": "stolon",
+    "it": "flotta",
+    "en": "fleet, navy",
+    "faukon": [],
+    "pinji": "montefè i stolon al i Manima Binta - allontanate la flotta dalla Morte Nera - move the fleet away from the Death Star",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00296",
+    "sh": "ston",
+    "it": "cento",
+    "en": "one hundred",
+    "faukon": [],
+    "pinji": "din say kale u ston pon eston - ne sono sicuro al cento per cento - I'm hundred per cent sure",
+    "falsevion": "",
+    "grammarTypes": [
+      "num"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00297",
+    "sh": "ston",
+    "it": "etto",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00298",
+    "sh": "stonanatti",
+    "it": "mendelevio",
+    "en": "mendelevium",
+    "faukon": [
+      882
+    ],
+    "pinji": "101 stonanàtti",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00299",
+    "sh": "stonavis",
+    "it": "centenario",
+    "en": "",
+    "faukon": [],
+    "pinji": "stonàvis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00300",
+    "sh": "stonbàina",
+    "it": "rutherfordio",
+    "en": "rutherfordium",
+    "faukon": [],
+    "pinji": "104",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00301",
+    "sh": "stonchìnna",
+    "it": "bohrio",
+    "en": "bohrium",
+    "faukon": [],
+    "pinji": "107",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00302",
+    "sh": "stonda",
+    "it": "stordimento",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00303",
+    "sh": "stondais",
+    "it": "stordire",
+    "en": "",
+    "faukon": [],
+    "pinji": "stondàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00304",
+    "sh": "stondol",
+    "it": "etto",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00305",
+    "sh": "stondole",
+    "it": "all’etto",
+    "en": "",
+    "faukon": [],
+    "pinji": "stòndole",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00306",
+    "sh": "stone",
+    "it": "all’etto",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00307",
+    "sh": "stoneven",
+    "it": "a cento a cento",
+    "en": "",
+    "faukon": [],
+    "pinji": "stòneven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00308",
+    "sh": "stonfònna",
+    "it": "seaborgio",
+    "en": "seaborgium",
+    "faukon": [],
+    "pinji": "106",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00309",
+    "sh": "stonjònna",
+    "it": "meitnerio",
+    "en": "meitnerium",
+    "faukon": [],
+    "pinji": "109",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00310",
+    "sh": "stonkonànna",
+    "it": "roentgenio",
+    "en": "roentgenium",
+    "faukon": [],
+    "pinji": "111",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00311",
+    "sh": "stonkonbàini",
+    "it": "flerovio",
+    "en": "flerovium",
+    "faukon": [],
+    "pinji": "114",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00312",
+    "sh": "stonkònna",
+    "it": "darmstadtio",
+    "en": "darmstadtium",
+    "faukon": [],
+    "pinji": "110",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00313",
+    "sh": "stonkonchìni",
+    "it": "tennesso",
+    "en": "tennessine",
+    "faukon": [
+      885
+    ],
+    "pinji": "117",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00314",
+    "sh": "stonkonfòni",
+    "it": "livermorio",
+    "en": "livermorium",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00315",
+    "sh": "stonkonjònna",
+    "it": "ununennio",
+    "en": "ununennium",
+    "faukon": [],
+    "pinji": "119",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00316",
+    "sh": "stonkonsuàni",
+    "it": "nihonio",
+    "en": "nihonium",
+    "faukon": [],
+    "pinji": "113",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00317",
+    "sh": "stonkonshòni",
+    "it": "moscovio",
+    "en": "moscovium",
+    "faukon": [],
+    "pinji": "115",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00318",
+    "sh": "stonkontauàni",
+    "it": "oganesson",
+    "en": "oganesson",
+    "faukon": [
+      886
+    ],
+    "pinji": "118",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00319",
+    "sh": "stonkonvìnna",
+    "it": "copernicio",
+    "en": "copernicium",
+    "faukon": [],
+    "pinji": "112",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00320",
+    "sh": "stonni",
+    "it": "centesimo",
+    "en": "",
+    "faukon": [],
+    "pinji": "fraz",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00321",
+    "sh": "stonsuanàtti",
+    "it": "lurenzio",
+    "en": "lawrencium",
+    "faukon": [
+      882
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00322",
+    "sh": "stonshònna",
+    "it": "dubnio",
+    "en": "dubnium",
+    "faukon": [],
+    "pinji": "105",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00323",
+    "sh": "stontauànna",
+    "it": "hassio",
+    "en": "hassium",
+    "faukon": [],
+    "pinji": "108",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00324",
+    "sh": "stonti",
+    "it": "centesimo",
+    "en": "hundredth",
+    "faukon": [],
+    "pinji": "ord",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00325",
+    "sh": "stonvinàtti",
+    "it": "nobelio",
+    "en": "nobelium",
+    "faukon": [
+      882
+    ],
+    "pinji": "102",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00326",
+    "sh": "stonvinekònna",
+    "it": "unbinilium",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00327",
+    "sh": "storni",
+    "it": "stornello",
+    "en": "(kind of folk song)",
+    "faukon": [],
+    "pinji": "su an storni men jallevahan timeventaisur perenna - è uno stornello che usavamo cantare tornando a casa - that's a little song we used to sing back home",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00328",
+    "sh": "stovan",
+    "it": "ramingo",
+    "en": "ranger",
+    "faukon": [],
+    "pinji": "vais stovan - andare ramingo - to go wandering, wander",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00329",
+    "sh": "stovan",
+    "it": "vagabondo",
+    "en": "tramp, vagabond,layabout",
+    "faukon": [],
+    "pinji": "sunpu ven stovan as un udan vil - forse quel vagadondo è della nostra famiglia - this tramp just may be part of my family",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00330",
+    "sh": "stovais",
+    "it": "andare a zonzo",
+    "en": "stroll about",
+    "faukon": [],
+    "pinji": "tain en stovun dùn tra so rufaisur kin shadanemàr - poi non dovrebbe andare a zonzo fuori lasciandomi bloccato qui - then he shouldn't go gallivanting off leaving me stuck here",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00331",
+    "sh": "stovais",
+    "it": "vagabondare",
+    "en": "to roam, wander",
+    "faukon": [],
+    "pinji": "stovais val e don - vagabondare per le strade - to roam_wander (about) the streets",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00332",
+    "sh": "stoval",
+    "it": "vagabondaggio",
+    "en": "wandering, roaming, vagrancy",
+    "faukon": [],
+    "pinji": "kereshì heta shetu koreserà pon stoval - cerca chi ha precedenti per vagabondaggio - look for people who have records for vagrancy",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00333",
+    "sh": "stoven",
+    "it": "a zonzo",
+    "en": "strolling",
+    "faukon": [],
+    "pinji": "en shetu aika vatan stoven - non ha tempo per andarsene a zonzo - she has no time for gadding about",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00334",
+    "sh": "stra",
+    "it": "estero",
+    "en": "abroad",
+    "faukon": [],
+    "pinji": "kerèskon gi stra - commercio con l'estero - foreign trade\n stra vimina - scambi con l'estero - foreign trade",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00335",
+    "sh": "strenna",
+    "it": "all’estero (moto a luogo)",
+    "en": "abroad",
+    "faukon": [],
+    "pinji": "vais strenna - andare all'estero - to go abroad",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00336",
+    "sh": "streton",
+    "it": "dall’estero",
+    "en": "from abroad",
+    "faukon": [],
+    "pinji": "streton tayonà - notizie dall'estero - foreign news",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00337",
+    "sh": "streven",
+    "it": "all’estero (stato in luogo)",
+    "en": "abroad",
+    "faukon": [],
+    "pinji": "ankais streven - vivere all'estero",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00338",
+    "sh": "strovi",
+    "it": "paglia",
+    "en": "straw, fag",
+    "faukon": [],
+    "pinji": "strovi boshi - cappello di paglia - straw hat",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00339",
+    "sh": "strujan",
+    "it": "sterpi",
+    "en": "twigs",
+    "faukon": [],
+    "pinji": "vauka, chovì shar e strujan - tira su gli sterpi - man, get on this stump",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00340",
+    "sh": "stubais",
+    "it": "deludere",
+    "en": "to disappoint",
+    "faukon": [],
+    "pinji": "stubàis\n so hàl tuan stubàr - mi hai molto deluso - you've really disappointed me",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00341",
+    "sh": "stubemàr",
+    "it": "deluso",
+    "en": "disappointed",
+    "faukon": [],
+    "pinji": "say stubemàr al i topiàn men hay tomàr - sono deluso dal voto che ho preso - I'm disappointed with the mark I got",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00342",
+    "sh": "stubi",
+    "it": "delusione",
+    "en": "disappointment",
+    "faukon": [],
+    "pinji": "eme stubi! - che delusione! - what a disappointment!",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00343",
+    "sh": "studais",
+    "it": "raffreddare",
+    "en": "",
+    "faukon": [],
+    "pinji": "sechi studatan - impianto di raffreddamento - cooling system",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00344",
+    "sh": "studàrion",
+    "it": "freezer",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00345",
+    "sh": "stude",
+    "it": "freddo",
+    "en": "cold",
+    "faukon": [
+      23,
+      379,
+      966,
+      1842
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00346",
+    "sh": "studevais",
+    "it": "avere freddo",
+    "en": "cold (to be)",
+    "faukon": [
+      284
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00347",
+    "sh": "studeven",
+    "it": "freddamente",
+    "en": "coldly",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00348",
+    "sh": "studion",
+    "it": "inverno",
+    "en": "winter",
+    "faukon": [
+      810,
+      1842
+    ],
+    "pinji": "stùdion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00349",
+    "sh": "studiòne",
+    "it": "d’inverno_invernale",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00350",
+    "sh": "studiòne",
+    "it": "in inverno",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00351",
+    "sh": "studon",
+    "it": "freddo",
+    "en": "cold",
+    "faukon": [
+      1788
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00352",
+    "sh": "studonkama",
+    "it": "infreddolito",
+    "en": "",
+    "faukon": [],
+    "pinji": "studonkàma",
+    "falsevion": "studonkàma",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00353",
+    "sh": "studor",
+    "it": "raffreddore",
+    "en": "cold",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00354",
+    "sh": "stuka",
+    "it": "arte",
+    "en": "art",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00355",
+    "sh": "stuke",
+    "it": "d’arte",
+    "en": "",
+    "faukon": [
+      175
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00356",
+    "sh": "stuke kanon",
+    "it": "opera d’arte",
+    "en": "",
+    "faukon": [
+      175
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00357",
+    "sh": "stuker",
+    "it": "artista",
+    "en": "artist",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00358",
+    "sh": "stukerian",
+    "it": "artista",
+    "en": "artist",
+    "faukon": [],
+    "pinji": "stùkerian\n sute stukerian - artista di valore - artist of considerable merit",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00359",
+    "sh": "stuki",
+    "it": "artistico",
+    "en": "artistic",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00360",
+    "sh": "stuki stiklò",
+    "it": "vetri artistici",
+    "en": "fancy glassware",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00361",
+    "sh": "stuki stiklò fan",
+    "it": "vetri artistici",
+    "en": "fancy glassware",
+    "faukon": [],
+    "pinji": "stin gemun pay an stuki stiklò fan? - dove posso trovare un negozio di vetri artistici? - where can I find fancy glassware?",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00362",
+    "sh": "stuma",
+    "it": "adorazione",
+    "en": "adoration_worship",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00363",
+    "sh": "stumais",
+    "it": "idolatrare",
+    "en": "to worship",
+    "faukon": [],
+    "pinji": "stumàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00364",
+    "sh": "stumais",
+    "it": "adorare",
+    "en": "to adore",
+    "faukon": [
+      1799
+    ],
+    "pinji": "stumàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00365",
+    "sh": "stumi",
+    "it": "idolo",
+    "en": "idol",
+    "faukon": [],
+    "pinji": "as an norman stumi - è un antico idolo - it's an ancient idol",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00366",
+    "sh": "stupon",
+    "it": "colonna",
+    "en": "column",
+    "faukon": [],
+    "pinji": "stupon val - in colonna - in a column",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00367",
+    "sh": "stuponais",
+    "it": "incolonnare",
+    "en": "to draw up in columns",
+    "faukon": [],
+    "pinji": "stuponais",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00368",
+    "sh": "sturion",
+    "it": "storione",
+    "en": "sturgeon",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00369",
+    "sh": "stuvà!",
+    "it": "alla difesa!",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00370",
+    "sh": "stuvais",
+    "it": "difendere",
+    "en": "",
+    "faukon": [],
+    "pinji": "stuvàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00371",
+    "sh": "stuve",
+    "it": "di difesa",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00372",
+    "sh": "stuver",
+    "it": "difensore",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00373",
+    "sh": "stuvi",
+    "it": "difesa",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00374",
+    "sh": "stuvishubi",
+    "it": "Arti Marziali",
+    "en": "Martial Arts",
+    "faukon": [],
+    "pinji": "stuvishùbi",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00375",
+    "sh": "stuvon",
+    "it": "difeso",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00376",
+    "sh": "suangol tobi",
+    "it": "salto triplo",
+    "en": "triple jump",
+    "faukon": [
+      90
+    ],
+    "pinji": "suàngol tòbi",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00377",
+    "sh": "suan toshi",
+    "it": "triennio",
+    "en": "",
+    "faukon": [],
+    "pinji": "suàn tòshi",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00378",
+    "sh": "suaba",
+    "it": "debole",
+    "en": "weakling",
+    "faukon": [],
+    "pinji": "suàba\n e suaba - i deboli - the weak\n shetu an suaba pon san - ha un debole per me - she’s got a soft spot for me",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00379",
+    "sh": "suabais",
+    "it": "indebolire",
+    "en": "",
+    "faukon": [],
+    "pinji": "suabàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00380",
+    "sh": "suabe",
+    "it": "debole",
+    "en": "weak",
+    "faukon": [
+      819
+    ],
+    "pinji": "suàbe",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00381",
+    "sh": "suabeven",
+    "it": "debolmente",
+    "en": "",
+    "faukon": [],
+    "pinji": "suàbeven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00382",
+    "sh": "suabi",
+    "it": "debolezza",
+    "en": "",
+    "faukon": [],
+    "pinji": "suàbi",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00383",
+    "sh": "suala",
+    "it": "gazzella",
+    "en": "gazzelle",
+    "faukon": [],
+    "pinji": "suàla",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00384",
+    "sh": "suan",
+    "it": "tre",
+    "en": "three",
+    "faukon": [
+      909,
+      1472,
+      1768
+    ],
+    "pinji": "suàn\n suan po_tain suan - a tre a tre - in threes,three by three",
+    "falsevion": "",
+    "grammarTypes": [
+      "num"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00385",
+    "sh": "suana",
+    "it": "mercoledì",
+    "en": "Wednesday",
+    "faukon": [],
+    "pinji": "suàna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00386",
+    "sh": "suanal",
+    "it": "litio",
+    "en": "lithium",
+    "faukon": [
+      883
+    ],
+    "pinji": "003 suànal",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00387",
+    "sh": "suanale",
+    "it": "litico",
+    "en": "",
+    "faukon": [],
+    "pinji": "suànale",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00388",
+    "sh": "suanavis",
+    "it": "di 3 anni",
+    "en": "",
+    "faukon": [],
+    "pinji": "suanàvis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00389",
+    "sh": "suane",
+    "it": "tri",
+    "en": "",
+    "faukon": [],
+    "pinji": "suàne",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00390",
+    "sh": "suanekon",
+    "it": "trenta",
+    "en": "thirty",
+    "faukon": [],
+    "pinji": "suànekon",
+    "falsevion": "",
+    "grammarTypes": [
+      "num"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00391",
+    "sh": "suanekonna",
+    "it": "zinco",
+    "en": "zinc",
+    "faukon": [],
+    "pinji": "030 suanekònna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00392",
+    "sh": "suaneshenna",
+    "it": "mercoledì",
+    "en": "Wednesday",
+    "faukon": [],
+    "pinji": "suaneshènna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00393",
+    "sh": "suaneven",
+    "it": "a 3 a 3",
+    "en": "in threes, three by three",
+    "faukon": [
+      1886
+    ],
+    "pinji": "suàneven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00394",
+    "sh": "suanfor",
+    "it": "marzo",
+    "en": "",
+    "faukon": [],
+    "pinji": "suànfor\n doval suanfor - entro marzo - by the end of March",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00395",
+    "sh": "suanfore",
+    "it": "a marzo",
+    "en": "",
+    "faukon": [],
+    "pinji": "suànfore",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00396",
+    "sh": "suangol",
+    "it": "triplo",
+    "en": "",
+    "faukon": [
+      91
+    ],
+    "pinji": "suàngol",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00397",
+    "sh": "suankon",
+    "it": "trenta",
+    "en": "",
+    "faukon": [
+      1552
+    ],
+    "pinji": "suànkon",
+    "falsevion": "",
+    "grammarTypes": [
+      "num"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00398",
+    "sh": "suankonanni",
+    "it": "gallio",
+    "en": "gallium",
+    "faukon": [],
+    "pinji": "031 suankonànni",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00399",
+    "sh": "suankonantishà",
+    "it": "il 31 del mese",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00400",
+    "sh": "suankonavis",
+    "it": "trentenne",
+    "en": "",
+    "faukon": [],
+    "pinji": "suankonàvis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00401",
+    "sh": "suankonbaini",
+    "it": "selenio",
+    "en": "selenium",
+    "faukon": [],
+    "pinji": "034 suankonbàini",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00402",
+    "sh": "suankonchìnal",
+    "it": "rubidio",
+    "en": "rubidium",
+    "faukon": [
+      883
+    ],
+    "pinji": "037 suankonchìnal",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00403",
+    "sh": "suankonfonàksa",
+    "it": "cripton",
+    "en": "krypton",
+    "faukon": [],
+    "pinji": "036 suankonfonàksa",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00404",
+    "sh": "suankonjonna",
+    "it": "ittrio",
+    "en": "yttrium",
+    "faukon": [
+      881
+    ],
+    "pinji": "039 suankonjònna",
+    "falsevion": "suankonjònna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00405",
+    "sh": "suankonni",
+    "it": "trentesimo",
+    "en": "",
+    "faukon": [],
+    "pinji": "fraz\n suankònni",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00406",
+    "sh": "suankonsuàni",
+    "it": "arsenico",
+    "en": "arsenic",
+    "faukon": [],
+    "pinji": "033 suankonsuàni",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00407",
+    "sh": "suankonti",
+    "it": "trentesimo",
+    "en": "",
+    "faukon": [],
+    "pinji": "ord\n suankònti",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00408",
+    "sh": "suankontishà",
+    "it": "il 30 del mese",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00409",
+    "sh": "suankonshòni",
+    "it": "bromo",
+    "en": "bromine",
+    "faukon": [
+      885
+    ],
+    "pinji": "035",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00410",
+    "sh": "suankontauàntal",
+    "it": "stronzio",
+    "en": "strontium",
+    "faukon": [
+      884
+    ],
+    "pinji": "038",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00411",
+    "sh": "suankon toshi",
+    "it": "trent’anni",
+    "en": "thirty years",
+    "faukon": [],
+    "pinji": "suànkon tòshi",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00412",
+    "sh": "suankonvini",
+    "it": "germanio",
+    "en": "Germanium",
+    "faukon": [],
+    "pinji": "suankonvìni",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00413",
+    "sh": "suanni",
+    "it": "terzo",
+    "en": "third",
+    "faukon": [],
+    "pinji": "fraz\n suànni",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00414",
+    "sh": "suanti",
+    "it": "terzo",
+    "en": "third",
+    "faukon": [
+      1676
+    ],
+    "pinji": "suànti\n ord\n pocheku i suanti klan - è in attesa del terzo figlio - she is expecting her third baby",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00415",
+    "sh": "suantishà",
+    "it": "il tre del mese",
+    "en": "on the third of the month",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00416",
+    "sh": "suantur",
+    "it": "tre mesi",
+    "en": "three months",
+    "faukon": [],
+    "pinji": "suàntur",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00417",
+    "sh": "suanture",
+    "it": "di tre mesi",
+    "en": "",
+    "faukon": [],
+    "pinji": "suànture",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00418",
+    "sh": "suanurduna",
+    "it": "triumvirato",
+    "en": "triumvirate",
+    "faukon": [],
+    "pinji": "suanurdùna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00419",
+    "sh": "suanò",
+    "it": "mi",
+    "en": "E",
+    "faukon": [],
+    "pinji": "chendòri pahan - nota musicale - musical note",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00420",
+    "sh": "suà",
+    "it": "mi,a me",
+    "en": "me,to me",
+    "faukon": [
+      84,
+      503,
+      1177,
+      1387,
+      1798,
+      1815,
+      1883,
+      1892
+    ],
+    "pinji": "sevì suà - dimmi - tell me\n sahan maltì - dimmi - tell me",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00421",
+    "sh": "subarlinda",
+    "it": "fantascienza",
+    "en": "science fiction",
+    "faukon": [
+      1643
+    ],
+    "pinji": "subarlìnda",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00422",
+    "sh": "suedìn",
+    "it": "mentre",
+    "en": "while",
+    "faukon": [
+      555
+    ],
+    "pinji": "suvarun pèl po shoràn suedìn pochekèl - potete sedervi al bar mentre aspettate - you can sit in the bar while you wait",
+    "falsevion": "",
+    "grammarTypes": [
+      "con",
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00423",
+    "sh": "suba",
+    "it": "elsa",
+    "en": "hilt",
+    "faukon": [],
+    "pinji": "i anti kirkon shar daman suba - la priam tacca sulla tua elsa - the first notch on your hilt",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00424",
+    "sh": "subarais",
+    "it": "fantasticare",
+    "en": "",
+    "faukon": [],
+    "pinji": "subaràis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00425",
+    "sh": "subaran",
+    "it": "fantastico",
+    "en": "fantastic",
+    "faukon": [],
+    "pinji": "sùbaran\n eme subaran - è una vera cannonata - it's fantastic!",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00426",
+    "sh": "subaràshi",
+    "it": "strepitoso",
+    "en": "awesome, amazing, fantastic",
+    "faukon": [],
+    "pinji": "fiùs an subaràshi bakon gi daman koton - farà un lavoro strepitoso con la tua storia - he's going to do an awesome job with your story\n sùn tonsùni duz, su subaràshi! - qualsiasi cosa sia, è strepitoso! - whatever it is, it's awesome!",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00427",
+    "sh": "subaràshe",
+    "it": "strepitosamente",
+    "en": "just downright",
+    "faukon": [],
+    "pinji": "mo ushèri sàl subaràshe rapine - ora invece sei strepitosamente affascinante - now you're just downright handsome",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00428",
+    "sh": "subarìa",
+    "it": "fantasia",
+    "en": "imagination",
+    "faukon": [],
+    "pinji": "shetais subarìa - avere fantasia - to have imagination",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00429",
+    "sh": "sugùra",
+    "it": "eminenza",
+    "en": "eminence",
+    "faukon": [],
+    "pinji": "su keze gevatan vestia, sugùra - è pronto a dare informazioni, Eminenza - he is ready to impart information, Eminence",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00430",
+    "sh": "sugùre",
+    "it": "eminente",
+    "en": "eminent, prominent, leading",
+    "faukon": [],
+    "pinji": "dan on gemeves hedan i tuka un an sugùre seberian - Lei si trovava accanto al corpo di un eminente professore - you were found next to the corpse of a prominent professor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00431",
+    "sh": "sugùri",
+    "it": "ribes",
+    "en": "currant",
+    "faukon": [],
+    "pinji": "kare_raude sugùri - ribes nero_rosso - black-red currant\n dore sugùri - uva spina - gooseberry",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00432",
+    "sh": "suguril",
+    "it": "eminentemente",
+    "en": "eminently",
+    "faukon": [],
+    "pinji": "sùguril",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00433",
+    "sh": "suja",
+    "it": "licenza",
+    "en": "licence, license",
+    "faukon": [
+      665
+    ],
+    "pinji": "chere ten pur-val shetu i suja lupatan - qualcuno in questa città ha la licenza di uccidere - someone in this town has a license to kill",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00434",
+    "sh": "sujais",
+    "it": "licenziare",
+    "en": "to fire, dismiss",
+    "faukon": [],
+    "pinji": "sujàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00435",
+    "sh": "sujon",
+    "it": "licenziamento",
+    "en": "dismissal, firing",
+    "faukon": [],
+    "pinji": "fion sujon vegefus ven monda - il suo licenziamento pose fine al caso - his dismissal ended that case",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00436",
+    "sh": "sujàba",
+    "it": "informazione",
+    "en": "information",
+    "faukon": [],
+    "pinji": "ehen dokuan dan en suà gevàl prinne cher sujàba - no finché non mi dà Lei qualche informazione, prima - not until you give me some information first",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00437",
+    "sh": "sujabais",
+    "it": "informare",
+    "en": "to inform, notify",
+    "faukon": [
+      400
+    ],
+    "pinji": "sujabàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00438",
+    "sh": "sujàbe",
+    "it": "(d’)informazione",
+    "en": "information",
+    "faukon": [],
+    "pinji": "i sujabe jazanka un e tukàna - il diritto d'informazione dei passeggeri - the passengers' right to information",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00439",
+    "sh": "sujàbi",
+    "it": "informatico",
+    "en": "computer, software",
+    "faukon": [],
+    "pinji": "bakun say supun i bindur alventa - sto lavorando alla fonte del virus informatico - I'm working on the origin of the computer virus",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00440",
+    "sh": "sujabion",
+    "it": "informatica",
+    "en": "computer science, information technology, informatics",
+    "faukon": [],
+    "pinji": "sùjabiòn\n obichil maltay kuan on shimeray un sujabion - di solito dico che mi occupo di informatica - I usually say I'm in information technology",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00441",
+    "sh": "sujàn",
+    "it": "vescovo",
+    "en": "bishop",
+    "faukon": [],
+    "pinji": "man olan dekèun fatan vimais juvi u i sujàn - se solo riuscissimo a far cambiare idea al vescovo - if only we could persuade the Bishop to change his mind",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00442",
+    "sh": "sujàni",
+    "it": "vescovato",
+    "en": "bishopric",
+    "faukon": [],
+    "pinji": "taskus tuena, be kuan i sujàni lon tudùn - aiutò molti, senza che il Vescovato lo sapessehe helped a lot of people, without the Bishopic knowing",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00443",
+    "sh": "suìnfon",
+    "it": "ciclone",
+    "en": "cyclone",
+    "faukon": [],
+    "pinji": "vidu an suìnfon glaz - sembra l'occhio di un ciclone - it's like the eye of a hurricane",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00444",
+    "sh": "suissais",
+    "it": "fischiare",
+    "en": "whistle",
+    "faukon": [],
+    "pinji": "suissàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00445",
+    "sh": "suissetais",
+    "it": "fischiettare",
+    "en": "whistle",
+    "faukon": [],
+    "pinji": "suissetàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00446",
+    "sh": "suissètan",
+    "it": "fischietto",
+    "en": "whistle",
+    "faukon": [],
+    "pinji": "mo, man en fayonu, akamè i suissètan - ora, se non funziona, usate il fischietto - now, if that doesn't work, blow your whistle",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00447",
+    "sh": "suìsson",
+    "it": "fischio",
+    "en": "whistle",
+    "faukon": [],
+    "pinji": "man menemì, akamì i vile suìsson - se dovessi perderti, usa il fischio di famiglia - if you get lost, use the family whistle",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00448",
+    "sh": "suitais",
+    "it": "seguire",
+    "en": "follow",
+    "faukon": [
+      1195
+    ],
+    "pinji": "suitàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00449",
+    "sh": "suìtan",
+    "it": "ordine",
+    "en": "order",
+    "faukon": [],
+    "pinji": "i traver Thingor shetu chin seje fain (val daina suiton) - il Parlamento uscente ha sette gruppi politici (in ordine di grandezza) - in the outgoing Parliament there are seven political groups (in order of size)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00450",
+    "sh": "suìter",
+    "it": "seguente",
+    "en": "following, next",
+    "faukon": [],
+    "pinji": "yujè i suìter vadomon pan San Francisco - inviare il seguente messaggio a San Francisco - I want the following message transmitted to San Francisco",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00451",
+    "sh": "suitevais",
+    "it": "susseguire",
+    "en": "to follow",
+    "faukon": [],
+    "pinji": "suitevàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00452",
+    "sh": "suìteven",
+    "it": "in sèguito",
+    "en": "as a result, later, then",
+    "faukon": [],
+    "pinji": "a man manimùn suìteven u kanur? - e se morisse in seguito all'operazione? - and what if he dies as a result of the operation?",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00453",
+    "sh": "suìton",
+    "it": "sèguito",
+    "en": "follow-up",
+    "faukon": [],
+    "pinji": "an takani sami un monda zarvemu be suìton - un elevato numero di casi viene chiuso senza seguito - many cases are closed without follow-up",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00454",
+    "sh": "suìtur",
+    "it": "ordinale",
+    "en": "ordinal",
+    "faukon": [],
+    "pinji": "i suìtur as an tovene sami - l'ordinale è un numero intero - order number is an integer value",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00455",
+    "sh": "suìturon",
+    "it": "ordinalità",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00456",
+    "sh": "suka",
+    "it": "vagina",
+    "en": "vag(ina), pussy, labia",
+    "faukon": [],
+    "pinji": "olan fi tudu saman suka, jame a tra - solo lui conosce la mia vagina, dentro e fuori - he's the only one that knows my vagina inside and out",
+    "falsevion": "",
+    "grammarTypes": [
+      "bad"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00457",
+    "sh": "suke",
+    "it": "vaginale",
+    "en": "vaginal",
+    "faukon": [],
+    "pinji": "semma seton sun pey vurin al suke verinol - alcune donne possono essere affette da sanguinamento vaginale - vaginal bleeding may occur in some females",
+    "falsevion": "",
+    "grammarTypes": [
+      "bad"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00458",
+    "sh": "suko",
+    "it": "secco",
+    "en": "dried",
+    "faukon": [],
+    "pinji": "suko siko - fico secco - dried fig",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00459",
+    "sh": "suko stafìli",
+    "it": "uva passa_sultanina",
+    "en": "raisins_sultanas",
+    "faukon": [],
+    "pinji": "suko stafìli bingan - biscotti all'uva passa - oatmeal raisin",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00460",
+    "sh": "sukunna",
+    "it": "pozzo",
+    "en": "well",
+    "faukon": [],
+    "pinji": "sukùnna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00461",
+    "sh": "sul",
+    "it": "guerra",
+    "en": "war",
+    "faukon": [
+      176,
+      178,
+      640,
+      742,
+      760,
+      1526,
+      1912
+    ],
+    "pinji": "sevin akrìvon tain i vinti kipse sul - era proprio dopo la seconda guerra mondiale - the time was right after the second world war",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00462",
+    "sh": "sula",
+    "it": "bello",
+    "en": "nice, beautiful",
+    "faukon": [],
+    "pinji": "i sula as kuan anne jendeven sen deleva - il bekllo è che a me piacevano davvero - the thing is, I actually liked them",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00463",
+    "sh": "sulchais",
+    "it": "capitare",
+    "en": "to happen, occur",
+    "faukon": [],
+    "pinji": "sulchàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00464",
+    "sh": "sulderifarkos",
+    "it": "nave da guerra",
+    "en": "warship",
+    "faukon": [],
+    "pinji": "sulderifàrkos, da sul (guerra) deri (marino) farkos (mezzo)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00465",
+    "sh": "sule",
+    "it": "di guerra",
+    "en": "war",
+    "faukon": [],
+    "pinji": "sule sengon - dichiarazione di guerra - declaration of war",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00466",
+    "sh": "sule",
+    "it": "bellico",
+    "en": "military, war(like)",
+    "faukon": [],
+    "pinji": "an sule benton okon an chonti eksuvàr - un evento bellico o un conflitto armato - an act of war or an armed conflict",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00467",
+    "sh": "suleval",
+    "it": "in guerra",
+    "en": "in the war",
+    "faukon": [
+      177,
+      178
+    ],
+    "pinji": "sùleval",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00468",
+    "sh": "suleven",
+    "it": "in modo bello",
+    "en": "beautifully",
+    "faukon": [],
+    "pinji": "sùleven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00469",
+    "sh": "sulion",
+    "it": "bellezza",
+    "en": "beauty",
+    "faukon": [
+      551,
+      556
+    ],
+    "pinji": "sùlion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00470",
+    "sh": "sulla",
+    "it": "lotta",
+    "en": "fight",
+    "faukon": [],
+    "pinji": "ene sulla tanna tamera-val - nessun segno di lotta nella stanza - no sign of struggle in the room",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00471",
+    "sh": "sullais",
+    "it": "lottare",
+    "en": "to fight",
+    "faukon": [],
+    "pinji": "sullàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00472",
+    "sh": "sullan",
+    "it": "guerriero",
+    "en": "fa chokuàr satan an sullan - lo addestrerò ad essere un guerriero - I will be training him to be a warrior",
+    "faukon": [
+      751
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00473",
+    "sh": "sullanfain",
+    "it": "drappello",
+    "en": "squad, posse",
+    "faukon": [],
+    "pinji": "sullanfàin, da sullan (guerriero) fain (gruppo)\n stin as i sullanfain? - dov'è il drappello? - where's the posse?",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00474",
+    "sh": "suller",
+    "it": "lottatore",
+    "en": "fighter, wrestler",
+    "faukon": [],
+    "pinji": "sheteva i melvaute don suller un i gar, mo en sa shetay mel - avevo il migliore lottatore di strada della città, ora non ce l'ho più - I used to have the best street fighter in the city, now I don't",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00475",
+    "sh": "sullivan",
+    "it": "incontro",
+    "en": "match",
+    "faukon": [],
+    "pinji": "sùllivan\n di boxe, ecc",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00476",
+    "sh": "sulon",
+    "it": "bello",
+    "en": "beautiful",
+    "faukon": [
+      481,
+      643,
+      697,
+      800,
+      914,
+      1136,
+      1185,
+      1271,
+      1272,
+      1340,
+      1647,
+      1727,
+      1756,
+      1782
+    ],
+    "pinji": "sun du sulon shetais ven pain un kali - deve essere bello avere quella sicurezza - must be nice to have that kind of security",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00477",
+    "sh": "sulonais",
+    "it": "abbellire",
+    "en": "to embellish, beautify",
+    "faukon": [],
+    "pinji": "sulonàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00478",
+    "sh": "sulòni",
+    "it": "abbellimento",
+    "en": "beautification, embellishment",
+    "faukon": [],
+    "pinji": "a udan sulòni mon kiùs fenel-val - e la fase di abbellimento comincerà in primavera - and our beautification phase will be underway in the spring",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00479",
+    "sh": "sulonpul",
+    "it": "bellissimo",
+    "en": "beautiful",
+    "faukon": [],
+    "pinji": "sùlonpul",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00480",
+    "sh": "suletas",
+    "it": "più bello",
+    "en": "most beautiful, nicer",
+    "faukon": [],
+    "pinji": "sùletas\n suletes - più bella - more beautiful\n suletis - più bello - more beautiful",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00481",
+    "sh": "suletèus",
+    "it": "bellissimo",
+    "en": "most beautiful",
+    "faukon": [],
+    "pinji": "suletèus",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00482",
+    "sh": "sulunkrùz",
+    "it": "crociata",
+    "en": "crusade",
+    "faukon": [
+      790
+    ],
+    "pinji": "sulunkrùz, da sul (guerra) un (di) kruz (croce)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00483",
+    "sh": "sulunkrùza",
+    "it": "crociato",
+    "en": "crusader",
+    "faukon": [],
+    "pinji": "sulunkrùza",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00484",
+    "sh": "suma",
+    "it": "pensiero",
+    "en": "thought",
+    "faukon": [],
+    "pinji": "rufun shèan ves gi an saigon suma - vorrei lasciarvi con un ultimo pensiero - let me leave you with one last thought",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00485",
+    "sh": "sumais",
+    "it": "pensare",
+    "en": "think",
+    "faukon": [
+      530,
+      556,
+      908,
+      992,
+      965,
+      1069,
+      1120,
+      1276,
+      1295,
+      1307,
+      1310,
+      1413,
+      1590,
+      1658,
+      1844
+    ],
+    "pinji": "sumàis\n sumàl kuan i ninda sùn juba? - pensi che il pane sia sufficiente? - do you think there’s enough bread?",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00486",
+    "sh": "sumakama",
+    "it": "pensieroso",
+    "en": "pensive_thoughtful",
+    "faukon": [],
+    "pinji": "sumakàma",
+    "falsevion": "sumakàma",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00487",
+    "sh": "sumarion",
+    "it": "pensatoio",
+    "en": "think tank",
+    "faukon": [],
+    "pinji": "sumàrion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00488",
+    "sh": "sumena",
+    "it": "considerazione",
+    "en": "account, consideration",
+    "faukon": [],
+    "pinji": "sùmena",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00489",
+    "sh": "sumenais",
+    "it": "considerare, prendere in considerazione",
+    "en": "to consider",
+    "faukon": [
+      1068
+    ],
+    "pinji": "sumenàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00490",
+    "sh": "sumenul",
+    "it": "considerevole",
+    "en": "considerable",
+    "faukon": [],
+    "pinji": "sùmenul",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00491",
+    "sh": "sumer",
+    "it": "pensatore",
+    "en": "thinker",
+    "faukon": [
+      1845
+    ],
+    "pinji": "olan an jende sumerian deku dochenatan tena solo un vero pensatore riesce ad apprezzare questi versi - only a true thinker can appreciate such verse",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00492",
+    "sh": "sumèria",
+    "it": "filosofia",
+    "en": "philosophy",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00493",
+    "sh": "sumerian",
+    "it": "pensatore",
+    "en": "thinker",
+    "faukon": [],
+    "pinji": "sùmerian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00494",
+    "sh": "sumerian",
+    "it": "filosofo",
+    "en": "philosopher",
+    "faukon": [],
+    "pinji": "sùmerian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00495",
+    "sh": "sumilais",
+    "it": "stupire",
+    "en": "to amaze, stun",
+    "faukon": [],
+    "pinji": "sumilàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00496",
+    "sh": "sumilemàr",
+    "it": "stupito",
+    "en": "amazed, surprised, astonished",
+    "faukon": [],
+    "pinji": "kibay dan en sàl mane sumilemàr - spero tu non sia troppo stupito - I just hope you're not too surprised",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00497",
+    "sh": "sumilon",
+    "it": "stupore",
+    "en": "surprise, amazement, astonishment",
+    "faukon": [],
+    "pinji": "sùmilon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00498",
+    "sh": "sumò!",
+    "it": "pensiamo!",
+    "en": "let's think!",
+    "faukon": [],
+    "pinji": "nefer, pochekì, din sumò - va bene, aspetta, pensiamoci - all right, wait, let's think this out",
+    "falsevion": "sumò",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00499",
+    "sh": "sumon",
+    "it": "pensieri",
+    "en": "thoughts",
+    "faukon": [],
+    "pinji": "tabùnnil shedun su dane sumon - probabilmente ti sta leggendo i pensieri - she's probably reading your mind right now",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00500",
+    "sh": "sunchais",
+    "it": "sgridare",
+    "en": "to tell off",
+    "faukon": [],
+    "pinji": "sunchàis\n saman paris hu jendeven tessavàr at hu fa sunchàr - mio padre si è veramente arrabbiato e l'ha sgridato - my dad go really angry and told him off",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00501",
+    "sh": "sunchi",
+    "it": "sgridata",
+    "en": "telling off, scolding",
+    "faukon": [],
+    "pinji": "fin hay gevàr an sulon sunchi - gli ho dato una bella sgridata - I gave him a good scolding",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00502",
+    "sh": "sunda",
+    "it": "grande",
+    "en": "great",
+    "faukon": [
+      1411
+    ],
+    "pinji": "shetu an sunde velemion un pion - ha una grande opinione di sé - he has a high opinion of himself",
+    "falsevion": "sunda",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00503",
+    "sh": "sundachon",
+    "it": "ben nutrito",
+    "en": "well fed",
+    "faukon": [],
+    "pinji": "sùndachon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00504",
+    "sh": "sundais",
+    "it": "ingrandire",
+    "en": "to develop, expand, extend, widen",
+    "faukon": [],
+    "pinji": "sundàis\n hay karevàr sundatan saman per - ho deciso di ingrandire la casa - I've decided to extend my house",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00505",
+    "sh": "sundapur",
+    "it": "metropoli",
+    "en": "metropolis",
+    "faukon": [],
+    "pinji": "sùndapur, da sunda (grande) pur (città)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00506",
+    "sh": "sundapùre",
+    "it": "metropolitano",
+    "en": "metropolitan",
+    "faukon": [],
+    "pinji": "sundapùre she mita - leggende metropolitane - urban miths",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00507",
+    "sh": "sundapùri",
+    "it": "metro, metropolitana",
+    "en": "underground, subway, metro",
+    "faukon": [],
+    "pinji": "hay tomàr i (sunda)puri - ho preso la metropolitana - I took the underground",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00508",
+    "sh": "sundatuma",
+    "it": "tsunami",
+    "en": "tsunami",
+    "faukon": [],
+    "pinji": "sundatùma, da sunda (grande) tùma (onda)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00509",
+    "sh": "sunde",
+    "it": "grande",
+    "en": "great",
+    "faukon": [
+      671,
+      681,
+      1048,
+      1101,
+      1168
+    ],
+    "pinji": "",
+    "falsevion": "sunde",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00510",
+    "sh": "sundedòsha",
+    "it": "acquazzone",
+    "en": "downpour",
+    "faukon": [],
+    "pinji": "hàl tomàr an sundedòsha a shetàl e gita nurasàr - ti sei preso un acquazzone e hai i vestiti bagnati - you've come from a shower, your clothes are wet",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00511",
+    "sh": "sundene",
+    "it": "notevole",
+    "en": "remarkable",
+    "faukon": [],
+    "pinji": "sùndene",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00512",
+    "sh": "sundeneven",
+    "it": "notevolmente",
+    "en": "considerably",
+    "faukon": [],
+    "pinji": "sundèneven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00513",
+    "sh": "sundetèus",
+    "it": "grandissimo",
+    "en": "huge, great, big",
+    "faukon": [],
+    "pinji": "sundetèus",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00514",
+    "sh": "sungur",
+    "it": "lepre",
+    "en": "hare",
+    "faukon": [],
+    "pinji": "kine keman an sungur - veloce come una lepre - quick like a bunny",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00515",
+    "sh": "sunna",
+    "it": "senso",
+    "en": "sense",
+    "faukon": [],
+    "pinji": "an chera sunna val - in un certo senso - in a way, in a certain sense",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00516",
+    "sh": "sunnaval",
+    "it": "nel senso",
+    "en": "",
+    "faukon": [],
+    "pinji": "sùnnaval",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00517",
+    "sh": "sunnavian",
+    "it": "sensibile",
+    "en": "sensitive",
+    "faukon": [],
+    "pinji": "sùnnavian\n as an sunnavian gamar - è un ragazzo sensibile - he's a sensitive boy",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00518",
+    "sh": "sunnavion",
+    "it": "sensibilità",
+    "en": "sensitivity, sensitiveness",
+    "faukon": [],
+    "pinji": "sùnnaviòn",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00519",
+    "sh": "sunneva",
+    "it": "sorpresa",
+    "en": "surprise",
+    "faukon": [],
+    "pinji": "sùnneva",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00520",
+    "sh": "sunnevais",
+    "it": "sorprendere",
+    "en": "to catch (in the act), to surprise",
+    "faukon": [],
+    "pinji": "sunnevàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00521",
+    "sh": "sunneval",
+    "it": "sorpresa",
+    "en": "surprise",
+    "faukon": [
+      1212,
+      1474,
+      1586
+    ],
+    "pinji": "sùnneval",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00522",
+    "sh": "sunpàka",
+    "it": "grato",
+    "en": "grateful",
+    "faukon": [
+      1213
+    ],
+    "pinji": "duà say tuan sunpàka - ti sono molto grato - I am very grateful to you",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00523",
+    "sh": "sunpakais",
+    "it": "essere grato",
+    "en": "be grateful",
+    "faukon": [
+      1158
+    ],
+    "pinji": "sunpakàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00524",
+    "sh": "sunpakon",
+    "it": "gratitudine",
+    "en": "gratitude",
+    "faukon": [],
+    "pinji": "sùnpakon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00525",
+    "sh": "sunpu",
+    "it": "forse",
+    "en": "maybe",
+    "faukon": [
+      1027,
+      1853
+    ],
+    "pinji": "sùnpu",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv",
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00526",
+    "sh": "sunpuàn",
+    "it": "eventuale",
+    "en": "possible, potential",
+    "faukon": [],
+    "pinji": "ellen sunpuàn verèndi - contro possibili danni - against any possible damage",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00527",
+    "sh": "sunpuàne",
+    "it": "eventualmente",
+    "en": "if need be, if necessary",
+    "faukon": [],
+    "pinji": "sunpuàne",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00528",
+    "sh": "sunpuàni",
+    "it": "eventualità",
+    "en": "",
+    "faukon": [],
+    "pinji": "sunpuàni",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00529",
+    "sh": "sunpunna",
+    "it": "magari",
+    "en": "perhaps",
+    "faukon": [
+      1506
+    ],
+    "pinji": "sunpùnna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00530",
+    "sh": "suntamil",
+    "it": "suntamil",
+    "en": "suntamil",
+    "faukon": [],
+    "pinji": "sùntamil",
+    "falsevion": "",
+    "grammarTypes": [
+      "alt"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00531",
+    "sh": "suntuan",
+    "it": "adozione",
+    "en": "adoptiojn, selection",
+    "faukon": [],
+    "pinji": "on fachu kanari i suntuan un kali kadirà - si rende necessaria l'adozione di misure di sicurezza - security measures will have to be adoptedsùntuan\n steroven suntuan - adozione a distanza - child sponsorship",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00532",
+    "sh": "suntuanais",
+    "it": "adottare",
+    "en": "",
+    "faukon": [],
+    "pinji": "suntuanàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00533",
+    "sh": "suntuàne",
+    "it": "adottivo",
+    "en": "",
+    "faukon": [],
+    "pinji": "suntuàne",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00534",
+    "sh": "sunveral",
+    "it": "sottrazione",
+    "en": "",
+    "faukon": [],
+    "pinji": "sùnveral",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00535",
+    "sh": "sunverais",
+    "it": "sottrarre",
+    "en": "",
+    "faukon": [],
+    "pinji": "sunveràis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00536",
+    "sh": "suòti",
+    "it": "sloti",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00537",
+    "sh": "supais",
+    "it": "superare",
+    "en": "get over",
+    "faukon": [
+      1033
+    ],
+    "pinji": "supàis",
+    "falsevion": "supàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00538",
+    "sh": "super",
+    "it": "superiore",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00539",
+    "sh": "supèrna",
+    "it": "altipiano",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00540",
+    "sh": "superon",
+    "it": "superiorità",
+    "en": "",
+    "faukon": [],
+    "pinji": "superon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00541",
+    "sh": "supi",
+    "it": "superamento",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00542",
+    "sh": "supla",
+    "it": "flauto",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00543",
+    "sh": "suplais",
+    "it": "suonare il flauto",
+    "en": "",
+    "faukon": [],
+    "pinji": "suplàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00544",
+    "sh": "supler",
+    "it": "flautista",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00545",
+    "sh": "suppa",
+    "it": "acido",
+    "en": "acid",
+    "faukon": [],
+    "pinji": "EMS entauanimannika suppa - DNA acido desossiribonucleico - DNA DeoxyriboNucleic Acid",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00546",
+    "sh": "suppais",
+    "it": "inacidire",
+    "en": "",
+    "faukon": [],
+    "pinji": "suppàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00547",
+    "sh": "suppan",
+    "it": "acidità",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00548",
+    "sh": "suppe",
+    "it": "acido",
+    "en": "acid",
+    "faukon": [],
+    "pinji": "ancha konchini suppe - acido cloridrico - hydrochloric acid",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00549",
+    "sh": "suppin",
+    "it": "arnese",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00550",
+    "sh": "supun",
+    "it": "sopra",
+    "en": "",
+    "faukon": [
+      453,
+      562,
+      675,
+      719,
+      867,
+      914,
+      1077,
+      1153,
+      1861
+    ],
+    "pinji": "anbi supun mikon - vendita su campione - sale on sample\n rena supun nedan - margine sul prezzo - mark-up",
+    "falsevion": "sùpun",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00551",
+    "sh": "supunais",
+    "it": "sorgere",
+    "en": "rise",
+    "faukon": [
+      868
+    ],
+    "pinji": "supunàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00552",
+    "sh": "supùni",
+    "it": "sorgente",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00553",
+    "sh": "supunkerais",
+    "it": "beccheggiare",
+    "en": "pitch",
+    "faukon": [],
+    "pinji": "supunkeràis, da supun (sopra) ker (sotto)",
+    "falsevion": "supunkeràis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00554",
+    "sh": "supunkèron",
+    "it": "beccheggio",
+    "en": "pitching",
+    "faukon": [],
+    "pinji": "da supun (sopra) ker (sotto)",
+    "falsevion": "supunkèron",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00555",
+    "sh": "supunna",
+    "it": "sollevazione",
+    "en": "uprising",
+    "faukon": [],
+    "pinji": "supùnna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00556",
+    "sh": "supunnais",
+    "it": "sollevare",
+    "en": "stir up",
+    "faukon": [],
+    "pinji": "supunnàis, da supunna (sollevazione)",
+    "falsevion": "supunnàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00557",
+    "sh": "supunni",
+    "it": "sollevamento",
+    "en": "raising, lifting",
+    "faukon": [],
+    "pinji": "supùnni",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00558",
+    "sh": "supunpàma",
+    "it": "sorvolo",
+    "en": "overflight",
+    "faukon": [],
+    "pinji": "da supun (sopra) pamais (volare)",
+    "falsevion": "supunpàma",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00559",
+    "sh": "supunpamais",
+    "it": "sorvolare",
+    "en": "",
+    "faukon": [],
+    "pinji": "supunpamàis, da supun (sopra) pamais (volare)",
+    "falsevion": "supunpamàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00560",
+    "sh": "supunskudeban",
+    "it": "sopraciglia",
+    "en": "eyebrow",
+    "faukon": [],
+    "pinji": "supunskùdeban, da supun (sopra) skùdeban (ciglia)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00561",
+    "sh": "supuntovi",
+    "it": "soprattutto",
+    "en": "mainly",
+    "faukon": [],
+    "pinji": "sheday supuntovi nirvesà - leggo soprattutto romanzi - I mainly read novels",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00562",
+    "sh": "surais",
+    "it": "bere",
+    "en": "drink",
+    "faukon": [],
+    "pinji": "suràis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00563",
+    "sh": "suribon",
+    "it": "gozzo",
+    "en": "boat",
+    "faukon": [],
+    "pinji": "sùribon\n barca",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00564",
+    "sh": "surion",
+    "it": "sedere",
+    "en": "bottom",
+    "faukon": [],
+    "pinji": "sùrion",
+    "falsevion": "sùrion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00565",
+    "sh": "surion",
+    "it": "culo",
+    "en": "bottom",
+    "faukon": [],
+    "pinji": "sùrion",
+    "falsevion": "sùrion",
+    "grammarTypes": [
+      "bad"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00566",
+    "sh": "surpanais",
+    "it": "cancellare",
+    "en": "to cancel, erase, rub out, cross out",
+    "faukon": [
+      417
+    ],
+    "pinji": "surpanàis\n surpanais i karebial - cancellare la lavagna - to clean the blackboard",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00567",
+    "sh": "surpanìl",
+    "it": "cancellino",
+    "en": "",
+    "faukon": [],
+    "pinji": "surpanìl",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00568",
+    "sh": "surudòy",
+    "it": "acuto",
+    "en": "acute, keen, intense, sharp",
+    "faukon": [],
+    "pinji": "hai getàr an surudòy kurushi val saman auy - ho sentito un dolore acuto al braccio - I felt a sharp pain in my arm",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00569",
+    "sh": "susketais",
+    "it": "correlare",
+    "en": "",
+    "faukon": [],
+    "pinji": "susketàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00570",
+    "sh": "suskètion",
+    "it": "correlazione",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00571",
+    "sh": "suta",
+    "it": "valore",
+    "en": "value",
+    "faukon": [],
+    "pinji": "be suta mikon - campione senza valore - sample only\n i suta un an jungan - il valore di un anello - the value of a ring\n i suta un i keros - il valore della merce - the value of the goods",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00572",
+    "sh": "sutais",
+    "it": "valere",
+    "en": "",
+    "faukon": [],
+    "pinji": "sutàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00573",
+    "sh": "sutan",
+    "it": "valoroso",
+    "en": "courageous_valorous",
+    "faukon": [],
+    "pinji": "an sutan pelkemis - un valoroso nemico - a worthy enemy",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00574",
+    "sh": "sutanviànkoshan",
+    "it": "strenuo",
+    "en": "",
+    "faukon": [],
+    "pinji": "da sutan (valoroso) viànkoshan (tenace)",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00575",
+    "sh": "sutanviankoshàne",
+    "it": "strenuamente",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00576",
+    "sh": "sutavafais",
+    "it": "convalidare",
+    "en": "",
+    "faukon": [
+      424
+    ],
+    "pinji": "sutavafàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00577",
+    "sh": "sutavàfon",
+    "it": "convalida",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00578",
+    "sh": "sutavais",
+    "it": "validare",
+    "en": "",
+    "faukon": [],
+    "pinji": "sutavàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00579",
+    "sh": "sutavian",
+    "it": "valido",
+    "en": "valid",
+    "faukon": [
+      433,
+      1818
+    ],
+    "pinji": "sùtavian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00580",
+    "sh": "sutavon",
+    "it": "validazione",
+    "en": "",
+    "faukon": [],
+    "pinji": "sùtavon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00581",
+    "sh": "sutavur",
+    "it": "validità",
+    "en": "",
+    "faukon": [],
+    "pinji": "sùtavur",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00582",
+    "sh": "sute",
+    "it": "di valore",
+    "en": "of considerable merit",
+    "faukon": [],
+    "pinji": "as sute kerèska - è mercanzia di valore - it’s valuable mercandise\n sute stukerian - artista di valore - artist of considerable merit",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00583",
+    "sh": "sutena",
+    "it": "valutazione",
+    "en": "valuation, assessment, evaluation, estimate",
+    "faukon": [],
+    "pinji": "sùtena\n fensha sutena - valutazione di rischio - risk assessment",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00584",
+    "sh": "sutenais",
+    "it": "valutare",
+    "en": "to value, evaluate, estimate, appreciate, assess",
+    "faukon": [],
+    "pinji": "sutenàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00585",
+    "sh": "suter",
+    "it": "valente",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00586",
+    "sh": "sutèria",
+    "it": "valentìa",
+    "en": "",
+    "faukon": [],
+    "pinji": "sutèria",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00587",
+    "sh": "suticha",
+    "it": "definizione",
+    "en": "",
+    "faukon": [],
+    "pinji": "sùticha",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00588",
+    "sh": "sutichais",
+    "it": "definire",
+    "en": "",
+    "faukon": [],
+    "pinji": "sutichàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00589",
+    "sh": "sutichan",
+    "it": "definito",
+    "en": "",
+    "faukon": [],
+    "pinji": "sùtichan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00590",
+    "sh": "suton",
+    "it": "prezioso",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00591",
+    "sh": "sutùmi",
+    "it": "pacco",
+    "en": "parcel",
+    "faukon": [
+      515,
+      516,
+      1148
+    ],
+    "pinji": "an kenne sutùmi - un pacco leggero - a light parcel",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00592",
+    "sh": "Suvhàya",
+    "it": "Suvhàya",
+    "en": "Suvhàya",
+    "faukon": [],
+    "pinji": "nome femminile",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00593",
+    "sh": "Suvhàyan",
+    "it": "Suvhàyan",
+    "en": "Suvhàyan",
+    "faukon": [],
+    "pinji": "nome maschile",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00594",
+    "sh": "suvanna",
+    "it": "ordine",
+    "en": "order",
+    "faukon": [
+      1549
+    ],
+    "pinji": "suvànna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00595",
+    "sh": "suvannais",
+    "it": "ordinare",
+    "en": "order",
+    "faukon": [],
+    "pinji": "suvannàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00596",
+    "sh": "suvanne",
+    "it": "ordine",
+    "en": "order",
+    "faukon": [],
+    "pinji": "suvànne",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00597",
+    "sh": "suvanni",
+    "it": "ordinata",
+    "en": "",
+    "faukon": [],
+    "pinji": "suvànni\n mat",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00598",
+    "sh": "suvàra",
+    "it": "sedia",
+    "en": "",
+    "faukon": [],
+    "pinji": "suvàra",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00599",
+    "sh": "suvarais",
+    "it": "sedere",
+    "en": "sit down",
+    "faukon": [
+      160,
+      979,
+      1053,
+      1200,
+      1280,
+      1891
+    ],
+    "pinji": "suvaràis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00600",
+    "sh": "suvàre",
+    "it": "della sedia",
+    "en": "",
+    "faukon": [],
+    "pinji": "suvàre",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00601",
+    "sh": "suvàri",
+    "it": "seduto",
+    "en": "sitting",
+    "faukon": [
+      401,
+      1572
+    ],
+    "pinji": "suvàri",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00602",
+    "sh": "suvària",
+    "it": "seduta",
+    "en": "",
+    "faukon": [],
+    "pinji": "suvària",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00603",
+    "sh": "suvarial",
+    "it": "sedile",
+    "en": "seat",
+    "faukon": [
+      401
+    ],
+    "pinji": "sùvarial",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00604",
+    "sh": "suvàrian",
+    "it": "sedentario",
+    "en": "",
+    "faukon": [],
+    "pinji": "suvàrian",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00605",
+    "sh": "suvarion",
+    "it": "salotto",
+    "en": "sitting room",
+    "faukon": [],
+    "pinji": "suvàrion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00606",
+    "sh": "suvazais",
+    "it": "connettere",
+    "en": "",
+    "faukon": [],
+    "pinji": "suvazàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00607",
+    "sh": "suvàzion",
+    "it": "connessione",
+    "en": "",
+    "faukon": [],
+    "pinji": "suvàzion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00608",
+    "sh": "suvi",
+    "it": "scusi",
+    "en": "excuse me",
+    "faukon": [
+      430,
+      1017,
+      1026
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00609",
+    "sh": "suvina",
+    "it": "scusa",
+    "en": "apology",
+    "faukon": [
+      1589,
+      1899
+    ],
+    "pinji": "sùvina",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00610",
+    "sh": "suvinais",
+    "it": "scusare",
+    "en": "excuse",
+    "faukon": [
+      1166
+    ],
+    "pinji": "suvinàis\n suvinè i chudan - scusate l’interruzione - excuse the interruption",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00611",
+    "sh": "suvinè",
+    "it": "scusate",
+    "en": "excuse me",
+    "faukon": [
+      1114
+    ],
+    "pinji": "suvinè",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00612",
+    "sh": "sundeven",
+    "it": "grandemente",
+    "en": "",
+    "faukon": [],
+    "pinji": "sùndeven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00613",
+    "sh": "sunde daima",
+    "it": "duomo",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  },
+  {
+    "id": "daivanS2-00614",
+    "sh": "sundon",
+    "it": "grandi",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanS2"
+  }
+]

@@ -1,0 +1,4783 @@
+[
+  {
+    "id": "daivanC-00001",
+    "sh": "cha",
+    "it": "tè",
+    "en": "tea",
+    "faukon": [
+      376,
+      1689
+    ],
+    "pinji": "na daman cha - ecco il tuo tè - here's your tea",
+    "falsevion": "cià",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00002",
+    "sh": "chagi",
+    "it": "calcio",
+    "en": "kick",
+    "faukon": [
+      29,
+      1615
+    ],
+    "pinji": "kole chagi - calcio d'inizio - kick-off\n sogon chagi - calcio d'angolo - corner (kick)\n tese chagi - calcio di prima - direct free kick\n tupi chagi - calcio di punizione - free kick",
+    "falsevion": "ciaghi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00003",
+    "sh": "chaika",
+    "it": "mente",
+    "en": "mind",
+    "faukon": [
+      1092,
+      1576
+    ],
+    "pinji": "chàika\n e klefìdi po chaika - i malati di mente - mentally ill people",
+    "falsevion": "ciàjka",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00004",
+    "sh": "chaike",
+    "it": "mente, della",
+    "en": "of the mind",
+    "faukon": [],
+    "pinji": "chàike",
+    "falsevion": "ciàjke",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00005",
+    "sh": "chaikeven",
+    "it": "mentalmente",
+    "en": "mentally",
+    "faukon": [],
+    "pinji": "chàikeven",
+    "falsevion": "ciàjkeven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00006",
+    "sh": "chaiki",
+    "it": "mentale",
+    "en": "mental",
+    "faukon": [],
+    "pinji": "chàiki",
+    "falsevion": "ciàjki",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00007",
+    "sh": "chaikishan",
+    "it": "psichiatra",
+    "en": "psychiatrist",
+    "faukon": [],
+    "pinji": "chàikishan",
+    "falsevion": "ciàjkishan",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00008",
+    "sh": "chaikishe",
+    "it": "psichiatrico",
+    "en": "psychiatric",
+    "faukon": [],
+    "pinji": "chàikishe",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00009",
+    "sh": "chaikishon",
+    "it": "psichiatria",
+    "en": "psychiatry",
+    "faukon": [],
+    "pinji": "chàikishon",
+    "falsevion": "ciàjkishan",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00010",
+    "sh": "chaikon",
+    "it": "mentalità",
+    "en": "mentality",
+    "faukon": [],
+    "pinji": "chàikon",
+    "falsevion": "ciàjkon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00011",
+    "sh": "chain",
+    "it": "-metro",
+    "en": "-meter",
+    "faukon": [],
+    "pinji": "chàin",
+    "falsevion": "ciàjn",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00012",
+    "sh": "chain",
+    "it": "misuratore",
+    "en": "meter",
+    "faukon": [],
+    "pinji": "chàin",
+    "falsevion": "ciàjn",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00013",
+    "sh": "chaina",
+    "it": "misura",
+    "en": "measure",
+    "faukon": [],
+    "pinji": "chàina\n chaina mikon - campione di misura - standard measure",
+    "falsevion": "ciàjna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00014",
+    "sh": "chainais",
+    "it": "misurare",
+    "en": "to measure",
+    "faukon": [],
+    "pinji": "chainàis",
+    "falsevion": "ciajnàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00015",
+    "sh": "chaine",
+    "it": "misura, di",
+    "en": "of measure",
+    "faukon": [],
+    "pinji": "chàine",
+    "falsevion": "ciàjne",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00016",
+    "sh": "chaini",
+    "it": "misurazione",
+    "en": "measurement",
+    "faukon": [],
+    "pinji": "chàini",
+    "falsevion": "ciàjni",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00017",
+    "sh": "chais",
+    "it": "stare per",
+    "en": "be about to",
+    "faukon": [
+      55,
+      933,
+      935
+    ],
+    "pinji": "chàis\n fun chais - stare per fare qc - to be about to do sth",
+    "falsevion": "ciàis",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00018",
+    "sh": "chaksais",
+    "it": "ispirare",
+    "en": "to inspire",
+    "faukon": [],
+    "pinji": "chaksàis\n i tesuàn chaksemus al an jendoneven fashàr fari - il regista ha preso spunto da un fatto realmente accaduto - the director took his inspiration from a real life story\n tomazan chakson al cheri - prendere spunto da qc - to take inspiration from sth",
+    "falsevion": "ciaksàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00019",
+    "sh": "chakser",
+    "it": "ispiratore",
+    "en": "inspirer",
+    "faukon": [],
+    "pinji": "nonsàl an chakser - hai bisogno di un ispiratore - you need a muse",
+    "falsevion": "ciàkser",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00020",
+    "sh": "chakson",
+    "it": "ispirazione",
+    "en": "inspiration",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00021",
+    "sh": "challon",
+    "it": "coinvolgimento",
+    "en": "involvement",
+    "faukon": [],
+    "pinji": "e peristazi flajitey daman flaine challon - le circostanze richiedono il Suo continuo coinvolgimento - circumstances require your continued involvement",
+    "falsevion": "ciàllon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00022",
+    "sh": "challonais",
+    "it": "coinvolgere",
+    "en": "to involve",
+    "faukon": [],
+    "pinji": "challonàis",
+    "falsevion": "ciallonàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00023",
+    "sh": "chame",
+    "it": "sarcastico",
+    "en": "sarcastic",
+    "faukon": [],
+    "pinji": "en sun dì chame, pa - non devi essere sarcastico, papà - you don't have to be sarcastic, daddy",
+    "falsevion": "ciàme",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00024",
+    "sh": "chami",
+    "it": "sarcasmo",
+    "en": "sarcasm",
+    "faukon": [],
+    "pinji": "en nonsu ten chami - non c'è bisogno di questo sarcasmo - there's no need for sarcasm",
+    "falsevion": "ciàmi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00025",
+    "sh": "chan",
+    "it": "poco",
+    "en": "little",
+    "faukon": [
+      487
+    ],
+    "pinji": "ondakon fun pay chan val teyàni - tuttavia posso fare poco in proposito - however, there's little I can do about that",
+    "falsevion": "ciàn",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00026",
+    "sh": "chanaikòra",
+    "it": "recente",
+    "en": "recent",
+    "faukon": [],
+    "pinji": "chanaikòra, da chan (poco) aika (tempo) kor (prima)",
+    "falsevion": "cianajkòra",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00027",
+    "sh": "chanaikòre",
+    "it": "recentemente",
+    "en": "recently",
+    "faukon": [],
+    "pinji": "chanaikòre",
+    "falsevion": "cianajkòre",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00028",
+    "sh": "chanbàn",
+    "it": "pellegrino",
+    "en": "pilgrim",
+    "faukon": [],
+    "pinji": "sàl ven talemàr i chanbàn - sei quello che chiamano il pellegrino - you're the one they call Wanderer",
+    "falsevion": "cianbàn",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00029",
+    "sh": "chanbàni",
+    "it": "pellegrinaggio",
+    "en": "pilgrimage",
+    "faukon": [],
+    "pinji": "tehen fachiùs i chanbàni mel zor - questo renderà il pellegrinaggio più difficile - this will make the pilgrimage most difficult",
+    "falsevion": "cianbàni",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00030",
+    "sh": "chanbo",
+    "it": "esca",
+    "en": "lure, bait, carrot, decoy",
+    "faukon": [],
+    "pinji": "tena sey nuresian chanbo - queste sono esche da alto mare - these are deep sea fishing lures",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00031",
+    "sh": "chandian",
+    "it": "tatami",
+    "en": "tatami",
+    "faukon": [],
+    "pinji": "chàndian",
+    "falsevion": "ciandian",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00032",
+    "sh": "chandon",
+    "it": "faro",
+    "en": "lighthouse_headlight",
+    "faukon": [],
+    "pinji": "kiskumo chandonà - fari antinebbia - fog lights_lamps\n zaponovì e chandon - accendi i fari - switch on your headlights",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00033",
+    "sh": "chandonais",
+    "it": "fremere",
+    "en": "to tremble",
+    "faukon": [],
+    "pinji": "chandonàis",
+    "falsevion": "ciandonàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00034",
+    "sh": "chandoner",
+    "it": "fremente",
+    "en": "trembling",
+    "faukon": [
+      81
+    ],
+    "pinji": "chàndoner",
+    "falsevion": "ciàndoner",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00035",
+    "sh": "chandòna",
+    "it": "fremito",
+    "en": "shudder",
+    "faukon": [],
+    "pinji": "shudder",
+    "falsevion": "ciandòna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00036",
+    "sh": "chane",
+    "it": "poco",
+    "en": "little",
+    "faukon": [
+      1002,
+      1079,
+      1548
+    ],
+    "pinji": "hay senàr it allomas chane tra i gar - ho visto al stazione poco fuori al città - I've seen the station right outside of town",
+    "falsevion": "ciàne",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00037",
+    "sh": "chanebunka",
+    "it": "rozzezza",
+    "en": "rudeness",
+    "faukon": [],
+    "pinji": "chanebùnka, da chane (poca) bunka (cultura)",
+    "falsevion": "cianebùnka",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00038",
+    "sh": "chanebunkan",
+    "it": "rozzo",
+    "en": "rude",
+    "faukon": [],
+    "pinji": "chanebùnkan",
+    "falsevion": "cianebùnkan",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00039",
+    "sh": "chaneven",
+    "it": "poco, un",
+    "en": "a little",
+    "faukon": [],
+    "pinji": "chàneven",
+    "falsevion": "ciàneven",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00040",
+    "sh": "changuzais",
+    "it": "analizzare",
+    "en": "to analyse, examine, test",
+    "faukon": [],
+    "pinji": "changuzàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00041",
+    "sh": "changùz",
+    "it": "analisi",
+    "en": "analysis",
+    "faukon": [],
+    "pinji": "sunpunna hu gemàr cheri val e changuzà - magari ha trovato qualcosa nelle analisi - maybe in her testing she found something",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00042",
+    "sh": "changùzi",
+    "it": "analista",
+    "en": "analyst",
+    "faukon": [],
+    "pinji": "heves sevàr kuan hìan stamatàr daman changùzi - avevi detto che avresti fermato il tuo analista - you said you were going to stop your analyst",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00043",
+    "sh": "chani",
+    "it": "un po’",
+    "en": "a little",
+    "faukon": [
+      95,
+      1114,
+      1282,
+      1508,
+      1605
+    ],
+    "pinji": "tan, sumeva kuan sunpu hìan sadàr chani - si, pensavo che forse saresti rimasto un po' - yes, I thought that maybe you'd stay a little",
+    "falsevion": "ciàni",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00044",
+    "sh": "chani mel tian",
+    "it": "un po’ più in là",
+    "en": "a little further",
+    "faukon": [
+      95
+    ],
+    "pinji": "vaune sho chani mel tian - andiamo un po' più in là - let's go a little further",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00045",
+    "sh": "chanidon",
+    "it": "cianuro",
+    "en": "cyanide",
+    "faukon": [],
+    "pinji": "chànidon",
+    "falsevion": "ciànidon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00046",
+    "sh": "channa",
+    "it": "tazza",
+    "en": "cup, mug, bowl",
+    "faukon": [
+      376,
+      1291,
+      1364
+    ],
+    "pinji": "shèan an ban channa flama - vorrei una mezza tazza di caffè - I'd like a half a cup of coffee",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00047",
+    "sh": "channi",
+    "it": "canale",
+    "en": "channel, canal, network",
+    "faukon": [
+      86,
+      96,
+      1395
+    ],
+    "pinji": "kereshun say i channi - sto cercando di trovare il canale - I'm just trying to get the channel",
+    "falsevion": "cianni",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00048",
+    "sh": "chanpiàn",
+    "it": "album",
+    "en": "album",
+    "faukon": [],
+    "pinji": "tehen vegiùs shar i chanpiàn - questa andrà a finire sull'album - this one's going to be for the album",
+    "falsevion": "cianpiàn",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00049",
+    "sh": "chansan",
+    "it": "scherno",
+    "en": "scorn",
+    "faukon": [],
+    "pinji": "so hèl fachàr chansan achi - mi avete reso oggetto di scherno - you have made me an object of ridicule",
+    "falsevion": "ciànsan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00050",
+    "sh": "chansanais",
+    "it": "schernire",
+    "en": "to mock",
+    "faukon": [],
+    "pinji": "chansanàis",
+    "falsevion": "ciansanàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00051",
+    "sh": "chantin",
+    "it": "mensa",
+    "en": "canteen, cafeteria",
+    "faukon": [],
+    "pinji": "bakevin po chantin, en pevin - lavorava alla mensa, non poteva - he worked in the cafeteria, so he couldn't",
+    "falsevion": "ciàntin",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00052",
+    "sh": "chapa",
+    "it": "presa",
+    "en": "grip",
+    "faukon": [],
+    "pinji": "veray shetauan an melvaute chapa kin - credo di avere una presa migliore qui - I think I've got a better grip here",
+    "falsevion": "ciàpa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00053",
+    "sh": "chapais",
+    "it": "prendere",
+    "en": "take",
+    "faukon": [
+      257,
+      281,
+      716,
+      901,
+      954,
+      976,
+      1149,
+      1229,
+      1279,
+      1435,
+      1479
+    ],
+    "pinji": "chapàis",
+    "falsevion": "ciapàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00054",
+    "sh": "chapenais",
+    "it": "accettare",
+    "en": "accept",
+    "faukon": [
+      541,
+      1032
+    ],
+    "pinji": "chapenàis",
+    "falsevion": "ciapenàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00055",
+    "sh": "chapenunpor",
+    "it": "accettabile",
+    "en": "acceptable",
+    "faukon": [],
+    "pinji": "chapenùnpor, da chapenais (accettare) unpor (-bile)",
+    "falsevion": "ciapenùnpor",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00056",
+    "sh": "chapi",
+    "it": "pillola",
+    "en": "pill",
+    "faukon": [],
+    "pinji": "su vane kuan en tomu i chapi - è chiaro che non prende la pillola - she clearly wasn't on birth control",
+    "falsevion": "ciapi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00057",
+    "sh": "chara",
+    "it": "vicinanza, proximity",
+    "en": "closeness",
+    "faukon": [],
+    "pinji": "i vinti kolla su ven un i chara - il secondo principio è quello della vicinanza - the second principle is that of proximity",
+    "falsevion": "ciara",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00058",
+    "sh": "chare",
+    "it": "vicino",
+    "en": "near",
+    "faukon": [
+      3,
+      87,
+      129,
+      362,
+      1353,
+      1478,
+      1698
+    ],
+    "pinji": "i kati sevin chare - la vittoria era vicina - victory was near",
+    "falsevion": "ciare",
+    "grammarTypes": [
+      "agg",
+      "avv"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00059",
+    "sh": "charemonte",
+    "it": "dappertutto",
+    "en": "everywhere",
+    "faukon": [],
+    "pinji": "charemònte, da chare (vicino) e monte (lontano)",
+    "falsevion": "ciaremònte",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00060",
+    "sh": "charenna",
+    "it": "paraggi",
+    "en": "neighbourhood",
+    "faukon": [],
+    "pinji": "charènna",
+    "falsevion": "ciarénna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00061",
+    "sh": "chareseta",
+    "it": "vicina",
+    "en": "neighbour",
+    "faukon": [],
+    "pinji": "charesèta, da chare (vicino) e seta (donna)",
+    "falsevion": "ciaresséta",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00062",
+    "sh": "charesidi",
+    "it": "vicino",
+    "en": "neighbour",
+    "faukon": [],
+    "pinji": "charesìdi, da chare (vicino) e sidi (uomo)",
+    "falsevion": "ciaressìdi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00063",
+    "sh": "charevais",
+    "it": "avvicinare",
+    "en": "approach",
+    "faukon": [],
+    "pinji": "charevàis, da chare (vicino) vais (andare)",
+    "falsevion": "ciarevàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00064",
+    "sh": "charevauka",
+    "it": "vicino",
+    "en": "neighbour",
+    "faukon": [],
+    "pinji": "charevàuka, da chare (vicino) e vauka (persona)\n charevaukon - vicini - neighbours",
+    "falsevion": "ciarevàuka",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00065",
+    "sh": "chareven",
+    "it": "vicinanza, in",
+    "en": "near",
+    "faukon": [],
+    "pinji": "chàreven",
+    "falsevion": "ciàreven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00066",
+    "sh": "chareventais",
+    "it": "avvicinare",
+    "en": "approach",
+    "faukon": [],
+    "pinji": "chareventàis, da chare (vicino) e ventais (venire)",
+    "falsevion": "ciareventàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00067",
+    "sh": "charevion",
+    "it": "avvicinamento",
+    "en": "approach",
+    "faukon": [],
+    "pinji": "chàrevion",
+    "falsevion": "ciàrevion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00068",
+    "sh": "chari",
+    "it": "fata",
+    "en": "fairy",
+    "faukon": [],
+    "pinji": "sulon proshatin, no su chari bizon - bel tentativo ma è a prova di fata - nice try, but it's fairy-proof",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00069",
+    "sh": "charion",
+    "it": "vicinanza",
+    "en": "proximity",
+    "faukon": [],
+    "pinji": "chàrion",
+    "falsevion": "ciàrion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00070",
+    "sh": "charon",
+    "it": "vicino",
+    "en": "near",
+    "faukon": [],
+    "pinji": "en mì mane chare i mona - non stare troppo vicino alla porta - don't get too close to the door",
+    "falsevion": "ciàrion",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00071",
+    "sh": "chaue",
+    "it": "vento, del",
+    "en": "windy",
+    "faukon": [],
+    "pinji": "chàue",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00072",
+    "sh": "chaui, chauy",
+    "it": "vento",
+    "en": "wind",
+    "faukon": [
+      485,
+      1050,
+      1621
+    ],
+    "pinji": "chàui\n chaui vuron - colpo di vento - gust (of wind)",
+    "falsevion": "ciàui",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00073",
+    "sh": "chauikama",
+    "it": "ventoso",
+    "en": "windy",
+    "faukon": [],
+    "pinji": "chauikàma, da chàui (vento) e kama (pieno di)",
+    "falsevion": "ciauikàma",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00074",
+    "sh": "chauka",
+    "it": "bimbo",
+    "en": "child",
+    "faukon": [
+      1288
+    ],
+    "pinji": "chàuka",
+    "falsevion": "ciàuka",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00075",
+    "sh": "chauychain",
+    "it": "anemometro",
+    "en": "wind gauge",
+    "faukon": [],
+    "pinji": "chauichàin, da chàui (vento) e chain (misuratore)",
+    "falsevion": "ciauiciàjn",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00076",
+    "sh": "chaya",
+    "it": "eredità",
+    "en": "inheritance",
+    "faukon": [],
+    "pinji": "chàya",
+    "falsevion": "ciàja",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00077",
+    "sh": "chayan",
+    "it": "erede",
+    "en": "heir",
+    "faukon": [],
+    "pinji": "chàyan\n i labe chayan - il regio erede - the royal heir",
+    "falsevion": "ciàja",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00078",
+    "sh": "chayanais",
+    "it": "ereditare",
+    "en": "inherit",
+    "faukon": [],
+    "pinji": "chayanàis",
+    "falsevion": "ciajanàis",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00079",
+    "sh": "chayna",
+    "it": "teina",
+    "en": "theine",
+    "faukon": [],
+    "pinji": "chàyna",
+    "falsevion": "ciàjna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00080",
+    "sh": "chaza",
+    "it": "ostrica",
+    "en": "oyster",
+    "faukon": [],
+    "pinji": "chaza rener - allevatore di ostriche - oyster farmer",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00081",
+    "sh": "che",
+    "it": "si",
+    "en": "one",
+    "faukon": [
+      31,
+      97,
+      98,
+      352,
+      1048,
+      1069,
+      1070,
+      1630,
+      1872,
+      1907
+    ],
+    "pinji": "impersonale",
+    "falsevion": "ce",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00082",
+    "sh": "che (sain)",
+    "it": "lettera c",
+    "en": "letter c",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "ce",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00083",
+    "sh": "chelfe",
+    "it": "d’arte",
+    "en": "art",
+    "faukon": [],
+    "pinji": "marziale, artigianato\n chelfe teucha - mostra d'arte - art exhibition",
+    "falsevion": "célfe",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00084",
+    "sh": "chelfi",
+    "it": "arte",
+    "en": "art",
+    "faukon": [
+      537
+    ],
+    "pinji": "marziale, artigianato",
+    "falsevion": "célfi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00085",
+    "sh": "chella",
+    "it": "cantina",
+    "en": "wine cellar",
+    "faukon": [],
+    "pinji": "chèlla",
+    "falsevion": "cella",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00086",
+    "sh": "chelumais",
+    "it": "fluire",
+    "en": "flow",
+    "faukon": [],
+    "pinji": "chelumàis",
+    "falsevion": "celumàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00087",
+    "sh": "chelùma",
+    "it": "flusso",
+    "en": "flow",
+    "faukon": [],
+    "pinji": "tamivor chelùma - flusso di cassa - cash flow",
+    "falsevion": "celùma",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00088",
+    "sh": "chen",
+    "it": "piccolo",
+    "en": "young",
+    "faukon": [
+      123,
+      1905
+    ],
+    "pinji": "di età\n chen gatuman - agnello - lamb\n an chen gatuman keza - una coscia d’agnello - a leg of lamb\n chen guri - topolino - baby mouse\n chen kura - pulcino - chick\n chen palùza - puledro - colt\n chen pùrvuan - tigrotto - tiger cub\n chen temur - leoncino - lion cub\n chen sa vauka - ometto - little man",
+    "falsevion": "cen",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00089",
+    "sh": "chen kura",
+    "it": "pulcino",
+    "en": "chick",
+    "faukon": [],
+    "pinji": "mintiàne keman an chen kura - timido come un pulcino - as shy as a mouse\n nurasàr keman an chen kua - bagnato come un pulcino - soaked to the skin",
+    "falsevion": "cen kura",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00090",
+    "sh": "chenbàn",
+    "it": "castello",
+    "en": "castle",
+    "faukon": [
+      778
+    ],
+    "pinji": "chenbàn",
+    "falsevion": "cenbàn",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00091",
+    "sh": "chenbàne",
+    "it": "castello, del",
+    "en": "of the castle",
+    "faukon": [],
+    "pinji": "chenbàne",
+    "falsevion": "cenbàne",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00092",
+    "sh": "chenbàni",
+    "it": "castellano",
+    "en": "lord of the manor",
+    "faukon": [],
+    "pinji": "chenbàni",
+    "falsevion": "cenbàni",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00093",
+    "sh": "chendorais",
+    "it": "musicare",
+    "en": "to set to music",
+    "faukon": [],
+    "pinji": "chendoràis",
+    "falsevion": "cendoràis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00094",
+    "sh": "chendòra",
+    "it": "musica",
+    "en": "music",
+    "faukon": [
+      1078,
+      1725,
+      1755
+    ],
+    "pinji": "chendòra",
+    "falsevion": "cendora",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00095",
+    "sh": "chendòre",
+    "it": "musica, della",
+    "en": "of music",
+    "faukon": [],
+    "pinji": "chendòre",
+    "falsevion": "cendore",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00096",
+    "sh": "chendòri",
+    "it": "musicale",
+    "en": "musical",
+    "faukon": [],
+    "pinji": "chendòri\n chendòri vegan - strumento musicale - instrument",
+    "falsevion": "cendori",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00097",
+    "sh": "chendòri pahan",
+    "it": "nota musicale",
+    "en": "musical note",
+    "faukon": [],
+    "pinji": "anò - do - C\n vinò - re  - D\n suanò - mi - E\n bainò - fa - F\n shonò - sol - G\n fonò - la - A\n chinò - si  - B",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00098",
+    "sh": "chendòri veganfan",
+    "it": "strumenti musicali",
+    "en": "instruments",
+    "faukon": [],
+    "pinji": "chendòri vèganfan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00099",
+    "sh": "chene",
+    "it": "pochi",
+    "en": "few",
+    "faukon": [
+      499,
+      542,
+      1773
+    ],
+    "pinji": "anne seva fuan e chene duonankàr - io ero tra i pochi sopravvissuti - I was one of a handful of survivors",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00100",
+    "sh": "chene",
+    "it": "oligo",
+    "en": "oligo",
+    "faukon": [],
+    "pinji": "chene-fonivizurà - oligosaccaridi - oligosaccharides",
+    "falsevion": "cene",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00101",
+    "sh": "chenkon",
+    "it": "suddito",
+    "en": "subject",
+    "faukon": [],
+    "pinji": "duz kuan fachu san daman mel laibe chenkon - il che mi rende il Suo suddito più leale - that makes me your most loyal subject",
+    "falsevion": "cenkon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00102",
+    "sh": "chenkoni",
+    "it": "sudditanza",
+    "en": "subjection",
+    "faukon": [],
+    "pinji": "chènkoni",
+    "falsevion": "cénkoni",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00103",
+    "sh": "chenkuravaza",
+    "it": "pigolio",
+    "en": "cheeping",
+    "faukon": [],
+    "pinji": "chenkuravàza, da chen kura (pulcino) vaza (voce)",
+    "falsevion": "cenkuravàsa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00104",
+    "sh": "chenkuravazais",
+    "it": "pigolare",
+    "en": "cheep",
+    "faukon": [],
+    "pinji": "chenkuravazàis, da chen kura (pulcino) vaza (voce)",
+    "falsevion": "cenkuravasàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00105",
+    "sh": "chennais",
+    "it": "incatenare",
+    "en": "chain",
+    "faukon": [],
+    "pinji": "chennàis",
+    "falsevion": "cennàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00106",
+    "sh": "chenneven",
+    "it": "a catena",
+    "en": "knock-on, chain",
+    "faukon": [],
+    "pinji": "chènneven",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00107",
+    "sh": "chenni",
+    "it": "catena",
+    "en": "chain",
+    "faukon": [],
+    "pinji": "dianna chenni - catene da neve - snow chains",
+    "falsevion": "cenni",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00108",
+    "sh": "chensais",
+    "it": "elogiare",
+    "en": "to praise_laud",
+    "faukon": [
+      1883
+    ],
+    "pinji": "chensàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00109",
+    "sh": "chensan",
+    "it": "elogio",
+    "en": "praise, eulogy",
+    "faukon": [],
+    "pinji": "chensàis\n shutine chensan - elogio funebre - funeral oration",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00110",
+    "sh": "chepian",
+    "it": "sacerdote",
+    "en": "priest",
+    "faukon": [],
+    "pinji": "chèpian",
+    "falsevion": "cépian",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00111",
+    "sh": "chepiàne",
+    "it": "sacerdotale",
+    "en": "priestly",
+    "faukon": [],
+    "pinji": "chepiàne",
+    "falsevion": "cepiàne",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00112",
+    "sh": "chepion",
+    "it": "sacerdozio",
+    "en": "priesthood",
+    "faukon": [],
+    "pinji": "chèpion",
+    "falsevion": "cépion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00113",
+    "sh": "cher",
+    "it": "qualche",
+    "en": "some",
+    "faukon": [
+      684,
+      1329,
+      1581,
+      1816
+    ],
+    "pinji": "sunpu duà gevun dèan anne cher luvishan - forse dovrei darti io qualche lezione - looks like I should be the one giving the lessons",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00114",
+    "sh": "chera",
+    "it": "certo, un",
+    "en": "a certain",
+    "faukon": [],
+    "pinji": "an chera cheri - un certo non so che - an undefinable something\n an chera sunna val - in un certo senso - in a way, in a certain sense\n chera monda val - in certi casi - in some_certain cases\n chera ron Killiman - un certo signor Killiman - a (certain) Mr Killiman\n doin an chera fen - fino ad un certo punto - up to a point\n essu an chera Ganavion i ton kereshu dan - c’è un certo Ganavion che ti cerca - someone called Ganavion is looking for you\n tebayanun day an chera duzion - devo sbrigare una certa faccenda - there is a certain matter I must attend to",
+    "falsevion": "cera",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00115",
+    "sh": "cheraika",
+    "it": "qualche tempo",
+    "en": "a while",
+    "faukon": [],
+    "pinji": "cheràika",
+    "falsevion": "ceràika",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00116",
+    "sh": "cheral",
+    "it": "per qualche motivo",
+    "en": "for some reason",
+    "faukon": [],
+    "pinji": "verevin kereshun seren fa cheral - credeva lo stessero cercando per qualche motivo - he thought they were after him for some reason",
+    "falsevion": "céral",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00117",
+    "sh": "cheras",
+    "it": "qualcuno, di",
+    "en": "of somebody",
+    "faukon": [],
+    "pinji": "cheres/cheris - di qualcuno/a - of somebody",
+    "falsevion": "céres",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00118",
+    "sh": "cheràne",
+    "it": "tempo, un",
+    "en": "once",
+    "faukon": [
+      9
+    ],
+    "pinji": "cheràne",
+    "falsevion": "ceràne",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00119",
+    "sh": "cheràne",
+    "it": "volta, una",
+    "en": "",
+    "faukon": [
+      9
+    ],
+    "pinji": "cheràne",
+    "falsevion": "ceràne",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00120",
+    "sh": "cherbantival",
+    "it": "da qualche parte",
+    "en": "somewhere",
+    "faukon": [
+      99
+    ],
+    "pinji": "cherbàntival, da cher (qualche) banti (parte) e val (in)",
+    "falsevion": "cerbàntival",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00121",
+    "sh": "chere",
+    "it": "qualcuno",
+    "en": "somebody",
+    "faukon": [
+      641,
+      1646,
+      1712,
+      1792,
+      1807,
+      1829
+    ],
+    "pinji": "fais an zumin ellen chere - fare_muovere un’accusa a qn - to make an accusation against sb\n pochekais chere - essere in attesa di qc - to be waiting for sth\n zuminais chere - mettere qualcuno sotto accusa - to indict sb",
+    "falsevion": "cère",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00122",
+    "sh": "cherevais",
+    "it": "fondare",
+    "en": "to found_base",
+    "faukon": [],
+    "pinji": "cherevàis",
+    "falsevion": "cerevàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00123",
+    "sh": "cherevion",
+    "it": "fondazione",
+    "en": "foundation",
+    "faukon": [],
+    "pinji": "chèrevion",
+    "falsevion": "cèrevion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00124",
+    "sh": "cherètan",
+    "it": "qualcosina",
+    "en": "",
+    "faukon": [],
+    "pinji": "cherètan",
+    "falsevion": "céretan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00125",
+    "sh": "cheri",
+    "it": "qualcosa",
+    "en": "something",
+    "faukon": [
+      347,
+      504,
+      925,
+      996,
+      1027,
+      1077,
+      1092,
+      1151,
+      1229,
+      1382,
+      1542,
+      1550,
+      1566,
+      1685,
+      1699,
+      1706,
+      1780,
+      1791,
+      1792,
+      1838,
+      1861
+    ],
+    "pinji": "chèri\n an chera cheri - un certo non so che - an undefinable something\n dazan shuppanka u cheri - dare spunto a qc - to give rise to sth\n tomazan chakson al cheri - prendere spunto da qc - to take inspiration from sth",
+    "falsevion": "cèri",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00126",
+    "sh": "cherian",
+    "it": "di un qualche genere",
+    "en": "of some kind",
+    "faukon": [],
+    "pinji": "chèrian",
+    "falsevion": "cèrian",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00127",
+    "sh": "cherìn",
+    "it": "in qualche luogo",
+    "en": "somewhere",
+    "faukon": [
+      1704
+    ],
+    "pinji": "vun dàl cherìn shesti, an sheri togomàr - devi andare in qualche luogo pubblico, un posto affollato - you need to go somewhere public, somewhere crowded",
+    "falsevion": "cerìn",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00128",
+    "sh": "cherme",
+    "it": "in qualche modo",
+    "en": "",
+    "faukon": [],
+    "pinji": "daune avais lon tudùn cherme - dobbiamo farglielo sapere in qualche modo - well, we have to let him know somehow",
+    "falsevion": "cérme",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00129",
+    "sh": "cherpena",
+    "it": "sofferenza",
+    "en": "suffering",
+    "faukon": [],
+    "pinji": "chèrpena\n tain she fonta un cherpena - dopo anni di sofferenze - after years of hardship\n enfizemàr - in sofferenza - unpaid",
+    "falsevion": "cérpena",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00130",
+    "sh": "cherpenais",
+    "it": "soffrire",
+    "en": "suffer",
+    "faukon": [
+      1559
+    ],
+    "pinji": "cherpenàis",
+    "falsevion": "cerpenàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00131",
+    "sh": "cherpene",
+    "it": "sofferenza, di",
+    "en": "",
+    "faukon": [],
+    "pinji": "chèrpene",
+    "falsevion": "cérpene",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00132",
+    "sh": "cherpeni",
+    "it": "sofferente",
+    "en": "suffering",
+    "faukon": [],
+    "pinji": "chèrpeni",
+    "falsevion": "cérpeni",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00133",
+    "sh": "cherpenil",
+    "it": "sofferenza, con",
+    "en": "",
+    "faukon": [],
+    "pinji": "chèrpenil",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00134",
+    "sh": "cheruzais",
+    "it": "costruire",
+    "en": "build",
+    "faukon": [
+      821,
+      1369
+    ],
+    "pinji": "cheruzàis",
+    "falsevion": "cerusàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00135",
+    "sh": "cheruzer",
+    "it": "costruttore",
+    "en": "",
+    "faukon": [],
+    "pinji": "chèruzer",
+    "falsevion": "céruser",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00136",
+    "sh": "cheruzion",
+    "it": "costruzione",
+    "en": "",
+    "faukon": [],
+    "pinji": "chèruzion",
+    "falsevion": "cérusion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00137",
+    "sh": "chervais",
+    "it": "sentirsi male",
+    "en": "",
+    "faukon": [],
+    "pinji": "chervàis",
+    "falsevion": "cervàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00138",
+    "sh": "chervais",
+    "it": "stare male",
+    "en": "",
+    "faukon": [
+      341
+    ],
+    "pinji": "chervàis",
+    "falsevion": "cervàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00139",
+    "sh": "cherve",
+    "it": "male",
+    "en": "ill",
+    "faukon": [
+      487,
+      836,
+      1051,
+      1060,
+      1171,
+      1256
+    ],
+    "pinji": "hèl cherve ertàr - avete capito male - you misunderstood me",
+    "falsevion": "cérve",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00140",
+    "sh": "chervefais",
+    "it": "far male",
+    "en": "to hurt, harm, ache",
+    "faukon": [],
+    "pinji": "an manimàr purvuan en pu chervefais - una tigre morta non può fare male - a dead tiger won't do any harm\n chervefun pùn pon an perchan - potrebbe far male per un secondo - this might hurt for a second",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00141",
+    "sh": "chervekais",
+    "it": "maltrattare",
+    "en": "to abuse, mistreat, bully",
+    "faukon": [],
+    "pinji": "chervekàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00142",
+    "sh": "chervekon",
+    "it": "maltrattamento",
+    "en": "abuse, mistreatment, cruelty",
+    "faukon": [],
+    "pinji": "chèrvekon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00143",
+    "sh": "chervemalta",
+    "it": "maledizione",
+    "en": "curse",
+    "faukon": [],
+    "pinji": "chervemàlta, da cherve (male) e maltais (dire)",
+    "falsevion": "cervemàlta",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00144",
+    "sh": "chervemaltais",
+    "it": "maledire",
+    "en": "",
+    "faukon": [
+      649
+    ],
+    "pinji": "chervemaltàis, da cherve (male) e maltais (dire)",
+    "falsevion": "cervemaltàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00145",
+    "sh": "chervemuinàr",
+    "it": "malcelato",
+    "en": "",
+    "faukon": [],
+    "pinji": "da cherve (male) e muinàr (nascosto)",
+    "falsevion": "cervemuinàr",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00146",
+    "sh": "chervian",
+    "it": "male",
+    "en": "ache",
+    "faukon": [
+      552,
+      1884
+    ],
+    "pinji": "chèrvian\n kamos chervian - mal d'aria - air sickness\n kurùme chervian - mal d'auto - car sickness\n zubi chervian - mal di denti - tootache\n node chervian - mal di gola - sore throat\n deri chervian - mal di mare - seasickness\n platon chervian - mal di schiena - backache\n gyomore chervian - mal di stomaco - stomach ache\n atàme chervian - mal di testa - head ache",
+    "falsevion": "cérvian",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00147",
+    "sh": "chervian al derian",
+    "it": "mal di mare",
+    "en": "seasickness",
+    "faukon": [],
+    "pinji": "chèrvian al dèrian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00148",
+    "sh": "chervian al kamos",
+    "it": "mal d'aria",
+    "en": "air sickness",
+    "faukon": [],
+    "pinji": "chèrvian al kàmos",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00149",
+    "sh": "chervian al kurùma",
+    "it": "mal d'auto",
+    "en": "car sickness",
+    "faukon": [],
+    "pinji": "chèrvian al kurùma",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00150",
+    "sh": "chervin",
+    "it": "malignità",
+    "en": "malice_spite",
+    "faukon": [],
+    "pinji": "nane hay senàr somo chervin keban an ruva - non ho mai visto tanta malignità verso un fratello - I have never seen such malice toward a brother",
+    "falsevion": "cérvin",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00151",
+    "sh": "chervinais",
+    "it": "malignare",
+    "en": "to malign",
+    "faukon": [],
+    "pinji": "chervinàis",
+    "falsevion": "cervinàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00152",
+    "sh": "chervine",
+    "it": "maligno",
+    "en": "malicious",
+    "faukon": [],
+    "pinji": "chèrvine",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00153",
+    "sh": "chervinna",
+    "it": "famigerato",
+    "en": "notorious",
+    "faukon": [],
+    "pinji": "chervìnna",
+    "falsevion": "cervìnna",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00154",
+    "sh": "chervinta",
+    "it": "fraintendimento, frainteso",
+    "en": "misunderstanding",
+    "faukon": [],
+    "pinji": "chervìnta\n olan hu sàr an chervinta fuan san a dan - è stato solo un farintendimento tra me e te - it was just a miscommunication between me and you",
+    "falsevion": "cervìnta",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00155",
+    "sh": "chervintais",
+    "it": "fraintendere",
+    "en": "to misunderstand",
+    "faukon": [],
+    "pinji": "chervintàis",
+    "falsevion": "cervintàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00156",
+    "sh": "chesais",
+    "it": "giacere",
+    "en": "to lie",
+    "faukon": [],
+    "pinji": "chesàis",
+    "falsevion": "cessàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00157",
+    "sh": "chesiàn",
+    "it": "vagone",
+    "en": "carriage_coach",
+    "faukon": [
+      1743
+    ],
+    "pinji": "kensun saune tove chesiàn un tove vashanfarkos - stiamo controllando ogni vagone di ogni treno - we're checking on every car in every train",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00158",
+    "sh": "chesivion",
+    "it": "giaciglio",
+    "en": "bed, crib, couch",
+    "faukon": [],
+    "pinji": "chesìvion\n lon ferì u daman chesivion - portalo al tuo giaciglio - take to your bed",
+    "falsevion": "cessìvion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00159",
+    "sh": "chespais",
+    "it": "incespicare",
+    "en": "to stumble",
+    "faukon": [],
+    "pinji": "chespàis",
+    "falsevion": "cespàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00160",
+    "sh": "chestia",
+    "it": "battesimo",
+    "en": "baptism",
+    "faukon": [],
+    "pinji": "chèstia",
+    "falsevion": "cèstia",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00161",
+    "sh": "chestivais",
+    "it": "battezzare",
+    "en": "baptize",
+    "faukon": [],
+    "pinji": "chestivàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00162",
+    "sh": "cheta",
+    "it": "noce",
+    "en": "walnut",
+    "faukon": [],
+    "pinji": "maltey kuan sevin sunde keman an cheta - dicono che era grosso come una noce - big as a walnut, they do say it was",
+    "falsevion": "ceta",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00163",
+    "sh": "chetin",
+    "it": "nocciolina",
+    "en": "nut",
+    "faukon": [],
+    "pinji": "gori chetin - noccioline americane - peanuts",
+    "falsevion": "cétin",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00164",
+    "sh": "chetuan",
+    "it": "nocciola",
+    "en": "hazelnut",
+    "faukon": [],
+    "pinji": "chètuan\n chetuan barva - color nocciola - hazel, light brown\n chetuan fajivian - gelato alla nocciola - hazelnut ice cream",
+    "falsevion": "cétuan",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00165",
+    "sh": "chetuanpùna",
+    "it": "nocciòlo",
+    "en": "hazel",
+    "faukon": [],
+    "pinji": "da chetuan (nocciola) e puna (albero)",
+    "falsevion": "cetuanpùna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00166",
+    "sh": "chezanor",
+    "it": "senatore",
+    "en": "",
+    "faukon": [],
+    "pinji": "chèzanor",
+    "falsevion": "cesanor",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00167",
+    "sh": "chezanore",
+    "it": "senatoriale",
+    "en": "",
+    "faukon": [],
+    "pinji": "chezànore",
+    "falsevion": "cesànore",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00168",
+    "sh": "chezanòri",
+    "it": "senato",
+    "en": "senate",
+    "faukon": [],
+    "pinji": "timevun dì pan chezanòri - devi tornare in senato - you must return to the senate",
+    "falsevion": "cesanòri",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00169",
+    "sh": "cherever",
+    "it": "fondatore",
+    "en": "founder",
+    "faukon": [],
+    "pinji": "chèrever\n heva dezmentegàr, dan sàl i cherever",
+    "falsevion": "cèrever",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00170",
+    "sh": "chi",
+    "it": "su",
+    "en": "about",
+    "faukon": [
+      1465
+    ],
+    "pinji": "eni tudu chi san - non sa nulla di me - he knows nothing about me",
+    "falsevion": "",
+    "grammarTypes": [
+      "pre"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00171",
+    "sh": "chika",
+    "it": "promessa",
+    "en": "promise",
+    "faukon": [],
+    "pinji": "tove chika su shakkin! - ogni promessa è debito! - I'll hold you to that!",
+    "falsevion": "cika",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00172",
+    "sh": "chikadon",
+    "it": "tunnel",
+    "en": "",
+    "faukon": [],
+    "pinji": "chìkadon",
+    "falsevion": "cìkadon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00173",
+    "sh": "chikais",
+    "it": "promettere",
+    "en": "to promise",
+    "faukon": [
+      1631,
+      1912
+    ],
+    "pinji": "chikàis",
+    "falsevion": "cikàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00174",
+    "sh": "chiki",
+    "it": "area",
+    "en": "area",
+    "faukon": [],
+    "pinji": "tukon chiki - area di servizio - service area",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00175",
+    "sh": "chilechais",
+    "it": "provvedere",
+    "en": "",
+    "faukon": [],
+    "pinji": "chilechàis",
+    "falsevion": "cileciàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00176",
+    "sh": "chilèchi",
+    "it": "provvedimento",
+    "en": "measure,step,precaution",
+    "faukon": [
+      1875
+    ],
+    "pinji": "kladone chilèchi - provvedimento disciplinare - disciplinary measure",
+    "falsevion": "ciléci",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00177",
+    "sh": "chilfa",
+    "it": "artigianato",
+    "en": "craft, arts and crafts, artisans, craftsmen",
+    "faukon": [],
+    "pinji": "an chilfe fontemàtur - fiera dell'artigianato - craft fair\n an shere chilfa fan - un negozio di artigianato locale - a shop selling local crafts\n chilfa kechan - corso di artigianato - arts and crafts course",
+    "falsevion": "cilfa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00178",
+    "sh": "chilfavauka",
+    "it": "artigiano",
+    "en": "artisan, craftsman",
+    "faukon": [],
+    "pinji": "chilfavàuka, da chilfa (artigianato) e vauka (persona)",
+    "falsevion": "cilfavàuka",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00179",
+    "sh": "chilfe",
+    "it": "artigianato, d'",
+    "en": "craft",
+    "faukon": [],
+    "pinji": "chilfe fla - pezzo d'artigianato - craftwork",
+    "falsevion": "cilfe",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00180",
+    "sh": "chili",
+    "it": "peperoncino",
+    "en": "chili",
+    "faukon": [],
+    "pinji": "gi tuan chili - con molto peperoncino - with plenty chili",
+    "falsevion": "cili",
+    "grammarTypes": [
+      "num"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00181",
+    "sh": "chin",
+    "it": "sette",
+    "en": "seven",
+    "faukon": [
+      655,
+      1879
+    ],
+    "pinji": "",
+    "falsevion": "cin",
+    "grammarTypes": [
+      "num"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00182",
+    "sh": "china",
+    "it": "domenica",
+    "en": "sunday",
+    "faukon": [
+      639
+    ],
+    "pinji": "",
+    "falsevion": "cina",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00183",
+    "sh": "chinavian",
+    "it": "domenicale",
+    "en": "Sunday",
+    "faukon": [],
+    "pinji": "as sulon mais giste po i chinavian (shenne) taban - è bello essere insieme per il pranzo domenicale - it's good we can get together for our Sunday dinner",
+    "falsevion": "cìnavian",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00184",
+    "sh": "chinàvas",
+    "it": "sette anni, di",
+    "en": "seven years old",
+    "faukon": [],
+    "pinji": "chinàves/chinàvis - (f) di 7 anni/(m) di 7 anni - seven years old (m)/seven years old (f)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00185",
+    "sh": "chine",
+    "it": "sette",
+    "en": "seven",
+    "faukon": [],
+    "pinji": "sey chin shiyonemàr, tauan, keisanaisur i shenekipsàr - sono sette impiegati, otto contando il neonato - that's seven employees, eight, if you count the infant",
+    "falsevion": "cine",
+    "grammarTypes": [
+      "num"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00186",
+    "sh": "chinefòre",
+    "it": "a luglio",
+    "en": "in_to July",
+    "faukon": [],
+    "pinji": "tainishe fonta chinefòre",
+    "falsevion": "cinefòre",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00187",
+    "sh": "chinekon",
+    "it": "settanta",
+    "en": "seventy",
+    "faukon": [
+      1905
+    ],
+    "pinji": "chìnekon",
+    "falsevion": "cìnekon",
+    "grammarTypes": [
+      "num"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00188",
+    "sh": "chinekontàni",
+    "it": "itterbio",
+    "en": "ytterbium",
+    "faukon": [
+      881
+    ],
+    "pinji": "070",
+    "falsevion": "cinekontàni",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00189",
+    "sh": "chineshenna",
+    "it": "domenica",
+    "en": "sunday",
+    "faukon": [],
+    "pinji": "chineshènna",
+    "falsevion": "cineshénna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00190",
+    "sh": "chineven",
+    "it": "a 7 a 7",
+    "en": "7 by 7",
+    "faukon": [
+      1888
+    ],
+    "pinji": "chìneven",
+    "falsevion": "cìneven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00191",
+    "sh": "chinfais",
+    "it": "violare",
+    "en": "to violate, infringe, break",
+    "faukon": [],
+    "pinji": "chinfàis\n chinfais i bezinna un chere - violare la privacy di qn - to invade sb's privacy",
+    "falsevion": "cinfàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00192",
+    "sh": "chinfan",
+    "it": "violazione",
+    "en": "violation",
+    "faukon": [
+      107,
+      880
+    ],
+    "pinji": "",
+    "falsevion": "cìnfan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00193",
+    "sh": "chinfor",
+    "it": "luglio",
+    "en": "july",
+    "faukon": [],
+    "pinji": "da chin (sette) e for (mese)",
+    "falsevion": "cìnfor",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00194",
+    "sh": "chini",
+    "it": "azoto",
+    "en": "nitrogen",
+    "faukon": [],
+    "pinji": "007",
+    "falsevion": "cini",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00195",
+    "sh": "chinian",
+    "it": "di azoto",
+    "en": "of nitrogen",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00196",
+    "sh": "chinkon",
+    "it": "settanta",
+    "en": "seventy",
+    "faukon": [],
+    "pinji": "da chin (sette) e kon (dieci)",
+    "falsevion": "cìnkon",
+    "grammarTypes": [
+      "num"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00197",
+    "sh": "chinkon toshi",
+    "it": "settant’anni",
+    "en": "seventy years",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "cinkon toshi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00198",
+    "sh": "chinkonantàni",
+    "it": "lutezio",
+    "en": "lutetium",
+    "faukon": [
+      881
+    ],
+    "pinji": "071",
+    "falsevion": "cinkonantàni",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00199",
+    "sh": "chinkonàvas",
+    "it": "settantenne",
+    "en": "seventy years old",
+    "faukon": [],
+    "pinji": "chinkonàves - settantenne (f) - seventy years old\n chinkonàvis - settantenne (m) - seventy years old",
+    "falsevion": "cinkonàvas",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00200",
+    "sh": "chinkonbàina",
+    "it": "tungsteno",
+    "en": "tungsten",
+    "faukon": [],
+    "pinji": "074",
+    "falsevion": "cinkonbàina",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00201",
+    "sh": "chinkonchìnna",
+    "it": "iridio",
+    "en": "iridium",
+    "faukon": [],
+    "pinji": "077",
+    "falsevion": "cinkoncìnna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00202",
+    "sh": "chinkonfònna",
+    "it": "osmio",
+    "en": "osmium",
+    "faukon": [],
+    "pinji": "076",
+    "falsevion": "cinkonfònna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00203",
+    "sh": "chinkonjònna",
+    "it": "oro",
+    "en": "gold",
+    "faukon": [],
+    "pinji": "079",
+    "falsevion": "cinkongiònna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00204",
+    "sh": "chinkonni",
+    "it": "settantesimo (fraz)",
+    "en": "seventieth",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "cinkònni",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00205",
+    "sh": "chinkonshònna",
+    "it": "renio",
+    "en": "rhenium",
+    "faukon": [],
+    "pinji": "075",
+    "falsevion": "cinkonshònna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00206",
+    "sh": "chinkonsuànna",
+    "it": "tantalio",
+    "en": "tantalum",
+    "faukon": [],
+    "pinji": "073",
+    "falsevion": "cinkonsuànna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00207",
+    "sh": "chinkontauànna",
+    "it": "platino",
+    "en": "platinum",
+    "faukon": [],
+    "pinji": "078",
+    "falsevion": "cinkontauànna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00208",
+    "sh": "chinkonti",
+    "it": "settantesimo",
+    "en": "",
+    "faukon": [],
+    "pinji": "faula po chinkonni perchan - ammonizione al settantesimo minuto - a yellow card in the 70th minute",
+    "falsevion": "cinkònti",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00209",
+    "sh": "chinkonvìnna",
+    "it": "afnio",
+    "en": "hafnium",
+    "faukon": [],
+    "pinji": "072",
+    "falsevion": "cinkonvìnna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00210",
+    "sh": "chinni",
+    "it": "settimo",
+    "en": "seventh",
+    "faukon": [],
+    "pinji": "fraz",
+    "falsevion": "cinni",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00211",
+    "sh": "chinò",
+    "it": "si",
+    "en": "B",
+    "faukon": [],
+    "pinji": "chendòri pahan - nota musicale - musical note",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00212",
+    "sh": "chinti",
+    "it": "settimo",
+    "en": "seventh (the)",
+    "faukon": [],
+    "pinji": "ord",
+    "falsevion": "cinti",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00213",
+    "sh": "chintishà",
+    "it": "il 7 del mese",
+    "en": "on the seventh of the month",
+    "faukon": [],
+    "pinji": "lon mervenus i chintishà - l'ha ricebvuta il 7 del emse - he received it on the 7th",
+    "falsevion": "cinti sha",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00214",
+    "sh": "chintur",
+    "it": "7 mesi",
+    "en": "seven months",
+    "faukon": [],
+    "pinji": "saman avimatur hu sàr chintur kora - il mio compleanno è stato sette mesi fa - my birthday was seven months ago",
+    "falsevion": "cìntur",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00215",
+    "sh": "chinture",
+    "it": "di 7 mesi",
+    "en": "seven months",
+    "faukon": [],
+    "pinji": "say chinture, shomà - sono di sette mesi, grazie - I'm seven months, thanks",
+    "falsevion": "cìnture",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00216",
+    "sh": "chipian",
+    "it": "truffa",
+    "en": "scam, fraud, swindle, con",
+    "faukon": [],
+    "pinji": "hay sanpen sumàr sùn an chipian - ho sempre pensato fosse una truffa - I always thought it was a kind of scam",
+    "falsevion": "cìpian",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00217",
+    "sh": "chipianais",
+    "it": "truffare",
+    "en": "to con, cheat, swindle",
+    "faukon": [],
+    "pinji": "chipianàis",
+    "falsevion": "cipianàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00218",
+    "sh": "chipiàner",
+    "it": "truffatore",
+    "en": "con man, crook, fraud",
+    "faukon": [],
+    "pinji": "en su mel an shin chipiàner - non è più un piccolo truffatore - he's not a small-time con man anymore",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00219",
+    "sh": "chira",
+    "it": "medicina",
+    "en": "medicine",
+    "faukon": [],
+    "pinji": "olan rekay i chira kipsi - conosco solo il mondo della medicina - all I know is the world of medicine",
+    "falsevion": "cira",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00220",
+    "sh": "chirabais",
+    "it": "spargere",
+    "en": "to scatter, spill, shed, spread, give off_out",
+    "faukon": [],
+    "pinji": "chirabàis",
+    "falsevion": "cirabàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00221",
+    "sh": "chiraban",
+    "it": "spargimento",
+    "en": "bloodshed",
+    "faukon": [],
+    "pinji": "chìraban",
+    "falsevion": "cìraban",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00222",
+    "sh": "chiran",
+    "it": "medico",
+    "en": "doctor",
+    "faukon": [
+      710
+    ],
+    "pinji": "deri chiran - medico di bordo - ship's doctor\n temel chiran - medico di base - general practitioner\n vil ishan - medico di famiglia - family doctor",
+    "falsevion": "cìran",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00223",
+    "sh": "chiranais",
+    "it": "medicare",
+    "en": "",
+    "faukon": [],
+    "pinji": "chiranàis",
+    "falsevion": "ciranàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00224",
+    "sh": "chirane",
+    "it": "medico",
+    "en": "medical",
+    "faukon": [
+      1103
+    ],
+    "pinji": "chirane erion - professione medica - medical profession\n chirane flavima - cure mediche - medical treatment\n chirane seniva - visita medica - medical examination\n chirane tukuri - ricetta medica - prescription",
+    "falsevion": "cìrane",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00225",
+    "sh": "chirani",
+    "it": "medicazione",
+    "en": "",
+    "faukon": [],
+    "pinji": "chìrani",
+    "falsevion": "cìrani",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00226",
+    "sh": "chiras",
+    "it": "infermiere",
+    "en": "nurse",
+    "faukon": [],
+    "pinji": "chires - infermiera - nurse\n chiris - infermiere - male nurse",
+    "falsevion": "cires",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00227",
+    "sh": "chire",
+    "it": "sanitario",
+    "en": "health",
+    "faukon": [
+      1358
+    ],
+    "pinji": "chire karon - vuoto sanitario (vespaio) - crawl space",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00228",
+    "sh": "chiren",
+    "it": "sequenza",
+    "en": "sequence",
+    "faukon": [
+      207
+    ],
+    "pinji": "vidu an tomo skuchakame benton chiren - sembra una noiosissima sequenza di eventi - sounds like a very dull sequence of events",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00229",
+    "sh": "chiresarion",
+    "it": "infermeria",
+    "en": "infirmary, sick bay",
+    "faukon": [],
+    "pinji": "chiresàrion",
+    "falsevion": "ciressàrion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00230",
+    "sh": "chiresian",
+    "it": "infermiere specializzato",
+    "en": "specialist (male) nurse",
+    "faukon": [],
+    "pinji": "chìresian",
+    "falsevion": "cìressian",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00231",
+    "sh": "chiri",
+    "it": "terapeutico",
+    "en": "therapeutic",
+    "faukon": [],
+    "pinji": "chìri\n chiri sabakon - accanimento terapeutico - therapeutic futility",
+    "falsevion": "cìri",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00232",
+    "sh": "chirin",
+    "it": "granulo",
+    "en": "granule",
+    "faukon": [],
+    "pinji": "tain adivè, man kanari, cher chirinà un suanekonna - aggiungere quindi, se necessario, qualche granulo di zinco - then add a few granules of zinc, if required",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00233",
+    "sh": "chirine",
+    "it": "granulare",
+    "en": "granular",
+    "faukon": [],
+    "pinji": "chìrine",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00234",
+    "sh": "chiriza",
+    "it": "curvatura",
+    "en": "curvature, camber",
+    "faukon": [],
+    "pinji": "chìriza\n pesèjan gembi chiriza - curvatura della spina dorsale - curvature of the spine",
+    "falsevion": "cìrisa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00235",
+    "sh": "chirizais",
+    "it": "curvare",
+    "en": "to bend, take a bend",
+    "faukon": [],
+    "pinji": "chirizàis",
+    "falsevion": "cirisàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00236",
+    "sh": "chirize",
+    "it": "curvo",
+    "en": "curved, bent",
+    "faukon": [],
+    "pinji": "chìrize\n an chirize jara - una linea curva - a curved line\n en mì chirize! - non stare curvo! - don't slouch!\n kezantais chirize - camminare curvo - to walk with a stoop\n mais chirize - satre curvo - to slouch",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00237",
+    "sh": "chirizon",
+    "it": "curva",
+    "en": "curve, trajectory, bend",
+    "faukon": [],
+    "pinji": "chìrizon\n sinton chirizon - curva di livello - contour line",
+    "falsevion": "cìrison",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00238",
+    "sh": "chirìzone",
+    "it": "della curva",
+    "en": "of the curve, bend",
+    "faukon": [],
+    "pinji": "chirìzone mishin guan - raggio minimo della curva - minimum curve radius",
+    "falsevion": "cirìsone",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00239",
+    "sh": "chiron",
+    "it": "medicamento",
+    "en": "medicament",
+    "faukon": [],
+    "pinji": "'shipin chiron' as an shipin i ton eshan as an chiron - 'alicamento' è un alimento che è anche un medicamento - the 'foodament' is a food which would also be a medicine",
+    "falsevion": "cìron",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00240",
+    "sh": "chiròna",
+    "it": "medicinale",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "cirona",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00241",
+    "sh": "chirùma",
+    "it": "sanità",
+    "en": "health",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00242",
+    "sh": "chistor",
+    "it": "cisterna",
+    "en": "tank",
+    "faukon": [],
+    "pinji": "chistor derifarkos - nave cisterna - tanker",
+    "falsevion": "cirona",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00243",
+    "sh": "chiya",
+    "it": "azienda",
+    "en": "company, business, firm, concern",
+    "faukon": [],
+    "pinji": "chìya\n an chiya jessemàr al bezinà - a privately owned business\n forgale chiya - azienda (autonoma) di soggiorno e turismo - tourist board\n sekese chiya - azienda agricola - commercial farm",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00244",
+    "sh": "chiye",
+    "it": "aziendale",
+    "en": "business",
+    "faukon": [],
+    "pinji": "chìye",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00245",
+    "sh": "cho",
+    "it": "da",
+    "en": "as",
+    "faukon": [],
+    "pinji": "falay cho kemas, cho vauka sa ton hu miruzàr e benton al tuena fonta - parlo da amico, da persona che ha seguito gli eventi da molti anni - I speak as a friend, as someone who followed events there for many years\n nomais i tele viza su cho peleskinne - bere l'acqua di fiume è da incoscienti - it's just careless drinking river water",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00246",
+    "sh": "choda",
+    "it": "fallimento",
+    "en": "failure",
+    "faukon": [
+      1553
+    ],
+    "pinji": "i choda nedan sun grozi - il prezzo del fallimento sarebbe terribile - the price of your failure would be awful",
+    "falsevion": "ciòda",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00247",
+    "sh": "chodais",
+    "it": "fallire",
+    "en": "fail",
+    "faukon": [],
+    "pinji": "chodàis",
+    "falsevion": "ciodàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00248",
+    "sh": "chodon",
+    "it": "appunto",
+    "en": "precisely, exactly, indeed",
+    "faukon": [],
+    "pinji": "chodon ventun seva senebatan dan - stavo appunto venendo a salutarti - I was just on my way to say goodbye to you",
+    "falsevion": "ciòdon",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00249",
+    "sh": "chokais",
+    "it": "addestrare",
+    "en": "to train",
+    "faukon": [],
+    "pinji": "no shemey doyàn turà seleksatan a chokatan chere - ma ci vogliono dei mesi per selezionare ed addestrare qualcuno - that's not enough time to recruit and train an operative",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00250",
+    "sh": "chokkanais",
+    "it": "intuire",
+    "en": "to intuit",
+    "faukon": [],
+    "pinji": "chokkanàis\n veray chokkanun patan daman duzion - credo di poter intuire il tuo problema - I think I can guess your problem",
+    "falsevion": "ciokkanàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00251",
+    "sh": "chokkàn",
+    "it": "intuito",
+    "en": "intuition",
+    "faukon": [],
+    "pinji": "olan kibay kuan daman chokkàn su melvaute un i saman - spero solo che il tuo intuito sia migliore del mio - I just hope your hunch is better than mine",
+    "falsevion": "ciokkàn",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00252",
+    "sh": "chokkàne",
+    "it": "intuito, d'",
+    "en": "",
+    "faukon": [],
+    "pinji": "chokkàne vaukon, na al mi fashivemu an maje bakon - uomini d'intuito, ecco da chi è svolto un lavoro serio - men with hunches, that's where the real work gets done",
+    "falsevion": "ciokkàne",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00253",
+    "sh": "chokkàni",
+    "it": "intuizione",
+    "en": "hunch, intuition",
+    "faukon": [],
+    "pinji": "tehen as i chokkàni po ton vessen faleva - questa è l'intuizione di cui vi parlavo - well, that's the hunch I'm talking about",
+    "falsevion": "ciokkàni",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00254",
+    "sh": "chokon",
+    "it": "addestramento",
+    "en": "training",
+    "faukon": [],
+    "pinji": "chokon pama - volo di addestramento - training flight",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00255",
+    "sh": "chokràn",
+    "it": "cioccolata, cioccolato",
+    "en": "chocolate",
+    "faukon": [],
+    "pinji": "din timesumaisur , tomuàr ven chokràn - ripensandoci, prenderò quella cioccolata - on second thought, I will have the cocoa",
+    "falsevion": "ciokràn",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00256",
+    "sh": "chokràne",
+    "it": "cioccolata, di",
+    "en": "chocolate",
+    "faukon": [],
+    "pinji": "komon chokràne stoli shetèl tian? - quante tavolette di cioccolata avete lì? - how many chocolate bars you got there?",
+    "falsevion": "ciokràne",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00257",
+    "sh": "chokrin",
+    "it": "cioccolatino",
+    "en": "chocolate",
+    "faukon": [],
+    "pinji": "chòkrin",
+    "falsevion": "ciòkrin",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00258",
+    "sh": "choma",
+    "it": "aspirazione",
+    "en": "aspiration",
+    "faukon": [],
+    "pinji": "seman choma sevin kaimonatan an kurùma - la loro aspirazione era di comprare una macchina - and their aspiration was to buy a car",
+    "falsevion": "cioma",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00259",
+    "sh": "chomais",
+    "it": "aspirare",
+    "en": "to aspire",
+    "faukon": [],
+    "pinji": "chomàis",
+    "falsevion": "ciomàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00260",
+    "sh": "chomenais",
+    "it": "insignire",
+    "en": "to dub, award",
+    "faukon": [],
+    "pinji": "chomenàis",
+    "falsevion": "ciomenàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00261",
+    "sh": "chomeni",
+    "it": "insigne",
+    "en": "distinguished, eminent, well-known",
+    "faukon": [],
+    "pinji": "chòmeni",
+    "falsevion": "ciòmeni",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00262",
+    "sh": "chon",
+    "it": "grande, -one, -ona",
+    "en": "great, big",
+    "faukon": [],
+    "pinji": "hu suà gevàr an fuzàva chon - mi ha dato una grande opportunità - he's given me such a big opportunity",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00263",
+    "sh": "chondion",
+    "it": "chitarra",
+    "en": "guitar",
+    "faukon": [],
+    "pinji": "chòndion\n tizike chondion - chitarra acustica - acoustic guitar",
+    "falsevion": "ciòndion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00264",
+    "sh": "chongais",
+    "it": "impattare",
+    "en": "to impact",
+    "faukon": [],
+    "pinji": "chongàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00265",
+    "sh": "chongi",
+    "it": "impatto",
+    "en": "impact, collision",
+    "faukon": [],
+    "pinji": "du sutenemais i flite chongi un turi moka - deve essere valutato l'impatto ambientale di tali progetti- the enviromentale impact of such projects must be assessed",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00266",
+    "sh": "chonna",
+    "it": "schiettezza",
+    "en": "frankness, candor, directness, bluntness",
+    "faukon": [],
+    "pinji": "a shomay dan pon daman chonna - e La ringrazio per la Sua schiettezza - and thank you for your candor",
+    "falsevion": "ciònna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00267",
+    "sh": "chonne",
+    "it": "schietto",
+    "en": "frank, blunt, candid",
+    "faukon": [],
+    "pinji": "do vauteshay dozan sàl chonne, amone a jendekama - ti voglio beneperché sei schietto, appassionato e sincero - I love you because you're frank, passionate and sincere",
+    "falsevion": "ciònne",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00268",
+    "sh": "chonsa",
+    "it": "sufficienza",
+    "en": "enough",
+    "faukon": [],
+    "pinji": "len essey chonseven - ce ne sono a sufficienza - there are enough",
+    "falsevion": "ciònsa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00269",
+    "sh": "chonsais",
+    "it": "sufficiente, essere",
+    "en": "",
+    "faukon": [
+      508
+    ],
+    "pinji": "chonsàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00270",
+    "sh": "chonse",
+    "it": "sufficienza, a",
+    "en": "enough, plenty, sufficiently",
+    "faukon": [],
+    "pinji": "din shetàl chonse? - ne hai a sufficienza? - have you got enough",
+    "falsevion": "ciònse",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00271",
+    "sh": "chonseven",
+    "it": "sufficientemente",
+    "en": "enough",
+    "faukon": [],
+    "pinji": "chònseven",
+    "falsevion": "ciònseven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00272",
+    "sh": "chonsi",
+    "it": "sufficiente",
+    "en": "sufficient, enough",
+    "faukon": [],
+    "pinji": "sumàl kuan shetaune chonsi ninda? - pensi che il pane sia sufficiente? - do you think there's enough bread?\n tehen chonsi sus avatan malchùn - questo fu sufficiente a farlo tacere - that was enough to shut him up",
+    "falsevion": "ciònsi",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00273",
+    "sh": "chonti",
+    "it": "conflitto",
+    "en": "conflict, war, dispute",
+    "faukon": [],
+    "pinji": "vidun pùn an kanshin chonti - potrebbe sembrare un conflitto d'interessi - it could look like a conflict of interest",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00274",
+    "sh": "chorekais",
+    "it": "gioire",
+    "en": "rejoice",
+    "faukon": [],
+    "pinji": "chorekàis",
+    "falsevion": "ciorekàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00275",
+    "sh": "chorekan",
+    "it": "gioia",
+    "en": "joy",
+    "faukon": [
+      537,
+      1797
+    ],
+    "pinji": "chòrekan\n gi bevèga chorekan - con infinita gioia - with great pleasure",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00276",
+    "sh": "choreke",
+    "it": "gioioso",
+    "en": "joyous, joyful, jolly, cheerful",
+    "faukon": [],
+    "pinji": "chòreke",
+    "falsevion": "ciòreke",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00277",
+    "sh": "chorokais",
+    "it": "accontentare",
+    "en": "to please, accomodate, satisfy",
+    "faukon": [],
+    "pinji": "chorokàis",
+    "falsevion": "ciorokàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00278",
+    "sh": "chorokan",
+    "it": "contentezza",
+    "en": "happiness, satisfaction, joy",
+    "faukon": [],
+    "pinji": "chòrokan\n i chorokan pu tuzukais tovi i anka - la contentezza può durare tutta la vita - satisfaction may last throughout life",
+    "falsevion": "ciòrokan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00279",
+    "sh": "chorokon",
+    "it": "contento",
+    "en": "glad",
+    "faukon": [
+      1645
+    ],
+    "pinji": "chòrokon",
+    "falsevion": "ciòrokon",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00280",
+    "sh": "chovais",
+    "it": "tirare",
+    "en": "to pull_heave",
+    "faukon": [
+      28,
+      1631,
+      1900
+    ],
+    "pinji": "chovàis\n chovais e jeyànpan - tirare le tende - to draw the curtains",
+    "falsevion": "ciovàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00281",
+    "sh": "chovi",
+    "it": "tiro",
+    "en": "puff, hit off",
+    "faukon": [],
+    "pinji": "skini chovi - tiro alla fune - tug-of-war",
+    "falsevion": "ciovi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00282",
+    "sh": "choyo",
+    "it": "requisizione",
+    "en": "requisition(ing)",
+    "faukon": [],
+    "pinji": "ehen, pon san as an choyo - no, per me è una requisizione - no, it's for me, a requisition",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00283",
+    "sh": "choyon",
+    "it": "requisito",
+    "en": "requirement",
+    "faukon": [],
+    "pinji": "choyonà kor un i anti kollon fasòn - requisiti prima della prima spedizione di un collo - requirements before the first shipment of a package",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00284",
+    "sh": "choyonais",
+    "it": "requisire",
+    "en": "commandeer, requisition",
+    "faukon": [],
+    "pinji": "choyonàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00285",
+    "sh": "choza",
+    "it": "sonda",
+    "en": "probe, spacecraft",
+    "faukon": [],
+    "pinji": "haune apentàr i chosa lon badanatan - abbiamo aperto la sonda per esaminarla - we were able to open the probe and examnine it",
+    "falsevion": "ciosa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00286",
+    "sh": "chozais",
+    "it": "sondare",
+    "en": "to probe, explore, test",
+    "faukon": [],
+    "pinji": "chozàis",
+    "falsevion": "ciosàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00287",
+    "sh": "chozayman",
+    "it": "sondaggista",
+    "en": "pollster",
+    "faukon": [],
+    "pinji": "chozàyman",
+    "falsevion": "ciosàjman",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00288",
+    "sh": "chozaymon",
+    "it": "sondaggio",
+    "en": "survey, poll(ing)",
+    "faukon": [],
+    "pinji": "chozàymon",
+    "falsevion": "ciosàjmon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00289",
+    "sh": "chuban",
+    "it": "servo",
+    "en": "servant, serf",
+    "faukon": [],
+    "pinji": "rekay an koton po an chuban - conosco una storia su un servo - I've got a story about a serf",
+    "falsevion": "ciùban",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00290",
+    "sh": "chubàni",
+    "it": "servitù",
+    "en": "servitude",
+    "faukon": [],
+    "pinji": "ene pu mochemais val dajeron un letùza okon chubàni - nessuno può essere tenuto in condizioni di schiavitù o servitù - no one shall be held in slavery or servitude",
+    "falsevion": "ciubàni",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00291",
+    "sh": "chudais",
+    "it": "ottenere",
+    "en": "get",
+    "faukon": [
+      1511
+    ],
+    "pinji": "chudàis\n be chudan - senza interruzione - without a break\n chudais i saikon un e topiàn - ottenere il massimo dei voti - to get full marks",
+    "falsevion": "ciudàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00292",
+    "sh": "chudan",
+    "it": "interruzione",
+    "en": "interruption_break",
+    "faukon": [
+      1850,
+      1862
+    ],
+    "pinji": "enbakon gi chudan - sciopero a singhiozzo - on-off strike\n suvinè i chudan - scusate l’interruzione - excuse the interruption",
+    "falsevion": "ciùdan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00293",
+    "sh": "chudanais",
+    "it": "interrompere",
+    "en": "interrupt",
+    "faukon": [
+      1284
+    ],
+    "pinji": "chudanàis\n duonvion chudanemàr - transito interrotto - road closed",
+    "falsevion": "ciudanàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00294",
+    "sh": "chudaner",
+    "it": "interruttore",
+    "en": "switch, breaker, trigger",
+    "faukon": [],
+    "pinji": "chùdaner",
+    "falsevion": "ciùdaner",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00295",
+    "sh": "chudanta",
+    "it": "troncamento",
+    "en": "truncation",
+    "faukon": [],
+    "pinji": "buke chudanta gisha - tecnica di troncamento inesorabile - pinch-point sharp as a dagger",
+    "falsevion": "ciudànta",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00296",
+    "sh": "chudantais",
+    "it": "troncare",
+    "en": "to sever, break off, truncate",
+    "faukon": [],
+    "pinji": "chudantàis\n en essevin kuanùz chudantauan - non c'era granché da troncare - there wasn't much to sever",
+    "falsevion": "ciudantàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00297",
+    "sh": "chudàntil",
+    "it": "in tronco",
+    "en": "on the spot",
+    "faukon": [],
+    "pinji": "a rekaisur eva, sujèr dan chudàntil - e conoscendola, ti licenzierà in tronco - and if I know her, she'll fire you on the spot",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00298",
+    "sh": "chufa",
+    "it": "pena",
+    "en": "penalty, punishment, pain, imprisonment, grief",
+    "faukon": [],
+    "pinji": "pon tonsùni buncha olan an chufa unimu - per qualunque crimine esiste solo una pena - no matter the crime, there's only one punishment",
+    "falsevion": "ciufa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00299",
+    "sh": "chufais",
+    "it": "penare",
+    "en": "to suffer, pine",
+    "faukon": [],
+    "pinji": "chufàis",
+    "falsevion": "ciufàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00300",
+    "sh": "chufakama",
+    "it": "penoso",
+    "en": "painful, lame, pathetic",
+    "faukon": [],
+    "pinji": "chufakàma\n ven men sevuàr siùs tomo chufakama pon ves - quello che dirò sarà molto penoso per voi - this will be very painful to hear, gentlemen",
+    "falsevion": "ciufakàma",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00301",
+    "sh": "chufakame",
+    "it": "penosamente",
+    "en": "painfully",
+    "faukon": [],
+    "pinji": "chufakàme",
+    "falsevion": "ciufakàme",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00302",
+    "sh": "chufenais",
+    "it": "valere la pena",
+    "en": "to be worth",
+    "faukon": [],
+    "pinji": "an vinna perchan chufenun pùn - un paio di minuti potrebbe valere la pena - might be worth a few minutes",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00303",
+    "sh": "chuffin",
+    "it": "doccia",
+    "en": "shower",
+    "faukon": [],
+    "pinji": "chuffin jeyànpan - tende per doccia - shower curtain",
+    "falsevion": "ciùffin",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00304",
+    "sh": "chuka",
+    "it": "coppa",
+    "en": "cup, bowl",
+    "faukon": [],
+    "pinji": "abura chuka - coppa dell'olio - oil sump_pan\n fajivian chuka - coppa di gelato - tub of ice cream",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00305",
+    "sh": "chukais",
+    "it": "notificare",
+    "en": "to notify",
+    "faukon": [],
+    "pinji": "chukàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00306",
+    "sh": "chukur",
+    "it": "notifica",
+    "en": "notification",
+    "faukon": [],
+    "pinji": "chukur shenni - data di notifica - date of notification, notification date",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00307",
+    "sh": "chulin",
+    "it": "fionda",
+    "en": "sling, catapult",
+    "faukon": [],
+    "pinji": "heta duà hu marandàr i chulin? - chi ti ha restituito la fionda? - who gave you back your catapult?",
+    "falsevion": "ciùlin",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00308",
+    "sh": "chulinais",
+    "it": "fiondare",
+    "en": "to slingshot",
+    "faukon": [],
+    "pinji": "chulinàis",
+    "falsevion": "ciulinàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00309",
+    "sh": "chuluma",
+    "it": "spreco",
+    "en": "waste",
+    "faukon": [],
+    "pinji": "chùluma\n eme chuluma! - che spreco! - what a waste!",
+    "falsevion": "ciùluma",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00310",
+    "sh": "chulumais",
+    "it": "sprecare",
+    "en": "waste",
+    "faukon": [
+      1196,
+      1412
+    ],
+    "pinji": "chulumàis",
+    "falsevion": "ciulumàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00311",
+    "sh": "chulunais",
+    "it": "vacillare",
+    "en": "to totter_stagger along",
+    "faukon": [],
+    "pinji": "chulunàis\n i kupi avus chulunùn - il pugno lo fece vacillare - the punch made him reel",
+    "falsevion": "ciulunàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00312",
+    "sh": "chuluntais",
+    "it": "barcollare",
+    "en": "to stagger",
+    "faukon": [],
+    "pinji": "chuluntàis\n chuluntus a kerus - barcollò e cadde - he staggered and fell",
+    "falsevion": "ciuluntàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00313",
+    "sh": "chumais",
+    "it": "addensare",
+    "en": "to thicken",
+    "faukon": [],
+    "pinji": "chumàis",
+    "falsevion": "ciumàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00314",
+    "sh": "chume",
+    "it": "denso",
+    "en": "dense, thick",
+    "faukon": [],
+    "pinji": "an chume leves - una minestra densa - a thick soup",
+    "falsevion": "ciume",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00315",
+    "sh": "chumeven",
+    "it": "densamente",
+    "en": "",
+    "faukon": [],
+    "pinji": "chùmeven",
+    "falsevion": "ciùmeven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00316",
+    "sh": "chumevian",
+    "it": "folto",
+    "en": "thick, dense",
+    "faukon": [],
+    "pinji": "chùmevian",
+    "falsevion": "ciùmevian",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00317",
+    "sh": "chumi",
+    "it": "densità",
+    "en": "thickness, denseness",
+    "faukon": [],
+    "pinji": "chumeven_niskeven metulemàr",
+    "falsevion": "ciùmi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00318",
+    "sh": "chuminna",
+    "it": "infamità",
+    "en": "",
+    "faukon": [],
+    "pinji": "chumìnna",
+    "falsevion": "ciumìnna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00319",
+    "sh": "chuminne",
+    "it": "infame",
+    "en": "",
+    "faukon": [],
+    "pinji": "chumìnne",
+    "falsevion": "ciumìnne",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00320",
+    "sh": "chumon",
+    "it": "commessa",
+    "en": "order",
+    "faukon": [],
+    "pinji": "chumon plaza - costi di commessa - contract costs",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00321",
+    "sh": "chunna",
+    "it": "maestoso",
+    "en": "majestic",
+    "faukon": [],
+    "pinji": "monteven pamu an chunna kondor - lontano vola un condor maestoso - in the distance a majestic condor is flying",
+    "falsevion": "ciunna",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00322",
+    "sh": "chunnel",
+    "it": "maestà",
+    "en": "majesty",
+    "faukon": [],
+    "pinji": "fion chunnel sa laber, evan chunnel va laber - Sua Maestà il Re, Sua Maestà la Regina - His Majesty the king, her Majesty the Queen",
+    "falsevion": "ciùnnel",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00323",
+    "sh": "chunni",
+    "it": "maestosità",
+    "en": "majesty",
+    "faukon": [],
+    "pinji": "neshan dochenun deku i chunni un an shene shenna tindian - non riesce nemmeno ad apprezzare la maestosità dell'alba di un giorno nuovo - she can't even appreciate the majesty of a new day dawning",
+    "falsevion": "ciunni",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00324",
+    "sh": "chunpi",
+    "it": "pelliccia",
+    "en": "fur_coat",
+    "faukon": [],
+    "pinji": "flitalinde chunpi - pelliccia ecologica - fake fur\n minki chunpi - pelliccia di visone - mink coat",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00325",
+    "sh": "chunpifan",
+    "it": "pellicceria",
+    "en": "furrier's (shop)",
+    "faukon": [],
+    "pinji": "chùnpifan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00326",
+    "sh": "chunta",
+    "it": "brutto",
+    "en": "ugly",
+    "faukon": [
+      691
+    ],
+    "pinji": "as i vil chunta - è il brutto della famiglia - he's the ugly member of the family",
+    "falsevion": "ciunta",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00327",
+    "sh": "chunte",
+    "it": "brutto",
+    "en": "ugly",
+    "faukon": [
+      20,
+      21,
+      950,
+      951
+    ],
+    "pinji": "as i mel chunte sheri men hay semi senàr - è il posto più brutto che abbia mai visto - it's the ugliest place I've ever seen",
+    "falsevion": "ciunte",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00328",
+    "sh": "chunti",
+    "it": "coglione",
+    "en": "asshole",
+    "faukon": [
+      1381,
+      1781
+    ],
+    "pinji": "chùnti",
+    "falsevion": "ciùnti",
+    "grammarTypes": [
+      "bad"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00329",
+    "sh": "chuntion",
+    "it": "bruttezza",
+    "en": "",
+    "faukon": [],
+    "pinji": "chùntion",
+    "falsevion": "ciùntion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00330",
+    "sh": "chupa",
+    "it": "natica, pacca",
+    "en": "buttock",
+    "faukon": [],
+    "pinji": "hu an baka shar i mike chupa - ha un neo sulla natica destra - she has a mole on her right buttock",
+    "falsevion": "ciupa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00331",
+    "sh": "chupanna",
+    "it": "callipigia",
+    "en": "callipyge",
+    "faukon": [],
+    "pinji": "chupànna",
+    "falsevion": "ciupànna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00332",
+    "sh": "chupidais",
+    "it": "dilaniare",
+    "en": "to tear to pieces",
+    "faukon": [],
+    "pinji": "chupidàis",
+    "falsevion": "ciupidàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00333",
+    "sh": "chuplan",
+    "it": "misto",
+    "en": "mixed",
+    "faukon": [
+      802
+    ],
+    "pinji": "chuplan famur sabàka",
+    "falsevion": "ciùplan",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00334",
+    "sh": "churagais",
+    "it": "intitolare",
+    "en": "to entitle",
+    "faukon": [],
+    "pinji": "churagàis\n keman churagemu i pil? - come si intitola il film? - what's the film called?",
+    "falsevion": "ciuragàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00335",
+    "sh": "churagan",
+    "it": "titolo",
+    "en": "title, headline",
+    "faukon": [],
+    "pinji": "chùragan\n atàma churagan - titoli di testa - opening credits\n keman churagemu ven jalla? - qual è il titolo di quella canzone? - what's the title of that song?\n kipsi churagan - titolo mondiale - world title\n pon - a titolo di - for, out of\n semitan churagan - titolo spazzatura - junk bond\n zarvan churagan - titoli di coda - closing credits",
+    "falsevion": "ciùragan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00336",
+    "sh": "churkais",
+    "it": "trascinare",
+    "en": "to drag, haul, pull",
+    "faukon": [],
+    "pinji": "churkàis",
+    "falsevion": "ciurkàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00337",
+    "sh": "churkon",
+    "it": "trascinamento",
+    "en": "dragging",
+    "faukon": [],
+    "pinji": "tain shumon un she rashamàda a churkon - poi rumore di asce e trascinamento - then there was chopping and the sound of dragging",
+    "falsevion": "ciùrkon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00338",
+    "sh": "chusais",
+    "it": "compromettere",
+    "en": "to compromise_jeopardize",
+    "faukon": [],
+    "pinji": "en chusun shay saman shor kin - non voglio compromettere il mio futuro qui - I don't want to compromise my future here",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00339",
+    "sh": "chusan",
+    "it": "compromesso",
+    "en": "compromise",
+    "faukon": [],
+    "pinji": "an fabban chusan - un solido compromesso - a solid compromise",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00340",
+    "sh": "chusson",
+    "it": "tentacolo",
+    "en": "tentacle",
+    "faukon": [],
+    "pinji": "persavatan tove chusson, tove anioner tamerion - per identificare ogni tentacolo, ogni compagnia monopolista - to identify each tentacle, each monopolist troupe",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00341",
+    "sh": "chutapais",
+    "it": "estorcere",
+    "en": "to extort",
+    "faukon": [],
+    "pinji": "chutapàis",
+    "falsevion": "ciutapàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00342",
+    "sh": "chutran",
+    "it": "furbo",
+    "en": "clever, smart, cunning, sly",
+    "faukon": [],
+    "pinji": "an chutran gamar - un ragazzo furbo - a clever boy",
+    "falsevion": "ciùtran",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00343",
+    "sh": "chutranàchar",
+    "it": "furbastro",
+    "en": "cunning, sly, weasel",
+    "faukon": [],
+    "pinji": "stin sey sane dapson, chutranàchar? - dove sono i miei soldi, furbastro? - where's my money, weasel?",
+    "falsevion": "ciutranàciar",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00344",
+    "sh": "chutrion",
+    "it": "furbizia",
+    "en": "cleverness, cunning",
+    "faukon": [],
+    "pinji": "chùtrion",
+    "falsevion": "ciùtrion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00345",
+    "sh": "chuvais",
+    "it": "seminare",
+    "en": "raceme",
+    "faukon": [],
+    "pinji": "chuvàis",
+    "falsevion": "ciuvan",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00346",
+    "sh": "chuvan",
+    "it": "grappolo",
+    "en": "bunch, cluster",
+    "faukon": [],
+    "pinji": "an stafili chuvan - un grappolo d'uva - a bunch of grapes",
+    "falsevion": "ciùvàis",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00347",
+    "sh": "chuverian",
+    "it": "seminatore",
+    "en": "sower",
+    "faukon": [],
+    "pinji": "chùverian",
+    "falsevion": "ciùverian",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00348",
+    "sh": "chuvi",
+    "it": "seme",
+    "en": "seed, pip, stone, semen",
+    "faukon": [],
+    "pinji": "chuvi abura - olio di semi - vegetable oil",
+    "falsevion": "ciùvi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00349",
+    "sh": "chuvion",
+    "it": "semina",
+    "en": "sowing",
+    "faukon": [],
+    "pinji": "chùvion",
+    "falsevion": "ciùvion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  },
+  {
+    "id": "daivanC-00350",
+    "sh": "chuzi",
+    "it": "salsa",
+    "en": "sauce",
+    "faukon": [],
+    "pinji": "merezan chuzi - salsa piccante - hot sauce",
+    "falsevion": "ciùsi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanC"
+  }
+]

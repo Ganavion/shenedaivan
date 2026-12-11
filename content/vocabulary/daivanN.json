@@ -1,0 +1,4319 @@
+[
+  {
+    "id": "daivanN-00001",
+    "sh": "na",
+    "it": "ecco",
+    "en": "here",
+    "faukon": [
+      1206,
+      1423,
+      1787
+    ],
+    "pinji": "na kin - ecco qui - here it is\n na tian - ecco là - there it is\n na - ecco - here you are\n na i vaukefàrkos - ecco l'autobus - here's the bus\n na san - eccomi - here I am\n na dozan - ecco perché - that's why",
+    "falsevion": "na",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00002",
+    "sh": "nafàka",
+    "it": "cereale",
+    "en": "cereal",
+    "faukon": [],
+    "pinji": "as an nafàka tuane akamàr val udan kunia - è un cereale molto usato nel nostro Paese - it's a cereal widely used in our country",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00003",
+    "sh": "naga",
+    "it": "coseno",
+    "en": "cosine",
+    "faukon": [],
+    "pinji": "(mat)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00004",
+    "sh": "nagais",
+    "it": "scorrere",
+    "en": "run",
+    "faukon": [
+      809,
+      1086
+    ],
+    "pinji": "nagàis",
+    "falsevion": "nagàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00005",
+    "sh": "nagàr",
+    "it": "scorso",
+    "en": "last",
+    "faukon": [],
+    "pinji": "i for nagàr - il mese scorso - last month",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00006",
+    "sh": "nage",
+    "it": "lungo",
+    "en": "long",
+    "faukon": [
+      823,
+      1749,
+      1842
+    ],
+    "pinji": "tain an nage pochèka - dopo una lunga attesa - after a long wait",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00007",
+    "sh": "nage shuna",
+    "it": "musone",
+    "en": "sulky person",
+    "faukon": [],
+    "pinji": "val i saigon tur hu kipàr betunne, nage shuna - nell'ultimo mese è diventato apatico, musone - over the last month, he's grown listless and moody",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00008",
+    "sh": "nagemirais",
+    "it": "contemplare",
+    "en": "contemplate",
+    "faukon": [],
+    "pinji": "nagemiràis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00009",
+    "sh": "nagemìra",
+    "it": "contemplazione",
+    "en": "contemplation",
+    "faukon": [],
+    "pinji": "do puray - ti inv ito cordialmente ad uynirti a me nella contemplazione dell'infinito - I cordially invite you to join me in contemplation of the infinite",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00010",
+    "sh": "nagenna",
+    "it": "lungo, in",
+    "en": "",
+    "faukon": [
+      90
+    ],
+    "pinji": "nagenna tobi - salto in lungo - long jump",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00011",
+    "sh": "nageven",
+    "it": "lungo, a lungo",
+    "en": "long",
+    "faukon": [],
+    "pinji": "i pochèka tuzukus nageven - l’attesa durò a lungo - it was a long wait",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00012",
+    "sh": "nagi",
+    "it": "lunghezza",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00013",
+    "sh": "nagishan",
+    "it": "magnifico",
+    "en": "",
+    "faukon": [
+      655
+    ],
+    "pinji": "nàgishan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00014",
+    "sh": "nagishaneven",
+    "it": "magnificamente",
+    "en": "",
+    "faukon": [],
+    "pinji": "nagishàneven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00015",
+    "sh": "nagishàni",
+    "it": "magnificenza",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00016",
+    "sh": "naguzais",
+    "it": "consolare",
+    "en": "console",
+    "faukon": [
+      1563
+    ],
+    "pinji": "naguzàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00017",
+    "sh": "nagùza",
+    "it": "consolazione",
+    "en": "consolation",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00018",
+    "sh": "nailon",
+    "it": "nailon",
+    "en": "nylon",
+    "faukon": [],
+    "pinji": "nailon poncha - calze di nailon - nylons, (nylon) stockings_tights",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00019",
+    "sh": "naive",
+    "it": "sodo",
+    "en": "hard",
+    "faukon": [],
+    "pinji": "nàive\n naive tamagon - uova sode - hard-boiled eggs\n ventì u fen! - vieni al sodo! - come to the point!",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00020",
+    "sh": "najika",
+    "it": "eccedenza",
+    "en": "excess",
+    "faukon": [],
+    "pinji": "nàjika\n najika nimòti - bagaglio in eccedenza - excess baggage",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00021",
+    "sh": "najikais",
+    "it": "eccedere",
+    "en": "to exceed",
+    "faukon": [],
+    "pinji": "najikàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00022",
+    "sh": "najikeven",
+    "it": "eccessivamente",
+    "en": "excessively",
+    "faukon": [],
+    "pinji": "najìkeven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00023",
+    "sh": "najikin",
+    "it": "eccessivo",
+    "en": "excessive",
+    "faukon": [],
+    "pinji": "nàjikin",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00024",
+    "sh": "najikon",
+    "it": "eccesso",
+    "en": "excess",
+    "faukon": [],
+    "pinji": "nàjikon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00025",
+    "sh": "nali",
+    "it": "unghia",
+    "en": "nail",
+    "faukon": [],
+    "pinji": "ashi nali - unghia del piede - toenail\n shalle nali - unghia della mano - fingernail",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00026",
+    "sh": "nama",
+    "it": "giudizio",
+    "en": "judgment",
+    "faukon": [
+      1640
+    ],
+    "pinji": "mellin nama - giudizio positivo - positive judgement\n vinte chere - a giudizio di qn - in sb’s opinion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00027",
+    "sh": "namais",
+    "it": "giudicare",
+    "en": "to judge",
+    "faukon": [
+      1693
+    ],
+    "pinji": "namàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00028",
+    "sh": "naman",
+    "it": "allora",
+    "en": "then",
+    "faukon": [
+      7,
+      829,
+      830,
+      831,
+      948,
+      1203,
+      1209,
+      1219,
+      1308,
+      1389,
+      1429,
+      1441,
+      1489,
+      1708,
+      1777
+    ],
+    "pinji": "",
+    "falsevion": "nàman",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00029",
+    "sh": "name",
+    "it": "giudiziario",
+    "en": "judicial",
+    "faukon": [],
+    "pinji": "name pezon - ufficiale giudiziario - bailiff",
+    "falsevion": "nàme",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00030",
+    "sh": "namer",
+    "it": "giudice",
+    "en": "judge",
+    "faukon": [],
+    "pinji": "jara namer - giudice di linea - linesman\n sais namer - essere giudice imparziale - hold the scales even",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00031",
+    "sh": "namerian",
+    "it": "giudice",
+    "en": "judge",
+    "faukon": [],
+    "pinji": "nàmerian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00032",
+    "sh": "nandi",
+    "it": "retto",
+    "en": "honest_upright",
+    "faukon": [],
+    "pinji": "dezerais i nandi don - abbandonare la retta via - to stray from the straight and narrow\n mochais i nandi don - seguire la retta via - to keep to the straight and narrow",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00033",
+    "sh": "nandior",
+    "it": "rettitudine",
+    "en": "",
+    "faukon": [],
+    "pinji": "nàndior",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00034",
+    "sh": "nane",
+    "it": "mai",
+    "en": "never",
+    "faukon": [
+      484,
+      541,
+      549,
+      1161,
+      1182,
+      1250,
+      1320,
+      1335,
+      1350,
+      1545,
+      1738
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00035",
+    "sh": "nanetizàr",
+    "it": "inaudito",
+    "en": "unheard-of_unprecedented",
+    "faukon": [],
+    "pinji": "su nanetizàr! - è inaudito! - it's outrageous!",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00036",
+    "sh": "nasa",
+    "it": "teoria",
+    "en": "theory",
+    "faukon": [],
+    "pinji": "shidin nasa - teoria relazionale - relational theory",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00037",
+    "sh": "nasais",
+    "it": "teorizzare",
+    "en": "",
+    "faukon": [],
+    "pinji": "nasàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00038",
+    "sh": "nasan",
+    "it": "teorema",
+    "en": "theorem",
+    "faukon": [],
+    "pinji": "mikonor nasan - teorema del campionamento - sampling theorem",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00039",
+    "sh": "nase",
+    "it": "della teoria",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00040",
+    "sh": "naseven",
+    "it": "teoricamente",
+    "en": "in theory",
+    "faukon": [],
+    "pinji": "nàseven\n i juvi su naseven mate - l’idea è teoricamente giusta - the idea is justified in theory",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00041",
+    "sh": "nashi",
+    "it": "pera",
+    "en": "pear",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00042",
+    "sh": "nashipuna",
+    "it": "pero",
+    "en": "pear (tree)",
+    "faukon": [],
+    "pinji": "nashipùna\n da nashi (pera) puna (albero)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00043",
+    "sh": "nashipunavar",
+    "it": "perèto",
+    "en": "",
+    "faukon": [],
+    "pinji": "nashipùnavar\n da nashi (pera) puna (albero) var",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00044",
+    "sh": "nashutan",
+    "it": "coperta",
+    "en": "blanket",
+    "faukon": [
+      213,
+      1636
+    ],
+    "pinji": "nàshutan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00045",
+    "sh": "nasi",
+    "it": "teorico",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00046",
+    "sh": "nastupais",
+    "it": "avanzare",
+    "en": "",
+    "faukon": [],
+    "pinji": "nastupàis\n (mil)",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00047",
+    "sh": "nastupion",
+    "it": "avanzata",
+    "en": "",
+    "faukon": [],
+    "pinji": "nàstupion\n (mil)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00048",
+    "sh": "natùma",
+    "it": "dattero",
+    "en": "date",
+    "faukon": [],
+    "pinji": "deri natùma - dattero di mare - razor-clam",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00049",
+    "sh": "natùme finika",
+    "it": "palma da datteri",
+    "en": "",
+    "faukon": [],
+    "pinji": "natùme fìnika",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00050",
+    "sh": "nauta",
+    "it": "obbligo_costrizione",
+    "en": "obligation_compulsion",
+    "faukon": [],
+    "pinji": "nauta ril - età dell'obbligo - ",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00051",
+    "sh": "nautais",
+    "it": "costringere_obbligare",
+    "en": "to oblige_compel",
+    "faukon": [
+      1547
+    ],
+    "pinji": "nautàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00052",
+    "sh": "nauti",
+    "it": "ceci",
+    "en": "chick-peas",
+    "faukon": [],
+    "pinji": "nàuti",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00053",
+    "sh": "navàute",
+    "it": "ebbene",
+    "en": "well (then)",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "con"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00054",
+    "sh": "naveneven",
+    "it": "ingenuamente",
+    "en": "naively",
+    "faukon": [],
+    "pinji": "navèneven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00055",
+    "sh": "naverais",
+    "it": "certificare",
+    "en": "certify",
+    "faukon": [],
+    "pinji": "naveràis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00056",
+    "sh": "navereven",
+    "it": "certamente",
+    "en": "surely",
+    "faukon": [],
+    "pinji": "navèreven\n hu sàr navereven kin - è stato sicuramente qui - he’s definitely been here",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00057",
+    "sh": "navèna",
+    "it": "ingenuità",
+    "en": "naivety",
+    "faukon": [],
+    "pinji": "tehen as an navèna - questa è un’ingenuità - that’s completely naive",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00058",
+    "sh": "navène",
+    "it": "ingenuo",
+    "en": "naive",
+    "faukon": [],
+    "pinji": "as tuan navène - è molto ingenua - she’s very naive\n en fì i navène, tudàl tomo nefer un duz falay - non fare l’ingenuo, sai benissimo di cosa parlo - don’t act the innocent, you know perfecty well what I’m talking about\n keman fàl satan teme navène? - come fai ad essere così ingenuo? - how can you be so naive?",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00059",
+    "sh": "navère",
+    "it": "certo",
+    "en": "certain",
+    "faukon": [
+      1710,
+      1711
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00060",
+    "sh": "navèri",
+    "it": "certificato",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00061",
+    "sh": "navèria",
+    "it": "certificazione",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00062",
+    "sh": "navèrion",
+    "it": "certezza",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00063",
+    "sh": "navika",
+    "it": "abilità",
+    "en": "",
+    "faukon": [],
+    "pinji": "nàvika",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00064",
+    "sh": "navikais",
+    "it": "abilitare",
+    "en": "",
+    "faukon": [],
+    "pinji": "navikàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00065",
+    "sh": "navikan",
+    "it": "abile",
+    "en": "",
+    "faukon": [],
+    "pinji": "nàvikan",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00066",
+    "sh": "navikeven",
+    "it": "abilmente",
+    "en": "",
+    "faukon": [],
+    "pinji": "navìkeven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00067",
+    "sh": "navikur",
+    "it": "abilitazione",
+    "en": "",
+    "faukon": [],
+    "pinji": "nàvikur",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00068",
+    "sh": "navoda",
+    "it": "alluvione",
+    "en": "flood",
+    "faukon": [],
+    "pinji": "nàvoda",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00069",
+    "sh": "navode",
+    "it": "alluvionale",
+    "en": "alluvial",
+    "faukon": [],
+    "pinji": "nàvode\n navode falagon - terreno alluvionale - alluvial soil",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00070",
+    "sh": "nazi",
+    "it": "noce di cocco",
+    "en": "coconut",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00071",
+    "sh": "ne (sain)",
+    "it": "lettera n",
+    "en": "letter n",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00072",
+    "sh": "neba",
+    "it": "signora",
+    "en": "lady",
+    "faukon": [],
+    "pinji": "as an jende neba - è una vera signora - she's a real lady\n as an tuan shilive neba - è una signora molto simpatica - she's a very nice lady\n kereshevin dan an neba - ti cercava una signora - there was a lady looking for you",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00073",
+    "sh": "nebar",
+    "it": "signore",
+    "en": "sir",
+    "faukon": [
+      749,
+      1894,
+      1912
+    ],
+    "pinji": "nobile",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00074",
+    "sh": "nebànkur",
+    "it": "sarcofago",
+    "en": "sarcophagus",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00075",
+    "sh": "nebenècher",
+    "it": "signore iddio",
+    "en": "",
+    "faukon": [
+      715
+    ],
+    "pinji": "da nebar (signore) nècher (dio)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00076",
+    "sh": "necher",
+    "it": "dio",
+    "en": "god",
+    "faukon": [
+      714
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00077",
+    "sh": "nedan",
+    "it": "prezzo",
+    "en": "price",
+    "faukon": [
+      1654
+    ],
+    "pinji": "i gazorin nedan hu mellàr - il prezzo della benzina è aumentato - the price of petrol has gone up\n rena supun nedan - margine sul prezzo - mark-up\n stauan nedan - prezzo fisso - fixed price",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00078",
+    "sh": "nedokais",
+    "it": "andare a letto",
+    "en": "go to bed",
+    "faukon": [
+      898
+    ],
+    "pinji": "nedokàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00079",
+    "sh": "nedokon",
+    "it": "letto",
+    "en": "bed",
+    "faukon": [
+      205,
+      324,
+      337,
+      350,
+      982,
+      1696,
+      1865
+    ],
+    "pinji": "nèdokon\n kume nedokon - lettino da spiaggia - sunbed\n sevin aplòne shar i nedokon - era distesa sul letto - she was lying on the bed",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00080",
+    "sh": "nedokon tachàn",
+    "it": "divanoletto",
+    "en": "",
+    "faukon": [],
+    "pinji": "da nedokon (letto) tachàn (divano)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00081",
+    "sh": "nefais",
+    "it": "far bene",
+    "en": "to do good",
+    "faukon": [],
+    "pinji": "bizay nefatan a chervefay - provo a far bene e faccio male - I try and do good, I do bad\n pun en nefais u i kodomon - potrebbe non far bene al bambino - it might not be good for the baby\n teme somo flama en pu nefais - così tanto caffè non può far bene - so much coffee can't be good",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00082",
+    "sh": "nefas",
+    "it": "nipote",
+    "en": "nephew, niece",
+    "faukon": [],
+    "pinji": "di zio",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00083",
+    "sh": "nefer",
+    "it": "bene",
+    "en": "well",
+    "faukon": [
+      7,
+      225,
+      560,
+      859,
+      984,
+      1139,
+      1270,
+      1288,
+      1327,
+      1328,
+      1330,
+      1338,
+      1442,
+      1470,
+      1520,
+      1528,
+      1603,
+      1607,
+      1708,
+      1746,
+      1860,
+      1883,
+      1911
+    ],
+    "pinji": "nefer, dill - va bene, affare fatto - all right, you have a deal",
+    "falsevion": "néfer",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00084",
+    "sh": "nefer",
+    "it": "ok",
+    "en": "ok",
+    "faukon": [
+      1339
+    ],
+    "pinji": "",
+    "falsevion": "néfer",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00085",
+    "sh": "neferpul",
+    "it": "benissimo",
+    "en": "very well",
+    "faukon": [],
+    "pinji": "néferpul",
+    "falsevion": "néferpul",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00086",
+    "sh": "neferpul",
+    "it": "ottimo",
+    "en": "excellent, very good",
+    "faukon": [
+      1890
+    ],
+    "pinji": "néferpul\n i puze taban hu sàr neferpul - la cena è stata ottima - the dinner was delicious\n neferpul eremonà - risultati ottimi - excellent results",
+    "falsevion": "néferpul",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00087",
+    "sh": "nefes",
+    "it": "nipote",
+    "en": "niece",
+    "faukon": [],
+    "pinji": "f (di zio)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00088",
+    "sh": "nefia",
+    "it": "nipoti",
+    "en": "nephews",
+    "faukon": [],
+    "pinji": "nèfia\n di zio",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00089",
+    "sh": "nefis",
+    "it": "nipote",
+    "en": "nephew",
+    "faukon": [],
+    "pinji": "m (di zio)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00090",
+    "sh": "nefon",
+    "it": "sfondo",
+    "en": "background",
+    "faukon": [],
+    "pinji": "no ven as olan i nefon pon cher dion duz - ma quello è solo lo sfondo per qualche altra cosa - but that's only a backdrop to something else",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00091",
+    "sh": "neja",
+    "it": "dolce",
+    "en": "dessert",
+    "faukon": [
+      1357
+    ],
+    "pinji": "nèja",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00092",
+    "sh": "nejais",
+    "it": "dolcificare",
+    "en": "to sweeten, edulcorate",
+    "faukon": [],
+    "pinji": "nejàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00093",
+    "sh": "nejan",
+    "it": "torta",
+    "en": "cake",
+    "faukon": [],
+    "pinji": "vuzì i nejan pan i pechon - metti la torta nel forno - put the cake in the oven",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00094",
+    "sh": "neje",
+    "it": "dolce",
+    "en": "sweet",
+    "faukon": [
+      490,
+      651
+    ],
+    "pinji": "frenvay i neje fal un i fuinshò - diffondo la dolce parola del Vangelo - just spreading the sweet word of the gospel",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00095",
+    "sh": "nejer",
+    "it": "dolcificante",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00096",
+    "sh": "nejeven",
+    "it": "dolcemente",
+    "en": "sweetly",
+    "faukon": [
+      491
+    ],
+    "pinji": "nèjeven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00097",
+    "sh": "neji",
+    "it": "vite (mec)",
+    "en": "screw",
+    "faukon": [],
+    "pinji": "bevèga neji - vite senza fine - endless screw\n neji hemis - maschio della vite - screw tap\n neji mavàshi - giro di vite - turn of the screw\n neji vuloman - tappo a vite - screw(-on) cap_top",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00098",
+    "sh": "nejirais",
+    "it": "storcere",
+    "en": "",
+    "faukon": [],
+    "pinji": "nejiràis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00099",
+    "sh": "nejìri",
+    "it": "storto",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00100",
+    "sh": "nejìrion",
+    "it": "smorfia",
+    "en": "grimace_simpering",
+    "faukon": [
+      1822
+    ],
+    "pinji": "an nejirion kurushi - una smorfia di dolore - a grimace of pain",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00101",
+    "sh": "neka",
+    "it": "assassinio",
+    "en": "murder",
+    "faukon": [],
+    "pinji": "neka val i Orient-Express - assassinio sull'Orient-Express - murder on the Orient-Express",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00102",
+    "sh": "nekais",
+    "it": "assassinare",
+    "en": "to murder",
+    "faukon": [],
+    "pinji": "nekàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00103",
+    "sh": "neker",
+    "it": "assassino",
+    "en": "killer",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00104",
+    "sh": "nekerian",
+    "it": "assassino_killer",
+    "en": "murderer_killer",
+    "faukon": [],
+    "pinji": "nèkerian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00105",
+    "sh": "nekon",
+    "it": "gatto",
+    "en": "cat",
+    "faukon": [
+      688,
+      1774
+    ],
+    "pinji": "dianne nekon - gatto delle nevi - snowcat\n nekon da jon kaula - gatto a nove code - cat-o’-nine-tails\n sa nekon - gatto - tomcat\n va nekon - gatta - she-cat\n yabane nekon - gatto selvatico - wildcat",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00106",
+    "sh": "nekon sakàna",
+    "it": "pesce gatto",
+    "en": "catfish",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00107",
+    "sh": "nekonais",
+    "it": "sgattaiolare",
+    "en": "",
+    "faukon": [],
+    "pinji": "nekonàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00108",
+    "sh": "nekonàrion",
+    "it": "cuccia",
+    "en": "",
+    "faukon": [],
+    "pinji": "per gatti",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00109",
+    "sh": "nekonsaliter",
+    "it": "trasportino",
+    "en": "",
+    "faukon": [],
+    "pinji": "nekonsàliter, da nekon (gatto) saliter (trasportino)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00110",
+    "sh": "nekonvais",
+    "it": "gattonare",
+    "en": "crawl",
+    "faukon": [],
+    "pinji": "nekonvàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00111",
+    "sh": "nekonvaza",
+    "it": "miagolio",
+    "en": "meow",
+    "faukon": [],
+    "pinji": "nekonvàza",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00112",
+    "sh": "nekonvazais",
+    "it": "miagolare",
+    "en": "meow",
+    "faukon": [],
+    "pinji": "nekonvazàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00113",
+    "sh": "neksa",
+    "it": "campionato",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00114",
+    "sh": "nekse",
+    "it": "da campione, del campione",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00115",
+    "sh": "neksi",
+    "it": "campione",
+    "en": "champion",
+    "faukon": [],
+    "pinji": "kipsi neksi - campione del mondo - world champion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00116",
+    "sh": "nekuan",
+    "it": "malamente",
+    "en": "",
+    "faukon": [],
+    "pinji": "nèkuan",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00117",
+    "sh": "nenda",
+    "it": "umidità",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00118",
+    "sh": "nendais",
+    "it": "umidificare",
+    "en": "",
+    "faukon": [],
+    "pinji": "nendàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00119",
+    "sh": "nende",
+    "it": "umido",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00120",
+    "sh": "nendechain",
+    "it": "igrometro",
+    "en": "",
+    "faukon": [],
+    "pinji": "nendechàin, da nende (umido) chain (misuratore)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00121",
+    "sh": "nender",
+    "it": "umidificatore",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00122",
+    "sh": "nentàn",
+    "it": "torrone",
+    "en": "kind of nougat",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00123",
+    "sh": "nepais",
+    "it": "amare",
+    "en": "to fuck",
+    "faukon": [
+      722
+    ],
+    "pinji": "nepàis\n fisico",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00124",
+    "sh": "nepsi",
+    "it": "cratere",
+    "en": "crater",
+    "faukon": [],
+    "pinji": "kerevais pan i nepsi - scendere nel cratere - to descend into the crater",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00125",
+    "sh": "nepunas",
+    "it": "commesso_a",
+    "en": "clerc",
+    "faukon": [],
+    "pinji": "nepunes - commessa - sales girl\n nepunis - commesso - shop assistant",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00126",
+    "sh": "nepur",
+    "it": "amore",
+    "en": "love",
+    "faukon": [],
+    "pinji": "fisico",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00127",
+    "sh": "nepurùnda",
+    "it": "sexy",
+    "en": "sexy",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00128",
+    "sh": "nera",
+    "it": "crescita",
+    "en": "growth",
+    "faukon": [],
+    "pinji": "nera foron - tasso di crescita - growth rate",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00129",
+    "sh": "nerais",
+    "it": "crescere",
+    "en": "grow",
+    "faukon": [
+      1536,
+      1784
+    ],
+    "pinji": "neràis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00130",
+    "sh": "neransan",
+    "it": "crescente",
+    "en": "growing",
+    "faukon": [],
+    "pinji": "nèransan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00131",
+    "sh": "neranse",
+    "it": "crescente",
+    "en": "growing",
+    "faukon": [],
+    "pinji": "nèranse",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00132",
+    "sh": "neri",
+    "it": "adulto",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00133",
+    "sh": "neser",
+    "it": "fiamma",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00134",
+    "sh": "neserais",
+    "it": "infiammare",
+    "en": "",
+    "faukon": [],
+    "pinji": "neseràis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00135",
+    "sh": "neserunpor",
+    "it": "infiammabile",
+    "en": "",
+    "faukon": [],
+    "pinji": "neserùnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00136",
+    "sh": "neshan",
+    "it": "neppure,neanche,nemmeno",
+    "en": "neither,nor",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv",
+      "con"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00137",
+    "sh": "neskuvais",
+    "it": "innestare",
+    "en": "",
+    "faukon": [],
+    "pinji": "neskuvàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00138",
+    "sh": "neskuvan",
+    "it": "innesto",
+    "en": "",
+    "faukon": [],
+    "pinji": "nèskuvan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00139",
+    "sh": "nesor",
+    "it": "infiammazione",
+    "en": "inflammation",
+    "faukon": [],
+    "pinji": "nèsor",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00140",
+    "sh": "nespera",
+    "it": "nespola",
+    "en": "medlar",
+    "faukon": [],
+    "pinji": "nèspera",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00141",
+    "sh": "nesur",
+    "it": "trono",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00142",
+    "sh": "nete",
+    "it": "interiore",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "nete",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00143",
+    "sh": "netenbais",
+    "it": "conturbare",
+    "en": "",
+    "faukon": [],
+    "pinji": "netenbàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00144",
+    "sh": "netenber",
+    "it": "conturbante",
+    "en": "",
+    "faukon": [],
+    "pinji": "nètenber",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00145",
+    "sh": "netimais",
+    "it": "stendere",
+    "en": "",
+    "faukon": [],
+    "pinji": "netimàis",
+    "falsevion": "netimàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00146",
+    "sh": "netimemàr",
+    "it": "steso",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00147",
+    "sh": "neva",
+    "it": "nuovo",
+    "en": "new",
+    "faukon": [],
+    "pinji": "duz assu un neva? - cosa c'è di nuovo? - what's new?",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00148",
+    "sh": "neve",
+    "it": "nuovo",
+    "en": "new",
+    "faukon": [],
+    "pinji": "an per un neve cheruzion - una casa di nuova costruzione - a newly-built house",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00149",
+    "sh": "nevita",
+    "it": "meraviglia",
+    "en": "",
+    "faukon": [],
+    "pinji": "nèvita",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00150",
+    "sh": "nevitais",
+    "it": "meravigliare",
+    "en": "",
+    "faukon": [],
+    "pinji": "nevitàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00151",
+    "sh": "nevite",
+    "it": "meraviglioso",
+    "en": "wonderful",
+    "faukon": [],
+    "pinji": "nèvite",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00152",
+    "sh": "neviter",
+    "it": "meraviglioso",
+    "en": "",
+    "faukon": [],
+    "pinji": "nèviter",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00153",
+    "sh": "neviteven",
+    "it": "meravigliosamente",
+    "en": "",
+    "faukon": [],
+    "pinji": "nevìteven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00154",
+    "sh": "neza",
+    "it": "massa",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "nesa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00155",
+    "sh": "nezais",
+    "it": "pesare",
+    "en": "",
+    "faukon": [
+      316
+    ],
+    "pinji": "nezàis",
+    "falsevion": "nesàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00156",
+    "sh": "neze",
+    "it": "pesante",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "nese",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00157",
+    "sh": "nezeven",
+    "it": "pesantemente",
+    "en": "",
+    "faukon": [],
+    "pinji": "nèzeven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00158",
+    "sh": "nezi",
+    "it": "peso",
+    "en": "weight",
+    "faukon": [],
+    "pinji": "nezi vanchi - lancio del peso - the shot put\n saman nezi hu mellàr - sono aumentato di peso - I put on weight",
+    "falsevion": "nesi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00159",
+    "sh": "nezivais",
+    "it": "appesantire",
+    "en": "",
+    "faukon": [],
+    "pinji": "nezivàis",
+    "falsevion": "nezivàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00160",
+    "sh": "Nibiruan",
+    "it": "Nibiru",
+    "en": "Nibiru",
+    "faukon": [],
+    "pinji": "Nibìruan",
+    "falsevion": "",
+    "grammarTypes": [
+      "geo"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00161",
+    "sh": "niffi",
+    "it": "battuta",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00162",
+    "sh": "nika",
+    "it": "ginocchio",
+    "en": "knee",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "nika",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00163",
+    "sh": "nikafion",
+    "it": "ginocchiata",
+    "en": "knee",
+    "faukon": [
+      1696,
+      1815
+    ],
+    "pinji": "nìkafion",
+    "falsevion": "nika",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00164",
+    "sh": "nikais",
+    "it": "inginocchiarsi",
+    "en": "kneel",
+    "faukon": [],
+    "pinji": "nikàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00165",
+    "sh": "nikial",
+    "it": "inginocchiatoio",
+    "en": "prie-dieu",
+    "faukon": [],
+    "pinji": "no varon lon talàl nikial? - ma perché lo chiami inginocchiatoio? - but why do you call it a kneeler",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00166",
+    "sh": "nikuyan",
+    "it": "macellaio",
+    "en": "butcher",
+    "faukon": [],
+    "pinji": "nìkuyan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00167",
+    "sh": "nikuyanfan",
+    "it": "macelleria",
+    "en": "butcher's",
+    "faukon": [],
+    "pinji": "nìkuyanfàn\n vuy pan nikuyanfan - sono andato in macelleria - I went to the butcher's",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00168",
+    "sh": "nimma",
+    "it": "incarico",
+    "en": "task",
+    "faukon": [],
+    "pinji": "an uran nimma - un incarico importante - an important job\n pon nimma un chere - per incarico di qn - on sb’s behalf",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00169",
+    "sh": "nimmafais",
+    "it": "incaricare",
+    "en": "to ask sb to do sth",
+    "faukon": [],
+    "pinji": "nimmafàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00170",
+    "sh": "nimmavais",
+    "it": "ricoprire l’incarico di",
+    "en": "",
+    "faukon": [],
+    "pinji": "nimmavàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00171",
+    "sh": "nimon",
+    "it": "ruolo",
+    "en": "role",
+    "faukon": [],
+    "pinji": "val shor shetèr an uran nimon - in futuro giocherai un ruolo importante - you’ve an important part to play in the futur",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00172",
+    "sh": "nimotarion",
+    "it": "deposito bagaglio",
+    "en": "left-luggage office",
+    "faukon": [],
+    "pinji": "nimotàrion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00173",
+    "sh": "nimotual",
+    "it": "bagagliaio",
+    "en": "boot_trunk",
+    "faukon": [],
+    "pinji": "nìmotual\n vuzun pàl i shanta pan i nimotual - puoi mettere la valigia nel bagagliaio - you can put your case in the boot",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00174",
+    "sh": "nimòti",
+    "it": "bagaglio",
+    "en": "luggage",
+    "faukon": [
+      166,
+      204,
+      397,
+      1022
+    ],
+    "pinji": "najika nimòti - bagaglio in eccedenza - excess baggage\n shalle nimòti - bagaglio a mano - hand luggage",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00175",
+    "sh": "ninda",
+    "it": "pane",
+    "en": "bread",
+    "faukon": [
+      1826
+    ],
+    "pinji": "sumàl kuan i ninda sùn juba? - pensi che il pane sia sufficiente? - do you think there’s enough bread?",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00176",
+    "sh": "nindafan",
+    "it": "panetteria",
+    "en": "bakery",
+    "faukon": [],
+    "pinji": "nìndafan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00177",
+    "sh": "nindafur",
+    "it": "fornaio",
+    "en": "bakery",
+    "faukon": [],
+    "pinji": "nìndafan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00178",
+    "sh": "ninde",
+    "it": "di pane",
+    "en": "bread",
+    "faukon": [],
+    "pinji": "ninde ganjini - scarpetta - bread-dipping",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00179",
+    "sh": "nindemaksa",
+    "it": "mollica",
+    "en": "crumbs",
+    "faukon": [],
+    "pinji": "nindemàksa",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00180",
+    "sh": "ninder",
+    "it": "panettiere",
+    "en": "baker",
+    "faukon": [],
+    "pinji": "falun shèan gi i ninder - vorrei parlare col panettiere - I need to talk to the baker",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00181",
+    "sh": "ninka",
+    "it": "omologazione",
+    "en": "approval, sanction, ratification",
+    "faukon": [],
+    "pinji": "ninka sami - numero di omologazione - approval number",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00182",
+    "sh": "ninkais",
+    "it": "omologare",
+    "en": "to approve, sanction, ratify",
+    "faukon": [],
+    "pinji": "ninkàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00183",
+    "sh": "ninva",
+    "it": "ninna nanna",
+    "en": "lullaby",
+    "faukon": [],
+    "pinji": "ma, suà jallì an ninva - mamma, cantami una ninna nanna - mum, sing for me lullaby",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00184",
+    "sh": "nipais",
+    "it": "inseguire",
+    "en": "send after",
+    "faukon": [
+      1460
+    ],
+    "pinji": "nipàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00185",
+    "sh": "niper",
+    "it": "inseguitore",
+    "en": "pursuer",
+    "faukon": [],
+    "pinji": "i chaui niper - l'inseguitore del vento - the wind chaser",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00186",
+    "sh": "nipon",
+    "it": "inseguimento",
+    "en": "pursuit",
+    "faukon": [],
+    "pinji": "nipon ashìra - gara di inseguimento - pursuit (race)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00187",
+    "sh": "Nippon",
+    "it": "Giappone",
+    "en": "Japan",
+    "faukon": [],
+    "pinji": "viàr pan Nippon tehen melan - andremo in Giappone quest'estate - we're going to japan thios summer",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00188",
+    "sh": "nippone",
+    "it": "giapponese",
+    "en": "Japanese",
+    "faukon": [],
+    "pinji": "nìppone",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00189",
+    "sh": "nipponèmi",
+    "it": "giapponese",
+    "en": "Japanese",
+    "faukon": [],
+    "pinji": "lingua",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00190",
+    "sh": "nipponi",
+    "it": "giapponese",
+    "en": "Japanese",
+    "faukon": [],
+    "pinji": "nìpponi",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00191",
+    "sh": "niprian",
+    "it": "fastidio",
+    "en": "bother, trouble",
+    "faukon": [],
+    "pinji": "nìprian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00192",
+    "sh": "niprianais",
+    "it": "infastidire",
+    "en": "to bother, annoy",
+    "faukon": [],
+    "pinji": "niprianàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00193",
+    "sh": "nipriankama",
+    "it": "fastidioso",
+    "en": "annoying, disturbing, troublesome, bothersome",
+    "faukon": [],
+    "pinji": "nipriankàma",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00194",
+    "sh": "nipriankame",
+    "it": "fastidiosamente",
+    "en": "annoying, disturbing, troublesome, bothersome",
+    "faukon": [],
+    "pinji": "nipriankàme",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00195",
+    "sh": "nirva",
+    "it": "cuscino",
+    "en": "pillow",
+    "faukon": [
+      213
+    ],
+    "pinji": "feni nirva - cuscino di fiori - wreath",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00196",
+    "sh": "nirves",
+    "it": "romanzo",
+    "en": "novel",
+    "faukon": [],
+    "pinji": "sheday supuntovi nirvesà - leggo soprattutto romanzi - I mainly read novels",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00197",
+    "sh": "nirvesais",
+    "it": "romanzare",
+    "en": "to romanticize",
+    "faukon": [],
+    "pinji": "nirvesàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00198",
+    "sh": "nirveser",
+    "it": "romanziere",
+    "en": "novelist",
+    "faukon": [],
+    "pinji": "nìrveser",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00199",
+    "sh": "niska",
+    "it": "scarsezza",
+    "en": "shortage_lack",
+    "faukon": [],
+    "pinji": "niska un anti jambo - scarsezza di materie prime - scarcity of raw materials ",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00200",
+    "sh": "niskais",
+    "it": "scarseggiare",
+    "en": "to be scarce_lacking",
+    "faukon": [],
+    "pinji": "niskàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00201",
+    "sh": "niskeven",
+    "it": "scarsamente",
+    "en": "poorly, sparsely",
+    "faukon": [],
+    "pinji": "chumeven_niskeven metulemàr",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00202",
+    "sh": "niski",
+    "it": "scarso",
+    "en": "poor_lean",
+    "faukon": [],
+    "pinji": "niski senunpora - scarsa visibilità - poor visibility",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00203",
+    "sh": "nivajan",
+    "it": "muratore",
+    "en": "mason, builder",
+    "faukon": [],
+    "pinji": "cho venchel hevin fàr i nivajan - da giovane aveva fatto il muratore - he'd been a mason when he was young",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00204",
+    "sh": "no",
+    "it": "ma",
+    "en": "but",
+    "faukon": [
+      556,
+      988,
+      993,
+      1495,
+      1500,
+      1555,
+      1578,
+      1582,
+      1631,
+      1863
+    ],
+    "pinji": "no jendeven? - ma davvero? - really?",
+    "falsevion": "",
+    "grammarTypes": [
+      "con"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00205",
+    "sh": "Nobel",
+    "it": "Nobel",
+    "en": "Nobel",
+    "faukon": [],
+    "pinji": "Nobel haksoni - premio Nobel - Nobel prize",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00206",
+    "sh": "noche",
+    "it": "di campagna",
+    "en": "rural",
+    "faukon": [],
+    "pinji": "noche lauta - gente di campagna - rural people",
+    "falsevion": "noce",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00207",
+    "sh": "nochi",
+    "it": "campagna",
+    "en": "country",
+    "faukon": [],
+    "pinji": "ankais nochi val - vivere in campagna - to live in the country\n vais pan nocha - andare in campagna - to go to the country",
+    "falsevion": "noci",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00208",
+    "sh": "nochisavauka",
+    "it": "campagnolo m",
+    "en": "countryman",
+    "faukon": [],
+    "pinji": "nochisavàuka, da nochi (campagna) sa (maschile) vauka (persona)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00209",
+    "sh": "nochisèta",
+    "it": "campagnola",
+    "en": "countrywoman",
+    "faukon": [],
+    "pinji": "nochivàuka, da nochi (campagna) seta (donna)",
+    "falsevion": "nocissèta",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00210",
+    "sh": "nochivauka",
+    "it": "campagnolo",
+    "en": "country(wo)man",
+    "faukon": [],
+    "pinji": "nochivàuka, da nochi (campagna) vauka (persona)",
+    "falsevion": "nocivauka",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00211",
+    "sh": "noda",
+    "it": "gola",
+    "en": "throat",
+    "faukon": [],
+    "pinji": "saman noda as suko - la mia gola è secca - my throat is dry",
+    "falsevion": "noda",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00212",
+    "sh": "nodachur",
+    "it": "mal di gola",
+    "en": "sore throat",
+    "faukon": [],
+    "pinji": "nòdachur",
+    "falsevion": "noda",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00213",
+    "sh": "node",
+    "it": "gola, di",
+    "en": "throat",
+    "faukon": [],
+    "pinji": "node chervian - mal di gola - sore throat",
+    "falsevion": "node",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00214",
+    "sh": "nodòre",
+    "it": "notarile",
+    "en": "notarial",
+    "faukon": [],
+    "pinji": "eton nodòre vakala - per delega notarile - through a solicitor\n nodòre benkarion - studio notarile - notary’s office\n nodòre bunshor - atto notarile - legal document",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00215",
+    "sh": "nodòri",
+    "it": "notaio",
+    "en": "notary",
+    "faukon": [],
+    "pinji": "an klarakama nodòri - un famoso notaio - a famous notary",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00216",
+    "sh": "nokorais",
+    "it": "residuare",
+    "en": "that remains",
+    "faukon": [],
+    "pinji": "nokoràis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00217",
+    "sh": "nokore",
+    "it": "residuale",
+    "en": "residual",
+    "faukon": [],
+    "pinji": "nòkore",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00218",
+    "sh": "nokori",
+    "it": "residuo",
+    "en": "remainder",
+    "faukon": [],
+    "pinji": "nòkori",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00219",
+    "sh": "nolimais",
+    "it": "illuminare",
+    "en": "enlighten",
+    "faukon": [
+      234
+    ],
+    "pinji": "nolimàis\n spirito",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00220",
+    "sh": "noliman",
+    "it": "illuminato",
+    "en": "enlightened",
+    "faukon": [],
+    "pinji": "nòliman\n spirito",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00221",
+    "sh": "nolimon",
+    "it": "illuminazione",
+    "en": "enlightenment",
+    "faukon": [],
+    "pinji": "nòlimon\n spirito",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00222",
+    "sh": "nolimonfan",
+    "it": "illuminazione",
+    "en": "light fittings",
+    "faukon": [],
+    "pinji": "nòlimonfàn",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00223",
+    "sh": "noma",
+    "it": "bevuta",
+    "en": "drink",
+    "faukon": [],
+    "pinji": "fais an (sulon) noma - farde una (bella) bevuta - to have a booze-up",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00224",
+    "sh": "nomais",
+    "it": "bere",
+    "en": "drink",
+    "faukon": [
+      996
+    ],
+    "pinji": "cheri nomatan? - vuoi bere qc? - would you like sth to drink?",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00225",
+    "sh": "noman",
+    "it": "sacro",
+    "en": "holy",
+    "faukon": [],
+    "pinji": "noman chendòra - musica sacra - church music",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00226",
+    "sh": "nomanfais",
+    "it": "sacrificare",
+    "en": "sacrifice",
+    "faukon": [],
+    "pinji": "nomanfàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00227",
+    "sh": "nomanfion",
+    "it": "sacrificio",
+    "en": "sacrifice",
+    "faukon": [],
+    "pinji": "nòmanfion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00228",
+    "sh": "nomanne",
+    "it": "sacrosanto",
+    "en": "sacrosanct",
+    "faukon": [],
+    "pinji": "nomànne",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00229",
+    "sh": "nomanta",
+    "it": "santo",
+    "en": "saint",
+    "faukon": [],
+    "pinji": "nomànta",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00230",
+    "sh": "nomantais",
+    "it": "santificare",
+    "en": "sanctify",
+    "faukon": [],
+    "pinji": "nomantàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00231",
+    "sh": "nomante",
+    "it": "santo",
+    "en": "saint",
+    "faukon": [],
+    "pinji": "nomànte",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00232",
+    "sh": "nomanti",
+    "it": "santità",
+    "en": "sanctity",
+    "faukon": [],
+    "pinji": "nomànti",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00233",
+    "sh": "nomantian",
+    "it": "santificazione",
+    "en": "sanctifying",
+    "faukon": [],
+    "pinji": "nomàntian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00234",
+    "sh": "nomanvais",
+    "it": "sacrificarsi",
+    "en": "sacrifice oneself",
+    "faukon": [],
+    "pinji": "nomanvàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00235",
+    "sh": "nomasais",
+    "it": "premere_pigiare",
+    "en": "press",
+    "faukon": [],
+    "pinji": "nomasàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00236",
+    "sh": "nomasan",
+    "it": "pressione",
+    "en": "pressure",
+    "faukon": [
+      442
+    ],
+    "pinji": "nòmasan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00237",
+    "sh": "nomasanchain",
+    "it": "barometro",
+    "en": "barometer",
+    "faukon": [],
+    "pinji": "nomasanchàin, da nomasan (pressione) chain (misuratore)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00238",
+    "sh": "nomase",
+    "it": "barico",
+    "en": "pressure",
+    "faukon": [],
+    "pinji": "nòmase",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00239",
+    "sh": "nomàrion",
+    "it": "sala dove si beve",
+    "en": "watering hole",
+    "faukon": [],
+    "pinji": "rekay an vaute nomarion - conosco un buco dove si beve bene - I know a good watering hole",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00240",
+    "sh": "nomer",
+    "it": "bevitore",
+    "en": "drinker",
+    "faukon": [],
+    "pinji": "tuday kuan en sàl an nomer, dakon kibay kuan i viza vu nefer - so che non sei un bevitore, quindi spero che l'acqua vada bene - I know you're not a drinking man, so I hope water's okay",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00241",
+    "sh": "nomerian",
+    "it": "bevitore",
+    "en": "heavy drinker",
+    "faukon": [],
+    "pinji": "nòmerian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00242",
+    "sh": "nometais",
+    "it": "sorseggiare",
+    "en": "sip",
+    "faukon": [],
+    "pinji": "nometàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00243",
+    "sh": "nomètan",
+    "it": "sorso",
+    "en": "sip",
+    "faukon": [],
+    "pinji": "shàl an nomètan? - vuoi un sorso? - do you want a sip?",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00244",
+    "sh": "nomi",
+    "it": "san,santo",
+    "en": "saint",
+    "faukon": [
+      199,
+      200,
+      201
+    ],
+    "pinji": "nomi sora! - santo cielo! - good Heavens!",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00245",
+    "sh": "Nomi Anthar",
+    "it": "Sant’Andrea",
+    "en": "St Andrew",
+    "faukon": [
+      199
+    ],
+    "pinji": "an Nomi Anthar kruz - una croce di Sant'Andrea - a St Andrew's cross",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00246",
+    "sh": "Nomi Antuan",
+    "it": "Sant’Antonio",
+    "en": "St Anthony",
+    "faukon": [
+      200
+    ],
+    "pinji": "zaponovè an voskon pon Nomi Antuan - mettete un cero a Sant'Antonio - light a candle to St. Anthony",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00247",
+    "sh": "Nomi Jahan",
+    "it": "San Giovanni",
+    "en": "St John",
+    "faukon": [
+      201
+    ],
+    "pinji": "avay keperìan keman Nomi Jahan i atàma sekemàr - vi faccio diventare come San Giovanni Decollato - I'll make you become like St. John the beaheaded",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00248",
+    "sh": "Nomi Rokko",
+    "it": "San Rocco",
+    "en": "St Roch",
+    "faukon": [
+      653
+    ],
+    "pinji": "Nomi Rokko, uda stuvì, vedenì, lautì al tove vesel - San Rocco, difendici, protehggici, liberaci da ogni pericolo - San Rocco, defend, protect, deliver us from all danger",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00249",
+    "sh": "nomian",
+    "it": "bibita",
+    "en": "drink",
+    "faukon": [],
+    "pinji": "nòmian\n beponbi nomian - bibita analcolica - soft drink",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00250",
+    "sh": "nomin",
+    "it": "contadino",
+    "en": "countryman",
+    "faukon": [],
+    "pinji": "sa nomin - contadino - countryman\n va nomin - contadina - countrywoman",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00251",
+    "sh": "nomion",
+    "it": "lista dei vini/bibite",
+    "en": "wine list",
+    "faukon": [
+      370
+    ],
+    "pinji": "nòmion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00252",
+    "sh": "nomo",
+    "it": "gnomo",
+    "en": "gnome",
+    "faukon": [],
+    "pinji": "i laber un e nomo - il re degli gnomi - the king of the gnomes",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00253",
+    "sh": "nomunpor",
+    "it": "potabile",
+    "en": "drinking",
+    "faukon": [],
+    "pinji": "nomùnpor\n nomunpor viza - acqua potabile - drinking water",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00254",
+    "sh": "nondais",
+    "it": "procurare",
+    "en": "get",
+    "faukon": [],
+    "pinji": "nondàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00255",
+    "sh": "nonsa",
+    "it": "bisogno",
+    "en": "need",
+    "faukon": [],
+    "pinji": "assu nonsa un dan kin - c'è bisogno di te qui - we need you here",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00256",
+    "sh": "nonsafais",
+    "it": "bisognare,occorrere",
+    "en": "have to,to be necessary",
+    "faukon": [
+      547
+    ],
+    "pinji": "nonsafàis\n nonsafu mellais i rendora - occorre aumentare la vigilanza - we need to be more vigilant",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00257",
+    "sh": "nonsais",
+    "it": "avere bisogno",
+    "en": "need",
+    "faukon": [
+      451,
+      894,
+      937,
+      959,
+      1106,
+      1202,
+      1243,
+      1508,
+      1780,
+      1847,
+      1865
+    ],
+    "pinji": "nonsàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00258",
+    "sh": "nora",
+    "it": "nazione",
+    "en": "nation",
+    "faukon": [],
+    "pinji": "noron - nazioni - nations",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00259",
+    "sh": "norais",
+    "it": "nazionalizzare",
+    "en": "nationalize",
+    "faukon": [],
+    "pinji": "noràis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00260",
+    "sh": "nore",
+    "it": "nazionale",
+    "en": "national",
+    "faukon": [],
+    "pinji": "chàl tizatan an nore shetena - stai per sentire un segreto nazionale - you're about to hear a national secret",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00261",
+    "sh": "norepankon",
+    "it": "nazionale",
+    "en": "national team",
+    "faukon": [],
+    "pinji": "norepànkon, da nore (nazionale) pankon (squadra)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00262",
+    "sh": "norman",
+    "it": "antico",
+    "en": "ancient",
+    "faukon": [],
+    "pinji": "as an norman vile juban - è un antico gioiello di famiglia - it's an ancient heirloom of my family",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00263",
+    "sh": "normanelinda",
+    "it": "archeologia",
+    "en": "archaeology",
+    "faukon": [],
+    "pinji": "normanelìnda, da norman (antico) linda (scienza)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00264",
+    "sh": "normanelinde",
+    "it": "archeologico",
+    "en": "archaeological",
+    "faukon": [],
+    "pinji": "normanelìnde",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00265",
+    "sh": "normanelinder",
+    "it": "archeologo",
+    "en": "archaeologist",
+    "faukon": [],
+    "pinji": "normanelìnder",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00266",
+    "sh": "normaner",
+    "it": "antiquario",
+    "en": "antique dealer",
+    "faukon": [],
+    "pinji": "nòrmaner\n persona",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00267",
+    "sh": "normaneràn",
+    "it": "antiquariato",
+    "en": "antique trade",
+    "faukon": [],
+    "pinji": "norman fan - pezzo d'antiquariato - an antique\n normaneràn fan - negozio di antiquariato - antique shop",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00268",
+    "sh": "normaneven",
+    "it": "anticamente",
+    "en": "formerly",
+    "faukon": [],
+    "pinji": "normàneven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00269",
+    "sh": "normanfan",
+    "it": "antiquario",
+    "en": "antique shop",
+    "faukon": [],
+    "pinji": "nòrmanfan, da norman (antico) fan (negozio)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00270",
+    "sh": "normanni",
+    "it": "antichità",
+    "en": "antiquity",
+    "faukon": [],
+    "pinji": "normànni",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00271",
+    "sh": "normon",
+    "it": "antichi",
+    "en": "ancients",
+    "faukon": [],
+    "pinji": "e helle normon - gli antichi Greci - the ancient Greeks",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00272",
+    "sh": "noron",
+    "it": "nazioni",
+    "en": "nations",
+    "faukon": [],
+    "pinji": "Noron Annàr - Nazioni Unite - United Nations",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00273",
+    "sh": "noros",
+    "it": "nazionalizzazione",
+    "en": "nationalization",
+    "faukon": [],
+    "pinji": "kor_tain i noros - prima_dopo della nazionalizzazione - before_following the nationalisation",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00274",
+    "sh": "novais",
+    "it": "apparire",
+    "en": "appear",
+    "faukon": [
+      819
+    ],
+    "pinji": "novàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00275",
+    "sh": "noveni fugon",
+    "it": "addomesticamento delle piante",
+    "en": "plant taming",
+    "faukon": [],
+    "pinji": "nòveni fùgon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00276",
+    "sh": "nover",
+    "it": "apparente",
+    "en": "apparent",
+    "faukon": [],
+    "pinji": "dakon ene  nover amivion fuan e patunna - quindi nessun collegamento apparente tra le vittime - so, there is no apparent comnnection between the victims",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00277",
+    "sh": "novi",
+    "it": "apparenza",
+    "en": "appearance",
+    "faukon": [
+      1693
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00278",
+    "sh": "novia",
+    "it": "apparizione",
+    "en": "apparition, appearance",
+    "faukon": [],
+    "pinji": "lupemàr tain daman novia in evan mir - uccisa dopo la tua apparizione nel suo show - she was killed right after you appeared on her show",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00279",
+    "sh": "nozokòmion",
+    "it": "ospedale",
+    "en": "hospital",
+    "faukon": [],
+    "pinji": "nozokòmion manna - centro ospedaliero - hospital complex",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00280",
+    "sh": "numa",
+    "it": "occidente, ovest",
+    "en": "west",
+    "faukon": [
+      668,
+      705
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00281",
+    "sh": "numain",
+    "it": "dall’occidente",
+    "en": "from west",
+    "faukon": [],
+    "pinji": "numàin",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00282",
+    "sh": "numaroma",
+    "it": "longitudine",
+    "en": "longitude",
+    "faukon": [],
+    "pinji": "numaròma, da numa (ovest) roma (est)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00283",
+    "sh": "numaròme jara",
+    "it": "parallelo",
+    "en": "parallel",
+    "faukon": [],
+    "pinji": "numaròme jara, da numa (ovest) roma (est) jara (linea)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00284",
+    "sh": "nume",
+    "it": "occidentale",
+    "en": "western",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00285",
+    "sh": "numenna",
+    "it": "verso occidente",
+    "en": "towards west",
+    "faukon": [],
+    "pinji": "numènna",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00286",
+    "sh": "numeven",
+    "it": "in occidente",
+    "en": "in the west",
+    "faukon": [],
+    "pinji": "nùmeven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00287",
+    "sh": "nura",
+    "it": "profondità",
+    "en": "depth",
+    "faukon": [],
+    "pinji": "e deri nura - le profondità del mare - the depths of the sea\n shetu an nura un tauan min - ha una profondità di 8 metri - it is 8 metres deep",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00288",
+    "sh": "nurais",
+    "it": "approfondire",
+    "en": "to deepen, make deeper",
+    "faukon": [],
+    "pinji": "nurais an duzion - approfondire un problema - to into a problem in more depth",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00289",
+    "sh": "nurasais",
+    "it": "bagnare",
+    "en": "wet",
+    "faukon": [
+      354,
+      355
+    ],
+    "pinji": "i falagon su nurasàr - il terreno è bagnato - the ground’s wet",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00290",
+    "sh": "nurasan",
+    "it": "bagno (mare)",
+    "en": "swim, bathe",
+    "faukon": [
+      352,
+      353
+    ],
+    "pinji": "nùrasan\n deri nurasan - bagni di mare - sea bathing",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00291",
+    "sh": "nurase",
+    "it": "da bagno",
+    "en": "bathing",
+    "faukon": [],
+    "pinji": "nùrase",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00292",
+    "sh": "nurasètan",
+    "it": "bagnetto",
+    "en": "bath",
+    "faukon": [],
+    "pinji": "ventì, kinchi, as i nurasètan fara - vieni, tesoro, è l'ora del bagnetto - come on, honey, time for our bath",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00293",
+    "sh": "nurasin",
+    "it": "bagnino,baywatch",
+    "en": "lifeguard, lifesaver",
+    "faukon": [],
+    "pinji": "as saman saigon tanevega cho nurasin - è il mio ulòtimo fine settimana da bagnino - it's my last weekend as a lifeguard",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00294",
+    "sh": "nure",
+    "it": "profondo",
+    "en": "deep",
+    "faukon": [],
+    "pinji": "i tel kin su nure bain min - il fiume qui ha una profondità di 4 metri - the river here is 4 metres deep\n nure ravan - piatto fondo - soup plate",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00295",
+    "sh": "nuresian",
+    "it": "alto mare",
+    "en": "high sea(s), open sea, deep sea_water",
+    "faukon": [],
+    "pinji": "tena sey nuresian chanbo - queste sono esche da alto mare - these are deep sea fishing lures",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00296",
+    "sh": "nurevais",
+    "it": "immergere",
+    "en": "to dive down",
+    "faukon": [],
+    "pinji": "nurevàis\n on nurevì a miretì i kitìba",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00297",
+    "sh": "nureven",
+    "it": "profondamente",
+    "en": "deeply",
+    "faukon": [],
+    "pinji": "tehen nureven tesiviùs daman anka - questo influenzerà profondamente la vostra vita - this is going to affect your life deeply",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00298",
+    "sh": "nurevi",
+    "it": "immerso",
+    "en": "immersed, dipped, knee-deep, submerged",
+    "faukon": [],
+    "pinji": "say tueneven nurevi viza-val - sono completamente immerso nell'acqua - I'm completely immersed in water",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00299",
+    "sh": "nurevion",
+    "it": "immersione",
+    "en": "immersion, dive, diving",
+    "faukon": [],
+    "pinji": "timesevay, derifarkos valuzemàr u nurevion - ripeto, nave autorizzata all'immersione - repeat, ship has been cleared for dive",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00300",
+    "sh": "nuron",
+    "it": "approfondimento",
+    "en": "deepening, follow-up, depth",
+    "faukon": [],
+    "pinji": "shetèan an vinna nuron kueza  - avrei un paio di domande di approfondimento - I had a few follow-up questions",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00301",
+    "sh": "nusumais",
+    "it": "rubare",
+    "en": "steal",
+    "faukon": [
+      390,
+      694,
+      1754
+    ],
+    "pinji": "nusumàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00302",
+    "sh": "nusumer",
+    "it": "ladro",
+    "en": "thief",
+    "faukon": [
+      799
+    ],
+    "pinji": "kurùma nusumer - topo d'auto - car thief",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00303",
+    "sh": "nusumerian",
+    "it": "ladro",
+    "en": "thief",
+    "faukon": [],
+    "pinji": "i nusumerian demo jo travun sevin gi kan - ma il ladro stava già uscendo con esso - but the thief was already on his way out with it",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00304",
+    "sh": "nusùmi",
+    "it": "furto",
+    "en": "theft, robbery, burglary, stealing",
+    "faukon": [
+      388,
+      389
+    ],
+    "pinji": "ben zuminun paune un nusùmi, eni dion - lo possiamo accusare di furto, nient'altro - we can charge him with theft, and that's about it",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00305",
+    "sh": "nuta",
+    "it": "nodo",
+    "en": "knot, node, tie",
+    "faukon": [],
+    "pinji": "so taskun dì felbatan ten nuta - devi aiutarmi a sciogliere questo nodo - I need you to help me untie this knot",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00306",
+    "sh": "nutais",
+    "it": "annodare",
+    "en": "to tie, knot",
+    "faukon": [],
+    "pinji": "nutàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00307",
+    "sh": "nuva",
+    "it": "ancora",
+    "en": "still",
+    "faukon": [
+      56,
+      536,
+      556,
+      753,
+      839,
+      879,
+      947,
+      959,
+      1013,
+      1089,
+      1047,
+      1395,
+      1399,
+      1456,
+      1472
+    ],
+    "pinji": "en haune nuva manimàr a nuva shetaune aika - non siamo ancora morti e abbiamo ancora tempo - all right, we're not dead yet, we still have time",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00308",
+    "sh": "nuvaskais",
+    "it": "nauseare",
+    "en": "to disgust",
+    "faukon": [],
+    "pinji": "sanpen dekàl so nuvaskatan, gamar - riesci sempre a nausearmi, ragazzo - you never fail to nauseate me, boy",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00309",
+    "sh": "nuvàska",
+    "it": "nausea",
+    "en": "nausea",
+    "faukon": [],
+    "pinji": "getais i nuvàska - avere la nausea - to feel sick",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00310",
+    "sh": "nuvuban",
+    "it": "dama",
+    "en": "lady",
+    "faukon": [],
+    "pinji": "nùvuban",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00311",
+    "sh": "nuza",
+    "it": "scocciatura",
+    "en": "hassle, nuisance, bother",
+    "faukon": [],
+    "pinji": "tuday kuan siùs an sulon nuza - so che sarà una bella scocciatura",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00312",
+    "sh": "nuzais",
+    "it": "scocciare",
+    "en": "to bother, annoy, hassle",
+    "faukon": [],
+    "pinji": "nuzàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00313",
+    "sh": "nuzerian",
+    "it": "scocciatore",
+    "en": "nuisance, pest",
+    "faukon": [],
+    "pinji": "nùzerian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00314",
+    "sh": "nuzi",
+    "it": "noce",
+    "en": "walnut",
+    "faukon": [],
+    "pinji": "chen inka nuzi - noce di vitello - noix de veau",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00315",
+    "sh": "nuzi tomoni",
+    "it": "pesca noce",
+    "en": "nectarine",
+    "faukon": [],
+    "pinji": "nùzi tòmoni",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanN"
+  }
+]

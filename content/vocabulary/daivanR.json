@@ -1,0 +1,2416 @@
+[
+  {
+    "id": "daivanR-00001",
+    "sh": "ra",
+    "it": "il lo, la (compl.ogg.)",
+    "en": "the",
+    "faukon": [
+      540,
+      835
+    ],
+    "pinji": "ra eskùtian lon hay tonàr - la lettera l'ho scritta - I 've written the letter",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00002",
+    "sh": "rada",
+    "it": "rimedio",
+    "en": "remedy",
+    "faukon": [
+      552
+    ],
+    "pinji": "i tutan rada as i versan - l'unico rimedio è il fuoco - there's no cure but the fire",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00003",
+    "sh": "radais",
+    "it": "rimediare",
+    "en": "remedy",
+    "faukon": [],
+    "pinji": "radàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00004",
+    "sh": "radunpor",
+    "it": "rimediabile",
+    "en": "remediable",
+    "faukon": [],
+    "pinji": "radùnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00005",
+    "sh": "radovan",
+    "it": "esultanza",
+    "en": "exultation",
+    "faukon": [],
+    "pinji": "ràdovan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00006",
+    "sh": "radovais",
+    "it": "esultare",
+    "en": "gloat",
+    "faukon": [],
+    "pinji": "radovàis\n radovais un chorekan - esultare di gioia - to be full of joy\n radovais pon i kati - esultare per la vittoria - to rejoice at one’s victory",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00007",
+    "sh": "rain",
+    "it": "fila",
+    "en": "line",
+    "faukon": [
+      1572,
+      1749,
+      1800
+    ],
+    "pinji": "ràin\n an puna rain - una fila di alberi - a line of trees\n rain val - in fila - in a row\n on vuzè rain val pon vin - mettetevi in fila per due - line up in twos\n tomoginais_frantais e rain - serrare_rompere le file - to close_break ranks\n val tunur rain - in fila indiana - in single file",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00008",
+    "sh": "rainais",
+    "it": "filare",
+    "en": "to run",
+    "faukon": [],
+    "pinji": "rainàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00009",
+    "sh": "rainevais",
+    "it": "fare la fila",
+    "en": "to queue",
+    "faukon": [],
+    "pinji": "rainevàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00010",
+    "sh": "rakon",
+    "it": "cancro",
+    "en": "cancer",
+    "faukon": [],
+    "pinji": "an klefìdi al rakon - un malato di cancro - a cancer patient",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00011",
+    "sh": "Ran",
+    "it": "Ran",
+    "en": "Ran",
+    "faukon": [],
+    "pinji": "nome maschile",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00012",
+    "sh": "randosan",
+    "it": "zaino",
+    "en": "rucksack",
+    "faukon": [
+      465
+    ],
+    "pinji": "ràndosan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00013",
+    "sh": "Rany",
+    "it": "Rany",
+    "en": "Rany",
+    "faukon": [],
+    "pinji": "nome femminile",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00014",
+    "sh": "rapina",
+    "it": "attrazione",
+    "en": "attraction",
+    "faukon": [],
+    "pinji": "ràpina",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00015",
+    "sh": "rapinal",
+    "it": "fascino",
+    "en": "charm",
+    "faukon": [],
+    "pinji": "ràpinal",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00016",
+    "sh": "rapinais",
+    "it": "affascinare",
+    "en": "to charm",
+    "faukon": [],
+    "pinji": "rapinàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00017",
+    "sh": "rapinais",
+    "it": "attrarre",
+    "en": "attract",
+    "faukon": [],
+    "pinji": "rapinàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00018",
+    "sh": "rapine",
+    "it": "affascinante",
+    "en": "fascinating",
+    "faukon": [],
+    "pinji": "ràpine",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00019",
+    "sh": "rapine",
+    "it": "attraente",
+    "en": "attractive",
+    "faukon": [],
+    "pinji": "ràpine",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00020",
+    "sh": "rappin",
+    "it": "confezione",
+    "en": "pack",
+    "faukon": [],
+    "pinji": "rappin karonival - confezione sottovuoto - vacuum pack",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00021",
+    "sh": "rashamàda",
+    "it": "ascia",
+    "en": "axe",
+    "faukon": [],
+    "pinji": "i rashamada su tuan melvauti un i saula, dozan - l'ascia è molto meglio della spada, perché - the axe is much better than the sword because",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00022",
+    "sh": "rashamàda",
+    "it": "accetta",
+    "en": "hatchet",
+    "faukon": [],
+    "pinji": "tomì ten rashamada a vurì i puna - prendi questa accetta e colpisci l'albero - you take this hatchet and hit into the tree",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00023",
+    "sh": "rashamadais",
+    "it": "accettare",
+    "en": "to cut",
+    "faukon": [],
+    "pinji": "rashamadàis\n ascia",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00024",
+    "sh": "rauda",
+    "it": "il rosso",
+    "en": "red",
+    "faukon": [],
+    "pinji": "en panbanàl i raude al i dore? - non distingui il rosso dal verde? - can't you tell red from green?",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00025",
+    "sh": "raudais",
+    "it": "arrossire",
+    "en": "to blush",
+    "faukon": [],
+    "pinji": "teme, enpochekil, avì kipèan raude - così inaspettatamente, mi fai arrossire - it's so unexpected, you're making me blush",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00026",
+    "sh": "raude",
+    "it": "rosso",
+    "en": "red",
+    "faukon": [
+      179,
+      679,
+      769,
+      1911
+    ],
+    "pinji": "ràude\n raude zuri - abete rosso - spruce",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00027",
+    "sh": "raude sakàna",
+    "it": "scorfano",
+    "en": "scorpion fish",
+    "faukon": [],
+    "pinji": "ràude sakàna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00028",
+    "sh": "raudemùna",
+    "it": "pettirosso",
+    "en": "robin",
+    "faukon": [],
+    "pinji": "i folian un i raudemùna - il nido del pettirosso - the robin's nest",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00029",
+    "sh": "raudeskùra",
+    "it": "pellerossa, indiano",
+    "en": "redskin",
+    "faukon": [],
+    "pinji": "duz maltàl po raudeskùra? - cosa dici dei pellerossa? - what about native American?",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00030",
+    "sh": "raudevais",
+    "it": "diventare rosso",
+    "en": "to turn red",
+    "faukon": [],
+    "pinji": "raudevàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00031",
+    "sh": "raudefais",
+    "it": "far arrossire",
+    "en": "to make blush",
+    "faukon": [],
+    "pinji": "raudefàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00032",
+    "sh": "raudial",
+    "it": "rossetto",
+    "en": "lipstick",
+    "faukon": [],
+    "pinji": "ràudial",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00033",
+    "sh": "raudon",
+    "it": "rossore",
+    "en": "flush",
+    "faukon": [],
+    "pinji": "ràudon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00034",
+    "sh": "rauta",
+    "it": "metallo",
+    "en": "metal",
+    "faukon": [],
+    "pinji": "mirì kin, as an shene rauta - guarda qui, è un nuovo metallo - take a look at that, it's a new kind of metal",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00035",
+    "sh": "rautais",
+    "it": "metallizzare",
+    "en": "to silver",
+    "faukon": [],
+    "pinji": "sekimevin an vite sinde kurùma rautàr - guidava una'auto sportiva grigia metallizzata",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00036",
+    "sh": "raute",
+    "it": "metallico",
+    "en": "metal(lic)",
+    "faukon": [],
+    "pinji": "an raute danpan eton saman bunche  tabur - un frammento metallico dalla mia scena del crimine - metal fragment from my crime scene",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00037",
+    "sh": "ravais",
+    "it": "ruggire",
+    "en": "to roar",
+    "faukon": [],
+    "pinji": "a kuane i sora ravun ku, as keman an temur po mona - e quando il cielo inizia a ruggire, è come un leone alla porta - and when the sky begins to roar, it's like a lion at the door",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00038",
+    "sh": "ravan",
+    "it": "piatto",
+    "en": "plate",
+    "faukon": [],
+    "pinji": "bume ravan - piatto piano - dinner plate\n nure ravan - piatto fondo - soup plate",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00039",
+    "sh": "ravon",
+    "it": "ruggito",
+    "en": "roar",
+    "faukon": [],
+    "pinji": "val tove monda, videvin mel an ravan kuan an vauki vaza - in ogni caso sembrava più un ruggito che una voce umana - either way, it's more of a growl than a human voice",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00040",
+    "sh": "rayna",
+    "it": "ramingo",
+    "en": "ranger, wandering",
+    "faukon": [],
+    "pinji": "en sumun pàl kuan ten rayna semi suvariùs shar i Gondor nesur - non puoi pensare che questo ramingo si siederà mai sul trono di Gondor - you cannot think that this Ranger will ever sit upon the throne of Gondor",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00041",
+    "sh": "rayne",
+    "it": "ramingo, errante",
+    "en": "ranger, wandering",
+    "faukon": [],
+    "pinji": "plufus pion ruva verin a i Nebar fa chervemaltus, fa dessendus al pion per a fa hadavus tavànder ankatan a rayne - versò il sangue del proprio fratello e il Signore lo maledisse, lo cacciò dalla sua casa e lo condannò a vivere errante e ramingo - he spilled the blood of his brother and the Lord cursed him and expelled him from his house and condemned him to live as a fugitive and a vagabond",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00042",
+    "sh": "razenna",
+    "it": "etrusco",
+    "en": "Etruscan",
+    "faukon": [],
+    "pinji": "e Razenna talevon sen pion Rasenna - gli etruschi chiamavano se stessi Rasenna - the Etruscans called themselves Rasenna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00043",
+    "sh": "razenne",
+    "it": "etrusco",
+    "en": "Etruscan",
+    "faukon": [],
+    "pinji": "eshan man mochais ven razenne aska supun i shin stol as an pelnomanna - anche se tenere quel vaso etrusco sul tavolino è un sacrilegio - although it's a sacrilege having that Etruscan vase on the table",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00044",
+    "sh": "razenni",
+    "it": "toscano",
+    "en": "Tuscan",
+    "faukon": [],
+    "pinji": "ten per as an razenni juban, a su vuchi pon an venche gena - questa casa è un gioiello toscano, ed è perfetta per una giovane coppia - this house is a Tuscan jewel, and it's perfect for a young couple",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00045",
+    "sh": "Razennur",
+    "it": "Toscana",
+    "en": "Tuscany",
+    "faukon": [],
+    "pinji": "sumay u Razennur, al i ton etonventay - penso alla Toscana, dalla quale provengo - I am thinking of Tuscany, where I come from",
+    "falsevion": "",
+    "grammarTypes": [
+      "geo"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00046",
+    "sh": "razgò",
+    "it": "addio",
+    "en": "goodbye",
+    "faukon": [
+      1049
+    ],
+    "pinji": "tutivay kuan tehen as an razgò - immagino che questo sia un addio - well, I guess this is a goodbye",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00047",
+    "sh": "razhais",
+    "it": "impressionare",
+    "en": "impress",
+    "faukon": [],
+    "pinji": "en sey vaukon e ton razhemey duaneven - non sono uomini che si lasciano impressionare facilmente - they're not men you can impress easily",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00048",
+    "sh": "razhan",
+    "it": "impressione",
+    "en": "impression",
+    "faukon": [],
+    "pinji": "gevu i razhan satan riner - dà l'impressione di essere violento - he gives the impression of being a violent person",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00049",
+    "sh": "razhe",
+    "it": "impressionante",
+    "en": "disturbing, impressive",
+    "faukon": [],
+    "pinji": "lon sevun day, su tuan razhe - devo dirlo, è molto impressionante - have to say, it's very impressive",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00050",
+    "sh": "rechin",
+    "it": "affetto",
+    "en": "affection",
+    "faukon": [
+      1008
+    ],
+    "pinji": "senebay ves tovan gi rechin a kema - vi saluto tutti con affetto e amicizia - my best wishes to all of you in love and friendship",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00051",
+    "sh": "rechinais",
+    "it": "affezionarsi",
+    "en": "to be_grow fond of",
+    "faukon": [],
+    "pinji": "su zor en rechinais u valtemàr - è difficile non affezionarsi agli ospiti - hard not to get attached to the guests",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00052",
+    "sh": "rechinàr",
+    "it": "affezionato",
+    "en": "fond of",
+    "faukon": [],
+    "pinji": "privikan amion - cliente affezionato - regular customer",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00053",
+    "sh": "rechinkama",
+    "it": "affettuoso, pieno d’affetto",
+    "en": "",
+    "faukon": [],
+    "pinji": "rechinkàma",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00054",
+    "sh": "rechinkame",
+    "it": "affettuosamente",
+    "en": "affectionately",
+    "faukon": [],
+    "pinji": "rechinkàme",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00055",
+    "sh": "rechinkami",
+    "it": "affettuosità",
+    "en": "affection",
+    "faukon": [],
+    "pinji": "rechinkàmi",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00056",
+    "sh": "rejo",
+    "it": "quartiere",
+    "en": "neighbo(u)rhood, block, district, quarter",
+    "faukon": [],
+    "pinji": "no shetaune suan patunna val i pion rejo - ora abbiamo tre vittime nello stesso quartiere - now we got three vics in the same neighborhood\n an sarian rejo - un quartiere residenziale - a residential area",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00057",
+    "sh": "rekais",
+    "it": "conoscere",
+    "en": "to know",
+    "faukon": [
+      164,
+      517,
+      518,
+      690,
+      820,
+      1129,
+      1311,
+      1312,
+      1370,
+      1521,
+      1557,
+      1569,
+      1902,
+      1903
+    ],
+    "pinji": "rekàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00058",
+    "sh": "rekan",
+    "it": "conoscenza",
+    "en": "knowledge",
+    "faukon": [
+      537
+    ],
+    "pinji": "duane senunpore, hu dimàr monda rekan - ovviamente, ha dimostrato conoscenza del caso - obviously, he has shown an understanding of the case",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00059",
+    "sh": "remonta",
+    "it": "manutenzione",
+    "en": "maintenance",
+    "faukon": [],
+    "pinji": "remònta\n remonta karin - l'addetto alla manutenzione - the maintenance man",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00060",
+    "sh": "remontais",
+    "it": "manutenere",
+    "en": "maintain",
+    "faukon": [],
+    "pinji": "remontàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00061",
+    "sh": "rena",
+    "it": "margine",
+    "en": "margin",
+    "faukon": [],
+    "pinji": "kali rena - margine di sicurezza - safety margin\n mokon_faida rena - margine di guadagno_profitto - profit margin\n pahan u rena - nota a margine - notes int he margin\n rena supun nedan - margine sul prezzo - mark-up\n u rena un - al margine di - on the edge of\n viba rena -  margine di errore - margin of error",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00062",
+    "sh": "renais",
+    "it": "allevare",
+    "en": "to breed",
+    "faukon": [],
+    "pinji": "renàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00063",
+    "sh": "rendo",
+    "it": "vigile",
+    "en": "vigilant",
+    "faukon": [],
+    "pinji": "sun dàl matteven rendo shar i remonta - devi essere estremamente vigile sulla manutenzione - you have to be extremely vigilant about maintenance",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00064",
+    "sh": "rendor",
+    "it": "vigile",
+    "en": "policeman",
+    "faukon": [],
+    "pinji": "auzon rendor - vigile di quartiere - local police officer\n gare rendor - vigile urbano - (traffic) policeman\n gare rendorà - vigili urbani - municipal police\n talais e versane rendor - chiamare i vigili del fuoco - to call the fire brigade\n versane rendor - vigile del fuoco - fireman, firefighter",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00065",
+    "sh": "rendora",
+    "it": "vigilanza",
+    "en": "surveillance",
+    "faukon": [],
+    "pinji": "rèndora\n nonsafu mellais i rendora - occorre aumentare la vigilanza - we need to be more vigilant\n sele rendora - vigilanza notturna - night-watchman service\n talais i rendora - chiamate la vigilanza - call security",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00066",
+    "sh": "rendorais",
+    "it": "vigilare",
+    "en": "to monitor, supervise, watch",
+    "faukon": [],
+    "pinji": "flaune rendoratan, a dozaune kuan shegu chere - continuiamo a vigilare e preghiamo che arrivi qualcuno - we keep watching, and we pray that someone comes",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00067",
+    "sh": "rene",
+    "it": "marginale",
+    "en": "marginal",
+    "faukon": [],
+    "pinji": "i daksana, pon pion, su rene - la differenza, di per sè, è marginale - the difference is, in itself, marginal",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00068",
+    "sh": "rener",
+    "it": "allevatore",
+    "en": "breeder",
+    "faukon": [],
+    "pinji": "chaza rener - allevatore di ostriche - oyster farmer",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00069",
+    "sh": "reneràn",
+    "it": "allevamento",
+    "en": "breeding",
+    "faukon": [],
+    "pinji": "sinepon i glazona un tabin a reneràn lama su tuan uran - pertanto la sorveglianza di mangimi ed animali d'allevamento è molto importante - monitoring of feed and breeding animals is therefore very important",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00070",
+    "sh": "renerian",
+    "it": "allevatore",
+    "en": "breeder",
+    "faukon": [],
+    "pinji": "rènerian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00071",
+    "sh": "reni",
+    "it": "allievo",
+    "en": "pupil",
+    "faukon": [
+      1591
+    ],
+    "pinji": "pezon reni - allievo ufficiale (cadetto) - cadet\n spesso l'allievo supera il maestro - how often it is that apprentice surpasses master",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00072",
+    "sh": "repentais",
+    "it": "improvvisare",
+    "en": "to improvise",
+    "faukon": [
+      1593
+    ],
+    "pinji": "repentais an matur - improvvisare una festa - to hold an impromptu party",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00073",
+    "sh": "repente",
+    "it": "improvviso, all’improvviso",
+    "en": "suddenly",
+    "faukon": [
+      1443
+    ],
+    "pinji": "suvinì man shegay teme repente - scusa se arrivo così all'improvviso - I'm sorry for stopping by so suddenly",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00074",
+    "sh": "repèntil",
+    "it": "improvvisamente, all’improvviso",
+    "en": "",
+    "faukon": [],
+    "pinji": "repèntil senuvon viza val planne kazètur - improvvisamente videro dell'acqua in pieno deserto - suddenly they saw water in the middle of the desert",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00075",
+    "sh": "repenti",
+    "it": "improvvisazione",
+    "en": "improvisation",
+    "faukon": [],
+    "pinji": "repènti\n repenti kepion - capacità d'improvvisazione - ability to improvise\n repenti tuli - spirito d'improvvisazione - spirit of invention",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00076",
+    "sh": "revenna",
+    "it": "invidia",
+    "en": "envy",
+    "faukon": [
+      1594
+    ],
+    "pinji": "revènna\n pon revenna - per invidia - out of envy",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00077",
+    "sh": "revennais",
+    "it": "invidiare",
+    "en": "to envy",
+    "faukon": [],
+    "pinji": "revennàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00078",
+    "sh": "revenne",
+    "it": "d’invidia",
+    "en": "with envy",
+    "faukon": [
+      179
+    ],
+    "pinji": "revènne",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00079",
+    "sh": "revennakama",
+    "it": "invidioso",
+    "en": "envious",
+    "faukon": [],
+    "pinji": "revennakàma\n su revennakama dozan anne lon shetay an a fi en - è invidioso perché io ce l'ho e lui no - he's jealous because I've got one and he hasn't",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00080",
+    "sh": "revennakame",
+    "it": "invidiosamente",
+    "en": "enviably",
+    "faukon": [],
+    "pinji": "revennakàme",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00081",
+    "sh": "reverènshe",
+    "it": "reverenziale",
+    "en": "reverential",
+    "faukon": [],
+    "pinji": "shetu an reverènshe kovètan pon pion pa - ha un timore reverenziale di suo padre - he stands in awe of his father",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00082",
+    "sh": "rezon",
+    "it": "gomma",
+    "en": "tyre",
+    "faukon": [
+      442
+    ],
+    "pinji": "(auto)\n shetay an ensharime rezon - ho una gomma a terra - I have a flat tyre",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00083",
+    "sh": "ryator",
+    "it": "reattore",
+    "en": "reactor",
+    "faukon": [],
+    "pinji": "lize ryator - reattore ionico - ion reactor",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00084",
+    "sh": "ril",
+    "it": "età",
+    "en": "age",
+    "faukon": [
+      813,
+      1882
+    ],
+    "pinji": "shetàl tuan dafanna pon daman ril - hai molta espereinza per la tua età - well, you've accomplished quite a bit for someone your age",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00085",
+    "sh": "rilais",
+    "it": "avere l’età di",
+    "en": "to be xxx years old",
+    "faukon": [],
+    "pinji": "rilàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00086",
+    "sh": "riman",
+    "it": "romano",
+    "en": "Roman",
+    "faukon": [
+      1562,
+      1883
+    ],
+    "pinji": "sumu tudatan duz an jende riman shibin fiùs - pensa di sapere cosa farà un vero soldato romano - he believes he knows what a proper Roman soldier will do",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg",
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00087",
+    "sh": "rime",
+    "it": "spaziale",
+    "en": "space",
+    "faukon": [],
+    "pinji": "rime allomas - stazione spaziale - space station",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00088",
+    "sh": "rimefarka",
+    "it": "navicella spaziale",
+    "en": "spaceship",
+    "faukon": [],
+    "pinji": "rimefàrka",
+    "falsevion": "rimefarka",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00089",
+    "sh": "rimefarkos",
+    "it": "astronave",
+    "en": "spaceship",
+    "faukon": [],
+    "pinji": "rimefàrkos, da rime (spaziale) farkos (mezzo di trasporto)",
+    "falsevion": "rimefarkos",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00090",
+    "sh": "rimevader",
+    "it": "viaggiatore (dello spazio)",
+    "en": "space traveller",
+    "faukon": [],
+    "pinji": "rimevàder, da rime (spaziale) vader(viaggiatore)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00091",
+    "sh": "rimevadion",
+    "it": "viaggio (spaziale)",
+    "en": "",
+    "faukon": [],
+    "pinji": "rimevàdion, da rime (spaziale) vadion(viaggio)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00092",
+    "sh": "rimi",
+    "it": "spazio",
+    "en": "space",
+    "faukon": [],
+    "pinji": "en tudaune ten banti un i rimi - non conosciamno questa parte dello spazio - we're not familiar with this part of space",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00093",
+    "sh": "rina",
+    "it": "violenza",
+    "en": "violence",
+    "faukon": [
+      553
+    ],
+    "pinji": "ferun pay eva pan doksan be rina - posso portarla in salvo senza violenza - I think I can bring her out without any violence",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00094",
+    "sh": "rinais",
+    "it": "essere violento",
+    "en": "to use violence",
+    "faukon": [],
+    "pinji": "rinàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00095",
+    "sh": "rine",
+    "it": "violentemente",
+    "en": "violently",
+    "faukon": [],
+    "pinji": "no pon cher ali, evi rine shubemu - ma per qualche motivo, viene attaccatta violentemente - but for some reason is attacked violently",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00096",
+    "sh": "riner",
+    "it": "violento",
+    "en": "violent",
+    "faukon": [],
+    "pinji": "ven men fèl su grozil riner - quello che fate è terribilmente violento - what you're doing is terribly violent ",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00097",
+    "sh": "rinerian",
+    "it": "bruto",
+    "en": "brute",
+    "faukon": [],
+    "pinji": "rìnerian\n rinerian silon - forza bruta - brute strength",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00098",
+    "sh": "Ripur",
+    "it": "Ripur",
+    "en": "Ripur",
+    "faukon": [],
+    "pinji": "nome maschile",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00099",
+    "sh": "Ripura",
+    "it": "Ripura",
+    "en": "Ripura",
+    "faukon": [],
+    "pinji": "Rìpura, nome femminile",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00100",
+    "sh": "riston",
+    "it": "seno",
+    "en": "breast",
+    "faukon": [],
+    "pinji": "vuzì dane shall shar saman riston - metti le tue mani sul mio seno - touch my breast with your hand",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00101",
+    "sh": "ro",
+    "it": "signore e signora",
+    "en": "Mr and Mrs",
+    "faukon": [],
+    "pinji": "say tuan enzanne, ro - sono molto spiacente, signore e signora - I'm very sorry, sir, madam",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00102",
+    "sh": "roba",
+    "it": "fattoria",
+    "en": "farm",
+    "faukon": [],
+    "pinji": "hay sàr val nochi po roba - sono stato in campagna alla fattoria - I've been in the country, over at the ranch",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00103",
+    "sh": "robi",
+    "it": "fattore",
+    "en": "farm manager",
+    "faukon": [],
+    "pinji": "i robi ventiùs tomatan ves mel uan - il fattore verrà a prendervi più tardi - the farmer will be coming for you later",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00104",
+    "sh": "rodi",
+    "it": "parete",
+    "en": "wall",
+    "faukon": [],
+    "pinji": "fuan e per rodi - tra le pareti domestiche - at home, within one's own four walls",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00105",
+    "sh": "rodia",
+    "it": "mura",
+    "en": "walls",
+    "faukon": [],
+    "pinji": "ròdia",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00106",
+    "sh": "rodin",
+    "it": "muro",
+    "en": "wall",
+    "faukon": [],
+    "pinji": "koli rodin - muro maestro - main wall",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00107",
+    "sh": "rodina",
+    "it": "parto",
+    "en": "labour",
+    "faukon": [
+      1287,
+      1288
+    ],
+    "pinji": "ròdina\n aide i rodina - durante il parto - during labour\n ashìve rodina - parto podalico - breech delivery\n hu sàr an zor rodina - è stato un parto difficile - it was a difficult birth\n jashàr rodina - parto pilotato - induced labour\n manimais pon i rodina - morire di parto - to die in childbirth\n rodina gi sekon - parto cesareo - Caesarean (section)\n skoràni rodina - parto prematuro - premature birth\n taipi rodina - parto naturale - natural childbirth",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00108",
+    "sh": "rodinais",
+    "it": "partorire",
+    "en": "give birth to",
+    "faukon": [
+      1905
+    ],
+    "pinji": "rodinàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00109",
+    "sh": "rodinarion",
+    "it": "sala parto",
+    "en": "labour room",
+    "faukon": [],
+    "pinji": "rodinàrion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00110",
+    "sh": "rodine",
+    "it": "parto, del",
+    "en": "labour",
+    "faukon": [],
+    "pinji": "ròdine\n rodine kurushi - dolori del parto - labour pains",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00111",
+    "sh": "roi",
+    "it": "signora",
+    "en": "lady",
+    "faukon": [],
+    "pinji": "as an jende neba - è una vera signora - she's a real lady",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00112",
+    "sh": "Rokko",
+    "it": "Rocco",
+    "en": "Rocco",
+    "faukon": [
+      653
+    ],
+    "pinji": "nome maschile",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00113",
+    "sh": "rokon",
+    "it": "rock",
+    "en": "rock",
+    "faukon": [],
+    "pinji": "rokon binta - rock star - rock star",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00114",
+    "sh": "rokonta",
+    "it": "cauzione",
+    "en": "caution money",
+    "faukon": [
+      339
+    ],
+    "pinji": "vidavais ellen rokonta - rilasciare dietro cauzione - to release on bail",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00115",
+    "sh": "rol",
+    "it": "signorino",
+    "en": "young master",
+    "faukon": [],
+    "pinji": "mervenèr an sulon tupi, rol - riceverai una bella punizione, signorino - you are so getting a time-out here, mister",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00116",
+    "sh": "roma",
+    "it": "oriente",
+    "en": "East",
+    "faukon": [],
+    "pinji": "i Bani Roma - il Medio Oriente - the Middle East",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00117",
+    "sh": "roma",
+    "it": "est",
+    "en": "East",
+    "faukon": [],
+    "pinji": "i ushil supunu po roma - il sole sorge ad est - the sun rises in the east",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00118",
+    "sh": "romain",
+    "it": "dall’oriente",
+    "en": "from the Orient_East",
+    "faukon": [],
+    "pinji": "romàin",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00119",
+    "sh": "rome",
+    "it": "orientale, dell’est",
+    "en": "eastern",
+    "faukon": [],
+    "pinji": "i rome Buràn - l'Europa orientale - eastern Europe",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00120",
+    "sh": "romenna",
+    "it": "verso oriente",
+    "en": "towards the east",
+    "faukon": [],
+    "pinji": "romènna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00121",
+    "sh": "rometepe",
+    "it": "di Tokyo",
+    "en": "of Tokyo",
+    "faukon": [],
+    "pinji": "rometèpe",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00122",
+    "sh": "rometepisar",
+    "it": "abitante di Tokyo (Edochiano)",
+    "en": "inhabitant of Tokyo",
+    "faukon": [],
+    "pinji": "rometèpisar",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00123",
+    "sh": "romeven",
+    "it": "in oriente",
+    "en": "in the East_Orient",
+    "faukon": [],
+    "pinji": "ròmeven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00124",
+    "sh": "romion",
+    "it": "orientamento",
+    "en": "orientation",
+    "faukon": [],
+    "pinji": "ròmion\n romion sunna - senso dell'orientamento - sense of direction\n hay menàr i romion - ho perso l'orientamento - I've lost my bearings",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00125",
+    "sh": "ron",
+    "it": "signor",
+    "en": "sir",
+    "faukon": [
+      1019
+    ],
+    "pinji": "chera ron Killiman - un certo signor Killiman - a (certain) Mr Killiman",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00126",
+    "sh": "ron",
+    "it": "mister",
+    "en": "mister",
+    "faukon": [],
+    "pinji": "en vimuàr juvi, ron Holmes - non cambierò idea, signor Holmes - I will not be swayed, Mr. Holmes",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00127",
+    "sh": "ronba",
+    "it": "spacco",
+    "en": "slit",
+    "faukon": [],
+    "pinji": "vay pan fion fan a ronbay tovi - vado al negozio e gli spacco tutto - well, I'll go to his shop and take it down",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00128",
+    "sh": "ronbais",
+    "it": "spaccare",
+    "en": "to break",
+    "faukon": [],
+    "pinji": "ronbàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00129",
+    "sh": "ronbor",
+    "it": "spaccata",
+    "en": "split",
+    "faukon": [],
+    "pinji": "fais an ronbor - fare una spaccata - to do the splits",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00130",
+    "sh": "ronbur",
+    "it": "spaccone",
+    "en": "braggart_boaster",
+    "faukon": [],
+    "pinji": "senaune ya duz fun tudàl, ronbur - vediamo cosa sai fare, spaccone - let's see what you got, tough guy",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00131",
+    "sh": "ronda",
+    "it": "argomento",
+    "en": "subject",
+    "faukon": [
+      1596
+    ],
+    "pinji": "ayamarais an ronda - confutare un argomento - to refute an argument\n ferais an ronda - addurre un argomento - to put forward an argument\n mangèzi ronda - argomento di conversazione - topic of conversation\n senàr kuan haune harvàr pan i ronda - visto che siamo entrati in argomento - since we’re on the subject\n timeventais supun i ronda - tornare sull’argomento - to bring the matter up again\n ton as i ronda un i pil_vanion - qual è l’argomento del film_libro? - what is the film_book about?",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00132",
+    "sh": "rondais",
+    "it": "argomentare",
+    "en": "to argue (for)",
+    "faukon": [],
+    "pinji": "rondàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00133",
+    "sh": "rondon",
+    "it": "argomentazione",
+    "en": "argument(ation), claim",
+    "faukon": [],
+    "pinji": "as an enobichan rondon, no kanshan - è un'argomentazione insolita, ma interessante - it's a novel argument, but an interesting one",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00134",
+    "sh": "roni",
+    "it": "signorina",
+    "en": "Miss, young lady",
+    "faukon": [
+      1148
+    ],
+    "pinji": "avì sèan tuan vane, roni - fammi essere molton chiaro, signorina - let me be very clear, young lady",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00135",
+    "sh": "roni",
+    "it": "miss",
+    "en": "Miss",
+    "faukon": [],
+    "pinji": "fun shèan an kueza u roni Killiman - vorrei fare una domanda a miss Killiman - I'd like to ask Miss Killiman a question",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00136",
+    "sh": "rontuèna",
+    "it": "signori",
+    "en": "gentlemen",
+    "faukon": [
+      1113
+    ],
+    "pinji": "(e signore)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00137",
+    "sh": "roshàna",
+    "it": "balconata",
+    "en": "balcony",
+    "faukon": [],
+    "pinji": "shèan dan supun i roshàna gi san - ti vorrei sulla balconata con me - I'd like you on the balcony with me",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00138",
+    "sh": "roshàni",
+    "it": "balcone",
+    "en": "balcony",
+    "faukon": [],
+    "pinji": "ventì supun i roshàni man kaivonun shàl - vieni sul balcone se vuoi discutere - come out on the balcony if you want to talk about it",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00139",
+    "sh": "rozhinka",
+    "it": "circo",
+    "en": "circus",
+    "faukon": [],
+    "pinji": "say chorokon kuan vaune pan rozhinka - sono contento che andiamo al circo - I'm glad we're going to the circus",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00140",
+    "sh": "rozhinke",
+    "it": "del circo",
+    "en": "circus",
+    "faukon": [],
+    "pinji": "i rozhinke anka duà vautefu - la vita del circo ti si addice - circus life must be agreeing with you",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00141",
+    "sh": "rozhinki",
+    "it": "circense",
+    "en": "circus",
+    "faukon": [],
+    "pinji": "rozhinki fanna - scuola circense - circus school",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00142",
+    "sh": "rozhinkon",
+    "it": "operatore circense",
+    "en": "circus operator",
+    "faukon": [],
+    "pinji": "tall a sarishèri un i rozhinkon - nome e indirizzo dell'operatore circense - name and address of circus operator",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00143",
+    "sh": "rùa",
+    "it": "serenità",
+    "en": "serenity",
+    "faukon": [],
+    "pinji": "on hay kestàr gi rùa a chorekan val i shinna - mi sono svegliata con serenità e gioia nel cuore - I awoke with peace of mind and joy in my heart",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00144",
+    "sh": "rùan",
+    "it": "labbra",
+    "en": "lip(s), mouth",
+    "faukon": [],
+    "pinji": "evi on zubevin e rùan en kiallatan - lei si mordeva le labbra per non urlare - she was biting her lip to stop for screaming",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00145",
+    "sh": "rùan",
+    "it": "lettera r",
+    "en": "letter r",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00146",
+    "sh": "rùe",
+    "it": "sereno",
+    "en": "clear, peaceful, calm, serene",
+    "faukon": [],
+    "pinji": "i mur flu satan mele a rùe - il tempo continua ad essere caldo e sereno - the weather continue to be warm and clear",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00147",
+    "sh": "rùeven",
+    "it": "serenamente",
+    "en": "peacefully, calmly, serenely",
+    "faukon": [],
+    "pinji": "shomà, tovan manimun shey rùeven val i almosan - grazie, tutti vogliono morire serenamente nel sonno - thank you, everybody wants to die peacefully in their sleep",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00148",
+    "sh": "rubàs",
+    "it": "pantera",
+    "en": "panther",
+    "faukon": [
+      680
+    ],
+    "pinji": "rubès - pantera (f) - panther\n rubìs - pantera (m) - panther",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00149",
+    "sh": "rubàska",
+    "it": "camice",
+    "en": "lab coat, gown",
+    "faukon": [],
+    "pinji": "essu an rubàska gi daman tall - c'è un camice con il tuo nome - there's a lab coat with your name",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00150",
+    "sh": "Rudi",
+    "it": "Rudi",
+    "en": "Rudi",
+    "faukon": [],
+    "pinji": "nome femminile",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00151",
+    "sh": "Ruduan",
+    "it": "Ruduan",
+    "en": "Ruduan",
+    "faukon": [],
+    "pinji": "nome maschile",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00152",
+    "sh": "rufais",
+    "it": "lasciare",
+    "en": "leave",
+    "faukon": [
+      92,
+      302,
+      1022,
+      1057,
+      1534,
+      1705,
+      1811,
+      1913
+    ],
+    "pinji": "rufàis\n funshus be rufazan zujin - è sparito senza lasciare tracce - he vanished without trace\n hu rufàr an karon fuan udi - ha lasciato un vuoto fra di noi - she has left a real gap\n rufazan blan - lasciare in bianco - lo leave blank",
+    "falsevion": "rufàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00153",
+    "sh": "rufellais",
+    "it": "mollare",
+    "en": "to let go",
+    "faukon": [],
+    "pinji": "en rufellun pay i luri neshan an vintion - non posso mollare il guinzaglio neanche un secondo - it's true that I seriously can't let go the leash even for a minute",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00154",
+    "sh": "rufenais",
+    "it": "piantare",
+    "en": "to dump",
+    "faukon": [
+      1626
+    ],
+    "pinji": "rufenàis\n lasciare",
+    "falsevion": "rufenàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00155",
+    "sh": "rufentais",
+    "it": "piantare in asso",
+    "en": "to leave sb in the lurch",
+    "faukon": [],
+    "pinji": "rufentàis\n man rufentàl san on keuzèr tovi i anka - se mi pianti in asso te ne pentirai per tutta la vita - if you ball on me, you will live to regret it",
+    "falsevion": "rufentàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00156",
+    "sh": "ruya",
+    "it": "crema",
+    "en": "cream",
+    "faukon": [
+      1823,
+      1828
+    ],
+    "pinji": "shuna_shune ruya - crema per il viso - face cream\n ushìle ruya - crema solare - sun cream",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00157",
+    "sh": "rumma",
+    "it": "volume (geom)",
+    "en": "volume",
+    "faukon": [
+      1825
+    ],
+    "pinji": "fu rumma - fa volume - it takes a lot of space, it is very bulky",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00158",
+    "sh": "rummakama",
+    "it": "voluminoso",
+    "en": "bulky_voluminous",
+    "faukon": [],
+    "pinji": "rummakàma",
+    "falsevion": "rummakàma",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00159",
+    "sh": "rummon",
+    "it": "volume",
+    "en": "volume",
+    "faukon": [],
+    "pinji": "i anbi rummon - il volume delle vendite - sales volume",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00160",
+    "sh": "runa",
+    "it": "impronta",
+    "en": "fingerprint",
+    "faukon": [],
+    "pinji": "i koban hu pelgrifàr an bantikon runa - la polizia ha scoperto un'impronta parziale - the police recovered a partial fingerprint",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00161",
+    "sh": "runa",
+    "it": "rune",
+    "en": "rune",
+    "faukon": [],
+    "pinji": "noman hekon gi e runa - magia sacra con le rune - it’s a Druid rune spell",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00162",
+    "sh": "runais",
+    "it": "improntare",
+    "en": "",
+    "faukon": [],
+    "pinji": "runàis",
+    "falsevion": "runàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00163",
+    "sh": "rune",
+    "it": "runico",
+    "en": "runic",
+    "faukon": [],
+    "pinji": "tonemàr val i rune zimubian - scritto nell’alfabeto runico - written in rune",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00164",
+    "sh": "ruska",
+    "it": "volpe",
+    "en": "fox",
+    "faukon": [],
+    "pinji": "tare ruska - vecchia volpe - cunning_wily old fox",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00165",
+    "sh": "ruta",
+    "it": "radice",
+    "en": "root",
+    "faukon": [],
+    "pinji": "vurais pan i ruta - colpire alla radice - to strike at the root",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00166",
+    "sh": "rutayman",
+    "it": "radicale",
+    "en": "radical",
+    "faukon": [],
+    "pinji": "rutàyman",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00167",
+    "sh": "rute",
+    "it": "radicale",
+    "en": "radical",
+    "faukon": [],
+    "pinji": "en che kipu rute vayama shedaisur an vanion - non si diventa femministe radicali leggendo un libro - well, you can't become a radical femminist by reading a book",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00168",
+    "sh": "ruykon",
+    "it": "estuario",
+    "en": "estuary",
+    "faukon": [],
+    "pinji": "fion per peshevin val i Tamagawa Tel ruykon - la sua casa era situata nell'estuario del fiume Tamagawa - his house was located by the estuary of the Tamagawa river",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00169",
+    "sh": "ruva",
+    "it": "fratello",
+    "en": "brother",
+    "faukon": [
+      1734
+    ],
+    "pinji": "tehen as saman ruva - questo è mio fratello - this is my brother",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00170",
+    "sh": "ruvan",
+    "it": "fratellastro",
+    "en": "stepbrother, half brother",
+    "faukon": [],
+    "pinji": "shetay an ruvan at an bandelfi - ho un fratellastro e una sorellastra - I’ve got a stepbrother and a half sister",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00171",
+    "sh": "ruvanais",
+    "it": "fraternizzare",
+    "en": "to fraternize",
+    "faukon": [],
+    "pinji": "ruvanàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00172",
+    "sh": "ruvanayma",
+    "it": "fraternità",
+    "en": "fraternity",
+    "faukon": [
+      1761
+    ],
+    "pinji": "Gallia, kunia un laution, kajàni, ruvanayma - Francia, paese di libertà, uguaglanza, fraternità - France, the land of liberty, equaklity and fraternity",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00173",
+    "sh": "ruvane",
+    "it": "fraterno",
+    "en": "fraternal_brotherly",
+    "faukon": [],
+    "pinji": "rùvane\n ruvane shan - amore fraterno - brotherly love",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00174",
+    "sh": "ruvaneven",
+    "it": "fraternamente",
+    "en": "fraternally",
+    "faukon": [],
+    "pinji": "ruvàneven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00175",
+    "sh": "ruve",
+    "it": "di fratello",
+    "en": "of brother, brotherly",
+    "faukon": [],
+    "pinji": "daman ruve dazanka - il tuo dovere di fratello - your brotherly duty",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00176",
+    "sh": "ruvètan",
+    "it": "fratellino",
+    "en": "little brother",
+    "faukon": [],
+    "pinji": "do miru keman an ruvètan - ti vede come un fratellino - she sees you as a baby brother",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00177",
+    "sh": "ruvisà",
+    "it": "fratelli",
+    "en": "brethren",
+    "faukon": [
+      653
+    ],
+    "pinji": "kristàna ruvisà_ruvion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  },
+  {
+    "id": "daivanR-00178",
+    "sh": "ruvion",
+    "it": "fratelli e sorelle",
+    "en": "brothers and sisters",
+    "faukon": [],
+    "pinji": "shetu ruvion ten kunia val - ha dei fratelli e sorelle, in questo Paese -  he has siblings in this country",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanR"
+  }
+]

@@ -1,0 +1,5782 @@
+[
+  {
+    "id": "daivanG-00001",
+    "sh": "gabura",
+    "it": "aggressione",
+    "en": "assault",
+    "faukon": [],
+    "pinji": "gàbura",
+    "falsevion": "gabura",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00002",
+    "sh": "gaburais",
+    "it": "aggredire",
+    "en": "to attack",
+    "faukon": [],
+    "pinji": "gaburàis",
+    "falsevion": "gaburàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00003",
+    "sh": "gaburàma",
+    "it": "aggressivo",
+    "en": "aggressive",
+    "faukon": [],
+    "pinji": "gaburàma",
+    "falsevion": "gaburàma",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00004",
+    "sh": "gabure",
+    "it": "di aggressione",
+    "en": "of assault",
+    "faukon": [],
+    "pinji": "gàbure",
+    "falsevion": "gabure",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00005",
+    "sh": "gaburemàr",
+    "it": "aggredito",
+    "en": "assaulted",
+    "faukon": [],
+    "pinji": "maltu kuan dan hàl fa gaburemàr sefon puz - dice che l'hai aggredito ieri sera - he's been saying that you assaulted him last night",
+    "falsevion": "gaburemàr",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00006",
+    "sh": "gaburas",
+    "it": "aggressore",
+    "en": "attacker",
+    "faukon": [],
+    "pinji": "gabures - aggressore donna - attacker\n gaburis - aggressore - attacker",
+    "falsevion": "gàburas",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00007",
+    "sh": "gama",
+    "it": "terrore",
+    "en": "terror",
+    "faukon": [],
+    "pinji": "olan gonjiney i gama zakonna - rispettano solo la legge del terrore - they respect one law, the law of fear",
+    "falsevion": "gama",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00008",
+    "sh": "gamafais",
+    "it": "atterrire, terrorizzare",
+    "en": "to terrorize",
+    "faukon": [],
+    "pinji": "gamafàis",
+    "falsevion": "gamafais",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00009",
+    "sh": "gamafer",
+    "it": "terrificante",
+    "en": "terrifying",
+    "faukon": [],
+    "pinji": "gàmafer",
+    "falsevion": "gàmafer",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00010",
+    "sh": "gamayma",
+    "it": "terrorismo",
+    "en": "terrorism",
+    "faukon": [],
+    "pinji": "gamàyma",
+    "falsevion": "gamayma",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00011",
+    "sh": "gamayman",
+    "it": "terrorista",
+    "en": "terrorist",
+    "faukon": [],
+    "pinji": "gamàyman",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00012",
+    "sh": "go (sain)",
+    "it": "lettera g",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "go",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00013",
+    "sh": "gaila",
+    "it": "clima",
+    "en": "climate",
+    "faukon": [],
+    "pinji": "gàila",
+    "falsevion": "gaila",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00014",
+    "sh": "gaile",
+    "it": "clima, del",
+    "en": "climate",
+    "faukon": [],
+    "pinji": "gàile",
+    "falsevion": "gaile",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00015",
+    "sh": "gaili",
+    "it": "climatico",
+    "en": "climatic",
+    "faukon": [],
+    "pinji": "gàili",
+    "falsevion": "gaili",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00016",
+    "sh": "gaksàn",
+    "it": "dottore",
+    "en": "doctor",
+    "faukon": [],
+    "pinji": "laureato",
+    "falsevion": "gaksàn",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00017",
+    "sh": "galian",
+    "it": "cava",
+    "en": "quarry",
+    "faukon": [],
+    "pinji": "gàlian",
+    "falsevion": "galian",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00018",
+    "sh": "galifon",
+    "it": "vassoio",
+    "en": "tray",
+    "faukon": [],
+    "pinji": "gàlifon\n tomì i mannial pon i galifon - prendi il centrino per il vassoio - get the doily for the tray",
+    "falsevion": "galifon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00019",
+    "sh": "galle",
+    "it": "francese",
+    "en": "French",
+    "faukon": [],
+    "pinji": "saman galle feuza - la mia grammatica francese - my French grammar",
+    "falsevion": "galle",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00020",
+    "sh": "gallèmi",
+    "it": "francese",
+    "en": "French",
+    "faukon": [],
+    "pinji": "lingua",
+    "falsevion": "gallèmi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00021",
+    "sh": "galli",
+    "it": "francese",
+    "en": "French",
+    "faukon": [],
+    "pinji": "dozan, cho galli, kubalay ven men fun su - perché, come Francese, approvo ciò che sta facendo - because, as a Frenchman, I approve, in a waym of what he's doing",
+    "falsevion": "galli",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00022",
+    "sh": "gallon",
+    "it": "gallone",
+    "en": "gallon",
+    "faukon": [],
+    "pinji": "pon an gallon,enadavùn i pion dreka - per un gallone, assolverebbe il diavolo in persona - a gallon, he would discharge the devil himself ",
+    "falsevion": "gallon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00023",
+    "sh": "gamana",
+    "it": "sopportazione",
+    "en": "tolerance",
+    "faukon": [],
+    "pinji": "gàmana",
+    "falsevion": "gamana",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00024",
+    "sh": "gamanais",
+    "it": "sopportare",
+    "en": "to bear, stand",
+    "faukon": [],
+    "pinji": "gamanàis\n en gamanay i mela - non sopporto il caldo - I can’t stand the heat",
+    "falsevion": "gamanais",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00025",
+    "sh": "gamanunpor",
+    "it": "sopportabile",
+    "en": "bearable, tolerable",
+    "faukon": [],
+    "pinji": "gamanùnpor",
+    "falsevion": "gamanùnpor",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00026",
+    "sh": "gamar",
+    "it": "ragazzo",
+    "en": "boy",
+    "faukon": [
+      765,
+      792,
+      1099,
+      1337,
+      1356,
+      1453,
+      1626
+    ],
+    "pinji": "chen gamar - ragazzino - kid\n shetais an stauan sa gamar - avere un ragazzo fisso - to have a steady boyfriend\n sa gamar - ragazzo - boy\n va gamar - ragazza - girl",
+    "falsevion": "gamar",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00027",
+    "sh": "gamarian",
+    "it": "garzone",
+    "en": "boy",
+    "faukon": [],
+    "pinji": "nukuyan gamarian - il garzone del macellaio - the butcher's boy\n sklepi gamarian - garzone di drogheria - grocery clerk",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00028",
+    "sh": "Ganaves",
+    "it": "Ganaves",
+    "en": "Ganaves",
+    "faukon": [],
+    "pinji": "Gànàves, nome femminile",
+    "falsevion": "Ganaves",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00029",
+    "sh": "Ganavion",
+    "it": "Ganavion",
+    "en": "Ganavion",
+    "faukon": [],
+    "pinji": "Gànaviòn, nome maschile",
+    "falsevion": "Ganavion",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00030",
+    "sh": "Ganavis",
+    "it": "Ganavis",
+    "en": "Ganavis",
+    "faukon": [],
+    "pinji": "Gànàvis, nome maschile",
+    "falsevion": "Ganavis",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00031",
+    "sh": "gandais",
+    "it": "incutere",
+    "en": "to instill",
+    "faukon": [],
+    "pinji": "gandàis",
+    "falsevion": "gandais",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00032",
+    "sh": "ganjin",
+    "it": "pulito",
+    "en": "clean",
+    "faukon": [],
+    "pinji": "hay maranàr ganjin pon shon fonta - sobno rimasto pulito per cinque anni - I've been clean for five years",
+    "falsevion": "ganjin",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00033",
+    "sh": "ganjine",
+    "it": "pulito",
+    "en": "clean",
+    "faukon": [],
+    "pinji": "gànjine",
+    "falsevion": "ganjine",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00034",
+    "sh": "ganjinais",
+    "it": "pulire",
+    "en": "clean",
+    "faukon": [
+      1128,
+      1140
+    ],
+    "pinji": "ganjinàis",
+    "falsevion": "ganjinais",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00035",
+    "sh": "ganjini",
+    "it": "pulizia",
+    "en": "",
+    "faukon": [],
+    "pinji": "gànjini\n ganjini karin - addetti alle pulizie - cleaning staff\n ninde ganjini - scarpetta - bread-dipping",
+    "falsevion": "ganjini",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00036",
+    "sh": "gar",
+    "it": "città",
+    "en": "town, city",
+    "faukon": [
+      849
+    ],
+    "pinji": "",
+    "falsevion": "gar",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00037",
+    "sh": "garashais",
+    "it": "complimentarsi con",
+    "en": "",
+    "faukon": [],
+    "pinji": "garashàis",
+    "falsevion": "garashais",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00038",
+    "sh": "garashòn",
+    "it": "complimenti a",
+    "en": "",
+    "faukon": [
+      262
+    ],
+    "pinji": "",
+    "falsevion": "garashòn",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00039",
+    "sh": "garban",
+    "it": "ritardo",
+    "en": "",
+    "faukon": [
+      428
+    ],
+    "pinji": "",
+    "falsevion": "garban",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00040",
+    "sh": "garbanais",
+    "it": "ritardare",
+    "en": "",
+    "faukon": [],
+    "pinji": "garbanàis",
+    "falsevion": "garbanais",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00041",
+    "sh": "garbanfais",
+    "it": "ritardo, essere in",
+    "en": "be late",
+    "faukon": [
+      282,
+      418,
+      1510
+    ],
+    "pinji": "garbanfàis",
+    "falsevion": "garbanfais",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00042",
+    "sh": "gare",
+    "it": "di città",
+    "en": "city",
+    "faukon": [],
+    "pinji": "gare rendor - vigile urbano - (traffic) policeman\n gare rendorà - vigili urbani - municipal police",
+    "falsevion": "gar",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00043",
+    "sh": "garimor",
+    "it": "promontorio",
+    "en": "",
+    "faukon": [],
+    "pinji": "gàrimor",
+    "falsevion": "gàrimor",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00044",
+    "sh": "gatarais",
+    "it": "narrare",
+    "en": "",
+    "faukon": [],
+    "pinji": "gataràis",
+    "falsevion": "gatarais",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00045",
+    "sh": "gatàras",
+    "it": "narratore/narratrice",
+    "en": "",
+    "faukon": [],
+    "pinji": "gatàres - narratrice - storyteller\n gatàris - narratore - storyteller",
+    "falsevion": "gatàras",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00046",
+    "sh": "gatàri",
+    "it": "narrazione",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "gatàri",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00047",
+    "sh": "gates",
+    "it": "città",
+    "en": "town, city",
+    "faukon": [
+      675
+    ],
+    "pinji": "supun e rodia un gates - sulle mura della città - on the city walls",
+    "falsevion": "gates",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00048",
+    "sh": "gatesangor",
+    "it": "sindaco",
+    "en": "mayor(al), provost",
+    "faukon": [],
+    "pinji": "gatesàngor, da gates (città) angor (comandante)",
+    "falsevion": "gatesàngor",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00049",
+    "sh": "gatuman",
+    "it": "pecora",
+    "en": "sheep",
+    "faukon": [
+      835
+    ],
+    "pinji": "gàtuman\n chen gatuman - agnello - lamb\n an chen gatuman keza - una coscia d’agnello - a leg of lamb\n sa gatuman - montone - ram\n va gatuman - pecora - sheep",
+    "falsevion": "gatuman",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00050",
+    "sh": "gatumanarion",
+    "it": "ovile",
+    "en": "fold, bam, sheepfold",
+    "faukon": [],
+    "pinji": "gatumàrion, da gatuman (pecora) arion (stanza)",
+    "falsevion": "gatumàrion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00051",
+    "sh": "gatumanvaza",
+    "it": "belato",
+    "en": "bleating",
+    "faukon": [],
+    "pinji": "gatumanvàza",
+    "falsevion": "gatumanvàsa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00052",
+    "sh": "gatumanvazais",
+    "it": "belare",
+    "en": "bleat",
+    "faukon": [],
+    "pinji": "gatumanvazàis",
+    "falsevion": "gatumanvasàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00053",
+    "sh": "gaufa",
+    "it": "impassibilità",
+    "en": "masking, impassivity",
+    "faukon": [],
+    "pinji": "gàufa",
+    "falsevion": "gaufa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00054",
+    "sh": "gaufe",
+    "it": "impassibile",
+    "en": "impassive",
+    "faukon": [],
+    "pinji": "gàufe",
+    "falsevion": "gaufe",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00055",
+    "sh": "gaufran",
+    "it": "nembo",
+    "en": "raincloud, nembo",
+    "faukon": [],
+    "pinji": "gàufran",
+    "falsevion": "gàufran",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00056",
+    "sh": "gaukan",
+    "it": "rocca",
+    "en": "rock, fortress",
+    "faukon": [],
+    "pinji": "gàukan",
+    "falsevion": "gàukan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00057",
+    "sh": "gaukur",
+    "it": "cuculo",
+    "en": "cuckoo",
+    "faukon": [],
+    "pinji": "gàukur",
+    "falsevion": "gàukur",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00058",
+    "sh": "gaukure",
+    "it": "del cuculo",
+    "en": "cuckoo's",
+    "faukon": [
+      734
+    ],
+    "pinji": "gàukure",
+    "falsevion": "gàukure",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00059",
+    "sh": "gauta",
+    "it": "accordo",
+    "en": "agreement",
+    "faukon": [
+      1192,
+      1281,
+      1366
+    ],
+    "pinji": "gàuta",
+    "falsevion": "gauta",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00060",
+    "sh": "gautais",
+    "it": "accordarsi",
+    "en": "to agree, settle",
+    "faukon": [],
+    "pinji": "gautàis",
+    "falsevion": "gautàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00061",
+    "sh": "gautan",
+    "it": "patto",
+    "en": "pact, deal",
+    "faukon": [],
+    "pinji": "gàutan",
+    "falsevion": "gàutan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00062",
+    "sh": "gautanil",
+    "it": "a patto",
+    "en": "on condition",
+    "faukon": [],
+    "pinji": "gàutanil\n gautanil kuan dan sadì kin, a patto, però, che tu rimanga qui al sicuro - on the condition that you stay where it's safe",
+    "falsevion": "gàutanil",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00063",
+    "sh": "gaute",
+    "it": "d'accordo",
+    "en": "agree",
+    "faukon": [
+      877,
+      1139
+    ],
+    "pinji": "gàute",
+    "falsevion": "gàute",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00064",
+    "sh": "gayka",
+    "it": "diplomatico",
+    "en": "diplomat",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00065",
+    "sh": "gaykan",
+    "it": "diplomatico",
+    "en": "diplomatic",
+    "faukon": [],
+    "pinji": "gaykan duzion - incidente diplomatico - diplomatic incident\n kereshì satan gaykan - cerca di essere diplomatico - try to be diplomatic",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00066",
+    "sh": "gaykon",
+    "it": "diplomazia",
+    "en": "diplomacy",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00067",
+    "sh": "gavarian",
+    "it": "russo",
+    "en": "Russian",
+    "faukon": [],
+    "pinji": "gàvarian",
+    "falsevion": "gàvarian",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00068",
+    "sh": "gavare",
+    "it": "russo",
+    "en": "Russian",
+    "faukon": [
+      1633
+    ],
+    "pinji": "gàvare\n shetu gavare sara - ha la cittadinanza russa - he has Russian citizenship",
+    "falsevion": "gàvare",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00069",
+    "sh": "gavaremuvi",
+    "it": "russo",
+    "en": "Russian",
+    "faukon": [],
+    "pinji": "gavaremùvi, lingua",
+    "falsevion": "gavaremùvi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00070",
+    "sh": "gavarèmi",
+    "it": "russo",
+    "en": "Russian",
+    "faukon": [],
+    "pinji": "gavarèmi, lingua",
+    "falsevion": "gavarèmi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00071",
+    "sh": "gaveson",
+    "it": "gabinetto",
+    "en": "",
+    "faukon": [],
+    "pinji": "gàveson",
+    "falsevion": "gàveson",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00072",
+    "sh": "gazorin",
+    "it": "benzina",
+    "en": "petrol_gas",
+    "faukon": [
+      10,
+      317,
+      318,
+      901
+    ],
+    "pinji": "gàzorin\n i gazorin nedan hu mellàr - il prezzo della benzina è aumentato - the price of petrol has gone up",
+    "falsevion": "gàzorin",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00073",
+    "sh": "gazorin fan",
+    "it": "benzinaio (stazione)",
+    "en": "gas_petrol station",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00074",
+    "sh": "gazorinna",
+    "it": "benzinaio (persona)",
+    "en": "gas_pump attendant",
+    "faukon": [],
+    "pinji": "gazorìnna",
+    "falsevion": "gazorìnna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00075",
+    "sh": "gefais",
+    "it": "riunire",
+    "en": "put together",
+    "faukon": [],
+    "pinji": "gefàis\n saune kin gefàr maturatan - siamo qui riuniti per festeggiare - we are gathered here to celebrate",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00076",
+    "sh": "gefan",
+    "it": "riunione",
+    "en": "meeting_reunion",
+    "faukon": [],
+    "pinji": "an vil gefan - una riunione familiare - a family gathering",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00077",
+    "sh": "gelvan",
+    "it": "passero",
+    "en": "sparrow",
+    "faukon": [],
+    "pinji": "en sun shèan an gelvan ma ten tuyùr siùs keman sevàl - non vorrei essere un passero se questo temporale sarà come dici - boy, I wouldn't want to be a bird if this storm hits the way it's supposed to",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00078",
+    "sh": "gelvanvaza",
+    "it": "cinguettio",
+    "en": "twittering",
+    "faukon": [],
+    "pinji": "gelvanvàza",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00079",
+    "sh": "gelvanvazais",
+    "it": "cinguettare",
+    "en": "twitter",
+    "faukon": [],
+    "pinji": "gelvanvazàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00080",
+    "sh": "gema",
+    "it": "trovata",
+    "en": "brainwave, stroke of genius",
+    "faukon": [],
+    "pinji": "shestìvie gema - trovata pubblicitaria - pubblicity stunt, (advertising) gimmick",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00081",
+    "sh": "gemais",
+    "it": "trovare",
+    "en": "find",
+    "faukon": [
+      11,
+      12,
+      13,
+      70,
+      342,
+      439,
+      541,
+      1038,
+      1051,
+      1095,
+      1142,
+      1190,
+      1204,
+      1206,
+      1221,
+      1238,
+      1517,
+      1753,
+      1779,
+      1891,
+      1910
+    ],
+    "pinji": "gemàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00082",
+    "sh": "gemarion",
+    "it": "ritrovo",
+    "en": "meeting place",
+    "faukon": [],
+    "pinji": "gemàrion, da gemais (trovare) arion (stanza)\n sele gemarion - ritrovo notturno - night club",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00083",
+    "sh": "gembe",
+    "it": "spinoso",
+    "en": "thorny",
+    "faukon": [],
+    "pinji": "an gembe mondàn - un problema spinoso - a thorny problem",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00084",
+    "sh": "gembi",
+    "it": "spina",
+    "en": "thorn",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00085",
+    "sh": "gemur",
+    "it": "trovatello",
+    "en": "foundling",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "ghemur",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00086",
+    "sh": "gen",
+    "it": "coppia",
+    "en": "couple",
+    "faukon": [
+      706,
+      1609
+    ],
+    "pinji": "gen danpiàn - forbice - scissors\n gen dishan - in entrambi i modi - either way",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00087",
+    "sh": "gen ma",
+    "it": "nonni",
+    "en": "",
+    "faukon": [],
+    "pinji": "materni",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00088",
+    "sh": "gen pa",
+    "it": "nonni",
+    "en": "",
+    "faukon": [],
+    "pinji": "paterni",
+    "falsevion": "ghen pa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00089",
+    "sh": "gen danpiàn",
+    "it": "forbice",
+    "en": "scissors",
+    "faukon": [
+      1106
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00090",
+    "sh": "gen delfi",
+    "it": "sorella e marito",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00091",
+    "sh": "gen guri",
+    "it": "topi",
+    "en": "mice",
+    "faukon": [],
+    "pinji": "coppia di (maschio e femmina)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00092",
+    "sh": "gen pinshin",
+    "it": "parallele",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "ghen pinshin",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00093",
+    "sh": "gen ruva",
+    "it": "fratello e sorella",
+    "en": "brother and sister",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00094",
+    "sh": "gen vauka",
+    "it": "coppia",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00095",
+    "sh": "gen vauka",
+    "it": "uomo e donna",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "ghen vauka",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00096",
+    "sh": "gena",
+    "it": "coppia",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00097",
+    "sh": "genais",
+    "it": "accoppiare",
+    "en": "",
+    "faukon": [],
+    "pinji": "genàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00098",
+    "sh": "gendon",
+    "it": "spostamento",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00099",
+    "sh": "gendonais",
+    "it": "spostare",
+    "en": "",
+    "faukon": [],
+    "pinji": "gendonàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00100",
+    "sh": "gene",
+    "it": "entrambi i sessi",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00101",
+    "sh": "gene temur",
+    "it": "coppia di leoni",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00102",
+    "sh": "gene temur",
+    "it": "leone e leonessa",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00103",
+    "sh": "gene nekon",
+    "it": "gatto e gatta",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00104",
+    "sh": "genepama",
+    "it": "genitori",
+    "en": "",
+    "faukon": [],
+    "pinji": "genepàma",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00105",
+    "sh": "geneven",
+    "it": "strettamente",
+    "en": "tightly",
+    "faukon": [
+      925
+    ],
+    "pinji": "gèneven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00106",
+    "sh": "genfa",
+    "it": "indovinello",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00107",
+    "sh": "genfais",
+    "it": "indovinare",
+    "en": "guess",
+    "faukon": [
+      696,
+      1210
+    ],
+    "pinji": "genfàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00108",
+    "sh": "genfer",
+    "it": "indovino",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00109",
+    "sh": "genferian",
+    "it": "indovino",
+    "en": "",
+    "faukon": [],
+    "pinji": "gènferian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00110",
+    "sh": "geni",
+    "it": "accoppiamento",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00111",
+    "sh": "genshe",
+    "it": "atomico",
+    "en": "atomic_nuclear",
+    "faukon": [],
+    "pinji": "genshe genta - energia atomica - nuclear power",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00112",
+    "sh": "genshi",
+    "it": "atomo",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00113",
+    "sh": "genta",
+    "it": "energia",
+    "en": "energy",
+    "faukon": [
+      1834
+    ],
+    "pinji": "kione genta - energia termica - heat energy\n ushil genta - energia solare - solar power",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00114",
+    "sh": "gente",
+    "it": "d'energia",
+    "en": "energy",
+    "faukon": [],
+    "pinji": "gente veji - crisi energetica - energy crisis",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00115",
+    "sh": "gente",
+    "it": "energetico",
+    "en": "energy, energetic",
+    "faukon": [],
+    "pinji": "hatian, gente seki shar i pineshan mianji - capitano, campo energetico sulla superficie del pianeta - captain, we're picking up energy on the planet's surface",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00116",
+    "sh": "gentekama",
+    "it": "energico",
+    "en": "",
+    "faukon": [],
+    "pinji": "gentekàma",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00117",
+    "sh": "genur",
+    "it": "entrambi",
+    "en": "both",
+    "faukon": [],
+    "pinji": "shetaune mo genur an shetena kepatan - ora abbiamo entrambi un segreto da mantenere - now we both have a secret to keep",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00118",
+    "sh": "genvin",
+    "it": "accoppiata",
+    "en": "combo, matchup",
+    "faukon": [],
+    "pinji": "supun kami, vin ves sèl an vuchi genvin - sulla carta, voi due siete un'accoppiata perfetta - on paper, you two are an ideal match",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00119",
+    "sh": "gepa",
+    "it": "meccanica",
+    "en": "mechanics",
+    "faukon": [],
+    "pinji": "rufus i nochi, sevin mel kanshinàr u gepa - lasciò la campagna, era più interessato alla meccanica - he left the countryside, was more interested in machinery",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00120",
+    "sh": "gepais",
+    "it": "meccanizzare",
+    "en": "",
+    "faukon": [],
+    "pinji": "gepàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00121",
+    "sh": "gepan",
+    "it": "meccanico",
+    "en": "mechanic",
+    "faukon": [],
+    "pinji": "as as gepan - fa il meccanico - he's a mechanic\n ferun day saman kurùma pan gepan - devo portare la macchina dal meccanico - I've got to take my car to the garage",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00122",
+    "sh": "gepe",
+    "it": "meccanico",
+    "en": "mechanical",
+    "faukon": [],
+    "pinji": "gepe fur - officina meccanica - garage",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00123",
+    "sh": "gepeven",
+    "it": "meccanicamente",
+    "en": "mechanically",
+    "faukon": [],
+    "pinji": "gèpeven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00124",
+    "sh": "gepi",
+    "it": "meccanismo",
+    "en": "mechanism",
+    "faukon": [],
+    "pinji": "jendiman gepi - meccanismo di verifica - review system",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00125",
+    "sh": "gepon",
+    "it": "meccanizzazione",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00126",
+    "sh": "geppi",
+    "it": "rutto",
+    "en": "belch",
+    "faukon": [],
+    "pinji": "tehen en sevin an geppi - questo qui non era un rutto - this one wasn't a burp",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00127",
+    "sh": "geppais",
+    "it": "ruttare",
+    "en": "to belch",
+    "faukon": [],
+    "pinji": "geppàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00128",
+    "sh": "gepur",
+    "it": "macchina",
+    "en": "machine",
+    "faukon": [
+      1719
+    ],
+    "pinji": "stamatì i kurùma, say maje - ferma la macchina, sono seria - stop the car, I'm serious\n sùn tomo sile shetais an aika gepur - sarebbe fortissimo avere una macchina del tempo - and it would be super cool to have a time machine",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00129",
+    "sh": "gepurion",
+    "it": "robot",
+    "en": "robot",
+    "faukon": [],
+    "pinji": "gèpurion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00130",
+    "sh": "ger",
+    "it": "silenzio",
+    "en": "silence",
+    "faukon": [
+      552
+    ],
+    "pinji": "na dozan keisanun pay shar vessi ger - ecco perché posso contare sul vostro silenzio - that's why I can count on your silence",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00131",
+    "sh": "gerais",
+    "it": "silenzio, far",
+    "en": "to be quiet",
+    "faukon": [
+      1047
+    ],
+    "pinji": "geràis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00132",
+    "sh": "geran",
+    "it": "notte",
+    "en": "night",
+    "faukon": [
+      189,
+      221,
+      327,
+      724,
+      751,
+      984,
+      1766,
+      1865
+    ],
+    "pinji": "aide geran - in nottata - in the night",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00133",
+    "sh": "geràne",
+    "it": "notturno",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00134",
+    "sh": "gerasais",
+    "it": "stizzirsi",
+    "en": "to become irritated_vexed",
+    "faukon": [],
+    "pinji": "gerasàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00135",
+    "sh": "gerasan",
+    "it": "stizza",
+    "en": "anger, annoyance",
+    "faukon": [],
+    "pinji": "gèrasan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00136",
+    "sh": "gerasankama",
+    "it": "stizzoso",
+    "en": "sour, snarling",
+    "faukon": [],
+    "pinji": "gerasankàma",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00137",
+    "sh": "gerasankame",
+    "it": "stizzosamente",
+    "en": "snarlingly",
+    "faukon": [],
+    "pinji": "gerasankàme",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00138",
+    "sh": "gerasuan",
+    "it": "stizzito",
+    "en": "waxy, huffy",
+    "faukon": [],
+    "pinji": "gèrasuan",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00139",
+    "sh": "gere",
+    "it": "silenzioso",
+    "en": "silent_quiet",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00140",
+    "sh": "gere",
+    "it": "zitto",
+    "en": "quiet",
+    "faukon": [
+      1174
+    ],
+    "pinji": "mì gere! - zitto! - be quiet! (shut up)\n mais gere - stare zitto - keep quiet (shut up)\n zetteven gere - zitto zitto - on the quiet\n tabì a mì gere! - mangia a statti zitto - shut up and eat",
+    "falsevion": "gere",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00141",
+    "sh": "gerefais",
+    "it": "zittire",
+    "en": "to silence, shut, hush",
+    "faukon": [],
+    "pinji": "gerefun pàl i lauta tomo duaneven - puoi zittire la gente molto facilmente - you can shut people up very easily",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00142",
+    "sh": "geren",
+    "it": "individuo",
+    "en": "individual, fellow, bloke",
+    "faukon": [],
+    "pinji": "ten geren shetun du cheri suà sevatan - questo individuo deve avere qualcosa da dirmi - this fellow must have something to tell me",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00143",
+    "sh": "gerena",
+    "it": "individuazione",
+    "en": "identification",
+    "faukon": [],
+    "pinji": "gèrena",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00144",
+    "sh": "gerenais",
+    "it": "individuare",
+    "en": "to identify, detect",
+    "faukon": [],
+    "pinji": "gerenàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00145",
+    "sh": "gerenayma",
+    "it": "individualismo",
+    "en": "individualism",
+    "faukon": [],
+    "pinji": "gerenàyma",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00146",
+    "sh": "gerenayman",
+    "it": "individualista",
+    "en": "individualist, maverick",
+    "faukon": [],
+    "pinji": "gerenàyman",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00147",
+    "sh": "gerenil",
+    "it": "individualmente",
+    "en": "individually",
+    "faukon": [],
+    "pinji": "gèrenil",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00148",
+    "sh": "geresuan",
+    "it": "fusto",
+    "en": "he-man",
+    "faukon": [],
+    "pinji": "gèresuan\n persona",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00149",
+    "sh": "gerevais",
+    "it": "far silenzio",
+    "en": "be quiet",
+    "faukon": [],
+    "pinji": "gerevàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00150",
+    "sh": "gereval",
+    "it": "in silenzio",
+    "en": "in silence, quietly",
+    "faukon": [],
+    "pinji": "gèreval",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00151",
+    "sh": "geri",
+    "it": "calcio",
+    "en": "kick",
+    "faukon": [],
+    "pinji": "jani geri - calcio laterale - side kick\n maur geri - calcio frontale - front kick\n shire geri - calcio all'indietro - back kick\n vingol tobi geri - doppio calcio volante - nidan tobi geri",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00152",
+    "sh": "geron",
+    "it": "notti",
+    "en": "nights",
+    "faukon": [],
+    "pinji": "semma geron kora fi savershus an lupion - alcune notti fa ha commesso un omicidio - a few nights ago he committed a murder",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00153",
+    "sh": "gerònbian",
+    "it": "orda",
+    "en": "horde",
+    "faukon": [],
+    "pinji": "nipemaune al an gerònbian - siamo inseguiti da un'orda - we're chased by a hoard",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00154",
+    "sh": "getais",
+    "it": "sentire",
+    "en": "feel",
+    "faukon": [
+      858,
+      1051,
+      1060,
+      1344,
+      1451,
+      1535,
+      1839,
+      1893
+    ],
+    "pinji": "getàis\n sensi\n getais un vuloman - sapere di tappo - to be corked\n on getay i atama karoni - mi sento la testa vuota - my mind feels a complete blank",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00155",
+    "sh": "getion",
+    "it": "sensazione",
+    "en": "feeling, sensation",
+    "faukon": [],
+    "pinji": "shetay i getion fa hatan jo pevetàr - ho la sensazione di averlo già incontrato - I have a feeling I'vve met him before",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00156",
+    "sh": "gevais",
+    "it": "dare",
+    "en": "to give",
+    "faukon": [
+      985,
+      1010,
+      1120,
+      1193,
+      1198,
+      1199,
+      1270,
+      1424,
+      1481,
+      1696,
+      1815,
+      1892
+    ],
+    "pinji": "gevàis\n gevais dian kami - dare carta bianca - to give carte blanche\n gevais e kamion - dare le carte - to deal cards\n gevais i voska - dare la cera - to polish",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00157",
+    "sh": "gevashais",
+    "it": "sguazzare",
+    "en": "to splash (about)",
+    "faukon": [],
+    "pinji": "gevashàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00158",
+    "sh": "gevena",
+    "it": "consegna",
+    "en": "delivery",
+    "faukon": [],
+    "pinji": "gèvena",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00159",
+    "sh": "gevenais",
+    "it": "consegnare",
+    "en": "to deliver",
+    "faukon": [
+      1751
+    ],
+    "pinji": "gevenàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00160",
+    "sh": "gever",
+    "it": "datore",
+    "en": "employer",
+    "faukon": [],
+    "pinji": "lon sevun pèl samen gever, man shèhel - potete dirlo al mio datore, se volete - you can tell my boss if you want",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00161",
+    "sh": "geverian",
+    "it": "datore",
+    "en": "employer",
+    "faukon": [],
+    "pinji": "gèverian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00162",
+    "sh": "geverais",
+    "it": "insultare",
+    "en": "to insult",
+    "faukon": [],
+    "pinji": "geveràis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00163",
+    "sh": "geveran",
+    "it": "insulto",
+    "en": "insult",
+    "faukon": [],
+    "pinji": "gèveran",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00164",
+    "sh": "geveras",
+    "it": "insolente",
+    "en": "insolent",
+    "faukon": [],
+    "pinji": "geveres - insolente (f) - insolent\n geveris - insolente (m) - insolent",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00165",
+    "sh": "geverion",
+    "it": "insolenza",
+    "en": "insolence",
+    "faukon": [],
+    "pinji": "gèverion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00166",
+    "sh": "gevi",
+    "it": "dato",
+    "en": "datum",
+    "faukon": [],
+    "pinji": "gevàr kuan - dato che - given that",
+    "falsevion": "ghevi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00167",
+    "sh": "gevion",
+    "it": "dare, il",
+    "en": "debits",
+    "faukon": [
+      863
+    ],
+    "pinji": "gèvion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00168",
+    "sh": "gevisais",
+    "it": "fornire",
+    "en": "to supply",
+    "faukon": [],
+    "pinji": "gevisàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00169",
+    "sh": "gevison",
+    "it": "fornitura",
+    "en": "supply",
+    "faukon": [],
+    "pinji": "gèvison\n pezi gevison - forniture per ufficio - office supplies",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00170",
+    "sh": "gi",
+    "it": "con",
+    "en": "with",
+    "faukon": [
+      7,
+      593,
+      1386,
+      1412,
+      1525,
+      1532,
+      1546,
+      1668,
+      1669,
+      1679,
+      1733,
+      1740,
+      1758,
+      1760,
+      1778,
+      1833,
+      1837,
+      1884,
+      1895,
+      1899
+    ],
+    "pinji": "fazan cheri gi dastamon - fare qualcosa di gusto - to do sth with pleasure",
+    "falsevion": "ghi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00171",
+    "sh": "gibi",
+    "it": "tutore",
+    "en": "tutor",
+    "faukon": [],
+    "pinji": "e gibi un i shesti suvanna - i tutori dell'ordine pubblico - the police",
+    "falsevion": "ghibi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00172",
+    "sh": "gibian",
+    "it": "tutorial",
+    "en": "tutorial",
+    "faukon": [],
+    "pinji": "gìbian",
+    "falsevion": "ghibian",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00173",
+    "sh": "gifron",
+    "it": "aerosol",
+    "en": "aerosol",
+    "faukon": [],
+    "pinji": "gìfron",
+    "falsevion": "ghifron",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00174",
+    "sh": "Gihin",
+    "it": "Gihin",
+    "en": "Gihin",
+    "faukon": [],
+    "pinji": "Gìhin",
+    "falsevion": "Ghìhin",
+    "grammarTypes": [
+      "alt"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00175",
+    "sh": "gihinsar",
+    "it": "Gihin, abitante del",
+    "en": "",
+    "faukon": [],
+    "pinji": "gìhinsar",
+    "falsevion": "ghìhinsar",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00176",
+    "sh": "gil",
+    "it": "complesso",
+    "en": "group",
+    "faukon": [],
+    "pinji": "mus",
+    "falsevion": "ghil",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00177",
+    "sh": "gima",
+    "it": "abbraccio",
+    "en": "hug",
+    "faukon": [
+      1243
+    ],
+    "pinji": "haune diò senebàr gi an gima - ci siamo salutati con un abbraccio - we hugged and said goodbye",
+    "falsevion": "ghima",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00178",
+    "sh": "gimais",
+    "it": "abbracciare",
+    "en": "to hug",
+    "faukon": [],
+    "pinji": "gimàis",
+    "falsevion": "ghimàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00179",
+    "sh": "gin",
+    "it": "argento",
+    "en": "silver",
+    "faukon": [],
+    "pinji": "gin maltefemàr - argento dorato - silver gilt\n tauankonna - argento vivo - quicksilver",
+    "falsevion": "ghin",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00180",
+    "sh": "gina",
+    "it": "stretta",
+    "en": "grip, firm, hold",
+    "faukon": [],
+    "pinji": "an shall_kepsi gina - una stretta di mano_spalle - a handshake_shrug",
+    "falsevion": "ghina",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00181",
+    "sh": "ginajan",
+    "it": "argenteria",
+    "en": "silverware",
+    "faukon": [],
+    "pinji": "gìnajan",
+    "falsevion": "ghin",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00182",
+    "sh": "ginais",
+    "it": "stringere",
+    "en": "to grip",
+    "faukon": [],
+    "pinji": "ginàis",
+    "falsevion": "ghinàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00183",
+    "sh": "ginàr",
+    "it": "stretto, che ha",
+    "en": "gripped",
+    "faukon": [],
+    "pinji": "i pion daran i ton hu ginàr an gautan gi i paule sheterian prinne kuan evi funshus - lo stesso tipo che ha stretto un accordo con il proprietario del locale prima che lei sparisse - it's the same guy who made some deal with the club owner before she vanished",
+    "falsevion": "ghinàr",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00184",
+    "sh": "ginemàr",
+    "it": "stretto, che è stato",
+    "en": "gripped",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00185",
+    "sh": "gine",
+    "it": "argento, d'",
+    "en": "silver",
+    "faukon": [],
+    "pinji": "an gine jungan - un anello d'argento - a silver ring\n gine spanti - piatto d'argento - silver dish",
+    "falsevion": "ghine",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00186",
+    "sh": "gine",
+    "it": "argenteo",
+    "en": "silvery",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "ghine",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00187",
+    "sh": "gineven",
+    "it": "strettamente",
+    "en": "tightly",
+    "faukon": [],
+    "pinji": "gìneven",
+    "falsevion": "ghineven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00188",
+    "sh": "gini",
+    "it": "stretto",
+    "en": "tight",
+    "faukon": [
+      1692,
+      1725
+    ],
+    "pinji": "",
+    "falsevion": "ghini",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00189",
+    "sh": "giron",
+    "it": "disputa",
+    "en": "diskussion",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "ghiron",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00190",
+    "sh": "gironais",
+    "it": "disputare",
+    "en": "to discuss",
+    "faukon": [],
+    "pinji": "gironàis",
+    "falsevion": "ghironàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00191",
+    "sh": "gisa",
+    "it": "foglia",
+    "en": "leaf",
+    "faukon": [],
+    "pinji": "flepais keman an gisa - tremare come una foglia - to shake like a leaf",
+    "falsevion": "gisa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00192",
+    "sh": "gisan",
+    "it": "autunno",
+    "en": "autumn",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "ghisan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00193",
+    "sh": "gisàne",
+    "it": "autunno, in",
+    "en": "",
+    "faukon": [],
+    "pinji": "gisàne",
+    "falsevion": "ghisàne",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00194",
+    "sh": "giste",
+    "it": "insieme",
+    "en": "together",
+    "faukon": [
+      7,
+      1536
+    ],
+    "pinji": "",
+    "falsevion": "ghiste",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00195",
+    "sh": "gistevais",
+    "it": "convogliare",
+    "en": "",
+    "faukon": [],
+    "pinji": "gistevàis",
+    "falsevion": "ghistevàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00196",
+    "sh": "gistevan",
+    "it": "convoglio",
+    "en": "convoy",
+    "faukon": [],
+    "pinji": "gìstevan",
+    "falsevion": "ghistevan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00197",
+    "sh": "gistin",
+    "it": "compagno",
+    "en": "partner, buddy, mate",
+    "faukon": [],
+    "pinji": "klun shèan u i tameral maron an koton - vorrei raccontare al compagno sindaco una storia - I'd like to tell Comrade Major a story\n shetu i gistin vibàr no tianvun tudu - ha il compagno sbagliato ma sa ballare - she's got the wrong partner, but she can dance",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00198",
+    "sh": "giston",
+    "it": "foglio",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "ghiston",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00199",
+    "sh": "gisha",
+    "it": "tecnica",
+    "en": "technique",
+    "faukon": [],
+    "pinji": "ten gisha su yukon -  questa tecnica è efficace  - this technique is effective",
+    "falsevion": "ghisha",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00200",
+    "sh": "gishe",
+    "it": "tecnico",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "ghishe",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00201",
+    "sh": "gishevan",
+    "it": "tecnologia",
+    "en": "",
+    "faukon": [],
+    "pinji": "gìshevan",
+    "falsevion": "ghishevan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00202",
+    "sh": "gishevàne",
+    "it": "tecnologia, della",
+    "en": "",
+    "faukon": [],
+    "pinji": "gishevàne",
+    "falsevion": "ghishevàne",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00203",
+    "sh": "gisheve",
+    "it": "tecnologico",
+    "en": "",
+    "faukon": [],
+    "pinji": "gìsheve",
+    "falsevion": "ghisheve",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00204",
+    "sh": "gisheven",
+    "it": "tecnicamente",
+    "en": "",
+    "faukon": [],
+    "pinji": "gìsheven",
+    "falsevion": "ghisheven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00205",
+    "sh": "gishèveuen",
+    "it": "tecnologicamente",
+    "en": "",
+    "faukon": [],
+    "pinji": "gishèveuen",
+    "falsevion": "ghishèveuen",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00206",
+    "sh": "gisheràn",
+    "it": "tecnica",
+    "en": "technology",
+    "faukon": [],
+    "pinji": "gisheràn",
+    "falsevion": "ghisheràn",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00207",
+    "sh": "gishi",
+    "it": "ingegnere",
+    "en": "engineer",
+    "faukon": [],
+    "pinji": "deri gishi - ingegnere navale - naval engineer\n say an gishi - faccio l'ingegnere - I'm an engineer\n tirone gishi - ingegnere civile - civil engineer",
+    "falsevion": "ghishi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00208",
+    "sh": "gishon",
+    "it": "ingegneria",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "ghishon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00209",
+    "sh": "gishone",
+    "it": "ingegneristico",
+    "en": "",
+    "faukon": [],
+    "pinji": "gìshone",
+    "falsevion": "ghishone",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00210",
+    "sh": "gita",
+    "it": "vestito",
+    "en": "clothes",
+    "faukon": [
+      956,
+      1832,
+      1911
+    ],
+    "pinji": "",
+    "falsevion": "ghita",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00211",
+    "sh": "gitais",
+    "it": "vestire",
+    "en": "",
+    "faukon": [
+      27
+    ],
+    "pinji": "gitàis\n gitazan val dian - vestire di bianco - to dress white",
+    "falsevion": "ghitàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00212",
+    "sh": "gitavar",
+    "it": "vestiario",
+    "en": "",
+    "faukon": [],
+    "pinji": "gìtavar",
+    "falsevion": "ghitavar",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00213",
+    "sh": "givais",
+    "it": "accompagnare",
+    "en": "drive",
+    "faukon": [
+      1499
+    ],
+    "pinji": "givàis",
+    "falsevion": "ghivàis",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00214",
+    "sh": "giventais",
+    "it": "accompagnare",
+    "en": "",
+    "faukon": [],
+    "pinji": "giventàis",
+    "falsevion": "ghiventàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00215",
+    "sh": "giver",
+    "it": "accompagnatore",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "ghiver",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00216",
+    "sh": "givion",
+    "it": "accompagnamento",
+    "en": "",
+    "faukon": [],
+    "pinji": "gìvion",
+    "falsevion": "ghivion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00217",
+    "sh": "giza",
+    "it": "sfizio",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "ghisa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00218",
+    "sh": "gizais",
+    "it": "sfiziarsi",
+    "en": "",
+    "faukon": [],
+    "pinji": "gizàis",
+    "falsevion": "ghisàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00219",
+    "sh": "gize",
+    "it": "sfizio, di",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "ghise",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00220",
+    "sh": "gizon",
+    "it": "falsità",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "ghìson",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00221",
+    "sh": "gizon",
+    "it": "falso",
+    "en": "fake_false",
+    "faukon": [],
+    "pinji": "an gizon tall - un nome falso - a false name\n shetevin an gizon bunshoran - aveva un passaporto falso - he had a forged passport",
+    "falsevion": "ghison",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00222",
+    "sh": "gizona",
+    "it": "falsificazione",
+    "en": "",
+    "faukon": [],
+    "pinji": "gìzona",
+    "falsevion": "ghisona",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00223",
+    "sh": "gizonais",
+    "it": "falsificare",
+    "en": "",
+    "faukon": [],
+    "pinji": "gizonàis",
+    "falsevion": "ghisonàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00224",
+    "sh": "gizonfais",
+    "it": "falsare",
+    "en": "",
+    "faukon": [],
+    "pinji": "gizonfàis",
+    "falsevion": "ghisonfàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00225",
+    "sh": "gizonfer",
+    "it": "falsario",
+    "en": "",
+    "faukon": [],
+    "pinji": "gìzonfer",
+    "falsevion": "ghìsonfer",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00226",
+    "sh": "gizonunpor",
+    "it": "falsicabile",
+    "en": "falsifiable",
+    "faukon": [],
+    "pinji": "gizonùnpor",
+    "falsevion": "ghisonùnpor",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00227",
+    "sh": "gizonunpori",
+    "it": "falsicabilità",
+    "en": "Falsifiability",
+    "faukon": [
+      862
+    ],
+    "pinji": "gizonùnpori",
+    "falsevion": "ghisonùnpori",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00228",
+    "sh": "gìa",
+    "it": "consonante",
+    "en": "consonant",
+    "faukon": [],
+    "pinji": "gìa\n in shenedaivan sono consonanti le lettere dell'alfabeto, escluse vocali (a,e,i,u,u,y) e semiconsonanti (i,u,y) ",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00229",
+    "sh": "glavais",
+    "it": "capitolare",
+    "en": "",
+    "faukon": [],
+    "pinji": "glavàis",
+    "falsevion": "glavàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00230",
+    "sh": "glavon",
+    "it": "capitolo",
+    "en": "chapter",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "glavon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00231",
+    "sh": "glaz",
+    "it": "occhio",
+    "en": "eye",
+    "faukon": [
+      1766
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00232",
+    "sh": "glazà",
+    "it": "occhi",
+    "en": "eyes",
+    "faukon": [
+      527,
+      543,
+      1450
+    ],
+    "pinji": "",
+    "falsevion": "glasà",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00233",
+    "sh": "glazenais",
+    "it": "tenere d’occhio",
+    "en": "to have one’s eye on sb",
+    "faukon": [
+      1783
+    ],
+    "pinji": "glazenàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00234",
+    "sh": "glazevais",
+    "it": "adocchiare",
+    "en": "",
+    "faukon": [],
+    "pinji": "glazevàis",
+    "falsevion": "glazevàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00235",
+    "sh": "glazur",
+    "it": "occhiali",
+    "en": "glasses",
+    "faukon": [],
+    "pinji": "vedene glazur - occhiali protettivi - safety glasses",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00236",
+    "sh": "glazin",
+    "it": "occhiolino",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "glazin",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00237",
+    "sh": "glazina",
+    "it": "ammiccamento",
+    "en": "",
+    "faukon": [],
+    "pinji": "glàzina",
+    "falsevion": "glazina",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00238",
+    "sh": "glazinais",
+    "it": "ammiccare",
+    "en": "",
+    "faukon": [],
+    "pinji": "glazinàis",
+    "falsevion": "glazinàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00239",
+    "sh": "glazona",
+    "it": "sorveglianza",
+    "en": "supervision, watch, surveillance",
+    "faukon": [],
+    "pinji": "glàzona",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00240",
+    "sh": "glazonais",
+    "it": "sorvegliare",
+    "en": "",
+    "faukon": [],
+    "pinji": "glazonàis",
+    "falsevion": "glazonàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00241",
+    "sh": "glazoner",
+    "it": "sorvegliante",
+    "en": "",
+    "faukon": [],
+    "pinji": "glàzoner",
+    "falsevion": "glazoner",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00242",
+    "sh": "glazunais",
+    "it": "stralunare",
+    "en": "",
+    "faukon": [],
+    "pinji": "glazunàis",
+    "falsevion": "glazunàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00243",
+    "sh": "glazunàr",
+    "it": "stralunato",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "glazunàr",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00244",
+    "sh": "gliva",
+    "it": "fungo",
+    "en": "mushroom",
+    "faukon": [],
+    "pinji": "suko gliva - funghi secchi - dried mushrooms\n truchekama gliva - fungo velenoso - toadstool\n vais kereshatan gliva - andare per funghi - to go mushrooming",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00245",
+    "sh": "glupa",
+    "it": "sciocchezza",
+    "en": "silliness",
+    "faukon": [
+      1697
+    ],
+    "pinji": "fais an glupa - fare una sciocchezza - to do something silly\n hu sàr an glupa - è stata una sciocchezza - it was really foolish",
+    "falsevion": "glupa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00246",
+    "sh": "glupeven",
+    "it": "scioccamente",
+    "en": "",
+    "faukon": [],
+    "pinji": "glùpeven",
+    "falsevion": "glupeven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00247",
+    "sh": "glupi",
+    "it": "sciocco",
+    "en": "",
+    "faukon": [
+      1545
+    ],
+    "pinji": "",
+    "falsevion": "glupi",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00248",
+    "sh": "goda",
+    "it": "fame",
+    "en": "hunger",
+    "faukon": [
+      1414
+    ],
+    "pinji": "fun sey goda enbakon - stanno facendo lo sciopero della fame - they are on hunger strike\n shetay an grozi goda - ho una fame spaventosa - I’m ravenous",
+    "falsevion": "goda",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00249",
+    "sh": "godahhan",
+    "it": "famelico",
+    "en": "",
+    "faukon": [],
+    "pinji": "gòdahhan",
+    "falsevion": "godahhan",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00250",
+    "sh": "gode",
+    "it": "affamato",
+    "en": "hungry",
+    "faukon": [
+      285
+    ],
+    "pinji": "",
+    "falsevion": "gode",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00251",
+    "sh": "godefais",
+    "it": "affamare",
+    "en": "starve",
+    "faukon": [],
+    "pinji": "godefàis",
+    "falsevion": "godefàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00252",
+    "sh": "godevais",
+    "it": "fame, avere",
+    "en": "to be_go hungry",
+    "faukon": [],
+    "pinji": "godevàis",
+    "falsevion": "godevàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00253",
+    "sh": "gofèna",
+    "it": "attaccapanni",
+    "en": "hook, peg, hall stand",
+    "faukon": [],
+    "pinji": "gofèna\n po ten essevin i gofèna - per questo c'era l'attaccapanni - that's why I got the coat rack",
+    "falsevion": "gofèna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00254",
+    "sh": "gojais",
+    "it": "ostinarsi",
+    "en": "to insist_persist",
+    "faukon": [],
+    "pinji": "gojàis",
+    "falsevion": "gojàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00255",
+    "sh": "gojan",
+    "it": "ostinato",
+    "en": "stubborn, obstinate",
+    "faukon": [],
+    "pinji": "sàl jendeven gojan, duà timerekun day - sei davvero ostinato, te lo devo riconoscere - you're very persistent, I will give you that",
+    "falsevion": "gojan",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00256",
+    "sh": "gojàmi",
+    "it": "marmellata",
+    "en": "jam",
+    "faukon": [],
+    "pinji": "en delay i gojàmi - non mi piace la marmellata - I don't like marmalade",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00257",
+    "sh": "gojo",
+    "it": "ostinazione",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "gojo",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00258",
+    "sh": "gokan",
+    "it": "compatibilità",
+    "en": "compatibility",
+    "faukon": [],
+    "pinji": "gokan liansi - esercizio di compatibilità - compatibility exercise",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00259",
+    "sh": "gokane",
+    "it": "compatibile",
+    "en": "compatible",
+    "faukon": [],
+    "pinji": "gòkane",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00260",
+    "sh": "gokanil",
+    "it": "compatibilmente",
+    "en": "compatible",
+    "faukon": [],
+    "pinji": "gòkanil",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00261",
+    "sh": "gol",
+    "it": "volta",
+    "en": "time",
+    "faukon": [
+      67,
+      840,
+      1132,
+      1581
+    ],
+    "pinji": "semma gol akrìvon en ertay dan - certe volte non ti capisco proprio - sometimes I just don’t understand you",
+    "falsevion": "gol",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00262",
+    "sh": "goleven",
+    "it": "volte, a",
+    "en": "",
+    "faukon": [],
+    "pinji": "gòleven",
+    "falsevion": "goleven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00263",
+    "sh": "goluban",
+    "it": "colombo, piccione",
+    "en": "pigeon",
+    "faukon": [],
+    "pinji": "gòluban\n goluban tonchi - tiro al piccione - pigeon shooting",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00264",
+    "sh": "gomakasha",
+    "it": "bidone",
+    "en": "rip-off",
+    "faukon": [],
+    "pinji": "gomakàsha",
+    "falsevion": "gomakàsha",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00265",
+    "sh": "gomakashais",
+    "it": "imbrogliare",
+    "en": "to trick, deceive, cheat",
+    "faukon": [],
+    "pinji": "gomakashàis\n en gomakashì! - non imbrogliare! - don't cheat!",
+    "falsevion": "gomakashàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00266",
+    "sh": "gomakàsher",
+    "it": "imbroglione",
+    "en": "cheat, swindler",
+    "faukon": [],
+    "pinji": "gomakàsher\n as an gomakàsher a san lon dimuàr - è un imbroglione ed io lo dimostrerò - he is a fraud, and I shall prove it\n an gomakàsher shengayman - un affarista imbroglione - a dishonest businessman",
+    "falsevion": "gomakàsher",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00267",
+    "sh": "gomakàshi",
+    "it": "imbroglio",
+    "en": "swindle, con",
+    "faukon": [
+      649
+    ],
+    "pinji": "gomakàshi",
+    "falsevion": "gomakàshi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00268",
+    "sh": "gomon",
+    "it": "tortura",
+    "en": "torture, torment",
+    "faukon": [],
+    "pinji": "kerevuzais chere u gomon - sottoporre qn alla tortura - to torture sb",
+    "falsevion": "gomon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00269",
+    "sh": "gomonais",
+    "it": "torturare",
+    "en": "to torture, torment",
+    "faukon": [],
+    "pinji": "gomonàis",
+    "falsevion": "gomonàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00270",
+    "sh": "gondon",
+    "it": "masso",
+    "en": "rock, boulder, block",
+    "faukon": [],
+    "pinji": "meventay kuan essevin an gondon - mi ricordo che c'era un masso - I racall there being a rock",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00271",
+    "sh": "gonfèna",
+    "it": "scandalo",
+    "en": "scandal",
+    "faukon": [
+      645
+    ],
+    "pinji": "gonfèna",
+    "falsevion": "gonfèna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00272",
+    "sh": "gonfenais",
+    "it": "scandalizzare",
+    "en": "to scandalize, shock",
+    "faukon": [],
+    "pinji": "gonfenàis",
+    "falsevion": "gonfenàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00273",
+    "sh": "gonfène",
+    "it": "scandalo, dello",
+    "en": "of the scandal",
+    "faukon": [],
+    "pinji": "sene jeron su gonfène ali - il loro comportamento è motivo di scandalo - their bevaviour is scandalous",
+    "falsevion": "gonfène",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00274",
+    "sh": "gonfènefer",
+    "it": "scandalistico",
+    "en": "sensational, sensationalist",
+    "faukon": [],
+    "pinji": "gonfènefer",
+    "falsevion": "gonfènefer",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00275",
+    "sh": "gonfeneven",
+    "it": "scandalosamente",
+    "en": "scandalously, shockingly, outrageously",
+    "faukon": [],
+    "pinji": "gonfèneven",
+    "falsevion": "gonfèneven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00276",
+    "sh": "gonfèni",
+    "it": "scandaloso",
+    "en": "scandalous, shocking, outrageous",
+    "faukon": [],
+    "pinji": "gonfèni",
+    "falsevion": "gonfèni",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00277",
+    "sh": "gonji u",
+    "it": "rispetto a",
+    "en": "compared to_with",
+    "faukon": [],
+    "pinji": "su chani skuchakama gonji u ven - è ujn po' noiosa rispetto a quella - it's a bit boring compared with that",
+    "falsevion": "gonji u",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00278",
+    "sh": "gonjin",
+    "it": "rispetto",
+    "en": "respect",
+    "faukon": [],
+    "pinji": "gi gonjin - con rispetto - respectfully yours",
+    "falsevion": "gonjin",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00279",
+    "sh": "gonjinais",
+    "it": "rispettare",
+    "en": "to respect, to have respect for, obey, comply with keep",
+    "faukon": [],
+    "pinji": "gonjinàis",
+    "falsevion": "gonjinàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00280",
+    "sh": "gonjinkama",
+    "it": "rispettoso",
+    "en": "respectful",
+    "faukon": [],
+    "pinji": "gonjinkàma",
+    "falsevion": "gonjinkàma",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00281",
+    "sh": "gonjinkame",
+    "it": "rispettosamente",
+    "en": "respectfully",
+    "faukon": [],
+    "pinji": "gonjinkàme",
+    "falsevion": "gonjinkàme",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00282",
+    "sh": "goniva",
+    "it": "sfogo",
+    "en": "outlet, vent. outburst, rash",
+    "faukon": [],
+    "pinji": "gòniva",
+    "falsevion": "goniva",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00283",
+    "sh": "gonivais",
+    "it": "sfogare",
+    "en": "to give vent to, work off",
+    "faukon": [],
+    "pinji": "gonivàis",
+    "falsevion": "gonivàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00284",
+    "sh": "gonshan",
+    "it": "parco",
+    "en": "park",
+    "faukon": [
+      699,
+      1647
+    ],
+    "pinji": "kuruma gonshan - parco macchine - car fleet\n nore gonshan - parco nazionale - national park\n shoron gonshan - parco a tema - theme park\n tanosha gonshan - parco dei divertimenti - amusement park, funfair\n teren vanjatan - parco giochi - (children's) playground\n vanja gonshan - parco giochi - (children's) playground",
+    "falsevion": "gonshan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00285",
+    "sh": "gorachan",
+    "it": "febbre",
+    "en": "fever",
+    "faukon": [
+      743
+    ],
+    "pinji": "gòrachan\n malta gorachan - la febbre dell'oro - gold fever\n sargan gorachan - febbre gialla - yellow fever",
+    "falsevion": "gorachan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00286",
+    "sh": "gorachais",
+    "it": "febbricitare",
+    "en": "to be feverish",
+    "faukon": [],
+    "pinji": "gorachàis",
+    "falsevion": "gorachàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00287",
+    "sh": "goran",
+    "it": "strage",
+    "en": "massacre, slaughter",
+    "faukon": [],
+    "pinji": "hay duonankàr u goran - sono sopravvissuto alla strage - I survived the massacre",
+    "falsevion": "goran",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00288",
+    "sh": "goranais",
+    "it": "strage, far",
+    "en": "to slaughter",
+    "faukon": [],
+    "pinji": "goranàis",
+    "falsevion": "goranàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00289",
+    "sh": "goraner",
+    "it": "stragista",
+    "en": "terrorist killer",
+    "faukon": [],
+    "pinji": "gòraner",
+    "falsevion": "goraner",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00290",
+    "sh": "Gorjal",
+    "it": "Giorgio",
+    "en": "George",
+    "faukon": [],
+    "pinji": "tenshenna timeventun dùn Gorjal, hay keisanàr e shenna - oggi dovrebbe tornare Giorgio, ho contato i giorni - George shoulde be back today, I counted the days",
+    "falsevion": "Gorjal",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00291",
+    "sh": "gori",
+    "it": "piselli",
+    "en": "peas",
+    "faukon": [],
+    "pinji": "tenpùz assey gori, kuri a daukon - stasera ci sono piselli, pollo e carote - tonight, peas, chicken and carrots",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00292",
+    "sh": "goron",
+    "it": "ingordo",
+    "en": "greedy",
+    "faukon": [],
+    "pinji": "en sì goron! - non essere ingordo! - don't be greedy!",
+    "falsevion": "goron",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00293",
+    "sh": "goronchon",
+    "it": "ingordone",
+    "en": "greedy",
+    "faukon": [],
+    "pinji": "gòronchon",
+    "falsevion": "goronchon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00294",
+    "sh": "goronne",
+    "it": "ingordamente",
+    "en": "greedily",
+    "faukon": [],
+    "pinji": "gorònne",
+    "falsevion": "goronne",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00295",
+    "sh": "goronni",
+    "it": "ingordigia",
+    "en": "greed_avidity (for)",
+    "faukon": [],
+    "pinji": "gorònni",
+    "falsevion": "goronni",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00296",
+    "sh": "gos",
+    "it": "guaio",
+    "en": "trouble",
+    "faukon": [
+      782,
+      1409,
+      1455,
+      1634
+    ],
+    "pinji": "dan kereshàl e gos - vai a caccia di guai - you go looking for trouble\n i gos su kuan evi hu jo elutàr - il guaio è che è già partita - the trouble is that she has already left\n on hu vuzàr pan gos - si è messo nei guai - he got into trouble\n sais val e gos - essere nei guai - to be in trouble\n say val an jende gos - sono in un bel guaio - I’m in a real mess",
+    "falsevion": "gos",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00297",
+    "sh": "gosais",
+    "it": "inguaiare",
+    "en": "to get (sb) into trouble",
+    "faukon": [],
+    "pinji": "gosàis",
+    "falsevion": "gosàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00298",
+    "sh": "gosàr",
+    "it": "inguaiato, che ha",
+    "en": "gone and done",
+    "faukon": [],
+    "pinji": "una hàl gosàr - ci hai inguaiato - you've gone and done it",
+    "falsevion": "gosàr",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00299",
+    "sh": "gosemàr",
+    "it": "che è stato inguaiato",
+    "en": "gotten involved",
+    "faukon": [],
+    "pinji": "vidu kuan hay gosemàr gi an un dane va tumìshi - pare che mi sia inguaiato con una delle tue cameriere - I seem to have gotten myself involved with one of your cocktail waitresses",
+    "falsevion": "gosemàr",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00300",
+    "sh": "gotais",
+    "it": "rapinare",
+    "en": "rob",
+    "faukon": [
+      1218
+    ],
+    "pinji": "gotàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00301",
+    "sh": "goton",
+    "it": "rapina",
+    "en": "robbery",
+    "faukon": [],
+    "pinji": "goton gurion val- rapina in banca - bank robbery\n goton gi eksùvi - rapina a mano armata - armed robbery",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00302",
+    "sh": "govia",
+    "it": "tacco",
+    "en": "",
+    "faukon": [
+      805
+    ],
+    "pinji": "gòvia\n kise govia bakan - scarpe col tacco basso - low-heeled shoes",
+    "falsevion": "govia",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00303",
+    "sh": "GPS",
+    "it": "GPS",
+    "en": "GPS",
+    "faukon": [],
+    "pinji": "GoPeSe",
+    "falsevion": "GPS",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00304",
+    "sh": "grabais",
+    "it": "saccheggiare",
+    "en": "to raid, plunder, loot, pillage, sack",
+    "faukon": [],
+    "pinji": "grabàis\n chaune grabatan a bushenatan an kunia - stiamo per saccheggiare e depredare un Paese - we're about to loot and pillage a country",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00305",
+    "sh": "grabin",
+    "it": "saccheggio",
+    "en": "looting, plundering, pillaging, sack",
+    "faukon": [],
+    "pinji": "a dakon, ku i grabin - e quindi, inizia il saccheggio - and then, the plundering begins",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00306",
+    "sh": "grachais",
+    "it": "martirizzare",
+    "en": "to martyr",
+    "faukon": [],
+    "pinji": "grachàis",
+    "falsevion": "grachàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00307",
+    "sh": "grachazan",
+    "it": "martirio",
+    "en": "martyr(dom)",
+    "faukon": [],
+    "pinji": "gràchazan",
+    "falsevion": "grachazan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00308",
+    "sh": "grachemàr",
+    "it": "martire",
+    "en": "martyr(ed)",
+    "faukon": [],
+    "pinji": "pon tain manimun pais cho grachemàr - per poi poter morire da martire - so that you can die a martyr",
+    "falsevion": "grachemàr",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00309",
+    "sh": "grachefais",
+    "it": "martoriare",
+    "en": "to torment, torture",
+    "faukon": [],
+    "pinji": "grachefàis",
+    "falsevion": "grachefàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00310",
+    "sh": "grenta",
+    "it": "fretta",
+    "en": "haste_hurry",
+    "faukon": [
+      1317
+    ],
+    "pinji": "tonay duà grenta val - ti scrivo di fretta - I write in haste",
+    "falsevion": "grenta",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00311",
+    "sh": "grentais",
+    "it": "affrettare",
+    "en": "to speed up,to bring forward",
+    "faukon": [
+      1224
+    ],
+    "pinji": "grentàis\n grentì daman vati! - affretta il passo! - quicken your pace!\n on grentì, okon menèr i vashanfarkos - affrettati o perderai il treno - hurry up, or youll miss the train",
+    "falsevion": "grentàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00312",
+    "sh": "grentàr",
+    "it": "affrettato",
+    "en": "quick_hurried",
+    "faukon": [
+      1640
+    ],
+    "pinji": "hay sàr chani mane grentàr - sono stato un po’ troppo affrettato - I was a little too quick\n hèl grentàr tovi - avete affrettato tutto - you rushed it\n sunpu hay sàr chani grentàr val i nama - forse sono stato un tantino affrettato nel giudizio - perhaps I am being a little hasty",
+    "falsevion": "grentàr",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00313",
+    "sh": "grentareven",
+    "it": "affrettatamente",
+    "en": "hurriedly_hastily",
+    "faukon": [],
+    "pinji": "grentàreven",
+    "falsevion": "grentàreven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00314",
+    "sh": "grente",
+    "it": "frettoloso",
+    "en": "in a hurry,hurried",
+    "faukon": [
+      68
+    ],
+    "pinji": "su chani mane grente val ven kuan fu - è un po' troppo frettoloso in quello che fa - he tends to rush things",
+    "falsevion": "grente",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00315",
+    "sh": "grentekama",
+    "it": "frettoloso",
+    "en": "hurried_rushed",
+    "faukon": [],
+    "pinji": "grentekàma",
+    "falsevion": "grentekàma",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00316",
+    "sh": "grentevais",
+    "it": "sbrigare",
+    "en": "to deal with,to get through",
+    "faukon": [
+      1856
+    ],
+    "pinji": "grentevàis\n grentevè! - sbrigatevi! - hurry up!",
+    "falsevion": "grentevàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00317",
+    "sh": "grenteven",
+    "it": "frettolosamente",
+    "en": "hurriedly,in a rush",
+    "faukon": [],
+    "pinji": "grènteven\n senebus grenteven a vus des - salutò frettolosamente e se ne andò - he said a hurried goodbye and left",
+    "falsevion": "grènteven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00318",
+    "sh": "gresha",
+    "it": "steppa",
+    "en": "steppe",
+    "faukon": [],
+    "pinji": "en kovetì e vayan un i gresha - non temere i lupi della steppa - do not fear the wolves of the steppe",
+    "falsevion": "gresha",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00319",
+    "sh": "greshi",
+    "it": "stepposo",
+    "en": "steppe",
+    "faukon": [],
+    "pinji": "greshi terul - zone steppose - scrublands",
+    "falsevion": "greshi",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00320",
+    "sh": "grifa",
+    "it": "copertina",
+    "en": "cover_jacket",
+    "faukon": [],
+    "pinji": "grifa daiman - ragazza copertina - cover girl \n val grifa - in copertina - on the cover",
+    "falsevion": "grifa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00321",
+    "sh": "grifais",
+    "it": "coprire",
+    "en": "to cover_hold",
+    "faukon": [],
+    "pinji": "grifàis",
+    "falsevion": "grifàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00322",
+    "sh": "grifon",
+    "it": "coperto (st)",
+    "en": "indoors, cvover",
+    "faukon": [],
+    "pinji": "man doshu i matur che fashivu val grifon - in caso di pioggia la festa si svolgerà al coperto - if it rains, the party will be held indoors",
+    "falsevion": "grifon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00323",
+    "sh": "grifòna",
+    "it": "copertura",
+    "en": "covering,roofing,cover",
+    "faukon": [],
+    "pinji": "jambi grifatan - materiali da copertura - roofing (materials)\n luncha grifatan - attività di copertura - cover-up\n trigi grifòna - copertura assicurativa - insurance cover",
+    "falsevion": "grifòna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00324",
+    "sh": "grifòne",
+    "it": "copertura, sotto",
+    "en": "undercover, covert",
+    "faukon": [],
+    "pinji": "as an grifòne koban kanur - è una operazione di polizia sotto copertura - this is a covert police opration ",
+    "falsevion": "grifòne",
+    "grammarTypes": [
+      "agg",
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00325",
+    "sh": "grima",
+    "it": "trucco",
+    "en": "trick",
+    "faukon": [],
+    "pinji": "sunpu en sevun shevin i grima - forse non voleva dirti il trucco - maybe he did not want to tell you the trick",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00326",
+    "sh": "grimais",
+    "it": "truccare",
+    "en": "to rig",
+    "faukon": [],
+    "pinji": "grimàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00327",
+    "sh": "gro",
+    "it": "circa",
+    "en": "like, about",
+    "faukon": [
+      1705
+    ],
+    "pinji": "po ten vati, gro kon perchan - di questo passo, circa dieci minuti - at this rate, we're looking at about ten minutes",
+    "falsevion": "gro",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00328",
+    "sh": "grozi",
+    "it": "terribile",
+    "en": "terrible_dreadful",
+    "faukon": [],
+    "pinji": "shetay an grozi goda - ho una fame spaventosa - I’m ravenous, I'm terribly hungry",
+    "falsevion": "grozi",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00329",
+    "sh": "grozil",
+    "it": "terribilmente",
+    "en": "terribly",
+    "faukon": [],
+    "pinji": "saune grozil kama akseven - siamo terribilmente pieni al momento - we’re terribly busy at the moment",
+    "falsevion": "gròzeven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00330",
+    "sh": "groval",
+    "it": "in circa",
+    "en": "in about",
+    "faukon": [],
+    "pinji": "mervenun dèun i anti fasòn groval suan tana - dovremnmo ricevere la prima spedizione in circa tre settimane",
+    "falsevion": "groval",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00331",
+    "sh": "gruban",
+    "it": "perentorio",
+    "en": "peremptory",
+    "faukon": [],
+    "pinji": "shetevahan i gruban suvanna en vichatan - avevamo l'ordine perentorio di non rispondere - we were under strict orders never to answer it",
+    "falsevion": "gruban",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00332",
+    "sh": "grube",
+    "it": "rude",
+    "en": "rude, rough",
+    "faukon": [],
+    "pinji": "sunpu hay sàr grube gi sen - forse sono stato rude con loro - maybe I was rough with them",
+    "falsevion": "grube",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00333",
+    "sh": "grubi",
+    "it": "rudezza",
+    "en": "roughness",
+    "faukon": [],
+    "pinji": "puvè saman grubi, no say kale kuan ertiès - perdonate la mia rudezza, ma sono sicuro che capirete - forgive my roughness, you will I think understand",
+    "falsevion": "grubi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00334",
+    "sh": "grufàn",
+    "it": "mannaggia",
+    "en": "damn (it)",
+    "faukon": [],
+    "pinji": "dozan, grufàn, falàl mane - perché, mannaggia alla miseria, parli troppo - damn, it's because you talk too much",
+    "falsevion": "grufàn",
+    "grammarTypes": [
+      "esc"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00335",
+    "sh": "grumpe",
+    "it": "scorbutico",
+    "en": "grumpy",
+    "faukon": [],
+    "pinji": "i bekan say grumpe dozan veternay cherve - la mattina sono scorbutico perché dormo male - I’m feeling rough in the mornings because I’ve been sleeping badly",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00336",
+    "sh": "grumpi",
+    "it": "scorbutico",
+    "en": "grumpy",
+    "faukon": [
+      1787
+    ],
+    "pinji": "en uru duz maltu ven grumpi - non importa cosa dice quello scorbutico - never mind whatn shouty man says",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00337",
+    "sh": "grushais",
+    "it": "violentare",
+    "en": "to rape",
+    "faukon": [],
+    "pinji": "grushàis",
+    "falsevion": "grushàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00338",
+    "sh": "grushàr",
+    "it": "violentatore",
+    "en": "rapist, abuser",
+    "faukon": [],
+    "pinji": "i vaute tayon as kuan veray uda ferun pùn pan i grushàr - la buona notizia è che credo possa portarci al violentatore - good news is, I think he can lead us to the rapist",
+    "falsevion": "grushàr",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00339",
+    "sh": "grushemàr",
+    "it": "violentata",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "grushemàr",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00340",
+    "sh": "grusher",
+    "it": "violentatore",
+    "en": "rapist, abuser",
+    "faukon": [],
+    "pinji": "i grusher nuva anku gi pion mares - il violentatore vive ancora con sua madre - the rapist lives with his mom",
+    "falsevion": "grusher",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00341",
+    "sh": "guayfon",
+    "it": "asta",
+    "en": "spear",
+    "faukon": [],
+    "pinji": "guàyfon",
+    "falsevion": "guayfon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00342",
+    "sh": "guayfon",
+    "it": "lancia",
+    "en": "spear",
+    "faukon": [],
+    "pinji": "guàyfon",
+    "falsevion": "guayfon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00343",
+    "sh": "guali",
+    "it": "guagliona",
+    "en": "girl",
+    "faukon": [],
+    "pinji": "va guali lon delu? - alla guagliona le piace? - well then, what about the girl?",
+    "falsevion": "guali",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00344",
+    "sh": "gualon",
+    "it": "guaglione",
+    "en": "boy",
+    "faukon": [],
+    "pinji": "guàlon",
+    "falsevion": "gualon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00345",
+    "sh": "guan",
+    "it": "raggio",
+    "en": "ray",
+    "faukon": [
+      1795
+    ],
+    "pinji": "an ushil guan - un raggio di sole - a ray of sunshine\n kiba guan - raggio di speranza - ray_gleam of hope\n lazer guan - raggio laser - laser beam\n ski guan - raggio di luna - moonbeam",
+    "falsevion": "guan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00346",
+    "sh": "guane",
+    "it": "raggio, del",
+    "en": "of the radius",
+    "faukon": [],
+    "pinji": "i guane nagi as kon - la lunghezza del raggio è di 10 - the length of the radius is 10",
+    "falsevion": "guane",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00347",
+    "sh": "guani",
+    "it": "stato",
+    "en": "state",
+    "faukon": [],
+    "pinji": "guàni\n guani val un zumin - in stato di accusa - committed for trial",
+    "falsevion": "guani",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00348",
+    "sh": "guanni",
+    "it": "radioso",
+    "en": "radiant",
+    "faukon": [],
+    "pinji": "dakse en shetu sunna falais un guanni shor - altriumenti non ha senso parlare di futuro radioso - if it cannot, there is not sense talking about a bright future",
+    "falsevion": "guanni",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00349",
+    "sh": "guanta",
+    "it": "statica",
+    "en": "statics",
+    "faukon": [],
+    "pinji": "vimafun pey tovi i guanta un an  - possono modificare tutta la statica di un impianto - they may alter the entire structural balance of an instalaltion",
+    "falsevion": "guanta",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00350",
+    "sh": "guante",
+    "it": "statico",
+    "en": "static",
+    "faukon": [],
+    "pinji": "i saikon guante dinfeni  fuzan su sadamemàr al i cheruzer - il carico statico verticale massimo è fissato dal costruttore - the maximum static vertical load is laid down by the manufacturer",
+    "falsevion": "guante",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00351",
+    "sh": "guanteven",
+    "it": "staticamente",
+    "en": "statically",
+    "faukon": [],
+    "pinji": "guànteven",
+    "falsevion": "guànteven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00352",
+    "sh": "guarais",
+    "it": "riscuotere",
+    "en": "to draw, collect, win, earn",
+    "faukon": [],
+    "pinji": "guaràis",
+    "falsevion": "guaràis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00353",
+    "sh": "guari",
+    "it": "riscossa",
+    "en": "recovery, reconquest",
+    "faukon": [],
+    "pinji": "shegu i sunde dian polovàner po guari - arriva il grande cacciatore bianco alla riscossa - here comes the great white hunter to the rescue",
+    "falsevion": "guari",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00354",
+    "sh": "guaron",
+    "it": "riscossione",
+    "en": "collection",
+    "faukon": [],
+    "pinji": "i guaron un sene foranà - la riscossione delle loro tasse - their tax collection",
+    "falsevion": "guaron",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00355",
+    "sh": "guaronna",
+    "it": "riscuotitore",
+    "en": "collector",
+    "faukon": [],
+    "pinji": "guarònna",
+    "falsevion": "guaronna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00356",
+    "sh": "Gues",
+    "it": "Gues",
+    "en": "Gues",
+    "faukon": [],
+    "pinji": "nome femminile",
+    "falsevion": "Gues",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00357",
+    "sh": "guja",
+    "it": "stima",
+    "en": "respect, esteem",
+    "faukon": [],
+    "pinji": "shetay tuan guja un fi - ho molta stima di lui - I have great respect for him",
+    "falsevion": "guja",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00358",
+    "sh": "gujais",
+    "it": "stimare",
+    "en": "to esteem, respect",
+    "faukon": [],
+    "pinji": "gujàis",
+    "falsevion": "gujàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00359",
+    "sh": "guji",
+    "it": "scrupolo",
+    "en": "scruple, care",
+    "faukon": [],
+    "pinji": "en fèan some guji gi fi, man sèan val dan - non mi farei tanti scrupoli con lui, se fossi in te - I wouldn't have any scruples about him if I were you",
+    "falsevion": "gugi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00360",
+    "sh": "gujikama",
+    "it": "scrupoloso",
+    "en": "scrupolous",
+    "faukon": [],
+    "pinji": "gujikàma",
+    "falsevion": "gugikàma",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00361",
+    "sh": "gujikame",
+    "it": "scrupolosamente",
+    "en": "scrupolously",
+    "faukon": [],
+    "pinji": "gujikàme",
+    "falsevion": "gugikàme",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00362",
+    "sh": "gujùndor",
+    "it": "stimabile, esimio",
+    "en": "respectable, worthy of respect, distinguished, eminent",
+    "faukon": [],
+    "pinji": "an gujùndor lition - un esimio cretino - a prize idiot\n as an gujùndor vauka - è un uomo stimabile - he is an honourable man",
+    "falsevion": "gujùndor",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00363",
+    "sh": "guifa",
+    "it": "norma",
+    "en": "norm, regulation, rule, custom",
+    "faukon": [],
+    "pinji": "kale she guifa - norme di sicurezza - safety regulations",
+    "falsevion": "guifa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00364",
+    "sh": "guifais",
+    "it": "normalizzare",
+    "en": "to normalize",
+    "faukon": [],
+    "pinji": "guifàis",
+    "falsevion": "guifàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00365",
+    "sh": "guìfan",
+    "it": "normale",
+    "en": "normal, usual",
+    "faukon": [],
+    "pinji": "no dan en sàl guìfan - ma tu non sei normale - there must be something wrong with you\n su guìfan kuan su teme - it is quite normal for it to be like that",
+    "falsevion": "guifan",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00366",
+    "sh": "guìfanil",
+    "it": "normalmente",
+    "en": "normally, usually, ordinarily",
+    "faukon": [],
+    "pinji": "i suvara, guìfanil mu tian - la sedia, normalmente sta lì - the chair, it's usually over there",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00367",
+    "sh": "guifàni",
+    "it": "normalità",
+    "en": "normality",
+    "faukon": [],
+    "pinji": "ten tana duà falun shay po guifàni - questa settimana voglio parlarti della normalità - this week I want to talk about normalcy",
+    "falsevion": "guifàni",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00368",
+    "sh": "guìfe",
+    "it": "di norma, secondo la norma",
+    "en": "normally, usually, generally",
+    "faukon": [],
+    "pinji": "mervenèr udan vicha guìfe doval an tur - perverrà risposta di norma entro un mese - you will receive our reply normally within one month",
+    "falsevion": "guife",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00369",
+    "sh": "guìfon",
+    "it": "normalizzazione",
+    "en": "normalization",
+    "faukon": [],
+    "pinji": "hu che shetàr an guìfon un e kizùna fuan Itàlia a Junguò - si è avuta una normalizzazione dei rapporti tra Italia e Cina - relations between Italy and China have returned to normal ",
+    "falsevion": "guifon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00370",
+    "sh": "Guis",
+    "it": "Guis",
+    "en": "Guis",
+    "faukon": [],
+    "pinji": "Guìs, nome maschile",
+    "falsevion": "Guis",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00371",
+    "sh": "guìron",
+    "it": "liquore",
+    "en": "liquor",
+    "faukon": [],
+    "pinji": "an pinchi un guìron - una bottiglia di liquore - a bottle of booze\n guìron fan - negozio di liquori - liquor shop",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00372",
+    "sh": "guìva",
+    "it": "ciliegia",
+    "en": "cherry",
+    "faukon": [],
+    "pinji": "tehen su gi guìva - questo è alla ciliegia - this one is with cherry",
+    "falsevion": "guìva",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00373",
+    "sh": "guivapuna",
+    "it": "ciliegio",
+    "en": "cherry tree",
+    "faukon": [],
+    "pinji": "guivapùna, da guiva (ciliegia) puna (albero)",
+    "falsevion": "guivapùna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00374",
+    "sh": "guìza",
+    "it": "regola",
+    "en": "rule",
+    "faukon": [
+      1542
+    ],
+    "pinji": "guìza",
+    "falsevion": "guìsa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00375",
+    "sh": "guizais",
+    "it": "regolare",
+    "en": "to regulate, control, settle, adjust, set",
+    "faukon": [],
+    "pinji": "guizàis\n en dekay guizatan i rummon - non riesco a regolare il volume - I can't adjust the sound",
+    "falsevion": "guisàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00376",
+    "sh": "guizaval",
+    "it": "in regola",
+    "en": "in order",
+    "faukon": [],
+    "pinji": "guìzaval\n man e bunshorà sey guizaval - se i documenti sono in regola - if the documents are in order",
+    "falsevion": "guìsaval",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00377",
+    "sh": "guìze",
+    "it": "regolare",
+    "en": "regular, even",
+    "faukon": [],
+    "pinji": "as tovi guìze - è tutto regolare - everything is in order",
+    "falsevion": "guìse",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00378",
+    "sh": "guizeven",
+    "it": "regolarmente",
+    "en": "regularly, steadily, evenly",
+    "faukon": [],
+    "pinji": "guìzeven",
+    "falsevion": "guìseven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00379",
+    "sh": "guìzi",
+    "it": "regolarità",
+    "en": "regularity",
+    "faukon": [],
+    "pinji": "guìzi",
+    "falsevion": "guìsa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00380",
+    "sh": "guìzon",
+    "it": "regolazione",
+    "en": "adjustment",
+    "faukon": [],
+    "pinji": "i bimon guìzon pu veganil zigemais - la regolazione del fascio può essere eseguita strumentalmente - the beam adjustement may be performed instrumentally",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00381",
+    "sh": "guizòna",
+    "it": "regolamentazione",
+    "en": "regulation, rules",
+    "faukon": [],
+    "pinji": "en vidu kanari an tekìbi guizòna - non sembra necessaria una regolamentazione rigorosa - it does not appear necessary to have a rigorous form of regulation",
+    "falsevion": "guisòna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00382",
+    "sh": "guizonais",
+    "it": "regolamentare",
+    "en": "to control",
+    "faukon": [],
+    "pinji": "guizonàis",
+    "falsevion": "guisonàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00383",
+    "sh": "gujàda",
+    "it": "insistenza",
+    "en": "insistence, persistence",
+    "faukon": [],
+    "pinji": "verais gi gujàda - chiedere con insistenza - to ask insistently",
+    "falsevion": "gujàda",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00384",
+    "sh": "gujadais",
+    "it": "insistere",
+    "en": "to insist",
+    "faukon": [],
+    "pinji": "gujadàis",
+    "falsevion": "gujadàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00385",
+    "sh": "gujader",
+    "it": "insistente",
+    "en": "insistent, persistent",
+    "faukon": [],
+    "pinji": "gùjader",
+    "falsevion": "gujader",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00386",
+    "sh": "gula",
+    "it": "passeggiata",
+    "en": "walk, drive",
+    "faukon": [],
+    "pinji": "fais an gula - fare una passeggiata - to go for a walk_drive",
+    "falsevion": "gula",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00387",
+    "sh": "gulais",
+    "it": "passeggiare",
+    "en": "",
+    "faukon": [],
+    "pinji": "gulàis",
+    "falsevion": "gulàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00388",
+    "sh": "gulavion",
+    "it": "passeggiata (luogo)",
+    "en": "promenade",
+    "faukon": [],
+    "pinji": "gùlaviòn",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00389",
+    "sh": "guli",
+    "it": "due passi",
+    "en": "stroll, two steps",
+    "faukon": [
+      1085
+    ],
+    "pinji": "ventì fatan an guli gi san - vieni a fare due passi con me - come take a little walk with me",
+    "falsevion": "guli",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00390",
+    "sh": "gulon",
+    "it": "passeggio",
+    "en": "walk, stroll",
+    "faukon": [],
+    "pinji": "fa hay senàr gulon-val gi fion sabàka - l'ho visto a passeggio con il cane - I've seen him walking with his dog",
+    "falsevion": "gulon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00391",
+    "sh": "gunchur",
+    "it": "hockey",
+    "en": "hockey",
+    "faukon": [],
+    "pinji": "kuzan gunchur - hockey su prato - (field) hockey\n lodi gunchur - hockey su ghiaccio - ice hockey",
+    "falsevion": "gunchur",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00392",
+    "sh": "gunchurais",
+    "it": "giocare ad hockey",
+    "en": "play hockey",
+    "faukon": [],
+    "pinji": "gunchuràis",
+    "falsevion": "gunchuràis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00393",
+    "sh": "gunchure manda",
+    "it": "mazza da hockey",
+    "en": "hockey stick",
+    "faukon": [],
+    "pinji": "gùnchure mànda",
+    "falsevion": "gunchure manda",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00394",
+    "sh": "gunchuras",
+    "it": "giocatore di hockey",
+    "en": "",
+    "faukon": [],
+    "pinji": "gùnchuras\n gunchures - giocatrice di hockey - hockey player\n gunchuris - giocatore (m) di hockey - hockey player",
+    "falsevion": "gunchuras",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00395",
+    "sh": "gunje",
+    "it": "di campagna",
+    "en": "country",
+    "faukon": [
+      848
+    ],
+    "pinji": "e gunje tanjèmi - i cugini di campagna - the cousins from the country",
+    "falsevion": "gùnge",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00396",
+    "sh": "gunji",
+    "it": "campagna (mil, elez)",
+    "en": "campaign",
+    "faukon": [],
+    "pinji": "fais an gunji - fare una campagna - to campaign",
+    "falsevion": "gunji",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00397",
+    "sh": "gunjùr",
+    "it": "munizione",
+    "en": "ammunition",
+    "faukon": [],
+    "pinji": "en chulumun shevahan gunjurà - non volevamo sprecare munizioni - we didn't want to waste ammunition",
+    "falsevion": "gunjùr",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00398",
+    "sh": "gunsor",
+    "it": "sergente",
+    "en": "sergeant",
+    "faukon": [],
+    "pinji": "mirì, gunsor, falun daune - guarda, sergente, dobbiamo parlare - look, sergeant, we need to talk",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00399",
+    "sh": "gupi",
+    "it": "fesso",
+    "en": "full",
+    "faukon": [],
+    "pinji": "fais i gupi - fare il fesso - to play the fool",
+    "falsevion": "gupi",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00400",
+    "sh": "gupia",
+    "it": "fessura",
+    "en": "",
+    "faukon": [],
+    "pinji": "gùpia",
+    "falsevion": "gupia",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00401",
+    "sh": "gupidùz",
+    "it": "fesseria",
+    "en": "stupidity",
+    "faukon": [],
+    "pinji": "ven pil as an gupidùz - qel film è una fesseria - that film is rubbish\n maltais gupidùz - dire fesserie - to talk nonsense\n fais an gupidùz - fare una fesseria - to do something stupid",
+    "falsevion": "gupidùz",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00402",
+    "sh": "gur",
+    "it": "euro",
+    "en": "euro",
+    "faukon": [
+      391,
+      1629
+    ],
+    "pinji": "pl gurà\n plazun pu saikoneven kon gur - costerà al massimo dieci euro - it’ll cost ten euros at most",
+    "falsevion": "gur",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00403",
+    "sh": "guri",
+    "it": "topo",
+    "en": "mouse",
+    "faukon": [
+      1774,
+      1905
+    ],
+    "pinji": "chen guri - topolino - little mouse\n guri sinde (barva) - (color) grigio topo - mousey grey\n guri trucha - veleno per topi - rat poison\n kurùma guri - topo d'auto - car thief\n sa guri - topo maschio - mouse\n tamite guri - topo domestico - house mouse\n vanionàron guri - topo di biblioteca - bookworm",
+    "falsevion": "guri",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00404",
+    "sh": "gurion",
+    "it": "banca_banco",
+    "en": "bank",
+    "faukon": [
+      3
+    ],
+    "pinji": "gùrion\n gurion faràikon - orario di sportello - bank opening hours",
+    "falsevion": "gurion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00405",
+    "sh": "guriòni",
+    "it": "bancario",
+    "en": "",
+    "faukon": [],
+    "pinji": "guriòni preba - prestito bancario - bank loan",
+    "falsevion": "gurion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00406",
+    "sh": "gurivaza",
+    "it": "squittìo",
+    "en": "squeak",
+    "faukon": [],
+    "pinji": "gurivàza",
+    "falsevion": "gurivàsa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00407",
+    "sh": "gurivazais",
+    "it": "squittire",
+    "en": "to squeak",
+    "faukon": [],
+    "pinji": "gurivazàis",
+    "falsevion": "gurivasàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00408",
+    "sh": "guron",
+    "it": "toro",
+    "en": "bull",
+    "faukon": [],
+    "pinji": "as sile keman an guron - è forte come un toro - he's as strong as an ox\n tomais i guron pon e shaba - prendere il toro per le corna - to take the bull by the horns",
+    "falsevion": "guron",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00409",
+    "sh": "gusan",
+    "it": "contatto",
+    "en": "contact",
+    "faukon": [
+      1713
+    ],
+    "pinji": "shente gusan - contatto fisico - physical contact",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00410",
+    "sh": "gusanais",
+    "it": "contattare",
+    "en": "to contact",
+    "faukon": [
+      1557
+    ],
+    "pinji": "gusanàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00411",
+    "sh": "gusha",
+    "it": "sistemazione",
+    "en": "tidying up, arrangement, lsyout, order",
+    "faukon": [
+      466
+    ],
+    "pinji": "kereshais an gusha - cercare una sistemazione - to look for accomodation(s)",
+    "falsevion": "gusha",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00412",
+    "sh": "gushais",
+    "it": "sistemare",
+    "en": "to tidy (up), put in order, arrange",
+    "faukon": [],
+    "pinji": "gushàis",
+    "falsevion": "gushàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00413",
+    "sh": "gushi",
+    "it": "sistema",
+    "en": "system, method, way, process",
+    "faukon": [],
+    "pinji": "kali gushi - sistema di sicurezza - security system\n kanere gushi - sistema operativo - operating system\n konian gushi - sistema decimale - decimal system\n shinki gushi - sistema nervoso - nervous system\n ushìle gushi - sistema solare - solar system",
+    "falsevion": "gushi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00414",
+    "sh": "guyòn",
+    "it": "assunzione",
+    "en": "employment, engagement",
+    "faukon": [],
+    "pinji": "i guyòn duzion - il problema delle assunzioni - the employment problem",
+    "falsevion": "guyòn",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00415",
+    "sh": "guyonais",
+    "it": "assumere",
+    "en": "to hire",
+    "faukon": [
+      1608
+    ],
+    "pinji": "guyonàis",
+    "falsevion": "guyonàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00416",
+    "sh": "guzi",
+    "it": "oca",
+    "en": "goose",
+    "faukon": [],
+    "pinji": "sa guzi - oca maschio - gander",
+    "falsevion": "gusi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00417",
+    "sh": "guzivazais",
+    "it": "starnazzare",
+    "en": "to squawk",
+    "faukon": [],
+    "pinji": "guzivazàis",
+    "falsevion": "gusivasàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00418",
+    "sh": "gyomochur",
+    "it": "mal di stomaco",
+    "en": "stomach ache",
+    "faukon": [],
+    "pinji": "gyòmochur",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00419",
+    "sh": "gyomor",
+    "it": "stomaco",
+    "en": "stomach",
+    "faukon": [
+      1815
+    ],
+    "pinji": "gyòmor\n shetay an karon val i gyomor - ho un vuoto allo stomaco - my stomach feels empty\n u karoni gyomor - a stomaco vuoto - on an empty stomach",
+    "falsevion": "ghyomor",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00420",
+    "sh": "gyomorais",
+    "it": "stomacare",
+    "en": "to nauseate",
+    "faukon": [],
+    "pinji": "gyomoràis",
+    "falsevion": "ghyomoràis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00421",
+    "sh": "gyomore",
+    "it": "stomaco, di",
+    "en": "stomach",
+    "faukon": [],
+    "pinji": "gyòmore\n gyomore chervian - mal di stomaco - stomach ache\n gyomore kaution - bruciore di stomaco - heartburn",
+    "falsevion": "ghyomore",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00422",
+    "sh": "gyomori",
+    "it": "stomachevole",
+    "en": "disgusting",
+    "faukon": [],
+    "pinji": "gyòmori",
+    "falsevion": "ghyomori",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00423",
+    "sh": "gyor",
+    "it": "rapido",
+    "en": "fast, quick, rapid",
+    "faukon": [],
+    "pinji": "su gyor akkatan - è rapido nell'agire - he is quick to act",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00424",
+    "sh": "gyora",
+    "it": "rapidità",
+    "en": "speed, rapidity",
+    "faukon": [],
+    "pinji": "gyòra",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00425",
+    "sh": "gyore",
+    "it": "rapido",
+    "en": "fast, quick, rapid",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanG"
+  },
+  {
+    "id": "daivanG-00426",
+    "sh": "gyoreven",
+    "it": "rapidamente",
+    "en": "fast, quickly, rapidly",
+    "faukon": [],
+    "pinji": "gyòreven\n i version on ",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanG"
+  }
+]

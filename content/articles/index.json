@@ -1,0 +1,114 @@
+[
+  {
+    "slug": "fra-animali",
+    "title": "Animali",
+    "group": "approfondimenti",
+    "source": "gra/fraAnimali.rtf",
+    "file": "fra-animali.md"
+  },
+  {
+    "slug": "fra-bialun-tamis",
+    "title": "Bialun Tamis",
+    "group": "approfondimenti",
+    "source": "gra/fraBialunTamis.rtf",
+    "file": "fra-bialun-tamis.md"
+  },
+  {
+    "slug": "fra-correlativi",
+    "title": "Correlativi",
+    "group": "approfondimenti",
+    "source": "gra/fraCorrelativi.rtf",
+    "file": "fra-correlativi.md"
+  },
+  {
+    "slug": "fra-geografia",
+    "title": "Geografia",
+    "group": "approfondimenti",
+    "source": "gra/fraGeografia.rtf",
+    "file": "fra-geografia.md"
+  },
+  {
+    "slug": "fra-pronom-pers",
+    "title": "Pronomi personali",
+    "group": "approfondimenti",
+    "source": "gra/fraPronomPers.rtf",
+    "file": "fra-pronom-pers.md"
+  },
+  {
+    "slug": "fra-zodiaco",
+    "title": "Zodiaco",
+    "group": "approfondimenti",
+    "source": "gra/fraZodiaco.rtf",
+    "file": "fra-zodiaco.md"
+  },
+  {
+    "slug": "gra-accenti",
+    "title": "Accenti",
+    "group": "grammatica",
+    "source": "gra/graAccenti.rtf",
+    "file": "gra-accenti.md"
+  },
+  {
+    "slug": "gra-aggettivi",
+    "title": "Aggettivi",
+    "group": "grammatica",
+    "source": "gra/graAggettivi.rtf",
+    "file": "gra-aggettivi.md"
+  },
+  {
+    "slug": "gra-avverbi",
+    "title": "Avverbi",
+    "group": "grammatica",
+    "source": "gra/graAvverbi.rtf",
+    "file": "gra-avverbi.md"
+  },
+  {
+    "slug": "gra-introduzione",
+    "title": "Introduzione",
+    "group": "grammatica",
+    "source": "gra/graIntroduzione.rtf",
+    "file": "gra-introduzione.md"
+  },
+  {
+    "slug": "gra-nomi",
+    "title": "Nomi",
+    "group": "grammatica",
+    "source": "gra/graNomi.rtf",
+    "file": "gra-nomi.md"
+  },
+  {
+    "slug": "gra-numeri",
+    "title": "Numeri",
+    "group": "grammatica",
+    "source": "gra/graNumeri.rtf",
+    "file": "gra-numeri.md"
+  },
+  {
+    "slug": "gra-posposizioni",
+    "title": "Posposizioni",
+    "group": "grammatica",
+    "source": "gra/graPosposizioni.rtf",
+    "file": "gra-posposizioni.md"
+  },
+  {
+    "slug": "gra-verbi",
+    "title": "Verbi",
+    "group": "grammatica",
+    "source": "gra/graVerbi.rtf",
+    "file": "gra-verbi.md"
+  },
+  {
+    "slug": "sto-diannedian",
+    "title": "Diannedian",
+    "group": "racconti",
+    "source": "gra/stoDiannedian.rtf",
+    "file": "sto-diannedian.md"
+  },
+  {
+    "slug": "sto-vlad",
+    "title": "Vlad",
+    "group": "racconti",
+    "source": "gra/stoVlad.rtf",
+    "file": "sto-vlad.md"
+  }
+]

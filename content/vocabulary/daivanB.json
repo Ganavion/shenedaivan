@@ -1,0 +1,6429 @@
+[
+  {
+    "id": "daivanB-00001",
+    "sh": "badanais",
+    "it": "esaminare",
+    "en": "to examine",
+    "faukon": [],
+    "pinji": "badanun day i hakon aizonor - devo esaminare il contenuto della scatola - I need to examine the contents of the box",
+    "falsevion": "badanàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00002",
+    "sh": "badanàton",
+    "it": "esaminando",
+    "en": "examinee",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "badanàton",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00003",
+    "sh": "badàn",
+    "it": "esame",
+    "en": "exam",
+    "faukon": [
+      1663
+    ],
+    "pinji": "sekima badàn - esame di guida - driving test\n sena badàn - esame della vista - eye test\n verin badàn - esame del sangue - blood test",
+    "falsevion": "badàn",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00004",
+    "sh": "baika",
+    "it": "favola",
+    "en": "fairy tale",
+    "faukon": [],
+    "pinji": "bàika",
+    "falsevion": "baika",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00005",
+    "sh": "baika",
+    "it": "fiaba",
+    "en": "fairy tale",
+    "faukon": [],
+    "pinji": "bàika",
+    "falsevion": "baika",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00006",
+    "sh": "baikan",
+    "it": "favoloso",
+    "en": "fabulous",
+    "faukon": [],
+    "pinji": "bàikan",
+    "falsevion": "bàikan",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00007",
+    "sh": "baikanil",
+    "it": "favolosamente",
+    "en": "fabulously",
+    "faukon": [],
+    "pinji": "bàikanil",
+    "falsevion": "bàikanil",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00008",
+    "sh": "baike",
+    "it": "favola,ƒ della",
+    "en": "story, of the",
+    "faukon": [],
+    "pinji": "bàike",
+    "falsevion": "baike",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00009",
+    "sh": "bain",
+    "it": "quattro",
+    "en": "four",
+    "faukon": [
+      1716
+    ],
+    "pinji": "bàin",
+    "falsevion": "bàin",
+    "grammarTypes": [
+      "num"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00010",
+    "sh": "bain shennon",
+    "it": "4 giorni",
+    "en": "four days",
+    "faukon": [],
+    "pinji": "bàin shènnon",
+    "falsevion": "bain shènnon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00011",
+    "sh": "bain toshi",
+    "it": "quadriennio",
+    "en": "four-year period",
+    "faukon": [],
+    "pinji": "bàin tòshi",
+    "falsevion": "bain toshi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00012",
+    "sh": "baina",
+    "it": "giovedì",
+    "en": "Thursday",
+    "faukon": [],
+    "pinji": "bàina",
+    "falsevion": "baina",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00013",
+    "sh": "bainavis",
+    "it": "anni, di quattro",
+    "en": "four-year-old",
+    "faukon": [],
+    "pinji": "bainàvis",
+    "falsevion": "bainàvis",
+    "grammarTypes": [],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00014",
+    "sh": "baine-",
+    "it": "tetra-",
+    "en": "tetra-",
+    "faukon": [],
+    "pinji": "bàine",
+    "falsevion": "baine",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00015",
+    "sh": "bainefor",
+    "it": "aprile",
+    "en": "April",
+    "faukon": [
+      1757
+    ],
+    "pinji": "bàinefor",
+    "falsevion": "bàinefor",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00016",
+    "sh": "bainefòre",
+    "it": "aprile, ad",
+    "en": "April, in",
+    "faukon": [],
+    "pinji": "bainefore fantama! - pesce d'aprile! - April Fool!",
+    "falsevion": "bainefòre",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00017",
+    "sh": "bainekon",
+    "it": "quaranta",
+    "en": "forty",
+    "faukon": [],
+    "pinji": "bàinekon",
+    "falsevion": "bàinekon",
+    "grammarTypes": [
+      "num"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00018",
+    "sh": "bainekonna",
+    "it": "zirconio",
+    "en": "zirconium",
+    "faukon": [],
+    "pinji": "040 bainekònna",
+    "falsevion": "bainekònna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00019",
+    "sh": "baineksais",
+    "it": "squartare",
+    "en": "to rip",
+    "faukon": [],
+    "pinji": "baineksàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00020",
+    "sh": "bainekser",
+    "it": "squartatore",
+    "en": "ripper",
+    "faukon": [],
+    "pinji": "bàinekser\n i bainekser sanpen shubu val antishà - lo squartatore attacca sempre il primo del mese - Ripper's pattern is to attack the first of the month",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00021",
+    "sh": "baineshenna",
+    "it": "giovedì",
+    "en": "thursday",
+    "faukon": [],
+    "pinji": "baineshènna",
+    "falsevion": "baineshènna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00022",
+    "sh": "baineven",
+    "it": "a 4 a 4",
+    "en": "four at a time",
+    "faukon": [
+      1887
+    ],
+    "pinji": "bàineven",
+    "falsevion": "bàineven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00023",
+    "sh": "baingol",
+    "it": "quadruplo",
+    "en": "quadruple",
+    "faukon": [],
+    "pinji": "bàingol",
+    "falsevion": "bàingol",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00024",
+    "sh": "baingol",
+    "it": "quattro volte",
+    "en": "four times",
+    "faukon": [],
+    "pinji": "bàingol",
+    "falsevion": "bàingol",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00025",
+    "sh": "baini",
+    "it": "quarto (fraz)",
+    "en": "quarter",
+    "faukon": [],
+    "pinji": "bàini",
+    "falsevion": "baini",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00026",
+    "sh": "bainkon toshi",
+    "it": "quarant’anni",
+    "en": "forty years",
+    "faukon": [],
+    "pinji": "bàinkon tòshi",
+    "falsevion": "bainkon toshi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00027",
+    "sh": "bainkonanna",
+    "it": "niobio",
+    "en": "niobium",
+    "faukon": [],
+    "pinji": "041 bainkonànna",
+    "falsevion": "bainkonànna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00028",
+    "sh": "bainkonavis",
+    "it": "quarantenne",
+    "en": "forty-year-old",
+    "faukon": [],
+    "pinji": "bainkonàvis",
+    "falsevion": "bainkonàvis",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00029",
+    "sh": "bainkonbaina",
+    "it": "rutenio",
+    "en": "ruthenium",
+    "faukon": [],
+    "pinji": "044 bainkonbàina",
+    "falsevion": "bainkonbàina",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00030",
+    "sh": "bainkonchinna",
+    "it": "argento",
+    "en": "siler",
+    "faukon": [],
+    "pinji": "047 bainkonchìnna",
+    "falsevion": "bainkoncìnna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00031",
+    "sh": "bainkonfonna",
+    "it": "palladio",
+    "en": "palladium",
+    "faukon": [],
+    "pinji": "046 bainkonfònna",
+    "falsevion": "bainkonfònna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00032",
+    "sh": "bainkonjoni",
+    "it": "indio",
+    "en": "indium",
+    "faukon": [],
+    "pinji": "049 bainkonjòni",
+    "falsevion": "bainkongiòni",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00033",
+    "sh": "bainkonni",
+    "it": "quarantesimo",
+    "en": "fortieth",
+    "faukon": [],
+    "pinji": "bainkònni\n fraz",
+    "falsevion": "bainkònni",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00034",
+    "sh": "bainkonshonna",
+    "it": "rodio",
+    "en": "rhodium",
+    "faukon": [],
+    "pinji": "045 bainkonshònna",
+    "falsevion": "bainkonshònna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00035",
+    "sh": "bainkonsuanna",
+    "it": "tecnezio",
+    "en": "technetium",
+    "faukon": [],
+    "pinji": "043 bainkonsuànna",
+    "falsevion": "bainkonsuànna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00036",
+    "sh": "bainkontauanna",
+    "it": "cadmio",
+    "en": "cadmium",
+    "faukon": [],
+    "pinji": "048 bainkontauànna",
+    "falsevion": "bainkontauànna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00037",
+    "sh": "bainkonti",
+    "it": "quarantesimo",
+    "en": "fortieth",
+    "faukon": [],
+    "pinji": "bainkònti\n ord",
+    "falsevion": "bainkònti",
+    "grammarTypes": [
+      "num"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00038",
+    "sh": "bainkonvinna",
+    "it": "molibdeno",
+    "en": "molybdenum",
+    "faukon": [],
+    "pinji": "042 bainkonvìnna",
+    "falsevion": "bainkonvìnna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00039",
+    "sh": "bainò",
+    "it": "fa",
+    "en": "F",
+    "faukon": [],
+    "pinji": "chendòri pahan - nota musicale - musical note",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00040",
+    "sh": "baintal",
+    "it": "berillio",
+    "en": "beryllium",
+    "faukon": [
+      884
+    ],
+    "pinji": "004 bàintal",
+    "falsevion": "bàintal",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00041",
+    "sh": "baintalivian",
+    "it": "berillio, di",
+    "en": "beryllium (of)",
+    "faukon": [],
+    "pinji": "baintalìvian",
+    "falsevion": "baintalìvian",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00042",
+    "sh": "bainti",
+    "it": "quarto",
+    "en": "fourth",
+    "faukon": [],
+    "pinji": "bàinti\n ord",
+    "falsevion": "bainti",
+    "grammarTypes": [
+      "num"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00043",
+    "sh": "baintishà",
+    "it": "il 4 del mese",
+    "en": "the fourth of the month",
+    "faukon": [],
+    "pinji": "olan tuday kuan hu fashàr i nagàr baintishà - so solo che è successo il quattro del mese scorso - all I know is, it went down the 4th of last month",
+    "falsevion": "baintishà",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00044",
+    "sh": "baintur",
+    "it": "4 mesi",
+    "en": "four months",
+    "faukon": [],
+    "pinji": "bàintur",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00045",
+    "sh": "bainture",
+    "it": "mesi, di 4",
+    "en": "four-month",
+    "faukon": [],
+    "pinji": "bàinture",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00046",
+    "sh": "baintuzais",
+    "it": "giocare a poker",
+    "en": "play poker",
+    "faukon": [],
+    "pinji": "baintuzàis",
+    "falsevion": "baintusàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00047",
+    "sh": "baintùza",
+    "it": "poker",
+    "en": "poker",
+    "faukon": [],
+    "pinji": "an tuza baintùza - un poker d'assi - four aces",
+    "falsevion": "baintùsa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00048",
+    "sh": "baishon",
+    "it": "risarcimento",
+    "en": "compensation",
+    "faukon": [],
+    "pinji": "bàishon",
+    "falsevion": "bàishon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00049",
+    "sh": "baishonais",
+    "it": "risarcire",
+    "en": "to pay compensation for",
+    "faukon": [],
+    "pinji": "baishonàis",
+    "falsevion": "baishonàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00050",
+    "sh": "baka",
+    "it": "neo",
+    "en": "mole, beauty spot, slight flaw_defect",
+    "faukon": [],
+    "pinji": "kaune al ven karunne baka (men shetàl) shira i uhho - partiamo da quell'orribile neo che hai dietro all'orecchio - let's start with that hideous mole behind your ear",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00051",
+    "sh": "bakais",
+    "it": "lavorare",
+    "en": "to work",
+    "faukon": [
+      1143,
+      1153
+    ],
+    "pinji": "bakàis\n keston bakatan - cestino da lavoro - work basket\n baku saikoneven - lavora al massimo - he works flat out",
+    "falsevion": "bakàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00052",
+    "sh": "bakan",
+    "it": "scarpa",
+    "en": "shoe",
+    "faukon": [
+      1471,
+      1484
+    ],
+    "pinji": "bàkan\n begòvia bakan - scarpe senza tacco - flat shoes\n kise govia bakan - scarpe col tacco basso - low-heeled shoes\n tabure bakan - scarpe da ginnastica - gym shoes\n takangòvia bakan - scarpe coi tacchi - high-heeled shoes\n tennis bakan - scarpe da tennis - tennis shoes\n vite bakan - scarpe sportive - trainers",
+    "falsevion": "bàkan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00053",
+    "sh": "bakanais",
+    "it": "fare le scarpe",
+    "en": "to double-cross",
+    "faukon": [
+      847
+    ],
+    "pinji": "bakanàis",
+    "falsevion": "bakanàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00054",
+    "sh": "bakaninga",
+    "it": "scarpiera",
+    "en": "shoe rack",
+    "faukon": [],
+    "pinji": "bakanìnga\n da bakan (scarpa) inga (suffisso contenitore)",
+    "falsevion": "bakaninga",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00055",
+    "sh": "bakanna",
+    "it": "scarpone",
+    "en": "boot",
+    "faukon": [],
+    "pinji": "bakànna",
+    "falsevion": "bakànna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00056",
+    "sh": "bakenna",
+    "it": "lavoro, al",
+    "en": "to work",
+    "faukon": [],
+    "pinji": "bakènna\n moto a luogo\n anche: u bakon",
+    "falsevion": "bakenna",
+    "grammarTypes": [],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00057",
+    "sh": "baker",
+    "it": "lavoratore",
+    "en": "worker",
+    "faukon": [],
+    "pinji": "as an sunda baker - è un gran lavoratore - he's a hard worker",
+    "falsevion": "bàker",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00058",
+    "sh": "bakerstuvayma",
+    "it": "sindacalismo",
+    "en": "(trade) unionism",
+    "faukon": [],
+    "pinji": "bakerstuvàyma",
+    "falsevion": "bakerstuvàyma",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00059",
+    "sh": "bakerstuvayman",
+    "it": "sindacalista",
+    "en": "trade unionist",
+    "faukon": [],
+    "pinji": "bakerstuvàyman",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00060",
+    "sh": "bakerstuvaymon",
+    "it": "sindacato",
+    "en": "(trade) union",
+    "faukon": [],
+    "pinji": "bakerstuvàymon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00061",
+    "sh": "baketon",
+    "it": "lavoro, dal",
+    "en": "work, from",
+    "faukon": [],
+    "pinji": "bàketon",
+    "falsevion": "bàketon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00062",
+    "sh": "bakeven",
+    "it": "lavoro, al (stato in luogo)",
+    "en": "work",
+    "faukon": [],
+    "pinji": "bàkeven",
+    "falsevion": "bàkeven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00063",
+    "sh": "bakon",
+    "it": "lavoro",
+    "en": "work",
+    "faukon": [
+      100,
+      101,
+      245,
+      246,
+      561,
+      975,
+      987,
+      1138,
+      1191,
+      1213,
+      1260,
+      1303,
+      1308,
+      1473,
+      1608,
+      1661,
+      1891
+    ],
+    "pinji": "an stauan bakon - un lavoro fisso - a permanent job\n bakon faràikon - orario di lavoro - working hours\n bakon taban - colazione di lavoro - working lunch\n bakon karin - gli addetti ai lavori - authorized personnel",
+    "falsevion": "bàkon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00064",
+    "sh": "bakona",
+    "it": "elaborazione",
+    "en": "elaboration",
+    "faukon": [],
+    "pinji": "bàkona",
+    "falsevion": "bàkona",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00065",
+    "sh": "bakonais",
+    "it": "elaborare",
+    "en": "to elaborate",
+    "faukon": [],
+    "pinji": "bakonàis",
+    "falsevion": "bakonàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00066",
+    "sh": "bakoner",
+    "it": "elaboratore",
+    "en": "computer",
+    "faukon": [],
+    "pinji": "bàkoner",
+    "falsevion": "bàkoner",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00067",
+    "sh": "bakonerian",
+    "it": "superelaboratore",
+    "en": "supercomputer",
+    "faukon": [],
+    "pinji": "bakònerian",
+    "falsevion": "bakònerian",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00068",
+    "sh": "bakongever",
+    "it": "datore di lavoro",
+    "en": "employer",
+    "faukon": [],
+    "pinji": "bakongèver",
+    "falsevion": "bàkon ghèver",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00069",
+    "sh": "bakonshèra",
+    "it": "domicilio",
+    "en": "domicile",
+    "faukon": [],
+    "pinji": "ton as daman sarion? - qual è il suo domicilio? - where is your place of residence?\n vimais sarishèri - cambiare domicilio - to change one's address\n seniva sarionval - visita a domicilio - house call\n sarion chinfan - violazione di domicilio - unlawful entry",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00070",
+    "sh": "balashais",
+    "it": "augurare",
+    "en": "to wish",
+    "faukon": [
+      1756
+    ],
+    "pinji": "balashàis",
+    "falsevion": "balashàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00071",
+    "sh": "balashàn",
+    "it": "auguri",
+    "en": "wishes",
+    "faukon": [
+      266,
+      267
+    ],
+    "pinji": "tùe balashàn pon - cari auguri di - with love and best wishes for",
+    "falsevion": "balashàn",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00072",
+    "sh": "balkàne",
+    "it": "balcanico",
+    "en": "Balkan",
+    "faukon": [],
+    "pinji": "e balkàne sulà - le guerre balcaniche - the Balkan wars",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00073",
+    "sh": "ban",
+    "it": "metà",
+    "en": "half",
+    "faukon": [],
+    "pinji": "faune sho po ban - facciamo a metà - let's go halves",
+    "falsevion": "ban",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00074",
+    "sh": "ban geran",
+    "it": "mezzanotte",
+    "en": "midnight",
+    "faukon": [],
+    "pinji": "poi ban geran - a mezzanotte - at midnight\n su baneshenna_(ban geran) - è mezzogiorno_mezzanotte - it’s midday_midnight",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00075",
+    "sh": "banais",
+    "it": "dimezzare",
+    "en": "to halve",
+    "faukon": [],
+    "pinji": "banàis",
+    "falsevion": "banàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00076",
+    "sh": "Banakan",
+    "it": "Terra di Mezzo",
+    "en": "Middle Earth",
+    "faukon": [],
+    "pinji": "kumituvon pon i laution un Banakan - they fought for the freedom of Middle Earth - combatterono per la libertà della Terra di Mezzo",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00077",
+    "sh": "banashe",
+    "it": "parabola, della",
+    "en": "of the parable",
+    "faukon": [],
+    "pinji": "bànashe",
+    "falsevion": "bànashe",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00078",
+    "sh": "banashi",
+    "it": "parabola",
+    "en": "parable",
+    "faukon": [],
+    "pinji": "banàshi\n racconto",
+    "falsevion": "banàshi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00079",
+    "sh": "banchais",
+    "it": "detenere",
+    "en": "to hold",
+    "faukon": [],
+    "pinji": "banchàis",
+    "falsevion": "banciàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00080",
+    "sh": "bancher",
+    "it": "detentore",
+    "en": "holder",
+    "faukon": [],
+    "pinji": "tongun shèan i shene janpin bancher - vorrei annunciare il nuovo detentore del trofeo - I'd like to announce the new owner of the trophy",
+    "falsevion": "bàncer",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00081",
+    "sh": "bancherian",
+    "it": "detentore",
+    "en": "holder",
+    "faukon": [],
+    "pinji": "bàncherian",
+    "falsevion": "bàncerian",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00082",
+    "sh": "bandàsha",
+    "it": "mezzala",
+    "en": "inside forward",
+    "faukon": [
+      102
+    ],
+    "pinji": "da ban (metà) dasha (ala)\n mike bandàsha - mezzala destra - inside right\n dare bandàsha - mezzala sinistra - inside left",
+    "falsevion": "ban dàsha",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00083",
+    "sh": "bandelfi",
+    "it": "sorellastra",
+    "en": "stepsister",
+    "faukon": [],
+    "pinji": "bandèlfi\n da ban (metà) delfi (sorella)\n shetay an ruvan at an bandelfi - ho un fratellastro e una sorellastra - I’ve got a stepbrother and a half sister",
+    "falsevion": "bandèlfi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00084",
+    "sh": "bane",
+    "it": "mezzo, semi-",
+    "en": "half",
+    "faukon": [],
+    "pinji": "she banetaipe chiki - aree seminaturali - semi-natural areas",
+    "falsevion": "bane",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00085",
+    "sh": "bane shà",
+    "it": "mezza giornata",
+    "en": "half (a) day",
+    "faukon": [],
+    "pinji": "hàl sàr kin maur pon bane shà - sei stato qui davanti per mezza giornata - you been standing in front of my place for half a day",
+    "falsevion": "bane sha",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00086",
+    "sh": "baneshenna",
+    "it": "mezzogiorno",
+    "en": "noon",
+    "faukon": [],
+    "pinji": "baneshènna\n su baneshenna_(ban geran) - è mezzogiorno_mezzanotte - it’s midday_midnight",
+    "falsevion": "baneshènna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00087",
+    "sh": "banfa",
+    "it": "esplosione",
+    "en": "explosion",
+    "faukon": [
+      1879
+    ],
+    "pinji": "i banfa hu divastàr i junba - l'esplosione ha distrutto il palazzo - the explosion destroyed the building",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00088",
+    "sh": "banfais",
+    "it": "esplodere",
+    "en": "to explode",
+    "faukon": [],
+    "pinji": "banfàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00089",
+    "sh": "banfarkos",
+    "it": "mezzo",
+    "en": "means of transport",
+    "faukon": [
+      30
+    ],
+    "pinji": "banfàrkos, di trasporto",
+    "falsevion": "banfàrkos",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00090",
+    "sh": "banfe",
+    "it": "esplosivo",
+    "en": "explosive",
+    "faukon": [],
+    "pinji": "an banfe tayon - una notizia esplosiva - a bombshell",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00091",
+    "sh": "banfor",
+    "it": "esplosivo",
+    "en": "explosive",
+    "faukon": [],
+    "pinji": "an banfor akamemàr val chera pain un fanìnjor versanatan - un esplosivo usato in certi tipi di proiettili incendiari - an explosive used in certain kind of shell called dragon's breath",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00092",
+    "sh": "bangìa",
+    "it": "semiconsonante",
+    "en": "semiconsonant",
+    "faukon": [],
+    "pinji": "bangìa\n le bangia, in shenedaivan, sono la 'i', la 'u', (che però possono fungere anche da vocali pure) e la 'y'\n nei dittonghi formati da una bangia con una vocale pura (a,e,o) se l'accento cade sulla vocale pura, non va indicato, se invece cade sulla 'i' o sulla 'u' allora queste fungono da vocali pure, e l'accento va indicato (nei dittonghi la 'y' non funge mai da vocale pura).\n per esempio\n tuan (tuàn), dion (diòn), shèan, tùa, say (sày), viùs, sùis, fuy (fùy), dìan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00093",
+    "sh": "bani",
+    "it": "medio",
+    "en": "average",
+    "faukon": [
+      15
+    ],
+    "pinji": "i Bani Roma - il Medio Oriente - the Middle East\n as un bani takon - è di altezza media - he's of medium height",
+    "falsevion": "bani",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00094",
+    "sh": "bani evon",
+    "it": "medio evo",
+    "en": "Middle Ages",
+    "faukon": [],
+    "pinji": "bàni èvon",
+    "falsevion": "bani èvon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00095",
+    "sh": "bani evone",
+    "it": "medievale",
+    "en": "medieval",
+    "faukon": [],
+    "pinji": "bàni èvone",
+    "falsevion": "bani èvone",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00096",
+    "sh": "banion",
+    "it": "media",
+    "en": "average",
+    "faukon": [],
+    "pinji": "bànion\n samitan banion - media aritmetica - arithmetic mean\n folmeran banion - media geometrica - geometric mean",
+    "falsevion": "bànion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00097",
+    "sh": "banivais",
+    "it": "mediare",
+    "en": "mediate",
+    "faukon": [],
+    "pinji": "banivàis",
+    "falsevion": "banivàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00098",
+    "sh": "banja",
+    "it": "rapimento",
+    "en": "kidnapping",
+    "faukon": [],
+    "pinji": "tudaune kuan sàl challonàr val i banja - sappiamo che sei coinvolto nel rapimento - we've got you tied to the kidnapping",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00099",
+    "sh": "banjais",
+    "it": "rapire",
+    "en": "to kidnap, adduct",
+    "faukon": [],
+    "pinji": "banjàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00100",
+    "sh": "banjer",
+    "it": "rapitore",
+    "en": "kidnapper, adductor",
+    "faukon": [],
+    "pinji": "sunpu hay pelgrifàr cheri supun i banjer - forse ho scoperto qualcosa sul rapitore - I may have something for you on the kidnapper",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00101",
+    "sh": "banka",
+    "it": "mezzo",
+    "en": "means",
+    "faukon": [
+      1832
+    ],
+    "pinji": "i mate banka - il giusto mezzo - the happy medium\n val tore banka - nel mezzo della piazza - in the middle of the square",
+    "falsevion": "banka",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00102",
+    "sh": "bankon",
+    "it": "mezzi",
+    "en": "means",
+    "faukon": [],
+    "pinji": "sabasha bankon - mezzi di comunicazione - media\n saliton bankon - mezzi di trasporto - means of transport\n shesti bankon - trasporti pubblici - public transport",
+    "falsevion": "banka",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00103",
+    "sh": "bannais",
+    "it": "bannare",
+    "en": "ban",
+    "faukon": [],
+    "pinji": "bannàis",
+    "falsevion": "bannàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00104",
+    "sh": "banne",
+    "it": "intermedio",
+    "en": "intermediate",
+    "faukon": [],
+    "pinji": "banne akkùza aràmi - piano d'azione intermedio - mid-term action plan",
+    "falsevion": "bànne",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00105",
+    "sh": "bannon",
+    "it": "mediano",
+    "en": "half-back",
+    "faukon": [
+      103
+    ],
+    "pinji": "mike bannon - mediano destro - right half\n dare bannon - mediano sinistro - left half\n manne bannon - centromediano - centre half",
+    "falsevion": "bànnon",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00106",
+    "sh": "banshin",
+    "it": "bruto",
+    "en": "brute",
+    "faukon": [
+      539
+    ],
+    "pinji": "banshin silon - forza bruta - brute force_strength",
+    "falsevion": "bànshin",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00107",
+    "sh": "banshina",
+    "it": "brutalità",
+    "en": "brutality",
+    "faukon": [],
+    "pinji": "bànshina",
+    "falsevion": "bànshina",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00108",
+    "sh": "banshinais",
+    "it": "brutalizzare",
+    "en": "brutalize",
+    "faukon": [],
+    "pinji": "banshinàis",
+    "falsevion": "banshinàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00109",
+    "sh": "banshine",
+    "it": "brutale",
+    "en": "brutal",
+    "faukon": [],
+    "pinji": "bànshine",
+    "falsevion": "bànshine",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00110",
+    "sh": "banshinil",
+    "it": "brutalmente",
+    "en": "brutally",
+    "faukon": [],
+    "pinji": "bànshinil",
+    "falsevion": "ban shìneven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00111",
+    "sh": "bantain",
+    "it": "partecipazione",
+    "en": "participation",
+    "faukon": [],
+    "pinji": "bantàin",
+    "falsevion": "bantàjn",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00112",
+    "sh": "bantais",
+    "it": "partecipare",
+    "en": "take part in",
+    "faukon": [],
+    "pinji": "bantàis",
+    "falsevion": "bantàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00113",
+    "sh": "bante",
+    "it": "parte, di",
+    "en": "partisan",
+    "faukon": [],
+    "pinji": "en on kozu un an bante seni - non si tratta di una visione di parte - this is not a partisan view",
+    "falsevion": "bànte",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00114",
+    "sh": "banter",
+    "it": "partecipante",
+    "en": "taking part in",
+    "faukon": [],
+    "pinji": "tovan e banter u i gefan - tutti i partecipanti alla riunione - everyone who attended the meeting",
+    "falsevion": "bànter",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00115",
+    "sh": "banteven",
+    "it": "parzialmente",
+    "en": "partially",
+    "faukon": [],
+    "pinji": "bànteven",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00116",
+    "sh": "banti",
+    "it": "parte",
+    "en": "part",
+    "faukon": [
+      106,
+      549,
+      550,
+      890,
+      1049,
+      1620
+    ],
+    "pinji": "i anjon Don, vinti banti - il placido Don, seconda parte - Quiet flows the Don, Part Two",
+    "falsevion": "banti",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00117",
+    "sh": "bantian",
+    "it": "regione",
+    "en": "region",
+    "faukon": [],
+    "pinji": "bàntian",
+    "falsevion": "bàntian",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00118",
+    "sh": "bantiàma",
+    "it": "parziale",
+    "en": "biased",
+    "faukon": [],
+    "pinji": "di parte, partigiano",
+    "falsevion": "bantiàma",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00119",
+    "sh": "bantiàne",
+    "it": "regionale",
+    "en": "regional",
+    "faukon": [],
+    "pinji": "bantiàne neksi - campione regionale - regional champion",
+    "falsevion": "bantiàne",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00120",
+    "sh": "bantikon",
+    "it": "parziale",
+    "en": "partial",
+    "faukon": [],
+    "pinji": "bàntikon\n i koban hu pelgrifàr an bantikon runa - la polizia ha scoperto un'impronta parziale - the police recovered a partial fingerprint",
+    "falsevion": "bàntikon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00121",
+    "sh": "bantion",
+    "it": "particolare",
+    "en": "detail",
+    "faukon": [],
+    "pinji": "bàntion",
+    "falsevion": "bàntion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00122",
+    "sh": "bantionil",
+    "it": "particolarmente",
+    "en": "particularly",
+    "faukon": [],
+    "pinji": "bàntionil",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00123",
+    "sh": "bantionna",
+    "it": "particolare",
+    "en": "particular",
+    "faukon": [
+      745
+    ],
+    "pinji": "bantiònna",
+    "falsevion": "bantionna",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00124",
+    "sh": "bantivais",
+    "it": "appartarsi",
+    "en": "withdraw",
+    "faukon": [],
+    "pinji": "bantivàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00125",
+    "sh": "bantival",
+    "it": "parte, in",
+    "en": "in part",
+    "faukon": [],
+    "pinji": "bàntival",
+    "falsevion": "bàntival",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00126",
+    "sh": "banur",
+    "it": "mezzo, in",
+    "en": "in the middle",
+    "faukon": [
+      809
+    ],
+    "pinji": "i banur mona_suvarial - (la porta)_(il sedile) di mezzo - the middle door_seat",
+    "falsevion": "bànur",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00127",
+    "sh": "banvazi",
+    "it": "semivocale",
+    "en": "semivowel",
+    "faukon": [],
+    "pinji": "banvàzi\n da ban (metà) vaza (voce)\n in shenedaivan si chiamano banvazi le (l,n,r,s,z). Nel daivan, da cui ha avuto origine lo shenedaivan (nuovo daivan), anche la 'm' poteva essere una banvazi. Attualmente invece della 'm' davanti a 'p' e 'b' si usa la 'n', e anche in alcune parole che prima finivano in 'm' come 'san', 'dan', ma si possono ancora trovare tracce del vecchio uso\n Le consonanti in shenedaivan non possono trovarsi vicine, a meno che non siano delle doppie (es shenna, shallon, shaffa, jikkan) o una delle due non sia una banvazi (ventais, plaus, ertais, kipsi,abràstin) una consonante pura (cioè non banvazi, o non usata come banvazi) puà anche essere circondata da due banvazi (strovi, bonklàn)",
+    "falsevion": "banvàsi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00128",
+    "sh": "barate",
+    "it": "indiano",
+    "en": "indian",
+    "faukon": [],
+    "pinji": "bàrate\n Barate tomo derian - Oceano Indiano - Indian Ocean",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00129",
+    "sh": "barika",
+    "it": "ricino",
+    "en": "castor-oil plant",
+    "faukon": [],
+    "pinji": "bàrika\n barika abura - olio di ricino - castor oil",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00130",
+    "sh": "barva",
+    "it": "colore",
+    "en": "colour",
+    "faukon": [],
+    "pinji": "ton barva su? - di che colore è? - what colo(u)r is it?",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00131",
+    "sh": "barvais",
+    "it": "colorare",
+    "en": "colour",
+    "faukon": [],
+    "pinji": "barvàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00132",
+    "sh": "barvakama",
+    "it": "colorato",
+    "en": "coloured",
+    "faukon": [],
+    "pinji": "barvakàma",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00133",
+    "sh": "barval",
+    "it": "colorato",
+    "en": "coloured",
+    "faukon": [],
+    "pinji": "an barval vaishàn - una camicia colorata - a coloured shirt",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00134",
+    "sh": "barvastol",
+    "it": "tavolozza",
+    "en": "palette",
+    "faukon": [],
+    "pinji": "bàrvastol",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00135",
+    "sh": "bauta",
+    "it": "barca",
+    "en": "boat",
+    "faukon": [
+      351,
+      773
+    ],
+    "pinji": " vais bautaval - andare in barca - to go sailing\n on kaimonus an bauta - si è comprato una barca - he's bought himself a boat\n kuyuchin bauta - barca a motore - motorboat\n kupin bauta - barca a remi - rowing boat\n fanchan bauta - barca a vela - sailing boat\n flauanfarkos - flying dutchman - flying dutchman",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00136",
+    "sh": "baya",
+    "it": "bacca",
+    "en": "berry",
+    "faukon": [],
+    "pinji": "chere shu an more baya? Ehen - qualcuno vuole una bacca della foresta? No - Anyone want a forest berry? Don't!",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00137",
+    "sh": "be",
+    "it": "senza",
+    "en": "without",
+    "faukon": [
+      10,
+      1637,
+      1638,
+      1672,
+      1674,
+      1689,
+      1700,
+      1703,
+      1738,
+      1751,
+      1764,
+      1765,
+      1766,
+      1810,
+      1849,
+      1867,
+      1913
+    ],
+    "pinji": "be dan - senza di te - without you\n be danshin - senza preoccupazioni - carefree\n begujikama - senza scrupoli - unscrupulous\n be kemi - senza amici - friendless\n be paris - senza padre - fatherless\n be per - senza casa - homeless\n be veron - senza impegno - without obligation",
+    "falsevion": "",
+    "grammarTypes": [
+      "con",
+      "pre"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00138",
+    "sh": "be busàra",
+    "it": "scriteriato",
+    "en": "thoughtless, foolish",
+    "faukon": [],
+    "pinji": "eme akavìl be busàra fatan u an seta - che regalo scriteriato da fare ad una donna - what a thoughtless present to give a woman",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00139",
+    "sh": "bebakain",
+    "it": "disoccupazione",
+    "en": "unemployment",
+    "faukon": [],
+    "pinji": "bebakàin",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00140",
+    "sh": "bebakon",
+    "it": "disoccupato",
+    "en": "unemployed, out of work, jobless",
+    "faukon": [],
+    "pinji": "bèbakon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00141",
+    "sh": "bechan",
+    "it": "pregio",
+    "en": "merit",
+    "faukon": [],
+    "pinji": "shetais tuena bechan - avere molti pregi - to have a lot of good qualities",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00142",
+    "sh": "bechàne",
+    "it": "pregevole",
+    "en": "praiseworthy_valuable",
+    "faukon": [],
+    "pinji": "fion bechàne shida - la sua pregevole relazione - his excellent report",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00143",
+    "sh": "befavin",
+    "it": "a vuoto (senza effetto)",
+    "en": "to no purpose",
+    "faukon": [],
+    "pinji": "bèfavin\n falais befavin - parlare a vuoto - to waste one’s breath",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00144",
+    "sh": "befiza",
+    "it": "gratis",
+    "en": "free_for nothing",
+    "faukon": [],
+    "pinji": "befìza\n e kodomon vadey befiza - i bambini viaggiano gratis - children travel free",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00145",
+    "sh": "befize",
+    "it": "gratuito",
+    "en": "free",
+    "faukon": [],
+    "pinji": "befìze\n befize harvion - ingresso gratis - admission free\n befize kippon - biglietto gratis - free ticket\n befize mikon - campione gratuito - free sample",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00146",
+    "sh": "begòvia",
+    "it": "senza tacco",
+    "en": "flat",
+    "faukon": [],
+    "pinji": "begòvia bakan - scarpe senza tacco - flat shoes",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00147",
+    "sh": "begujikama",
+    "it": "senza scrupoli",
+    "en": "unscrupolous",
+    "faukon": [],
+    "pinji": "begujikàma",
+    "falsevion": "begugikàma",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00148",
+    "sh": "begujikame",
+    "it": "senza scrupoli",
+    "en": "unscrupolously",
+    "faukon": [],
+    "pinji": "begujikàme",
+    "falsevion": "begugikàme",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00149",
+    "sh": "begùji",
+    "it": "l'essere senza scrupoli",
+    "en": "scruple",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "begùgi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00150",
+    "sh": "beja",
+    "it": "denuncia",
+    "en": "report",
+    "faukon": [],
+    "pinji": "doko beja - denuncia dei redditi - income tax return\n kipson beja - denuncia delle nascite - registration of births - ",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00151",
+    "sh": "bejais",
+    "it": "denunciare",
+    "en": "report",
+    "faukon": [
+      388,
+      389
+    ],
+    "pinji": "bejàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00152",
+    "sh": "bejènde",
+    "it": "fasullo",
+    "en": "fake, false, bogus",
+    "faukon": [],
+    "pinji": "hu bizàr avatan taltonèan an tueneven bejènde shahàda - ha cercato di farmi firmare un contratto completamente fasullo - he tried to get me to sign a totally bogus contract",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00153",
+    "sh": "bejin",
+    "it": "tragico",
+    "en": "tragic",
+    "faukon": [
+      1903
+    ],
+    "pinji": "en fì i bejin - non fare il tragico, don't make a song and dance over it",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00154",
+    "sh": "bejon",
+    "it": "tragedia",
+    "en": "tragedy",
+    "faukon": [],
+    "pinji": "i bonsìde mashevion tadàshil kavazu gi udan vauka - la descrizione del marito corrisponde esasttamente col nostro uomo - her description of her husband matches our man exactly",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00155",
+    "sh": "bekan",
+    "it": "mattino",
+    "en": "morning",
+    "faukon": [
+      1140,
+      1296,
+      1304
+    ],
+    "pinji": "aide bekan - in mattinata - in the morning\n duvan bekan - domattina - tomorrow morning\n stamattina - ten bekan - this morning",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00156",
+    "sh": "beke",
+    "it": "del mattino, mattinale",
+    "en": "morning",
+    "faukon": [],
+    "pinji": "sane beke divion - i miei appuntamenti del mattino - my morning appointments\n val i torvian beke - nella torva foschia mattinale soltanto l'orologio rintocca per l'ultima volta - grim the ghostly, greysh fog of morning. Hear the clock's last, bitter chimes",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00157",
+    "sh": "beke tabais",
+    "it": "colazione, far",
+    "en": "have breakfast",
+    "faukon": [
+      921
+    ],
+    "pinji": "bèke tabàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00158",
+    "sh": "beke taban",
+    "it": "colazione",
+    "en": "breakfast",
+    "faukon": [
+      331,
+      658,
+      922,
+      1235
+    ],
+    "pinji": "bakon taban - colazione di lavoro - working lunch\n beke taban - prima colazione - breakfast\n angle taban - colazione all'inglese - English breakfast",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00159",
+    "sh": "belagais",
+    "it": "assediare",
+    "en": "besiege",
+    "faukon": [],
+    "pinji": "belagàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00160",
+    "sh": "belàga",
+    "it": "assedio",
+    "en": "siege",
+    "faukon": [],
+    "pinji": "belagais - porre in stato di assedio - to lay siege to",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00161",
+    "sh": "bellis",
+    "it": "margherita",
+    "en": "oxeye daisy,marguerite",
+    "faukon": [],
+    "pinji": "bellis shupper - stampante a margherita - daisy wheel printer",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00162",
+    "sh": "bemutais",
+    "it": "presenziare",
+    "en": "be present at",
+    "faukon": [],
+    "pinji": "bemutàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00163",
+    "sh": "bemutenais",
+    "it": "tenere presente",
+    "en": "bear in mind",
+    "faukon": [],
+    "pinji": "bemutenàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00164",
+    "sh": "bemùta",
+    "it": "presenza",
+    "en": "presence",
+    "faukon": [],
+    "pinji": "tuli bemùta - presenza di spirito - presence of mind",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00165",
+    "sh": "bemùtan",
+    "it": "presente",
+    "en": "present",
+    "faukon": [
+      1287
+    ],
+    "pinji": "bemùtan anviguan - participio presente - present participle",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00166",
+    "sh": "ben",
+    "it": "lo",
+    "en": "him",
+    "faukon": [
+      11,
+      509,
+      511,
+      513,
+      514,
+      1038,
+      1095,
+      1332,
+      1335,
+      1407,
+      1438,
+      1579,
+      1913
+    ],
+    "pinji": "ben taluàr duvan bekan - lo chiamerò domani mattina - I'll call him tomorrow morning",
+    "falsevion": "",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00167",
+    "sh": "bene",
+    "it": "lo",
+    "en": "him",
+    "faukon": [
+      517
+    ],
+    "pinji": "bene rekun shàl? - lo vuoi conoscere? - would you like to meet him?",
+    "falsevion": "",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00168",
+    "sh": "bengor",
+    "it": "arringa",
+    "en": "plea",
+    "faukon": [],
+    "pinji": "su pon ten kuan pochekaune i bengor - è per questo che aspettiamo l'arringa - that's why we wait for the summation\n telì daman bengor - concluda la sua arringa - conclude your summation",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00169",
+    "sh": "bengorian",
+    "it": "arringatore",
+    "en": "addresser",
+    "faukon": [],
+    "pinji": "bèngorian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00170",
+    "sh": "benja",
+    "it": "grazia",
+    "en": "grace",
+    "faukon": [],
+    "pinji": "on dongais gi benja - muoversi con grazia - to move gracefully",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00171",
+    "sh": "benjais",
+    "it": "aggraziare",
+    "en": "get on one's good side",
+    "faukon": [],
+    "pinji": "benjàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00172",
+    "sh": "benjàn",
+    "it": "imbranato",
+    "en": "clumsy",
+    "faukon": [],
+    "pinji": "gi e daiman as akrìvon benjàn - con le ragazze è proprio imbranato - he's hopeless with girls",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00173",
+    "sh": "benjàr",
+    "it": "aggraziato",
+    "en": "gracious, graceful, pretty",
+    "faukon": [],
+    "pinji": "shetu an tuka takàn a benjàr - ha un corpo alto ed aggraziato - his form is tall and graceful",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00174",
+    "sh": "benje",
+    "it": "grazioso",
+    "en": "charming",
+    "faukon": [],
+    "pinji": "gemùhus an benje shin miskàni - trovammo un grazioso apaprtamentino - found ourselves a nice little appartment",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00175",
+    "sh": "benka",
+    "it": "studio",
+    "en": "study",
+    "faukon": [],
+    "pinji": "risultato dello studio",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00176",
+    "sh": "benkais",
+    "it": "studiare",
+    "en": "study",
+    "faukon": [
+      104,
+      244,
+      1646,
+      1755
+    ],
+    "pinji": "benkàis\n benkais gi veron - studiare con impegno - to study hard",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00177",
+    "sh": "benkama",
+    "it": "studioso",
+    "en": "studious",
+    "faukon": [],
+    "pinji": "benkàma, da benkon (studio) con la desinenza àma (propenso, incline)",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00178",
+    "sh": "benkarion",
+    "it": "studio",
+    "en": "study",
+    "faukon": [],
+    "pinji": "benkàrion, da benkon (studio) camera (arion)\n nodòre benkarion - studio notarile - notary’s office",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00179",
+    "sh": "benke",
+    "it": "studio, di",
+    "en": "study",
+    "faukon": [],
+    "pinji": "benke kaban - borsa di studio - scholarship",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00180",
+    "sh": "benker",
+    "it": "studente",
+    "en": "student",
+    "faukon": [
+      1155,
+      1337
+    ],
+    "pinji": "benker kaban - borsa di studio - student's grant",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00181",
+    "sh": "benkerian",
+    "it": "borsista",
+    "en": "grant holder",
+    "faukon": [],
+    "pinji": "bènkerian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00182",
+    "sh": "benki",
+    "it": "studentesco",
+    "en": "student",
+    "faukon": [],
+    "pinji": "an benki socha - un'organizzazione studentesca - a student organization",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00183",
+    "sh": "benkon",
+    "it": "studio",
+    "en": "study",
+    "faukon": [],
+    "pinji": "lo studiare\n tenke benkon - studi classici - classical studies",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00184",
+    "sh": "benna",
+    "it": "gli",
+    "en": "them",
+    "faukon": [
+      519
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00185",
+    "sh": "benne",
+    "it": "istintivo",
+    "en": "instinctive",
+    "faukon": [],
+    "pinji": "sais benne - essere un istintivo - to be guided by one's instincts",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00186",
+    "sh": "benneven",
+    "it": "istintivamente",
+    "en": "instinctively",
+    "faukon": [],
+    "pinji": "bènneven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00187",
+    "sh": "bennon",
+    "it": "istinto",
+    "en": "instinct",
+    "faukon": [
+      1597
+    ],
+    "pinji": "hay suitàr saman bennon - ho seguito il mio istinto - I followed my istinct",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00188",
+    "sh": "Bensèvia",
+    "it": "Bensevia",
+    "en": "Bensevia",
+    "faukon": [],
+    "pinji": " KT Gihinval (città)",
+    "falsevion": "",
+    "grammarTypes": [
+      "alt"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00189",
+    "sh": "benta",
+    "it": "colazione",
+    "en": "breakfast",
+    "faukon": [
+      1352
+    ],
+    "pinji": "bakon benta - colazione di lavoro - working lunch\n eme tabì po benta? - cosa mangi a colazione? - what do you have for breakfast?",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00190",
+    "sh": "bentais",
+    "it": "colazione, fare",
+    "en": "have breakfast",
+    "faukon": [],
+    "pinji": "bentàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00191",
+    "sh": "bente",
+    "it": "colazione, di",
+    "en": "breakfast",
+    "faukon": [
+      521
+    ],
+    "pinji": "su bente fara - è ora di colazione - it's breakfast time",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00192",
+    "sh": "benton",
+    "it": "evento",
+    "en": "event",
+    "faukon": [],
+    "pinji": "en meventay hatan sochàr ten benton - non ricordo di aver organizzato questo evento - I don't recall this here event being sanctioned",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00193",
+    "sh": "beponbi",
+    "it": "analcolico",
+    "en": "soft",
+    "faukon": [],
+    "pinji": "bepònbi\n beponbi nomian - bibita analcolica - soft drink",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00194",
+    "sh": "beponekan",
+    "it": "sfortunatamente",
+    "en": "unfortunately",
+    "faukon": [],
+    "pinji": "bepònekan",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00195",
+    "sh": "beponekon",
+    "it": "sfortuna",
+    "en": "misfortune",
+    "faukon": [
+      1285,
+      1286
+    ],
+    "pinji": "bepònekon\n shetais beponekon - avere sfortuna - to be unlucky",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00196",
+    "sh": "berais",
+    "it": "noleggiare (prendere)",
+    "en": "to hire",
+    "faukon": [
+      359,
+      360,
+      448,
+      449
+    ],
+    "pinji": "beràis\n prendere in noleggio",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00197",
+    "sh": "berefais",
+    "it": "noleggiare (dare)",
+    "en": "to hire out",
+    "faukon": [],
+    "pinji": "beràis\n dare in noleggio\n berefey kerepan pon forgalà - noleggiano biciclette per turisti - they hire out bikes for tourists",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00198",
+    "sh": "beregais",
+    "it": "risparmiare",
+    "en": "to save",
+    "faukon": [
+      1665
+    ],
+    "pinji": "beregàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00199",
+    "sh": "bereger",
+    "it": "risparmiatore",
+    "en": "saver",
+    "faukon": [],
+    "pinji": "bèreger",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00200",
+    "sh": "beregon",
+    "it": "risparmio",
+    "en": "saving",
+    "faukon": [
+      1758,
+      1793
+    ],
+    "pinji": "bèregon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00201",
+    "sh": "berelais",
+    "it": "noleggiare",
+    "en": "to hire",
+    "faukon": [],
+    "pinji": "berelàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00202",
+    "sh": "bereler",
+    "it": "noleggiatore",
+    "en": "renter",
+    "faukon": [],
+    "pinji": "bèreler",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00203",
+    "sh": "berelon",
+    "it": "noleggio",
+    "en": "hire",
+    "faukon": [],
+    "pinji": "bèrelon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00204",
+    "sh": "berelon",
+    "it": "nolo",
+    "en": "hire",
+    "faukon": [],
+    "pinji": "bèrelon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00205",
+    "sh": "bergan",
+    "it": "foga",
+    "en": "enthusiasm,ardo(u)r",
+    "faukon": [
+      1669
+    ],
+    "pinji": "on fiatus gi bergan apentauan - si precipitò con foga ad aprire - he rushed excitedly to the door",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00206",
+    "sh": "beron",
+    "it": "noleggio",
+    "en": "rent",
+    "faukon": [],
+    "pinji": "dianùza beron - noleggio biancheria - linen hire",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00207",
+    "sh": "beron",
+    "it": "nolo",
+    "en": "hire",
+    "faukon": [],
+    "pinji": "kurùma beron - auto a nolo - rental car",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00208",
+    "sh": "beruyais",
+    "it": "scremare",
+    "en": "to skim",
+    "faukon": [],
+    "pinji": "beruyàis\n banteven beruyemàr janta - latte parzialmente scremato - semi-skimmed milk",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00209",
+    "sh": "besemeran",
+    "it": "spudorato",
+    "en": "shameless",
+    "faukon": [
+      1670
+    ],
+    "pinji": "besèmeran",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00210",
+    "sh": "besemeril",
+    "it": "spudoratamente",
+    "en": "shamelessly",
+    "faukon": [],
+    "pinji": "besèmeril\n besemereven klamiansevais - mentire spudoratamente - to lie through one’s teeth",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00211",
+    "sh": "beshan",
+    "it": "tristezza",
+    "en": "sadness",
+    "faukon": [],
+    "pinji": "eme beshan! - che tristezza! - how sad!",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00212",
+    "sh": "beshàne",
+    "it": "triste",
+    "en": "sad",
+    "faukon": [],
+    "pinji": "an beshàne koton - una triste storia - a sad story",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00213",
+    "sh": "besìle",
+    "it": "piano",
+    "en": "slow",
+    "faukon": [],
+    "pinji": "besìle",
+    "falsevion": "be sile",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00214",
+    "sh": "besìle",
+    "it": "senza forza",
+    "en": "without force",
+    "faukon": [],
+    "pinji": "besìle",
+    "falsevion": "be sile",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00215",
+    "sh": "beson",
+    "it": "recita",
+    "en": "performance, recital",
+    "faukon": [],
+    "pinji": "hu telezemàr pon i fannon beson - è stato scelto per la recita scolastica - he's just been cast in his school play",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00216",
+    "sh": "besona",
+    "it": "recitazione",
+    "en": "recitation, acting",
+    "faukon": [],
+    "pinji": "bèsona",
+    "falsevion": "bessona",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00217",
+    "sh": "besonais",
+    "it": "recitare",
+    "en": "to act",
+    "faukon": [],
+    "pinji": "besonàis",
+    "falsevion": "bessonàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00218",
+    "sh": "besone",
+    "it": "di recitazione",
+    "en": "acting",
+    "faukon": [],
+    "pinji": "bèsone\n besone fanna - scuola di recitazione - drama school",
+    "falsevion": "bessona",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00219",
+    "sh": "besùma",
+    "it": "spensieratezza",
+    "en": "carefreeness, lightheartedness",
+    "faukon": [],
+    "pinji": "besùma",
+    "falsevion": "bessùma",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00220",
+    "sh": "besùmon",
+    "it": "spensierato",
+    "en": "carefree, lighthearted",
+    "faukon": [],
+    "pinji": "besùmon",
+    "falsevion": "bessùmon",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00221",
+    "sh": "betùlon",
+    "it": "sconfinato",
+    "en": "limitless, boundless, unlimited",
+    "faukon": [],
+    "pinji": "betùlon",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00222",
+    "sh": "bevauka",
+    "it": "senza persone, deserto",
+    "en": "without people",
+    "faukon": [],
+    "pinji": "bevàuka\n bevauka adan - isola deserta - desert island\n e don sevon bevauka - le starde erano deserte - the streets were deserted",
+    "falsevion": "bevàuka",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00223",
+    "sh": "bevegine",
+    "it": "infinitesimale",
+    "en": "infinitesimal",
+    "faukon": [],
+    "pinji": "bevègine",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00224",
+    "sh": "bevèga",
+    "it": "infinito",
+    "en": "infinite",
+    "faukon": [
+      767
+    ],
+    "pinji": "bevèga neji - vite senza fine - endless screw\n gi bevèga speyton - con infinito rammarico - with deep regret\n gi bevèga chorekan - con infinita gioia - with great pleasure\n ha una pazienza infinita - he has endless pacience\n bevega shomà - grazie infinite - many thanks",
+    "falsevion": "bevèga",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00225",
+    "sh": "bevègin",
+    "it": "infinitesimo",
+    "en": "infinitesimal",
+    "faukon": [],
+    "pinji": "sey teme chare, i bevègin at i bevèga - sono così vicini, l'infinitesimo e l'infinito - so close, the infinitesimal and the infinite",
+    "falsevion": "bevéghin",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00226",
+    "sh": "bez",
+    "it": "senza",
+    "en": "without",
+    "faukon": [
+      118
+    ],
+    "pinji": "travus bez euritàkon - uscì senza ombrello - he went out without an_his umbrella",
+    "falsevion": "",
+    "grammarTypes": [
+      "con",
+      "pre"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00227",
+    "sh": "bezais",
+    "it": "privare",
+    "en": "to deprive",
+    "faukon": [],
+    "pinji": "bezàis",
+    "falsevion": "besàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00228",
+    "sh": "bezànka",
+    "it": "privo di vita",
+    "en": "lifeless",
+    "faukon": [
+      105
+    ],
+    "pinji": "feremus pan nozokòmion, no po ven aksi sevin jo manimàr - fu portato all'ospedale, ma all'arrivo era già morto - he was taken to hospital, but by that time was already dead",
+    "falsevion": "besànka",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00229",
+    "sh": "beze",
+    "it": "privo",
+    "en": "without",
+    "faukon": [
+      105
+    ],
+    "pinji": "be kugan - privo di coraggio - lacking in courage\n begujikama - privo di scrupoli - without scruples",
+    "falsevion": "bese",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00230",
+    "sh": "bezetal",
+    "it": "anonimo",
+    "en": "anonymous",
+    "faukon": [],
+    "pinji": "bèzetal",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00231",
+    "sh": "bezetàlur",
+    "it": "anonimato",
+    "en": "anonymity",
+    "faukon": [],
+    "pinji": "bezetàlur",
+    "falsevion": "bese tàlur",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00232",
+    "sh": "bedainon",
+    "it": "senza cervello",
+    "en": "without brain",
+    "faukon": [],
+    "pinji": "bedàinon",
+    "falsevion": "besi dàinon",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00233",
+    "sh": "bekensais",
+    "it": "dare in escandescenza",
+    "en": "to fly into a rage",
+    "faukon": [],
+    "pinji": "bekensàis",
+    "falsevion": "bekensàis",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00234",
+    "sh": "bekènsa",
+    "it": "escandescenza",
+    "en": "rage",
+    "faukon": [],
+    "pinji": "vais pan bekènsa - dare in escandescenza - to fly into rage",
+    "falsevion": "bekènsa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00235",
+    "sh": "betunna",
+    "it": "apatia",
+    "en": "apathy",
+    "faukon": [],
+    "pinji": "betùnna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00236",
+    "sh": "betunne",
+    "it": "apatico",
+    "en": "apathetic",
+    "faukon": [],
+    "pinji": "betùnne",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00237",
+    "sh": "bevais",
+    "it": "esaurire",
+    "en": "to exhaust, use up",
+    "faukon": [],
+    "pinji": "i sorefarkos hevin bevàr i kausimon - l'aereo aveva esaurito il carburante - the plane had run out of fuel",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00238",
+    "sh": "bevion",
+    "it": "esaurimento",
+    "en": "exhaustion",
+    "faukon": [],
+    "pinji": "shinki bevion - esaurimento nervoso - nervous breakdown",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00239",
+    "sh": "bezin",
+    "it": "privato",
+    "en": "private",
+    "faukon": [],
+    "pinji": "bezin anka - vita privata - private life\n bezin jazànka - diritto privato - civil law\n bezin jentan - detective privato - private detective\n bezin puresar - cittadino privato - private citizen\n bezin shetan - proprietà privata - private property\n kaivonais_falais bezin-val - discutere_parlare in privato - to talk in private\n on shiravais pan bezin anka - ritirarsi a vita privata - to withdraw from public life",
+    "falsevion": "bésin",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00240",
+    "sh": "bezinil",
+    "it": "privatamente",
+    "en": "privately",
+    "faukon": [],
+    "pinji": "bèzinil",
+    "falsevion": "besìneven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00241",
+    "sh": "bezinna",
+    "it": "privacy",
+    "en": "privacy",
+    "faukon": [],
+    "pinji": "bezìnna",
+    "falsevion": "besìnna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00242",
+    "sh": "bezinne",
+    "it": "privacy, della",
+    "en": "of privacy",
+    "faukon": [
+      107
+    ],
+    "pinji": "bezìnne",
+    "falsevion": "besìnne",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00243",
+    "sh": "bezivega",
+    "it": "interminabile",
+    "en": "endless",
+    "faukon": [],
+    "pinji": "bezivèga",
+    "falsevion": "besi vèga",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00244",
+    "sh": "bial",
+    "it": "tabella",
+    "en": "table",
+    "faukon": [
+      108
+    ],
+    "pinji": "biàl",
+    "falsevion": "biàl",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00245",
+    "sh": "bial un Tamis",
+    "it": "tabella di Mendelèv",
+    "en": "Periodic table",
+    "faukon": [
+      108
+    ],
+    "pinji": "biàl un Tàmis",
+    "falsevion": "biàl un Tàmis",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00246",
+    "sh": "biandais",
+    "it": "esprimere",
+    "en": "to express",
+    "faukon": [
+      1640
+    ],
+    "pinji": "biandàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00247",
+    "sh": "biandan",
+    "it": "espressione",
+    "en": "expression",
+    "faukon": [
+      1767
+    ],
+    "pinji": "biàndan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00248",
+    "sh": "biandanayma",
+    "it": "espressionismo",
+    "en": "expressionism",
+    "faukon": [],
+    "pinji": "biandanàyma",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00249",
+    "sh": "biandanayman",
+    "it": "espressionista",
+    "en": "expressionist",
+    "faukon": [],
+    "pinji": "biandanàyman",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00250",
+    "sh": "biandankama",
+    "it": "espressivo",
+    "en": "expressive",
+    "faukon": [],
+    "pinji": "biandankàma",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00251",
+    "sh": "biandankami",
+    "it": "espressività",
+    "en": "expressiveness",
+    "faukon": [],
+    "pinji": "biandankàmi",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00252",
+    "sh": "biande",
+    "it": "espressamente",
+    "en": "expressly",
+    "faukon": [],
+    "pinji": "biànde",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00253",
+    "sh": "bieda",
+    "it": "miseria",
+    "en": "misery",
+    "faukon": [
+      522,
+      556
+    ],
+    "pinji": "bièda",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00254",
+    "sh": "biede",
+    "it": "misero",
+    "en": "poor",
+    "faukon": [],
+    "pinji": "biède",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00255",
+    "sh": "biedeven",
+    "it": "miseramente",
+    "en": "miserably",
+    "faukon": [],
+    "pinji": "bièdeven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00256",
+    "sh": "bija",
+    "it": "paragone",
+    "en": "comparison, analogy, touchstone",
+    "faukon": [],
+    "pinji": "be bija - senza paragone - incomparable, peerless",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00257",
+    "sh": "bijais",
+    "it": "paragonare",
+    "en": "compare",
+    "faukon": [],
+    "pinji": "bijais",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00258",
+    "sh": "bijunpor",
+    "it": "paragonabile",
+    "en": "comparable",
+    "faukon": [],
+    "pinji": "bijùnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00259",
+    "sh": "bilida",
+    "it": "proporzione",
+    "en": "proportion",
+    "faukon": [],
+    "pinji": "bìlida",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00260",
+    "sh": "bilidais",
+    "it": "proporzionare",
+    "en": "to commensurate",
+    "faukon": [],
+    "pinji": "bilidàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00261",
+    "sh": "bilidàr",
+    "it": "proporzionato",
+    "en": "proportionate",
+    "faukon": [],
+    "pinji": "nefer bilidàr - ben proporzionato - well-proportioned",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00262",
+    "sh": "bilide",
+    "it": "proporzionato",
+    "en": "proportionate",
+    "faukon": [],
+    "pinji": "bìlide",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00263",
+    "sh": "bilidi",
+    "it": "proporzionale",
+    "en": "proportional",
+    "faukon": [],
+    "pinji": "bìlidi",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00264",
+    "sh": "bilidion",
+    "it": "proporzionalità",
+    "en": "proportionality",
+    "faukon": [],
+    "pinji": "bìlidion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00265",
+    "sh": "bimon",
+    "it": "fascio",
+    "en": "beam, bundle, sheaf, bunch",
+    "faukon": [
+      1901
+    ],
+    "pinji": "mo mirì pan i tindi bimon - ora guarda nel fascio di luce - now look in the beam of light",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00266",
+    "sh": "bimona",
+    "it": "fascia",
+    "en": "strip, band(age)",
+    "faukon": [],
+    "pinji": "bìmona",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00267",
+    "sh": "bimonais",
+    "it": "fasciare",
+    "en": "to bind, bandage",
+    "faukon": [],
+    "pinji": "bimonàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00268",
+    "sh": "bin",
+    "it": "lui/lei",
+    "en": "",
+    "faukon": [
+      523
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00269",
+    "sh": "bina",
+    "it": "suo",
+    "en": "",
+    "faukon": [],
+    "pinji": "di lui/lei",
+    "falsevion": "",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00270",
+    "sh": "bindur",
+    "it": "virus",
+    "en": "virus",
+    "faukon": [],
+    "pinji": "as an bindur, en droshu - è un virus, non discrimina - it's a virus, it doesn't discriminate",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00271",
+    "sh": "bine",
+    "it": "suoi",
+    "en": "",
+    "faukon": [],
+    "pinji": "di lui/lei",
+    "falsevion": "",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00272",
+    "sh": "bingan",
+    "it": "biscotto",
+    "en": "cookie",
+    "faukon": [],
+    "pinji": "bìngan\n bingan fan - negozio di biscotti - cookie store",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00273",
+    "sh": "binganfan",
+    "it": "biscotteria",
+    "en": "biscuit shop",
+    "faukon": [],
+    "pinji": "bìngan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00274",
+    "sh": "binna",
+    "it": "lei, a",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00275",
+    "sh": "binna",
+    "it": "lui, a",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00276",
+    "sh": "binta",
+    "it": "stella",
+    "en": "star",
+    "faukon": [],
+    "pinji": "deri binta - stella di mare - starfish\n jide binta - stella polare - pole_North star",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00277",
+    "sh": "bintakama",
+    "it": "stellato",
+    "en": "",
+    "faukon": [],
+    "pinji": "bintakàma",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00278",
+    "sh": "bintavar",
+    "it": "costellazione",
+    "en": "",
+    "faukon": [],
+    "pinji": "bintavar, da binta (stella) var",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00279",
+    "sh": "binte",
+    "it": "stella, di",
+    "en": "star",
+    "faukon": [],
+    "pinji": "suan binte katàchi baka chare fion afalon - tre nei a forma di stella vicino all'ombelico - three dots star shaped near his navel",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00280",
+    "sh": "binti",
+    "it": "stellare",
+    "en": "star, stellar",
+    "faukon": [
+      742
+    ],
+    "pinji": "binti tindi - luce stellare - starlight",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00281",
+    "sh": "bintin",
+    "it": "stelletta",
+    "en": "star",
+    "faukon": [],
+    "pinji": "chay vuzatan an bintin pan daman kepsi - sto per metterti una stelletta sulla spalla - I'm putting a star on your shoulder",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00282",
+    "sh": "bintion",
+    "it": "nebulosa",
+    "en": "nebula",
+    "faukon": [],
+    "pinji": "Promètehan bintion - nebulosa di prometeo - Promethean nebula",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00283",
+    "sh": "bion",
+    "it": "li",
+    "en": "",
+    "faukon": [
+      510,
+      512
+    ],
+    "pinji": "biòn\n an jungan bion jenfatan tovan - un anello per domarli tutti - one ring to rule them all",
+    "falsevion": "",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00284",
+    "sh": "bion",
+    "it": "ne, loro",
+    "en": "",
+    "faukon": [
+      164
+    ],
+    "pinji": "biòn",
+    "falsevion": "",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00285",
+    "sh": "bione",
+    "it": "li, loro",
+    "en": "",
+    "faukon": [
+      518
+    ],
+    "pinji": "biòne",
+    "falsevion": "",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00286",
+    "sh": "bionna",
+    "it": "a loro",
+    "en": "",
+    "faukon": [
+      520
+    ],
+    "pinji": "biònna",
+    "falsevion": "",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00287",
+    "sh": "birta",
+    "it": "cessazione",
+    "en": "cessation, termination, end",
+    "faukon": [],
+    "pinji": "shenni un kol a birta un ten luncha - data di inizio e cessazione di questa attività - date of commencement and termination of this employment",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00288",
+    "sh": "birtais",
+    "it": "cessare",
+    "en": "to cease, stop, end, terminate",
+    "faukon": [],
+    "pinji": "birtàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00289",
+    "sh": "birton",
+    "it": "termine",
+    "en": "boundary, limit, end",
+    "faukon": [],
+    "pinji": "po don birton - al termine della strada - at the end of the road",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00290",
+    "sh": "birtonais",
+    "it": "terminare",
+    "en": "to end_finish",
+    "faukon": [],
+    "pinji": "birtonàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00291",
+    "sh": "birtone",
+    "it": "terminale",
+    "en": "final, terminal",
+    "faukon": [],
+    "pinji": "bìrtone",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00292",
+    "sh": "bisha",
+    "it": "biscia",
+    "en": "snake",
+    "faukon": [],
+    "pinji": "vize bisha - biscia d'acqua - water snake",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00293",
+    "sh": "bita",
+    "it": "ape",
+    "en": "bee",
+    "faukon": [],
+    "pinji": "bita voska - cera d’api - beeswax",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00294",
+    "sh": "biterener",
+    "it": "apicultore",
+    "en": "beekeeper",
+    "faukon": [],
+    "pinji": "biterèner",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00295",
+    "sh": "bitereneràn",
+    "it": "apicultura",
+    "en": "beekeeping",
+    "faukon": [],
+    "pinji": "bitereneràn",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00296",
+    "sh": "biza",
+    "it": "prova",
+    "en": "test_attempt",
+    "faukon": [],
+    "pinji": "sais val biza - essere in prova - to be on probation",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00297",
+    "sh": "bizais",
+    "it": "provare",
+    "en": "to try",
+    "faukon": [
+      110,
+      111,
+      112,
+      385,
+      1890
+    ],
+    "pinji": "bizàis\n bizun say lon fatan an funpi - sto cercando di farne uno schizzo - I’m trying to make a sketch of it",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00298",
+    "sh": "bizan",
+    "it": "cerca",
+    "en": "looking for, in search of",
+    "faukon": [],
+    "pinji": "vais_sais bizan-val un - andare_essere in cerca di - to go_be (looking for)_(in search of)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00299",
+    "sh": "bizanna",
+    "it": "bozza",
+    "en": "draft",
+    "faukon": [],
+    "pinji": "bizànna\n bizanna flenta - correzione di bozze - proofreading",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00300",
+    "sh": "bizanval",
+    "it": "cerca, in",
+    "en": "looking for, in search, seeking",
+    "faukon": [],
+    "pinji": "bìzanval",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00301",
+    "sh": "bize",
+    "it": "prova, di",
+    "en": "dummy",
+    "faukon": [],
+    "pinji": "bize mavàshi - giro di prova - dummy run",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00302",
+    "sh": "bizon",
+    "it": "prova di, a",
+    "en": "proof, fail-safe",
+    "faukon": [],
+    "pinji": "sulon proshatin, no su chari bizon - bel tentativo ma è a prova di fata - nice try, but it's fairy-proof",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00303",
+    "sh": "blachenais",
+    "it": "rivelare",
+    "en": "to reveal_show",
+    "faukon": [
+      1857
+    ],
+    "pinji": "blachenàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00304",
+    "sh": "blachèna",
+    "it": "rivelazione",
+    "en": "revelation, disclosure",
+    "faukon": [],
+    "pinji": "ven tansur hu sàr i fonte blachèna - quell'attore è stato la rivelazione dell'anno - that actor was the discovery of the year",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00305",
+    "sh": "blan",
+    "it": "bianco",
+    "en": "blank",
+    "faukon": [
+      1673
+    ],
+    "pinji": "an blan pitagon - un assegno in bianco - a blank cheque\n rufazan blan - lasciare in bianco - lo leave blank\n vazan blan - andare in bianco - to fail",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00306",
+    "sh": "ble(n)-",
+    "it": "errore_sbaglio",
+    "en": "error_mistake",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00307",
+    "sh": "blena",
+    "it": "errore_sbaglio",
+    "en": "error_mistake",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00308",
+    "sh": "blenais",
+    "it": "sbagliare",
+    "en": "mistake",
+    "faukon": [],
+    "pinji": "blenàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00309",
+    "sh": "blenakamais",
+    "it": "usare scorrettamente",
+    "en": "",
+    "faukon": [],
+    "pinji": "blenakamàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00310",
+    "sh": "blistais",
+    "it": "brillare",
+    "en": "shine",
+    "faukon": [],
+    "pinji": "blistàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00311",
+    "sh": "blister",
+    "it": "brillante",
+    "en": "bright, brilliant, shining, sparkling",
+    "faukon": [],
+    "pinji": "as an blister vauka - è una persona brillante - he has a sparkling wit",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00312",
+    "sh": "blisterian",
+    "it": "brillante",
+    "en": "diamond",
+    "faukon": [],
+    "pinji": "blìsterian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00313",
+    "sh": "blon",
+    "it": "volgo",
+    "en": "common people",
+    "faukon": [],
+    "pinji": "i blon su e jama lautan - il volgo sono le masse della società - Hoi polloi are the masses of society",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00314",
+    "sh": "blona",
+    "it": "volgarità",
+    "en": "vulgarity",
+    "faukon": [],
+    "pinji": "en shanay e blona - non amo le volgarità - I don't appreciate the vulgarity",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00315",
+    "sh": "blonais",
+    "it": "divulgare",
+    "en": "to popularize",
+    "faukon": [],
+    "pinji": "blonàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00316",
+    "sh": "blone",
+    "it": "volgo, del",
+    "en": "of the coomon people, of the vulgar crowd",
+    "faukon": [],
+    "pinji": "en ventàl sepe davizatan e blone delon - non venite spesso a godervi i piaceri del volgo - don't often see you enjoying the pleasures of the vulgar crowd",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00317",
+    "sh": "bloni",
+    "it": "volgare",
+    "en": "vulgar",
+    "faukon": [
+      1799
+    ],
+    "pinji": "as an jendeven bloni duz - è una cosa veramente volgare - that's really dirty",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00318",
+    "sh": "blonur",
+    "it": "divulgazione",
+    "en": "popularization, spread",
+    "faukon": [],
+    "pinji": "en valuzemàr blonur - divulgazione non autorizzata - unauthorised disclosure",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00319",
+    "sh": "bo",
+    "it": "bo",
+    "en": "",
+    "faukon": [],
+    "pinji": "bastone, alto quanto la persona, usato nelle Arti Marziali",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00320",
+    "sh": "bo (sain)",
+    "it": "lettera b",
+    "en": "letter b",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00321",
+    "sh": "bodan",
+    "it": "asse",
+    "en": "axis",
+    "faukon": [],
+    "pinji": "it aule bodan - l'asse terrestre -the earth's axis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00322",
+    "sh": "bodane",
+    "it": "assiale",
+    "en": "axial",
+    "faukon": [],
+    "pinji": "bòdane",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00323",
+    "sh": "bodàina",
+    "it": "mastodonte",
+    "en": "mastodon",
+    "faukon": [],
+    "pinji": "bodàina",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00324",
+    "sh": "bodàine",
+    "it": "mastodontico",
+    "en": "gigantic",
+    "faukon": [],
+    "pinji": "bodàine",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00325",
+    "sh": "boken",
+    "it": "boken",
+    "en": "",
+    "faukon": [],
+    "pinji": "spada di legno, usata per allenamento nelle Arti Marziali",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00326",
+    "sh": "boko",
+    "it": "cisti",
+    "en": "cyst",
+    "faukon": [],
+    "pinji": "nefer, ",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00327",
+    "sh": "bokonesor",
+    "it": "cistite",
+    "en": "cystitis",
+    "faukon": [],
+    "pinji": "bokonèsor, da boko (cisti) nesor (infiammazione)",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00328",
+    "sh": "bol",
+    "it": "parti",
+    "en": "",
+    "faukon": [
+      113,
+      340
+    ],
+    "pinji": "val sane bol - dalle mie parti - where I come from",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00329",
+    "sh": "bolonian",
+    "it": "bolognese",
+    "en": "Bolognese",
+    "faukon": [],
+    "pinji": "bòlonian\n bolonian spagetti - spaghetti alla bolognese - spaghetti bolognese",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00330",
+    "sh": "bomokais",
+    "it": "crollare",
+    "en": "to collapse, cave in, slump",
+    "faukon": [],
+    "pinji": "bomokàis\n avus bomokùn pan i nedokon - si lasciò crollare sul letto - he collapsed onto the bed\n i mosti hu bomokàr - il ponte è crollato - the bridge collapsed\n tain vin shennon un shitumon hu bomokàr - dopo due giorni di interrogatorio è crollato - he broke down after 2 days of interrogation",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00331",
+    "sh": "bomokon",
+    "it": "crollo",
+    "en": "",
+    "faukon": [],
+    "pinji": "bòmokon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00332",
+    "sh": "bon",
+    "it": "(parentela dovuta al matrimonio)",
+    "en": "in-law",
+    "faukon": [],
+    "pinji": "bondelfi - cognata - sister in-law\n dan sàl tovi men an shore bon dezun pu - sei tutto ciò che un futuro suocero potrebbe desiderare - you're everything a future in-law could ask for",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00333",
+    "sh": "bona",
+    "it": "matrimonio",
+    "en": "marriage, wedding",
+    "faukon": [],
+    "pinji": "tain shon fonta un bona - dopo cinque anni di matrimonio - after five years of marriage",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00334",
+    "sh": "bonda",
+    "it": "buono",
+    "en": "bond",
+    "faukon": [],
+    "pinji": "takaran bonda - buono del Tesoro - Treasury Bond",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00335",
+    "sh": "bondelfi",
+    "it": "cognata",
+    "en": "sister in-law",
+    "faukon": [],
+    "pinji": "bondèlfi",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00336",
+    "sh": "bone",
+    "it": "(parentela dovuta al matrimonio)",
+    "en": "in-law",
+    "faukon": [],
+    "pinji": "shetay an boneruva talemàr Skatuan - ho un cognato di nome Skatuan - I have a brother in-law named Skatuan",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00337",
+    "sh": "bone",
+    "it": "matrimoniale",
+    "en": "matrimonial, marriage, marital, married, wedding",
+    "faukon": [],
+    "pinji": "tizefì, duà venun day an bone duzion - ascolta, devo chiederti una questione matrimoniale - listen, I need to ask you a marriage question",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00338",
+    "sh": "bonedanka",
+    "it": "nuora",
+    "en": "daughter-in-law",
+    "faukon": [],
+    "pinji": "bonedànka",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00339",
+    "sh": "bonedelfi",
+    "it": "cognata",
+    "en": "sister-in-law",
+    "faukon": [],
+    "pinji": "bonedèlfi",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00340",
+    "sh": "bonemà",
+    "it": "suocera",
+    "en": "mother-in-law",
+    "faukon": [],
+    "pinji": "jerì chani keman bonemà - ti comporti un po' da suocera - you're a bit like a mother-in-law",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00341",
+    "sh": "boneruva",
+    "it": "cognato",
+    "en": "brother-in-law",
+    "faukon": [],
+    "pinji": "bonerùva",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00342",
+    "sh": "bongais",
+    "it": "frastornare",
+    "en": "to daze, befuddle, bewilder",
+    "faukon": [],
+    "pinji": "bongàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00343",
+    "sh": "bongàr",
+    "it": "frastornato",
+    "en": "deafened, dazed, bewildered",
+    "faukon": [],
+    "pinji": "su nuva chani bongàr - è ancora un po' frastornato - he's still a bit woozy",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00344",
+    "sh": "boni",
+    "it": "coniuge",
+    "en": "spouse",
+    "faukon": [],
+    "pinji": "tan, anne say i boni - sì, io sono il coniuge - yes, I am the husband",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00345",
+    "sh": "bonion",
+    "it": "coniugi",
+    "en": "Mr and Mrs, spouses",
+    "faukon": [],
+    "pinji": "bònion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00346",
+    "sh": "bonkion",
+    "it": "stronzo",
+    "en": "asshole",
+    "faukon": [
+      1194
+    ],
+    "pinji": "bònkion",
+    "falsevion": "",
+    "grammarTypes": [
+      "bad"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00347",
+    "sh": "bonklàn",
+    "it": "genero",
+    "en": "son-in-law",
+    "faukon": [],
+    "pinji": "bonklàn",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00348",
+    "sh": "bonpà",
+    "it": "suocero",
+    "en": "father-in-law",
+    "faukon": [],
+    "pinji": "kereshun say gusanatan daman bonpà - sto cercando di contattare Suo suocero - I'm trying to reach your father-in-law",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00349",
+    "sh": "bonsavauka",
+    "it": "marito",
+    "en": "husband",
+    "faukon": [
+      1548
+    ],
+    "pinji": "bonsavàuka",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00350",
+    "sh": "bonsetais",
+    "it": "ammogliare con",
+    "en": "to find a wife for",
+    "faukon": [],
+    "pinji": "bonsetàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00351",
+    "sh": "bonsetàr",
+    "it": "ammogliato",
+    "en": "married",
+    "faukon": [],
+    "pinji": "no ven su bonsetàr! At eshan shetu suan klenar - ma quello è ammogliato! E ha anche tre figli - he's married, with three kids!",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00352",
+    "sh": "bonsèta",
+    "it": "moglie",
+    "en": "wife",
+    "faukon": [],
+    "pinji": "en fuanvuzì fuan bonsèta a bonsìdi - tra moglie e marito non mettere il dito - never interfere between husband and wife",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00353",
+    "sh": "bonsìde",
+    "it": "marito, del",
+    "en": "of her husband",
+    "faukon": [
+      1903
+    ],
+    "pinji": "i bonsìde mashevion tadàshil kavazu gi udan vauka - la descrizione del marito corrisponde esasttamente col nostro uomo - her description of her husband matches our man exactly",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00354",
+    "sh": "bonsìdi",
+    "it": "marito",
+    "en": "husband",
+    "faukon": [
+      228
+    ],
+    "pinji": "saman delfi bonsìdi - il marito di mia sorella - my sister's husband",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00355",
+    "sh": "bonvauka",
+    "it": "coniuge",
+    "en": "",
+    "faukon": [],
+    "pinji": "bonvàuka",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00356",
+    "sh": "bonvaukais",
+    "it": "sposare",
+    "en": "to marry",
+    "faukon": [],
+    "pinji": "bonvaukàis\n diona bonvaukuvon val fonfor - si sono sposati a giugno - they got married in June",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00357",
+    "sh": "bonvaukàr",
+    "it": "sposato, sposata",
+    "en": "married",
+    "faukon": [],
+    "pinji": "fi hùn bonvaukàr dan i pion - ti avrebbe sposata lo stesso - he would have married you just the same\n tenbekan seva bonvaukàr a mo en - stamattina ero sposato e ora no - this morning I was married, now I'm not",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00358",
+    "sh": "bonvauke",
+    "it": "coniuge, del",
+    "en": "",
+    "faukon": [],
+    "pinji": "bonvàuke",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00359",
+    "sh": "bora",
+    "it": "bora",
+    "en": "bora",
+    "faukon": [],
+    "pinji": "an chaui pahanemàr keman bora - un vento noto come bora - a wind widely known as the Bora\n bora, keman lon talèl kin - bora, come la chiamate qui - bora, you call it here",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00360",
+    "sh": "boranpan",
+    "it": "balordo",
+    "en": "",
+    "faukon": [],
+    "pinji": "bòranpan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00361",
+    "sh": "boranpon",
+    "it": "balordaggine",
+    "en": "stupidity, foolishness",
+    "faukon": [],
+    "pinji": "bòranpon\n en sevì boranpon! - non dire balordaggini! - don't talk nonsense!",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00362",
+    "sh": "bore",
+    "it": "bora, di",
+    "en": "bora",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00363",
+    "sh": "borgamàkon",
+    "it": "cartone",
+    "en": "carton",
+    "faukon": [],
+    "pinji": "an borgamàkon un janta - un cartone di latte - a carton of milk",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00364",
+    "sh": "borgàmi",
+    "it": "cartone",
+    "en": "cardboard",
+    "faukon": [],
+    "pinji": "an borgàmi hakon - una scatola di cartone - a cardboard box",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00365",
+    "sh": "boruchais",
+    "it": "velare",
+    "en": "to veil",
+    "faukon": [],
+    "pinji": "boruchàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00366",
+    "sh": "borùchi",
+    "it": "velo",
+    "en": "veil",
+    "faukon": [
+      659
+    ],
+    "pinji": "borùchi",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00367",
+    "sh": "boshi",
+    "it": "cappello",
+    "en": "hat",
+    "faukon": [],
+    "pinji": "strovi boshi - cappello di paglia - straw hat",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00368",
+    "sh": "bovuguan",
+    "it": "museo",
+    "en": "museum",
+    "faukon": [],
+    "pinji": "bòvuguan\n she voska bovuguan - museo delle cere - waxworks",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00369",
+    "sh": "Brail",
+    "it": "Braille",
+    "en": "Braille",
+    "faukon": [],
+    "pinji": "Bràil",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00370",
+    "sh": "brikon",
+    "it": "mattone",
+    "en": "brick",
+    "faukon": [],
+    "pinji": "brikon jengivion - fabbrica di mattoni - brickyard",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00371",
+    "sh": "bronka",
+    "it": "bronco",
+    "en": "bronchus",
+    "faukon": [],
+    "pinji": "teme en shegun dekay pan i dare bronka - così non riesco ad arrivare al bronco sinistro - I can't seem to get down the left bronchus",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00372",
+    "sh": "bronkachur",
+    "it": "bronchite",
+    "en": "bronchitis",
+    "faukon": [],
+    "pinji": "brònkachur",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00373",
+    "sh": "broshi",
+    "it": "brioche",
+    "en": "brioche",
+    "faukon": [],
+    "pinji": "bizè i broshi - provate la brioche - try the croissant",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00374",
+    "sh": "buche",
+    "it": "supplementare",
+    "en": "additional, supplementary, extra, further, supplemental",
+    "faukon": [],
+    "pinji": "dahan fizuàr i buche bakon - ti pagherò il lavoro supplementare - I'm paying you for this extra work, too",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00375",
+    "sh": "buchon",
+    "it": "supplemento",
+    "en": "supplement, surcharge, extra, addition, supplementation",
+    "faukon": [],
+    "pinji": "neshan assu i buchon - non c'è neanche il supplemento - I'm letting you off the supplement",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00376",
+    "sh": "budais",
+    "it": "alternare",
+    "en": "to alternate",
+    "faukon": [
+      1833
+    ],
+    "pinji": "jendon-val budun dìan mela a studon tove vinkon perchan - in realtà dovresti alternare caldo e freddo ogni venti minuti - actually you should alternate cold and hot every 20 minutes",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00377",
+    "sh": "Buddha",
+    "it": "Buddha",
+    "en": "Buddha",
+    "faukon": [],
+    "pinji": "fòan elukaune sho uban u Buddha - almeno offriamo incenso a Buddha - let's at least offer incense to Buddha",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00378",
+    "sh": "Buddhayma",
+    "it": "Buddhismo",
+    "en": "Buddhism",
+    "faukon": [],
+    "pinji": "Buddhàyma",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00379",
+    "sh": "Buddhayman",
+    "it": "Buddhista",
+    "en": "Buddhist",
+    "faukon": [],
+    "pinji": "Buddhàyman",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00380",
+    "sh": "bude",
+    "it": "alterno",
+    "en": "alternate_changing",
+    "faukon": [],
+    "pinji": "val bude shennon - a giorni alterni - every other day, on alternate days",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00381",
+    "sh": "budeven",
+    "it": "alternativamente",
+    "en": "alternatively",
+    "faukon": [],
+    "pinji": "bùdeven",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00382",
+    "sh": "budin",
+    "it": "alternativa",
+    "en": "alternative",
+    "faukon": [],
+    "pinji": "en shetaune budin - non abbiamo alternative - we have no alternative\n val budin - in alternativa - as an alternative",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00383",
+    "sh": "budine",
+    "it": "alternativo",
+    "en": "alternative",
+    "faukon": [
+      1834
+    ],
+    "pinji": "sunpu duà elukun pay an budine kobakon - forse posso offrirle un pacchetto alternativo - maybe I can offer you an alternative package",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00384",
+    "sh": "budur",
+    "it": "alternanza",
+    "en": "alternation",
+    "faukon": [
+      1835
+    ],
+    "pinji": "po tove kopia budur, hay venàr elutauan shavanna - ad ogni alternanza di truppe, ho chiesto di partire volontario - every rotation, I volunteer",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00385",
+    "sh": "buja",
+    "it": "ragioneria",
+    "en": "accounting",
+    "faukon": [],
+    "pinji": "tanuzatan chani armèzha, buja, bujur - per imparare un po' di economia, ragioneria, contabilità - to learn banking, bookkeeping, a little accounting",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00386",
+    "sh": "bujais",
+    "it": "contabilizzare",
+    "en": "to account for",
+    "faukon": [],
+    "pinji": "bujàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00387",
+    "sh": "buje",
+    "it": "di ragioneria",
+    "en": "accounting",
+    "faukon": [],
+    "pinji": "tuan delay daman buje kechan - mi piace molto il suo corso di ragioneria - I really love your accounting class",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00388",
+    "sh": "buji",
+    "it": "contabile",
+    "en": "accounting, accountant",
+    "faukon": [],
+    "pinji": "no say i melvaute buji un saman tijaran - ma sono il miglior contabile della nostra ditta - but I am the best accountant in the firm",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00389",
+    "sh": "bujur",
+    "it": "contabilità",
+    "en": "accounting, account",
+    "faukon": [],
+    "pinji": "naman venun duàr denchi u bujur - allora dovrò chiedere spiegazioni alla contabilità - guess I'll have to ask accounting about that",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00390",
+    "sh": "buke",
+    "it": "inesorabile",
+    "en": "inexorable, relentless, inflexible",
+    "faukon": [],
+    "pinji": "an koton un klefìdion, son chaiki, son shente, a un buke kashubon - una storia di malattia, sia mentale che fisica, e di inesorabile avidità - one of illness both mental and physical and unrelenting greed",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00391",
+    "sh": "bukeven",
+    "it": "inesorabilmente",
+    "en": "inexorably",
+    "faukon": [],
+    "pinji": "bùkeven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00392",
+    "sh": "buki",
+    "it": "rene",
+    "en": "kidney",
+    "faukon": [],
+    "pinji": "naman fin geviàr an shene buki - allora gli daremo un rene nuovo - well, we'll get him a new kidney",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00393",
+    "sh": "bukichur",
+    "it": "mal di reni",
+    "en": "pain in one's kidneys",
+    "faukon": [],
+    "pinji": "bùkichur",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00394",
+    "sh": "bukon",
+    "it": "emergenza",
+    "en": "emergency",
+    "faukon": [
+      1657
+    ],
+    "pinji": "as an bukon - è un'emergenza - it's an emergency\n bukon guani - stato di emergenza - state of emergency\n monda-val un bukon, talì ten sami - in caso di emergenza, chiama questo numero - in case of emergency, call this number\n sepe timemaltay, i bukon hu shehàr shene bukonà - ribadisco spesso, l'emergenza ha creato nuove emergenze - I cannot dsay too often that the crisis has brought about new crises",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00395",
+    "sh": "bukur",
+    "it": "membro",
+    "en": "",
+    "faukon": [],
+    "pinji": "corpo",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00396",
+    "sh": "bul",
+    "it": "peggio",
+    "en": "worse_worst",
+    "faukon": [],
+    "pinji": "sanpen bul - sempre peggio - each time is worse\n sumay kuan i bul hu vatàr - penso che il peggio sia passato - I think we're through the worst of it",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00397",
+    "sh": "bulan",
+    "it": "peggiore",
+    "en": "worse_worst",
+    "faukon": [],
+    "pinji": "i bulan fuan e vin - il peggiore dei due - the worse of the two\n i tenka bulan - il peggiore della classe - the worst in the class",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00398",
+    "sh": "bulanais",
+    "it": "peggiorare",
+    "en": "to get worse",
+    "faukon": [],
+    "pinji": "bulanàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00399",
+    "sh": "bulion",
+    "it": "brodo",
+    "en": "broth",
+    "faukon": [],
+    "pinji": "bùlion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00400",
+    "sh": "bullushan",
+    "it": "beato",
+    "en": "lucky",
+    "faukon": [],
+    "pinji": "bùllushan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00401",
+    "sh": "bullushanil",
+    "it": "beatamente",
+    "en": "blissfully",
+    "faukon": [],
+    "pinji": "bullushànil",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00402",
+    "sh": "bume",
+    "it": "piatto",
+    "en": "flat",
+    "faukon": [],
+    "pinji": "i bume Aulan - la Terra piatta - the Flat Earth\n bume ravan - piatto piano - dinner plate",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00403",
+    "sh": "bumènte",
+    "it": "letterario",
+    "en": "literary",
+    "faukon": [],
+    "pinji": "bumènte",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00404",
+    "sh": "bumèntor",
+    "it": "letteratura",
+    "en": "literature",
+    "faukon": [],
+    "pinji": "bumèntor",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00405",
+    "sh": "bumi",
+    "it": "reparto",
+    "en": "department_ward_unit",
+    "faukon": [],
+    "pinji": "kaimon bumi - reparto acquisti - purchasing office\n maresion bumi - reparto maternità - maternity ward\n sa vauka bumi - reparto uomo - men’s department\n shanbulla bumi - reparti d’assalto - assault troops\n shubi bumi - reparto d’attacco (sport) - attack",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00406",
+    "sh": "bumon",
+    "it": "ramo",
+    "en": "branch",
+    "faukon": [],
+    "pinji": "an pune bumon - un ramo di un albero - a tree branch",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00407",
+    "sh": "bumpi",
+    "it": "dosso",
+    "en": "bump",
+    "faukon": [],
+    "pinji": "strada",
+    "falsevion": "bumpi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00408",
+    "sh": "buncha",
+    "it": "crimine",
+    "en": "crime",
+    "faukon": [],
+    "pinji": "sul buncha - crimini di guerra - war crimes",
+    "falsevion": "buncia",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00409",
+    "sh": "bunchais",
+    "it": "criminalizzare",
+    "en": "to criminalize",
+    "faukon": [],
+    "pinji": "bunchàis",
+    "falsevion": "bunciàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00410",
+    "sh": "bunchan",
+    "it": "criminale",
+    "en": "criminal",
+    "faukon": [],
+    "pinji": "sule bunchan - criminale di guerra - war criminal",
+    "falsevion": "bùncian",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00411",
+    "sh": "bunche",
+    "it": "criminale",
+    "en": "criminal",
+    "faukon": [],
+    "pinji": "an bunche vil - una famiglia criminale - a crime family",
+    "falsevion": "bunce",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00412",
+    "sh": "bunche tabur",
+    "it": "scena del crimine",
+    "en": "crime scene",
+    "faukon": [],
+    "pinji": "vun daune pan i bunche tabur - dobbiamo andare sulla scena del crimine - we need to get into the scene of the crime",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00413",
+    "sh": "buncheven",
+    "it": "criminalmente",
+    "en": "criminally",
+    "faukon": [],
+    "pinji": "bùncheven\n buncheven en skinni - criminalmente non responsabile - criminally not responsible",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00414",
+    "sh": "bunchor",
+    "it": "criminalità",
+    "en": "crime_criminal nature",
+    "faukon": [],
+    "pinji": "i sochàr bunchor - la criminalità organizzata - organized crime",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00415",
+    "sh": "bunchoran",
+    "it": "criminalizzazione",
+    "en": "criminalisation",
+    "faukon": [],
+    "pinji": "bùnchoran",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00416",
+    "sh": "bunda",
+    "it": "suggello",
+    "en": "seal",
+    "faukon": [],
+    "pinji": "saliton ker forode bunda - trasporto sotto suggello doganale - transport under customs seal",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00417",
+    "sh": "bundais",
+    "it": "suggellare",
+    "en": "to seal",
+    "faukon": [],
+    "pinji": "bundàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00418",
+    "sh": "bune",
+    "it": "civile",
+    "en": "civil",
+    "faukon": [],
+    "pinji": "lon fì, a shetèr an bune sul - fallo e avrai una guerra civile - do, and you'll get a civil war",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00419",
+    "sh": "bunerais",
+    "it": "separare",
+    "en": "to separate",
+    "faukon": [],
+    "pinji": "buneràis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00420",
+    "sh": "buneràr",
+    "it": "separato",
+    "en": "separate",
+    "faukon": [],
+    "pinji": "che si è",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00421",
+    "sh": "buneremàr",
+    "it": "separato",
+    "en": "separate",
+    "faukon": [],
+    "pinji": "che è stato",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00422",
+    "sh": "buneril",
+    "it": "separatamente",
+    "en": "separately",
+    "faukon": [],
+    "pinji": "bùneril",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00423",
+    "sh": "bunerion",
+    "it": "separazione",
+    "en": "separation",
+    "faukon": [],
+    "pinji": "bùnerion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00424",
+    "sh": "buni",
+    "it": "civiltà",
+    "en": "civilisation, culture",
+    "faukon": [],
+    "pinji": "tudeva doksatan vessi buni - pensavo di salvare la vostra civiltà - I thought that I was saving your civilisation",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00425",
+    "sh": "bunka",
+    "it": "cultura",
+    "en": "culture",
+    "faukon": [],
+    "pinji": "an kueza un pubian bunka - una domanda di cultura generale - a general knowledge question\n an vauka un niski bunka - una persona di scarsa cultura - a person without much education\n i nume bunka - la cultura occidentale - western culture\n lautan bunka - cultura di massa - mass culture\n shetais chera bunka - avere una certa cultura - to be educated",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00426",
+    "sh": "bunkan",
+    "it": "cultura, di",
+    "en": "cultured",
+    "faukon": [],
+    "pinji": "as an bunkan i ton reku i zakonna - è un uomo di cultura che conosce la legge - he's an educated man who knows about the law\n it ishan as an bunkan - il dottore è un uomo di cultura - the doctor is a man of culture",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00427",
+    "sh": "bunke",
+    "it": "culturale",
+    "en": "cultural",
+    "faukon": [],
+    "pinji": "bunke she vimina - scambi culturali - cultural exchanges",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00428",
+    "sh": "bunkeven",
+    "it": "culturalmente",
+    "en": "cultural(ly)",
+    "faukon": [],
+    "pinji": "bùnkeven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00429",
+    "sh": "bunshais",
+    "it": "documentare",
+    "en": "document",
+    "faukon": [],
+    "pinji": "bunshàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00430",
+    "sh": "bunshi",
+    "it": "documentario",
+    "en": "documentary",
+    "faukon": [],
+    "pinji": "pilevun say an bunshi pon i BBC - sto girando un documentario per la BBC - I'm making a documentary for the BBC",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00431",
+    "sh": "bunshor",
+    "it": "documento",
+    "en": "document",
+    "faukon": [
+      66,
+      116,
+      825,
+      1017,
+      1056
+    ],
+    "pinji": "nodòre bunshor - atto notarile - legal document",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00432",
+    "sh": "bunshoran",
+    "it": "passaporto",
+    "en": "passport",
+    "faukon": [
+      117,
+      405
+    ],
+    "pinji": "bùnshoran",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00433",
+    "sh": "bunta",
+    "it": "contributo",
+    "en": "contribution",
+    "faukon": [],
+    "pinji": "gevais pion bunta pon cheri - dare il proprio contributo per qc - to make one's contribution to sth",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00434",
+    "sh": "buntais",
+    "it": "contribuire",
+    "en": "contribute",
+    "faukon": [],
+    "pinji": "buntàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00435",
+    "sh": "bunte",
+    "it": "contributo, del",
+    "en": "contribute, of",
+    "faukon": [],
+    "pinji": "an bunte mellon - un aumento del contributo - an increase in the contribution",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00436",
+    "sh": "buransar",
+    "it": "europeo",
+    "en": "European",
+    "faukon": [],
+    "pinji": "bùransar",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00437",
+    "sh": "buràne",
+    "it": "Europa, d'",
+    "en": "European, of_in Europe",
+    "faukon": [],
+    "pinji": "Buràne Tanachivion - Consiglio d'Europa - European Council",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00438",
+    "sh": "buràni",
+    "it": "europeo",
+    "en": "European",
+    "faukon": [],
+    "pinji": "i Buràni Annon, l'Unione Europea - the European Union",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00439",
+    "sh": "burion",
+    "it": "tromba",
+    "en": "trumpet",
+    "faukon": [],
+    "pinji": "bùrion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00440",
+    "sh": "burionvuler",
+    "it": "trombettiere",
+    "en": "bugler",
+    "faukon": [],
+    "pinji": "burionvùler, da burion (tromba) vuler (suonatore)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00441",
+    "sh": "burmas",
+    "it": "brigante",
+    "en": "brigand, bandit, rascal",
+    "faukon": [],
+    "pinji": "sumeva sin sàl an nusumer okon an burmas - pensavo che fossi un ladro o un brigante - thought you were a robber or a brigand",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00442",
+    "sh": "buron",
+    "it": "gambo",
+    "en": "stalk",
+    "faukon": [],
+    "pinji": "hu frustàr an seleri buron - ha affettato un gambo di sedano - she sliced a celery stalk",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00443",
+    "sh": "busàra",
+    "it": "criterio",
+    "en": "criterion",
+    "faukon": [],
+    "pinji": "assu, pon demi, i aika busàra - c'è il criterio temporale, per esempio - there is, for example, the time criterion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00444",
+    "sh": "bushais",
+    "it": "predare",
+    "en": "plunder",
+    "faukon": [],
+    "pinji": "bushàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00445",
+    "sh": "bushe",
+    "it": "in preda a",
+    "en": "to be prey to",
+    "faukon": [],
+    "pinji": "sais bushe - essere iun preda a - to be prey to\n sevin bushe i tessa - era in preda all'ira - he was beside himself with rage\n sevin bushe i tomo kova - era in preda al panico - he was in a panic, he was panicking",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00446",
+    "sh": "bushenais",
+    "it": "depredare",
+    "en": "to plunder, pillage",
+    "faukon": [],
+    "pinji": "bushenàis\n chaune grabatan a bushenatan an kunia - stiamo per saccheggiare e depredare un Paese - we're about to loot and pillage a country",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00447",
+    "sh": "bushenna",
+    "it": "rabbia (cani)",
+    "en": "rabies",
+    "faukon": [],
+    "pinji": "bushènna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00448",
+    "sh": "bushenni",
+    "it": "rabbioso (cani)",
+    "en": "rabid, mad",
+    "faukon": [],
+    "pinji": "bushènni\n farikèr al tessa keman an bushenni sabàka - schiatterai come un cane rabbioso - you'll explode, just like a dog with rabies",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00449",
+    "sh": "busher",
+    "it": "predatore",
+    "en": "predator",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00450",
+    "sh": "busherian",
+    "it": "predatore",
+    "en": "predator",
+    "faukon": [
+      755
+    ],
+    "pinji": "bùsherian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00451",
+    "sh": "bushi",
+    "it": "preda",
+    "en": "prey",
+    "faukon": [],
+    "pinji": "en shaune fin gevais semme duan bushi - non vogliamo dargli nessuna preda facile - we don't want to give him any easy prey",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00452",
+    "sh": "bushokais",
+    "it": "offendere",
+    "en": "offend",
+    "faukon": [],
+    "pinji": "bushokàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00453",
+    "sh": "bushokan",
+    "it": "offesa",
+    "en": "offence",
+    "faukon": [],
+    "pinji": "bùshokan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00454",
+    "sh": "bushòker",
+    "it": "offensivo",
+    "en": "offensive",
+    "faukon": [],
+    "pinji": "bushòker",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00455",
+    "sh": "buskunàis",
+    "it": "tossire",
+    "en": "cough",
+    "faukon": [],
+    "pinji": "buskunais",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00456",
+    "sh": "buskùni",
+    "it": "tosse",
+    "en": "cough",
+    "faukon": [
+      347
+    ],
+    "pinji": "an buskùni shubi - un attacco di tosse - a coughing fit",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00457",
+    "sh": "bussur",
+    "it": "fisica",
+    "en": "physics",
+    "faukon": [],
+    "pinji": "olan kaivonaune po vanja bussur - discutiamo solo della fisica del gioco - we just discuss the physics of the game",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00458",
+    "sh": "bussuran",
+    "it": "fisico",
+    "en": "physicist",
+    "faukon": [],
+    "pinji": "bùssuran\n mannon bussuran - fisico nucleare - nuclear physicist",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00459",
+    "sh": "bussure",
+    "it": "fisico",
+    "en": "physical",
+    "faukon": [],
+    "pinji": "bùssure",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00460",
+    "sh": "butas",
+    "it": "stupido",
+    "en": "fool",
+    "faukon": [
+      678
+    ],
+    "pinji": "butes/butis - stupida/stupido - fool/fool",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00461",
+    "sh": "bute",
+    "it": "stupido",
+    "en": "stupid",
+    "faukon": [
+      1381
+    ],
+    "pinji": "as an bute fantama - è uno scherzo stupido - it's a sick joke",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00462",
+    "sh": "butolìna",
+    "it": "butolino",
+    "en": "botulinus",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00463",
+    "sh": "butolìne",
+    "it": "butolinico",
+    "en": "botulinus",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00464",
+    "sh": "butor",
+    "it": "mobile",
+    "en": "piece of furniture",
+    "faukon": [],
+    "pinji": "butorà - mobilia - furniture",
+    "falsevion": "bùtor",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00465",
+    "sh": "butorfan",
+    "it": "mobili",
+    "en": "furniture",
+    "faukon": [],
+    "pinji": "bùtorfan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00466",
+    "sh": "butos",
+    "it": "stupidità",
+    "en": "stupidity",
+    "faukon": [
+      536
+    ],
+    "pinji": "su patunna un i pion butos - è vittima della sua stessa stupidità - he's victim of his own stupidity",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00467",
+    "sh": "buyon",
+    "it": "sostanza",
+    "en": "substance",
+    "faukon": [
+      1064
+    ],
+    "pinji": "bùyon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00468",
+    "sh": "buyonkama",
+    "it": "sostanzioso",
+    "en": "nourishing",
+    "faukon": [],
+    "pinji": "buyonkàma",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00469",
+    "sh": "buyòne",
+    "it": "sostanza, di",
+    "en": "substance, of",
+    "faukon": [],
+    "pinji": "buyòne",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00470",
+    "sh": "buyòni",
+    "it": "sostanziale",
+    "en": "substantial",
+    "faukon": [],
+    "pinji": "buyòni",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00471",
+    "sh": "buza",
+    "it": "grano",
+    "en": "grain",
+    "faukon": [],
+    "pinji": "i stanna sarashàne keman i buza - la chioma bionda come il grano - the hair as yellow as corn",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00472",
+    "sh": "buza",
+    "it": "frumento",
+    "en": "wheat",
+    "faukon": [],
+    "pinji": "en tabay buza - non mangio frumento - I don't eat wheat",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00473",
+    "sh": "buzubais",
+    "it": "borbottare",
+    "en": "mutter",
+    "faukon": [],
+    "pinji": "buzubàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00474",
+    "sh": "buzuban",
+    "it": "borbottìo",
+    "en": "muttering",
+    "faukon": [],
+    "pinji": "bùzuban",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanB"
+  },
+  {
+    "id": "daivanB-00475",
+    "sh": "bùan",
+    "it": "mica",
+    "en": "at all",
+    "faukon": [],
+    "pinji": "bùan",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanB"
+  }
+]

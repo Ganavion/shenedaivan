@@ -1,0 +1,6885 @@
+[
+  {
+    "id": "daivanA-00001",
+    "sh": "a",
+    "it": "e",
+    "en": "and",
+    "faukon": [],
+    "pinji": "san a dan - io e te - me and you",
+    "falsevion": "a",
+    "grammarTypes": [
+      "con"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00002",
+    "sh": "a (sain)",
+    "it": "lettera a",
+    "en": "letter a",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00003",
+    "sh": "a nuva maltaisur",
+    "it": "e via dicendo",
+    "en": "and so on",
+    "faukon": [],
+    "pinji": "da nuva (ancora) e maltaisur (dicendo)",
+    "falsevion": "a nuva maltàissur",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00004",
+    "sh": "a teme des",
+    "it": "eccetera",
+    "en": "etc.",
+    "faukon": [],
+    "pinji": "letteralmente: e così via",
+    "falsevion": "a teme dess",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00005",
+    "sh": "a teme des",
+    "it": "e così via",
+    "en": "and so on",
+    "faukon": [],
+    "pinji": "she galli, italian a teme des - francesi, italiani e così via - French, Italian, and so on",
+    "falsevion": "a teme des",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00006",
+    "sh": "abàne",
+    "it": "talvolta",
+    "en": "sometimes",
+    "faukon": [],
+    "pinji": "Commento",
+    "falsevion": "abàne",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00007",
+    "sh": "abirgan",
+    "it": "sperone",
+    "en": "spur",
+    "faukon": [],
+    "pinji": "àbirgan",
+    "falsevion": "àbirgan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00008",
+    "sh": "abràste",
+    "it": "mostruoso",
+    "en": "monstrous",
+    "faukon": [
+      1838
+    ],
+    "pinji": "an abràste fachina - un delitto mostruoso - a terrible crime",
+    "falsevion": "abràste",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00009",
+    "sh": "abràstil",
+    "it": "mostruosamente",
+    "en": "monstrously",
+    "faukon": [],
+    "pinji": "abràstil",
+    "falsevion": "abràstil",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00010",
+    "sh": "abràstin",
+    "it": "mostro",
+    "en": "monster",
+    "faukon": [
+      1853
+    ],
+    "pinji": "sàl an abràstin un klaiva - sei un mostro di bravura - you're a genius",
+    "falsevion": "abràstin",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00011",
+    "sh": "abrùpion",
+    "it": "scosceso",
+    "en": "steep",
+    "faukon": [],
+    "pinji": "sanpen mel abrùpion - sempre più scosceso - steeper and steeper",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00012",
+    "sh": "abura",
+    "it": "olio",
+    "en": "oil",
+    "faukon": [],
+    "pinji": "àbura",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00013",
+    "sh": "abure",
+    "it": "olio, dell’",
+    "en": "oil",
+    "faukon": [
+      41,
+      444
+    ],
+    "pinji": "àbure",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00014",
+    "sh": "aburi",
+    "it": "oliva",
+    "en": "olive",
+    "faukon": [],
+    "pinji": "àburi",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00015",
+    "sh": "aburipuna",
+    "it": "olivo",
+    "en": "olive tree",
+    "faukon": [],
+    "pinji": "aburipùna, da aburi (oliva)",
+    "falsevion": "aburipùna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00016",
+    "sh": "aburipunavar",
+    "it": "uliveto",
+    "en": "olive grove",
+    "faukon": [],
+    "pinji": "aburipùnavar, da aburi (oliva), puna (albero) e var (che indica un insieme di cose)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00017",
+    "sh": "achi",
+    "it": "oggetto",
+    "en": "object",
+    "faukon": [
+      748
+    ],
+    "pinji": "ushinemàr achi pezi - ufficio oggetti smarriti - lost property office (lost and found)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00018",
+    "sh": "adakan",
+    "it": "viale",
+    "en": "avenue",
+    "faukon": [],
+    "pinji": "àdakan\n adakan faundil - viale, in fondo al - up the road",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00019",
+    "sh": "adan",
+    "it": "isola",
+    "en": "island",
+    "faukon": [],
+    "pinji": "an bevauka adan - un'isola deserta - a desert island",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00020",
+    "sh": "adanais",
+    "it": "isolare",
+    "en": "to isolate",
+    "faukon": [],
+    "pinji": "adanàis\n en falun saune un an fashon adanàr - non stiamo parlando di un accadimento isolato - this is not an isolated case",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00021",
+    "sh": "adansònia",
+    "it": "baobab",
+    "en": "baobab",
+    "faukon": [
+      1762
+    ],
+    "pinji": "e adansònia vochi hopemey al e puna - i frutti del baobab vengono raccolti dagli alberi - the baobal fruits are harvested from trees",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00022",
+    "sh": "adarmais",
+    "it": "accostare",
+    "en": "to approach",
+    "faukon": [],
+    "pinji": "adarmàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00023",
+    "sh": "adàna",
+    "it": "isolamento",
+    "en": "isolation",
+    "faukon": [],
+    "pinji": "adàna bumi - reparto d'isolamento - isolation ward\n kione adàna - isolamento termico - thermal insulation\n tizike adàna - isolamento acustico - soundproofing",
+    "falsevion": "adàna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00024",
+    "sh": "adàncha",
+    "it": "addome",
+    "en": "abdomen",
+    "faukon": [],
+    "pinji": "hu fàr an pushepuga un tovi adàncha - ha fatto una radiografia di tutto l'addome - she did a full abdomninal X-ray",
+    "falsevion": "adància",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00025",
+    "sh": "adànche",
+    "it": "addominale",
+    "en": "abdominal",
+    "faukon": [],
+    "pinji": "an adànche kurushi - un dolore addominale - an abdominal pain",
+    "falsevion": "adànce",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00026",
+    "sh": "adàne",
+    "it": "isola, dell’",
+    "en": "island's, of the island",
+    "faukon": [],
+    "pinji": "katan, jintonaune ann daine adàne fla - intanto possediamo un grande pezzo dell'isola - for a start, we own a large chunk of the island\n keshinais i adàne mondàn - risolvere il problema dell'isola - to resolve the island's problem",
+    "falsevion": "adàne",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00027",
+    "sh": "adàrma",
+    "it": "costa",
+    "en": "coast",
+    "faukon": [],
+    "pinji": "Costa Rica - Costa Rica - Costa Rica\n derifarkais chare adàrma - navigare sotto costa - to hug the coast\n Lune Adàrma - la Costa Azzurra - the French Riviera\n Penbe Adàrma - Costa d'Avorio - Ivory Coast",
+    "falsevion": "adàrma",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00028",
+    "sh": "adàrme",
+    "it": "della costa",
+    "en": "coast",
+    "faukon": [],
+    "pinji": "an adàrme gar - una città sulla costa - a town on the coast",
+    "falsevion": "adàrma",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00029",
+    "sh": "adàrmon",
+    "it": "accostamento",
+    "en": "combination",
+    "faukon": [],
+    "pinji": "an kinayan adàrmon - un ironico accostamento - an ironic juxtaposition",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00030",
+    "sh": "adevenais",
+    "it": "trasformare",
+    "en": "to transform",
+    "faukon": [],
+    "pinji": "adevenàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00031",
+    "sh": "adeveni",
+    "it": "trasformazione",
+    "en": "transformation",
+    "faukon": [],
+    "pinji": "adèveni",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00032",
+    "sh": "adevenil",
+    "it": "ragazzina",
+    "en": "young woman",
+    "faukon": [],
+    "pinji": "adèvenil",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00033",
+    "sh": "adèle",
+    "it": "idoneo",
+    "en": "suitable",
+    "faukon": [],
+    "pinji": "adèle sebatan - idoneo all'insegnamento - qualified to teach",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00034",
+    "sh": "adèlon",
+    "it": "idoneità",
+    "en": "suitability, fitness",
+    "faukon": [],
+    "pinji": "adèlon badàn - esame di idoneità - qualifying examination",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00035",
+    "sh": "adès",
+    "it": "ecc",
+    "en": "and so on",
+    "faukon": [],
+    "pinji": "stinna vèr eshan san vuàr, adès - dove andrai, andrò io, ecc - where you go, I will go, etcetera",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00036",
+    "sh": "adichan",
+    "it": "scoglio",
+    "en": "rock",
+    "faukon": [
+      1889
+    ],
+    "pinji": "àdichan",
+    "falsevion": "àdician",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00037",
+    "sh": "Adinavar",
+    "it": "Adinavar",
+    "en": "Adinavar",
+    "faukon": [],
+    "pinji": "Adìnavar, nome maschile - male name",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00038",
+    "sh": "aditais",
+    "it": "accedere",
+    "en": "to access",
+    "faukon": [],
+    "pinji": "aditàis\n kinsimon aditauan - divieto di accesso - no entry",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00039",
+    "sh": "aditan",
+    "it": "accesso",
+    "en": "access",
+    "faukon": [],
+    "pinji": "àditan\n as keman man rekey ude aditan fadian - è come se comnoscessero i nostri codici di accesso - it's as if they know our access codes",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00040",
+    "sh": "aditunpor",
+    "it": "accessibile",
+    "en": "accessible",
+    "faukon": [],
+    "pinji": "aditùnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00041",
+    "sh": "aditunpora",
+    "it": "accessibilità",
+    "en": "accessibility",
+    "faukon": [],
+    "pinji": "aditùnpora",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00042",
+    "sh": "adivais",
+    "it": "aggiungere",
+    "en": "to add",
+    "faukon": [],
+    "pinji": "adivàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00043",
+    "sh": "adivion",
+    "it": "aggiunta",
+    "en": "addition",
+    "faukon": [],
+    "pinji": "an tomo kanari adivion - un'aggiunta quanto mai necessaria - a much-needed addition",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00044",
+    "sh": "Adìna",
+    "it": "Adìna",
+    "en": "Adìna",
+    "faukon": [],
+    "pinji": "nome femminile - female name",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00045",
+    "sh": "adonais",
+    "it": "ornare",
+    "en": "to decorate",
+    "faukon": [],
+    "pinji": "adonàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00046",
+    "sh": "adoni",
+    "it": "ornamento",
+    "en": "ornament",
+    "faukon": [],
+    "pinji": "àdoni",
+    "falsevion": "àdoni",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00047",
+    "sh": "afalon",
+    "it": "ombelico",
+    "en": "navel",
+    "faukon": [],
+    "pinji": "àfalon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00048",
+    "sh": "afon",
+    "it": "mirtillo",
+    "en": "blueberry",
+    "faukon": [],
+    "pinji": "afonà - mirtilli - blueberries\n an keston un afonà - un cestino di mirtilli - a punnet of blueberries",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00049",
+    "sh": "agron",
+    "it": "enorme",
+    "en": "enormous",
+    "faukon": [],
+    "pinji": "hu shetàr an agron tuga - ha avuto un enorme successo - it was a huge success",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00050",
+    "sh": "agròna",
+    "it": "enormità",
+    "en": "enormity, hugeness",
+    "faukon": [],
+    "pinji": "lon hay fizàr an agròna - l'ho pagato un'enormità - I paid a fortune for it",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00051",
+    "sh": "ahò",
+    "it": "ahò",
+    "en": "ah!",
+    "faukon": [],
+    "pinji": "ahò, stin as i Marsala? - ahò, dov'è il Marsala? - where's the Marsala?",
+    "falsevion": "",
+    "grammarTypes": [
+      "esc"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00052",
+    "sh": "aichisais",
+    "it": "disporre",
+    "en": "to place",
+    "faukon": [],
+    "pinji": "aichisàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00053",
+    "sh": "aichisan",
+    "it": "disposizione",
+    "en": "arrangement",
+    "faukon": [],
+    "pinji": "àichisan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00054",
+    "sh": "aichisàne",
+    "it": "disposizione, a",
+    "en": "disposal, at one's",
+    "faukon": [],
+    "pinji": "aichisàne",
+    "falsevion": "aicissàne",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00055",
+    "sh": "aichisunpor",
+    "it": "disponibile",
+    "en": "available",
+    "faukon": [
+      541,
+      1768
+    ],
+    "pinji": "aichisùnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00056",
+    "sh": "aichisunpora",
+    "it": "disponibilità",
+    "en": "availability",
+    "faukon": [],
+    "pinji": "aichisùnpora",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00057",
+    "sh": "aichisunpore",
+    "it": "disponibilmente",
+    "en": "if available",
+    "faukon": [],
+    "pinji": "aichisùnpore",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00058",
+    "sh": "aichisùnpra",
+    "it": "disponibilità",
+    "en": "availability",
+    "faukon": [],
+    "pinji": "aichisùnpra",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00059",
+    "sh": "aida",
+    "it": "periodo",
+    "en": "period",
+    "faukon": [],
+    "pinji": "àida",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00060",
+    "sh": "aidan",
+    "it": "tempo",
+    "en": "part",
+    "faukon": [],
+    "pinji": "àidan\n film",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00061",
+    "sh": "aide",
+    "it": "durante",
+    "en": "during",
+    "faukon": [
+      398,
+      1642,
+      1728
+    ],
+    "pinji": "àide\n aide bekan - in mattinata - in the morning\n aide geran - in nottata - in the night\n aide e taban - durante i pasti - during meals\n aide i rodina - durante il parto - during labour\n aide i shennur - durante la giornata, in giornata - during the day\n aide puzan - in serata - in the evening\n aide shennur - in giornata - by the end of the day",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00062",
+    "sh": "aideshenna",
+    "it": "giorno, di",
+    "en": "day, by",
+    "faukon": [],
+    "pinji": "aideshènna",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00063",
+    "sh": "aika",
+    "it": "tempo",
+    "en": "time",
+    "faukon": [
+      521,
+      552,
+      752,
+      958,
+      959,
+      961,
+      1001,
+      1002,
+      1004,
+      1005,
+      1086,
+      1111,
+      1125,
+      1141,
+      1196,
+      1235,
+      1301,
+      1372,
+      1376,
+      1412,
+      1495,
+      1505,
+      1530,
+      1539,
+      1598,
+      1758,
+      1771,
+      1783,
+      1793,
+      1801
+    ],
+    "pinji": "àika\n crono\n panaika kora? - quanto tempo fa? - how long ago?",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00064",
+    "sh": "aikabial",
+    "it": "calendario",
+    "en": "calendar",
+    "faukon": [],
+    "pinji": "gi an aikabial matteven tomoginàr - con un calendario estremamente serrato - with a tight timetable",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00065",
+    "sh": "aikais",
+    "it": "tempificare",
+    "en": "to schedule",
+    "faukon": [],
+    "pinji": "aikàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00066",
+    "sh": "aikapais",
+    "it": "tempo, fare in",
+    "en": "to make it in time",
+    "faukon": [
+      24
+    ],
+    "pinji": "aikapàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00067",
+    "sh": "aikatàme",
+    "it": "spaziotemporale",
+    "en": "space-time",
+    "faukon": [],
+    "pinji": "aikatàme",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00068",
+    "sh": "aikavimais",
+    "it": "evolvere",
+    "en": "to evolve",
+    "faukon": [],
+    "pinji": "aikavimàis, da aika (tempo) vimais (cambiare)",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00069",
+    "sh": "aikavimere",
+    "it": "evolutivo",
+    "en": "evolutionay",
+    "faukon": [],
+    "pinji": "aikavìmere",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00070",
+    "sh": "aikavìma",
+    "it": "evoluzione",
+    "en": "evolution",
+    "faukon": [],
+    "pinji": "aikavìma",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00071",
+    "sh": "aike",
+    "it": "del tempo",
+    "en": "time",
+    "faukon": [],
+    "pinji": "àike\n aike faràikon - segnale orario - time signal",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00072",
+    "sh": "aikeven",
+    "it": "tempo, in",
+    "en": "time, on",
+    "faukon": [],
+    "pinji": "àikeven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00073",
+    "sh": "aikon",
+    "it": "puntuale",
+    "en": "on time",
+    "faukon": [
+      1359
+    ],
+    "pinji": "àikon",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00074",
+    "sh": "aikòna",
+    "it": "puntualità",
+    "en": "punctuality",
+    "faukon": [],
+    "pinji": "aikòna",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00075",
+    "sh": "ain",
+    "it": "braccio",
+    "en": "arm",
+    "faukon": [],
+    "pinji": "àin",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00076",
+    "sh": "aisa",
+    "it": "dio",
+    "en": "god",
+    "faukon": [
+      1176
+    ],
+    "pinji": "àisa",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00077",
+    "sh": "aisais",
+    "it": "divinizzare",
+    "en": "to deify",
+    "faukon": [],
+    "pinji": "aisàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00078",
+    "sh": "aisalinda",
+    "it": "teologia",
+    "en": "theology",
+    "faukon": [],
+    "pinji": "aisalìnda",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00079",
+    "sh": "aisalinder",
+    "it": "teologo",
+    "en": "theologian",
+    "faukon": [],
+    "pinji": "aisalìnder",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00080",
+    "sh": "aise",
+    "it": "divino",
+    "en": "divine",
+    "faukon": [],
+    "pinji": "àise",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00081",
+    "sh": "aiseven",
+    "it": "divinamente",
+    "en": "divinely",
+    "faukon": [],
+    "pinji": "àiseven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00082",
+    "sh": "aizon",
+    "it": "contenitore",
+    "en": "container",
+    "faukon": [],
+    "pinji": "àizon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00083",
+    "sh": "aizonais",
+    "it": "contenere",
+    "en": "to contain, to hold",
+    "faukon": [],
+    "pinji": "aizonàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00084",
+    "sh": "aizonor",
+    "it": "contenuto",
+    "en": "content(s)",
+    "faukon": [],
+    "pinji": "àizonor",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00085",
+    "sh": "akamais",
+    "it": "usare, utilizzare",
+    "en": "to use",
+    "faukon": [
+      896,
+      1122,
+      1745,
+      1896
+    ],
+    "pinji": "akamàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00086",
+    "sh": "akamaisur",
+    "it": "uso, con",
+    "en": "using",
+    "faukon": [],
+    "pinji": "akamàisur",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00087",
+    "sh": "akaman",
+    "it": "uso",
+    "en": "use",
+    "faukon": [],
+    "pinji": "àkaman",
+    "falsevion": "àkaman",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00088",
+    "sh": "akan",
+    "it": "terra",
+    "en": "land",
+    "faukon": [
+      1893
+    ],
+    "pinji": "as un saman akan - è della mia terra - he is a fellow countryman\n saman akan - la mia terra - my native land\n val foresan akan - in terra straniera - in foreign parts",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00089",
+    "sh": "akanais",
+    "it": "atterrare",
+    "en": "to land",
+    "faukon": [
+      311,
+      963
+    ],
+    "pinji": "akanàis",
+    "falsevion": "akanàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00090",
+    "sh": "akanor",
+    "it": "atterraggio",
+    "en": "landing",
+    "faukon": [
+      419
+    ],
+    "pinji": "àkanor, da akan (terra)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00091",
+    "sh": "akansheter",
+    "it": "proprietario terriero",
+    "en": "landowner",
+    "faukon": [],
+    "pinji": "akanshèter",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00092",
+    "sh": "akashais",
+    "it": "comporre",
+    "en": "to compose",
+    "faukon": [],
+    "pinji": "akashàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00093",
+    "sh": "akasher",
+    "it": "componente",
+    "en": "component",
+    "faukon": [],
+    "pinji": "vapsin akasher - componente gassoso - gas component",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00094",
+    "sh": "akàshi",
+    "it": "composto",
+    "en": "compound",
+    "faukon": [],
+    "pinji": "tehen en as an sochin akàshi - questo non è un composto organico - this is not an organic compound",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00095",
+    "sh": "akavilais",
+    "it": "regalare",
+    "en": "to give (away)",
+    "faukon": [],
+    "pinji": "akavilàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00096",
+    "sh": "akavìl",
+    "it": "regalo",
+    "en": "gift",
+    "faukon": [],
+    "pinji": "akavìl tovari - articoli da regalo - gift items",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00097",
+    "sh": "akàpsin",
+    "it": "accappatoio",
+    "en": "bathrobe",
+    "faukon": [],
+    "pinji": "suà gevì i akàpsin, kuan lon damen mishay - mi dia l'accappatoio, che glielo lavo - let me take that robe, and I wash it for you",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00098",
+    "sh": "akàshi",
+    "it": "composizione",
+    "en": "composition",
+    "faukon": [],
+    "pinji": "tudun dèan mel supun i akàshi - dovrei sapere di più sulla composizione - I need to know more about its composition",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00099",
+    "sh": "akitais",
+    "it": "inondare",
+    "en": "to flood",
+    "faukon": [],
+    "pinji": "akitàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00100",
+    "sh": "akiton",
+    "it": "inondazione",
+    "en": "flood",
+    "faukon": [],
+    "pinji": "àkiton",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00101",
+    "sh": "akìchi",
+    "it": "spiazzo",
+    "en": "clearing",
+    "faukon": [],
+    "pinji": "on stamatuvon val an akìchi val i mor - si fermarono in un spiazzo nel bosco - they stopped in a clearing in the forest",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00102",
+    "sh": "akìda",
+    "it": "reato",
+    "en": "crime",
+    "faukon": [],
+    "pinji": "suà venàl savershatan an akìda - mi chiedi di commettere un reato - you're asking me to commit a felony",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00103",
+    "sh": "akìmbos",
+    "it": "verga",
+    "en": "rod",
+    "faukon": [],
+    "pinji": "ledais gi i akìmbos - percuotere qn con la verga - to cane sb",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00104",
+    "sh": "akka",
+    "it": "agenzia",
+    "en": "agency",
+    "faukon": [],
+    "pinji": "fasòn akka - agenzia di spedizione - forwarding agency",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00105",
+    "sh": "akkais",
+    "it": "agire",
+    "en": "to act",
+    "faukon": [],
+    "pinji": "akkàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00106",
+    "sh": "akkon",
+    "it": "agente",
+    "en": "agent",
+    "faukon": [
+      665,
+      673,
+      746
+    ],
+    "pinji": "anbi akkon - agente di vendita - sales agent\n avaner akkon - agente provocatore - agent provocateur\n deri akkon - agente marittimo - shipping agent\n fange akkon - agente di custodia - prison officer\n koban akkon - agente di polizia, agente di Pubblica Sicurezza - police officer\n mur protiver - resistente agli agenti atmosferici - per akkon - agente immobiliare - estate agent, realtor\n shetene akkon - agente segreto - secret agent\n sinàz akkon - agente teatrale - theatrical agent\n trigi akkon - agente assicurativo - insurance agent\n vima akkon - agente di cambio - stockbrocker",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00107",
+    "sh": "akkùza",
+    "it": "azione",
+    "en": "action",
+    "faukon": [
+      546
+    ],
+    "pinji": "vaute_pelvaute akkùza - buona_cattiva azione - good_bad deed",
+    "falsevion": "akkùsa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00108",
+    "sh": "akkùze",
+    "it": "azione, d'",
+    "en": "action",
+    "faukon": [],
+    "pinji": "akkùze pil - film d'azione - action movie",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00109",
+    "sh": "aklastama",
+    "it": "acclamazione",
+    "en": "acclamation",
+    "faukon": [],
+    "pinji": "aklàstama",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00110",
+    "sh": "aklastamais",
+    "it": "acclamare",
+    "en": "to acclaim",
+    "faukon": [],
+    "pinji": "aklastamàis",
+    "falsevion": "aklastamàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00111",
+    "sh": "aklinais",
+    "it": "aggrappare",
+    "en": "to cling",
+    "faukon": [],
+    "pinji": "aklinàis",
+    "falsevion": "aklinàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00112",
+    "sh": "akrìvon",
+    "it": "proprio",
+    "en": "own",
+    "faukon": [
+      829,
+      1090,
+      1598
+    ],
+    "pinji": "semma gol akrìvon en ertay dan - certe volte non ti capisco proprio - sometimes I just don’t understand you",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00113",
+    "sh": "aksan",
+    "it": "comandamento",
+    "en": "commandment",
+    "faukon": [],
+    "pinji": "e kon aksan - i dieci Comandamenti - the Ten Commandments",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00114",
+    "sh": "aksàna",
+    "it": "sprazzo",
+    "en": "flash",
+    "faukon": [],
+    "pinji": "en avì on keuzèan un ten saman aksàna un piontùda - non farmi pentire di questo mio sprazzo di coscienza - don't make me regret of this flash of conscience",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00115",
+    "sh": "akse",
+    "it": "momento, del",
+    "en": "moment",
+    "faukon": [],
+    "pinji": "as i akse vauka - è l'uomo del momento - he's the man of the moment",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00116",
+    "sh": "akseven",
+    "it": "momento, al",
+    "en": "moment, at the",
+    "faukon": [],
+    "pinji": "àkseven\n saune grozil kama akseven - siamo terribilmente pieni al momento - we’re terribly busy at the moment",
+    "falsevion": "àkseven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00117",
+    "sh": "akseven",
+    "it": "momentaneamente",
+    "en": "momentarily",
+    "faukon": [],
+    "pinji": "àkseven",
+    "falsevion": "àkseven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00118",
+    "sh": "aksi",
+    "it": "attimo",
+    "en": "moment",
+    "faukon": [
+      496,
+      1266,
+      1417,
+      1526
+    ],
+    "pinji": "val an aksi - in un attimo - in a moment",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00119",
+    "sh": "aksi",
+    "it": "momento",
+    "en": "moment",
+    "faukon": [
+      500,
+      754,
+      866,
+      1074,
+      1081,
+      1166,
+      1288,
+      1701
+    ],
+    "pinji": "val ten aksi - in questo momento - at the moment, at present",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00120",
+    "sh": "aksinèka",
+    "it": "momento magico",
+    "en": "magic(al) moment",
+    "faukon": [],
+    "pinji": "ten as an aksinèka val an shida - questo è un momento magico in una relazione - this is a magical time in a relationship",
+    "falsevion": "aksinèka",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00121",
+    "sh": "akuan",
+    "it": "satellite",
+    "en": "satellite",
+    "faukon": [],
+    "pinji": "àkuan\n akuan pur - città satellite - satellite town",
+    "falsevion": "àkuan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00122",
+    "sh": "akuàne",
+    "it": "satellitare, del satellite",
+    "en": "satellite",
+    "faukon": [],
+    "pinji": "akuàne antenna - antenna satellitare - satellite aerial\n akuàne montesèni - televisione satellitare - satellite television",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00123",
+    "sh": "akuman",
+    "it": "divino",
+    "en": "divine",
+    "faukon": [],
+    "pinji": "àkuman",
+    "falsevion": "àkuman",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00124",
+    "sh": "akumantais",
+    "it": "divinizzare",
+    "en": "to deify",
+    "faukon": [],
+    "pinji": "akumantàis",
+    "falsevion": "akumantàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00125",
+    "sh": "akumànta",
+    "it": "divinità",
+    "en": "divinity",
+    "faukon": [],
+    "pinji": "keman akumànta sàl koveril endostovàr - come divinità sei paurosamente inadeguato - you're frightfully inadequate for a deity",
+    "falsevion": "akumànta",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00126",
+    "sh": "akumpusais",
+    "it": "ricomporre",
+    "en": "to recompose",
+    "faukon": [],
+    "pinji": "akumpusàis",
+    "falsevion": "akumpussàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00127",
+    "sh": "akushais",
+    "it": "applaudire",
+    "en": "to applaud",
+    "faukon": [],
+    "pinji": "akushàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00128",
+    "sh": "akutò",
+    "it": "furfante",
+    "en": "scoundrel, rascal",
+    "faukon": [],
+    "pinji": "as an akutò no ehen an luper - è un furfante ma non un omicida - he is a rogue but not a murderer",
+    "falsevion": "akutò",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00129",
+    "sh": "akùsha",
+    "it": "applauso",
+    "en": "applause",
+    "faukon": [],
+    "pinji": "an akùsha - un applauso _ a round of applause\n even faune an sulon akùsha - facciamole un bel applauso - let's give her a big hand\n hey mervenàr tuena akùsha - hanno ricevuto molti applausi - they got a lot of applause",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00130",
+    "sh": "al",
+    "it": "figlio di",
+    "en": "son of",
+    "faukon": [],
+    "pinji": "Antaral - figlio di Antar - Antar's son",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00131",
+    "sh": "al",
+    "it": "da",
+    "en": "coming from",
+    "faukon": [
+      956,
+      997,
+      1024,
+      1049,
+      1069,
+      1081,
+      1133,
+      1218,
+      1298,
+      1464,
+      1501,
+      1518,
+      1538,
+      1577,
+      1590,
+      1777,
+      1783,
+      1788,
+      1797,
+      1855,
+      1868,
+      1901,
+      1907
+    ],
+    "pinji": "e lama rufey vadomon al e zapon - gli animali lasciano messaggi attraverso gli odori - animals do deliver messages through scent",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00132",
+    "sh": "al mo pan tain",
+    "it": "d’ora in poi",
+    "en": "from now on",
+    "faukon": [],
+    "pinji": "olan anja a yasùmi al mo pan tain - solo tranquillità e riposo d'ora in poi - it's all relaxation and rest from here on out",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00133",
+    "sh": "ala",
+    "it": "figlia",
+    "en": "daughter",
+    "faukon": [],
+    "pinji": "ala un paris - figlia di papà - daddy's girl\n as tutan ala - è figlia unica - she's an only child",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00134",
+    "sh": "alais",
+    "it": "avere figli",
+    "en": "to have children",
+    "faukon": [],
+    "pinji": "alàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00135",
+    "sh": "alame",
+    "it": "universale",
+    "en": "universal",
+    "faukon": [
+      826
+    ],
+    "pinji": "àlame",
+    "falsevion": "àlame",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00136",
+    "sh": "alameven",
+    "it": "universalmente",
+    "en": "universally",
+    "faukon": [],
+    "pinji": "alàmeven",
+    "falsevion": "alàmeven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00137",
+    "sh": "alamon",
+    "it": "universo",
+    "en": "universe",
+    "faukon": [],
+    "pinji": "àlamon",
+    "falsevion": "àlamon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00138",
+    "sh": "alamòne",
+    "it": "universo, dell’",
+    "en": "of_in the universe",
+    "faukon": [],
+    "pinji": "naman senèr it alamòne tulon - allora vedrai il confine dell'universo - then you can see the edge of the universe\n sàl i bulan alamòne amifarkas - sei il peggiore navigatore dell'universo - you are the worst navigator in the universe",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00139",
+    "sh": "alamòngon",
+    "it": "universogramma",
+    "en": "universe frame",
+    "faukon": [],
+    "pinji": "i alamòngon as keman an janpiàngon pon an pil - l'universogramma è come un fotogramma per un film - the universe frame is like a frame in a film",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00140",
+    "sh": "alapa",
+    "it": "schiaffo",
+    "en": "slap",
+    "faukon": [],
+    "pinji": "àlapa",
+    "falsevion": "àlapa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00141",
+    "sh": "alapais",
+    "it": "schiaffeggiare",
+    "en": "to slap",
+    "faukon": [],
+    "pinji": "alapàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00142",
+    "sh": "alapàda",
+    "it": "sequenza di schiaffi",
+    "en": "slap sequence",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00143",
+    "sh": "alapennais",
+    "it": "schiaffare",
+    "en": "to thrust",
+    "faukon": [],
+    "pinji": "alapennàis",
+    "falsevion": "alapennàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00144",
+    "sh": "Alaya",
+    "it": "Alaya",
+    "en": "Alaya",
+    "faukon": [],
+    "pinji": "Alàya, nome femminile - female name",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00145",
+    "sh": "Alayan",
+    "it": "Alayan",
+    "en": "Alayan",
+    "faukon": [],
+    "pinji": "Alàyan, nome maschile - male name",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00146",
+    "sh": "albanèmi",
+    "it": "albanese",
+    "en": "Albanian",
+    "faukon": [],
+    "pinji": "lingua",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00147",
+    "sh": "albàne",
+    "it": "albanese",
+    "en": "Albanian",
+    "faukon": [],
+    "pinji": "an bukur un i albàne heishodan - un membro della mafia albanese - a member of the Albanian mafia",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00148",
+    "sh": "albàni",
+    "it": "albanese",
+    "en": "Albanian",
+    "faukon": [],
+    "pinji": "senuy an albàni - ho visto un albanese - I saw an Albanian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00149",
+    "sh": "albian",
+    "it": "scozzese",
+    "en": "Scot",
+    "faukon": [],
+    "pinji": "àlbian\n albian shoton - pino silvestre - Scots pine\n an darani albian spanti - un tipico piatto scozzese - a traditional Scottish dish",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00150",
+    "sh": "ale",
+    "it": "filiale",
+    "en": "filial",
+    "faukon": [],
+    "pinji": "i koli ale - la filiale principale - the main branch",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00151",
+    "sh": "Aleksandros i sunda",
+    "it": "Alessandro Magno",
+    "en": "Alexander the Great",
+    "faukon": [],
+    "pinji": "Aleksàndros",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00152",
+    "sh": "alèna",
+    "it": "renna",
+    "en": "reindeer",
+    "faukon": [],
+    "pinji": "hàl senàr an alèna jame per? - hai visto una renna dentro casa? - you saw a reindeer in the house?",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00153",
+    "sh": "alène",
+    "it": "di renna",
+    "en": "suede",
+    "faukon": [],
+    "pinji": "an alène stechi - una giacca di renna - a suede coat",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00154",
+    "sh": "ali",
+    "it": "motivo",
+    "en": "reason",
+    "faukon": [
+      1850
+    ],
+    "pinji": "be ali - senza motivo - for no reason",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00155",
+    "sh": "alikais",
+    "it": "impiccare",
+    "en": "to hang",
+    "faukon": [],
+    "pinji": "en alikun pèl an kamiche seta - non potete far impiccare una donna innocente - you can't hang a woman when she's innocent",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00156",
+    "sh": "alinais",
+    "it": "motivare",
+    "en": "to motivate",
+    "faukon": [],
+    "pinji": "alinàis",
+    "falsevion": "alinàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00157",
+    "sh": "alìna",
+    "it": "motivazione",
+    "en": "motivation",
+    "faukon": [],
+    "pinji": "it alìna buneril shestivemiùs - la motivazione sarà pubblicata separatamente - the explanatory statement will be published separately",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00158",
+    "sh": "Alliman",
+    "it": "Alliman",
+    "en": "Alliman",
+    "faukon": [],
+    "pinji": "àlliman, città - town",
+    "falsevion": "àlliman",
+    "grammarTypes": [
+      "alt"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00159",
+    "sh": "allomas",
+    "it": "stazione",
+    "en": "station",
+    "faukon": [
+      312,
+      439,
+      1237
+    ],
+    "pinji": "àllomas\n duonvion allomas - stazione di transito - transit station",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00160",
+    "sh": "allungàron",
+    "it": "aglio",
+    "en": "garlic",
+    "faukon": [],
+    "pinji": "an allungaron fukur - uno spicchio d'aglio - a clove of garlic",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00161",
+    "sh": "almashumais",
+    "it": "russare",
+    "en": "to snore",
+    "faukon": [],
+    "pinji": "almashumàis",
+    "falsevion": "almashumàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00162",
+    "sh": "almon",
+    "it": "mandorla",
+    "en": "almond",
+    "faukon": [],
+    "pinji": "almon glazà - occhi a mandorla - almond(-shaped) eyes",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00163",
+    "sh": "almosais",
+    "it": "sonno, avere",
+    "en": "to feel sleepy",
+    "faukon": [
+      287
+    ],
+    "pinji": "almosàis",
+    "falsevion": "almossàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00164",
+    "sh": "almosan",
+    "it": "sonno",
+    "en": "sleep",
+    "faukon": [],
+    "pinji": "àlmosan",
+    "falsevion": "àlmossan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00165",
+    "sh": "almosètan",
+    "it": "pisolino",
+    "en": "nap",
+    "faukon": [
+      1347
+    ],
+    "pinji": "almosètan",
+    "falsevion": "almossètan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00166",
+    "sh": "alon",
+    "it": "figli e figlie",
+    "en": "sons and daughters",
+    "faukon": [],
+    "pinji": "torinun nonseva un sane alon - avevo bisogno di sbarazzarmi di figli e figlie - I needed to get rid of sons and daughters",
+    "falsevion": "àlon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00167",
+    "sh": "alprinne",
+    "it": "dapprima",
+    "en": "at first",
+    "faukon": [],
+    "pinji": "alprìnne",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00168",
+    "sh": "altran",
+    "it": "forestiero",
+    "en": "foreigner",
+    "faukon": [],
+    "pinji": "shetàl eni sevatan, altran? - hai niente da dire, forestiero? - you got anything to say, stranger?",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00169",
+    "sh": "altran",
+    "it": "forestiero",
+    "en": "foreign",
+    "faukon": [],
+    "pinji": "she altran kunia - paesi stranieri - foreign countries",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00170",
+    "sh": "alventa",
+    "it": "origine",
+    "en": "origin",
+    "faukon": [],
+    "pinji": "alvènta\n kais al e alventa - cominciare dalle origini - to start at the beginning",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00171",
+    "sh": "alventais",
+    "it": "originare",
+    "en": "to cause",
+    "faukon": [],
+    "pinji": "alventàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00172",
+    "sh": "alvente",
+    "it": "origine, di",
+    "en": "origin, of",
+    "faukon": [],
+    "pinji": "alvènte\n alvente sheri_kunia - luogo_Paese d'origine - place_country of origin",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00173",
+    "sh": "alventeven_alventil",
+    "it": "originalmente",
+    "en": "originally",
+    "faukon": [],
+    "pinji": "alvènteven_alvèntil",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00174",
+    "sh": "alventi",
+    "it": "originale",
+    "en": "original",
+    "faukon": [],
+    "pinji": "alvènti",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00175",
+    "sh": "alvention",
+    "it": "originalità",
+    "en": "originality",
+    "faukon": [],
+    "pinji": "alvèntion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00176",
+    "sh": "alvèntur",
+    "it": "originario",
+    "en": "native",
+    "faukon": [],
+    "pinji": "as alvèntur Rima-al - è rogonario di Roma - he is a native of Rome, he's from Rome",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00177",
+    "sh": "amais",
+    "it": "tifare per",
+    "en": "to support",
+    "faukon": [],
+    "pinji": "amàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00178",
+    "sh": "amais",
+    "it": "avere una passione per",
+    "en": "to have a passion for",
+    "faukon": [],
+    "pinji": "amàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00179",
+    "sh": "amal",
+    "it": "passione",
+    "en": "passion",
+    "faukon": [],
+    "pinji": "amal a shan - amore e passione - love and passion",
+    "falsevion": "àmal",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00180",
+    "sh": "amalais",
+    "it": "appassionare",
+    "en": "to grip",
+    "faukon": [],
+    "pinji": "amalàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00181",
+    "sh": "amaler",
+    "it": "appassionante",
+    "en": "thrilling",
+    "faukon": [],
+    "pinji": "àmaler",
+    "falsevion": "àmaler",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00182",
+    "sh": "amaleven",
+    "it": "appassionatamente",
+    "en": "passionately",
+    "faukon": [],
+    "pinji": "amàleven",
+    "falsevion": "amàleven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00183",
+    "sh": "Amerika",
+    "it": "America",
+    "en": "America",
+    "faukon": [],
+    "pinji": "Amèrika\n Sine Amerika - l’America del Sud - South America",
+    "falsevion": "",
+    "grammarTypes": [
+      "geo"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00184",
+    "sh": "ames",
+    "it": "tifo",
+    "en": "support",
+    "faukon": [],
+    "pinji": "fay ames pon i Napoli - faccio il tifo per il Napoli - I support Napoli",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00185",
+    "sh": "ameskama",
+    "it": "tifoso",
+    "en": "supporter",
+    "faukon": [],
+    "pinji": "ameskàma",
+    "falsevion": "ameskàma",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00186",
+    "sh": "ami",
+    "it": "rete",
+    "en": "network",
+    "faukon": [],
+    "pinji": "ami val - in rete - online",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00187",
+    "sh": "amifais",
+    "it": "collegare",
+    "en": "to connect",
+    "faukon": [],
+    "pinji": "amifun dàl i shupper u i fajjin - devi collegare la stampante al computer - you have to connect the printer to the computer",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00188",
+    "sh": "amifarkais",
+    "it": "navigare",
+    "en": "to navigate",
+    "faukon": [],
+    "pinji": "amifarkàis\n rete",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00189",
+    "sh": "amifarkas",
+    "it": "navigatore",
+    "en": "navigator",
+    "faukon": [],
+    "pinji": "rete",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00190",
+    "sh": "amifarkes",
+    "it": "navigatrice",
+    "en": "navigator",
+    "faukon": [],
+    "pinji": "rete",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00191",
+    "sh": "amifarkis",
+    "it": "navigatore",
+    "en": "navigator",
+    "faukon": [],
+    "pinji": "rete",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00192",
+    "sh": "amifarkon",
+    "it": "navigazione",
+    "en": "navigation",
+    "faukon": [],
+    "pinji": "rete",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00193",
+    "sh": "amion",
+    "it": "frequentatore di",
+    "en": "frequenter of",
+    "faukon": [
+      1722
+    ],
+    "pinji": "àmion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00194",
+    "sh": "amion",
+    "it": "cliente",
+    "en": "customer",
+    "faukon": [],
+    "pinji": "àmion\n privikan amion - cliente abituale - regular customer",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00195",
+    "sh": "amionkama",
+    "it": "pieno di clienti",
+    "en": "full of customers",
+    "faukon": [
+      1622
+    ],
+    "pinji": "amionkàma",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00196",
+    "sh": "amitayon",
+    "it": "telegiornale",
+    "en": "tv news",
+    "faukon": [],
+    "pinji": "amitàyon, da ami (rete) tayon (notizia)\n amitayon tashizon - sommario del telegiornale - news headlines",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00197",
+    "sh": "amitayon",
+    "it": "tg",
+    "en": "news",
+    "faukon": [],
+    "pinji": "amitàyon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00198",
+    "sh": "amivais",
+    "it": "collegarsi",
+    "en": "to get connected",
+    "faukon": [
+      1668
+    ],
+    "pinji": "amivàis\n amivais - collegarsi in rete - to get connected to the Net",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00199",
+    "sh": "amivion",
+    "it": "collegamento",
+    "en": "link(-up)",
+    "faukon": [],
+    "pinji": "àmiviòn",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00200",
+    "sh": "amon",
+    "it": "appassionato",
+    "en": "enthusiast",
+    "faukon": [],
+    "pinji": "as amon pon janpiàn - è appassioanto di fotografia - he's passionate about photography",
+    "falsevion": "amon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00201",
+    "sh": "amon",
+    "it": "fan",
+    "en": "fan",
+    "faukon": [],
+    "pinji": "veray dan so sumenun pàl an amon - credo tu possa considerarmi una fan - I guess you could call me a fan",
+    "falsevion": "àmon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00202",
+    "sh": "amone",
+    "it": "appassionato",
+    "en": "fan",
+    "faukon": [],
+    "pinji": "àmone",
+    "falsevion": "àmone",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00203",
+    "sh": "amonil",
+    "it": "appassionatamente",
+    "en": "passionately",
+    "faukon": [
+      683
+    ],
+    "pinji": "àmonil",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00204",
+    "sh": "an",
+    "it": "un, uno",
+    "en": "a",
+    "faukon": [
+      1561
+    ],
+    "pinji": "uno a uno - an po_tain an - one by one",
+    "falsevion": "",
+    "grammarTypes": [
+      "num"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00205",
+    "sh": "ana",
+    "it": "lunedì",
+    "en": "Monday",
+    "faukon": [],
+    "pinji": "tainishe ana - lunedì prossimo - next Monday",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00206",
+    "sh": "anake",
+    "it": "batterico",
+    "en": "bacterial",
+    "faukon": [],
+    "pinji": "ànake\n anake tagur - coltura batterica -  bacterial culture",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00207",
+    "sh": "anaki",
+    "it": "batteri",
+    "en": "bacteria",
+    "faukon": [],
+    "pinji": "ànaki",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00208",
+    "sh": "anbais",
+    "it": "vendere",
+    "en": "to sell",
+    "faukon": [
+      1330
+    ],
+    "pinji": "anbàis\n anbatan shanpin - merce in conto vendita - sale or return goods\n keros anbatan - merce in conto vendita - sale goods",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00209",
+    "sh": "anbàr",
+    "it": "venduto (che ha)",
+    "en": "sold",
+    "faukon": [],
+    "pinji": "hay anbàr semma shunion - ho venduto alcuni ritratti - I sell a few portraits now and again",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00210",
+    "sh": "anbemàr",
+    "it": "venduto (che è stato)",
+    "en": "sold",
+    "faukon": [],
+    "pinji": "vegeven, tovi hiùs anbemàr - alla fine, tutto verrà venduto - eventually, everything here will be sold off",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00211",
+    "sh": "anber",
+    "it": "venditore",
+    "en": "seller",
+    "faukon": [],
+    "pinji": "liudon anber - venditore ambulante - hawker_pedlar\n madonil anber - venditore all'ingrosso - wholesaler\n peron anber - venditore al dettaglio - retailer",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00212",
+    "sh": "anberian",
+    "it": "venditore",
+    "en": "seller",
+    "faukon": [],
+    "pinji": "ànberian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00213",
+    "sh": "anbi",
+    "it": "vendita",
+    "en": "sale",
+    "faukon": [],
+    "pinji": "anbi supun mikon - vendita su campione - sale on sample\n i anbi rummon - il volume delle vendite - sales volume",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00214",
+    "sh": "anbian",
+    "it": "vendita",
+    "en": "sale",
+    "faukon": [],
+    "pinji": "ànbian\n anbian pezi - ufficio vendite - sales department",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00215",
+    "sh": "anbunpor",
+    "it": "vendibile",
+    "en": "saleable",
+    "faukon": [],
+    "pinji": "anbùnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00216",
+    "sh": "ancha",
+    "it": "idrogeno",
+    "en": "hydrogen",
+    "faukon": [],
+    "pinji": "i adeveni un it ancha - la trasformazione dell'idrogeno - the transformation of hydrogen",
+    "falsevion": "ància",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00217",
+    "sh": "anchais",
+    "it": "idrogenare",
+    "en": "to hydrogenate",
+    "faukon": [],
+    "pinji": "anchàis",
+    "falsevion": "anciàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00218",
+    "sh": "anche",
+    "it": "idro",
+    "en": "hydro",
+    "faukon": [],
+    "pinji": "anche mindon - torre idrica - hydro tower",
+    "falsevion": "ànce",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00219",
+    "sh": "anche",
+    "it": "idrogeno, di",
+    "en": "hydrogen, of",
+    "faukon": [
+      73
+    ],
+    "pinji": "anche konchinur - cloruro di idrogeno - hydrogen chloride\n vize anche konchinur - acido cloridrico - hydrochloric acid",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00220",
+    "sh": "anchefonur",
+    "it": "idrocarburo",
+    "en": "hydrocarbon",
+    "faukon": [],
+    "pinji": "anchefònur, da anche (idro) fonur (carburo)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00221",
+    "sh": "anchefonurkonga",
+    "it": "cherosene",
+    "en": "kerosene",
+    "faukon": [],
+    "pinji": "anchefonurkònga, da anche (idro) fonur (carburo) konga (miscela)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00222",
+    "sh": "anchemàr",
+    "it": "idrogenato",
+    "en": "hydrogenated",
+    "faukon": [],
+    "pinji": "eshan aizonu: barika abura anchemàr a jantesaton - contiene anche: olio di ricino idrogenato e lattosio - it also contains: hydrogenated castor oil and lactose",
+    "falsevion": "ancemàr",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00223",
+    "sh": "ancho",
+    "it": "idrogenazione",
+    "en": "hydrogenation",
+    "faukon": [],
+    "pinji": "paragi chudemàr al ancho okon fermenta - prodotto ottenuto mediante idrogenazione o fermentazione - product obtained from sucrose after enzymatic conversion and hydrogenation",
+    "falsevion": "àncio",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00224",
+    "sh": "andais",
+    "it": "dare",
+    "en": "to give",
+    "faukon": [],
+    "pinji": "andàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00225",
+    "sh": "andamunda",
+    "it": "elefante",
+    "en": "elephant",
+    "faukon": [],
+    "pinji": "assu satin flamayna lupatan an andamunda - c'è abbastanza caffeina per uccidere un elefante - there's enough caffeine in this to kill an elephant",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00226",
+    "sh": "andamundavaza",
+    "it": "barrito",
+    "en": "trumpeting",
+    "faukon": [],
+    "pinji": "andamundavàza, da andamunda (elefante) vaza (voce)",
+    "falsevion": "andamundavàsa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00227",
+    "sh": "andamundavazais",
+    "it": "barrire",
+    "en": "to trumpet",
+    "faukon": [],
+    "pinji": "andamundavazàis, da andamunda (elefante) vaza (voce)",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00228",
+    "sh": "andrùma",
+    "it": "atmosfera",
+    "en": "atmosphere",
+    "faukon": [],
+    "pinji": "essevin an sulon andrùma\n c'era una bella atmosfera - there was a nice atmosphere",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00229",
+    "sh": "andrùme",
+    "it": "atmosferico, dell’atmosfera",
+    "en": "atmospheric",
+    "faukon": [],
+    "pinji": "fensha un andrùme vuran - rischio di contaminazione atmosferica - risk of polluting the atmosphere",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00230",
+    "sh": "anduanais",
+    "it": "agevolare",
+    "en": "to facilitate",
+    "faukon": [],
+    "pinji": "anduanàis\n foron anduanàr - tasso agevolato - special rate",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00231",
+    "sh": "anduaneven",
+    "it": "agevolmente",
+    "en": "easily",
+    "faukon": [],
+    "pinji": "anduàneven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00232",
+    "sh": "anduàna",
+    "it": "agevolazione",
+    "en": "facilitation",
+    "faukon": [],
+    "pinji": "anduàna fizatan - agevolazione di pagamento - payment on easy  terms\n eforian anduàna - agevolazioni fiscali - tax relief\n pekùna anduàna - agevolazioni creditizie - credit facilities\n skunais anduàna - concedere agevolazioni - to give special terms",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00233",
+    "sh": "anduàne",
+    "it": "agevole",
+    "en": "easy, smooth",
+    "faukon": [],
+    "pinji": "avus fion auti sùn mel anduàne - gli ha reso più agevole il compito - it made things easier for him",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00234",
+    "sh": "ane",
+    "it": "mono",
+    "en": "mono",
+    "faukon": [],
+    "pinji": "ane-fonivizurà - monosaccaridi - monosaccharides\n telezaisur ane, i file dila fohemu, no eshan fechevu i litishàne tanni -  scegliendo mono si riduce la dimensione del file ma si elimina anche il segnale stereo - choosing mono reduces file size, but also kills the stereo signal",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00235",
+    "sh": "ane tauanka",
+    "it": "monossido",
+    "en": "monoxide",
+    "faukon": [],
+    "pinji": "àne tauànka, da ane (mono) tauanka (ossido)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00236",
+    "sh": "anefor",
+    "it": "gennaio",
+    "en": "january",
+    "faukon": [],
+    "pinji": "da an (uno) for (mese)",
+    "falsevion": "ànefor",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00237",
+    "sh": "aneshenna",
+    "it": "lunedì",
+    "en": "Monday",
+    "faukon": [],
+    "pinji": "aneshènna, da an (uno) shenna (giorno)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00238",
+    "sh": "aneven",
+    "it": "ad uno ad uno",
+    "en": "one by one",
+    "faukon": [
+      1886
+    ],
+    "pinji": "a stamatuàr ves, aneven - e vi arresterò ad uno ad uno - and I will arrest every last one of you",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00239",
+    "sh": "anfor",
+    "it": "gennaio",
+    "en": "january",
+    "faukon": [],
+    "pinji": "da an (uno) for (mese)",
+    "falsevion": "etin duz fashiùs po anfor a vinfor - chissà cosa accadrà a gennaio e febbraio - we shall see what happens in January and February",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00240",
+    "sh": "anfore",
+    "it": "gennaio, a",
+    "en": "January",
+    "faukon": [],
+    "pinji": "ànfore",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00241",
+    "sh": "angel",
+    "it": "inglese",
+    "en": "English",
+    "faukon": [],
+    "pinji": "it angel pankon - la squadra inglese - the English team\n vazan des en senemàr - andarsene_filarsela all'inglese - to take the French leave",
+    "falsevion": "ànghel",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00242",
+    "sh": "angelsàkson",
+    "it": "anglosassone",
+    "en": "Anglo-Saxon",
+    "faukon": [],
+    "pinji": "ten fion Anglekan su kristàne at angelsàkson - questa sua Inghilterra è cristiana e anglosassone - this England of his is Christian and Anglo-Saxon",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00243",
+    "sh": "anginor",
+    "it": "carciofo",
+    "en": "artichoke",
+    "faukon": [],
+    "pinji": "ànginor",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00244",
+    "sh": "angla",
+    "it": "inglese",
+    "en": "Englishman",
+    "faukon": [],
+    "pinji": "et angla - gli Inglesi - the English, English people",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00245",
+    "sh": "angle",
+    "it": "inglese",
+    "en": "English",
+    "faukon": [],
+    "pinji": "an darani angle shoràn (pub) —  un tipico pub inglese - a traditional English pub",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00246",
+    "sh": "anglemùve",
+    "it": "inglese, d'",
+    "en": "English",
+    "faukon": [],
+    "pinji": "duà gevun pèan anglemùve luvishan - potrei darti lezioni d'inglese - I could give you English lessons",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00247",
+    "sh": "anglemùvi",
+    "it": "inglese",
+    "en": "English",
+    "faukon": [
+      237
+    ],
+    "pinji": "lingua",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00248",
+    "sh": "anglèmi",
+    "it": "inglese",
+    "en": "English",
+    "faukon": [],
+    "pinji": "lingua",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00249",
+    "sh": "angol",
+    "it": "singolo",
+    "en": "single",
+    "faukon": [],
+    "pinji": "angol lonjon - singolo avvolgimento - single coil",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00250",
+    "sh": "angor",
+    "it": "capo",
+    "en": "chief",
+    "faukon": [],
+    "pinji": "persona",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00251",
+    "sh": "angor",
+    "it": "comandante",
+    "en": "boss",
+    "faukon": [],
+    "pinji": "pan i angor pezi fara fon - nell'ufficio del comandante alle sei - be in the chief's office at six p.m.",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00252",
+    "sh": "ani",
+    "it": "uno",
+    "en": "one",
+    "faukon": [
+      38,
+      87,
+      164,
+      549,
+      909,
+      940,
+      1591,
+      1897
+    ],
+    "pinji": "din suà givàl ani? - me ne dai uno? - will you give me one (of them)?",
+    "falsevion": "ani",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00253",
+    "sh": "anion",
+    "it": "monopolio",
+    "en": "monopoly",
+    "faukon": [],
+    "pinji": "ànion\n dan en shetàl i cherpene anion, tudì - tu non hai il monopolio della sofferenza, sai - you don't have a monopoly on suffering, you know",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00254",
+    "sh": "aniòna",
+    "it": "monopolizzazione",
+    "en": "monopolisation",
+    "faukon": [],
+    "pinji": "vinte san, nonsafey rute kareval ellenvatan i tuzeràne aniòna al e mel divi jama - a mio parere, occorrono decisioni radicali per contrastare la monopolizzazione del calcio da parte delle società più ricche - in my opinion, radical decisions are required to counteract the monopolisation of football by wealthy corporations",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00255",
+    "sh": "anionais",
+    "it": "monopolizzare",
+    "en": "to monopolize",
+    "faukon": [],
+    "pinji": "anionàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00256",
+    "sh": "anioner",
+    "it": "monopolista",
+    "en": "monopolist",
+    "faukon": [],
+    "pinji": "persavatan tove chusson, tove anioner tamerion - per identificare ogni tentacolo, ogni compagnia monopolista - to identify each tentacle, each monopolist troupe",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00257",
+    "sh": "anja",
+    "it": "tranquillità",
+    "en": "tranquillity",
+    "faukon": [],
+    "pinji": "fin vichus gi tuan anja - gli rispose con molta tranquillità - she replied to him very calmly",
+    "falsevion": "àngia",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00258",
+    "sh": "anjais",
+    "it": "calmare",
+    "en": "to calm down",
+    "faukon": [
+      1349
+    ],
+    "pinji": "anjàis",
+    "falsevion": "angiàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00259",
+    "sh": "anjais",
+    "it": "tranquillizzare",
+    "en": "to reassure",
+    "faukon": [],
+    "pinji": "anjàis",
+    "falsevion": "angiàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00260",
+    "sh": "anje",
+    "it": "calmo",
+    "en": "calm",
+    "faukon": [
+      1171
+    ],
+    "pinji": "anje - sangue freddo - sang-froid\n mais anje - avere sangue freddo - to stay calm",
+    "falsevion": "ànge",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00261",
+    "sh": "anje",
+    "it": "tranquillo",
+    "en": "calm",
+    "faukon": [
+      480,
+      723,
+      1356
+    ],
+    "pinji": "i derian as anje - il mare è tranquillo - the sea is calm",
+    "falsevion": "ànge",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00262",
+    "sh": "anjebais",
+    "it": "rilassare",
+    "en": "to relax",
+    "faukon": [],
+    "pinji": "anjebàis",
+    "falsevion": "angebàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00263",
+    "sh": "anjebur",
+    "it": "rilassamento",
+    "en": "relaxation",
+    "faukon": [],
+    "pinji": "ànjebur",
+    "falsevion": "àngebur",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00264",
+    "sh": "anjefais",
+    "it": "placare",
+    "en": "to placate",
+    "faukon": [],
+    "pinji": "anjefàis",
+    "falsevion": "angefàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00265",
+    "sh": "anjegon",
+    "it": "saldatura",
+    "en": "welding",
+    "faukon": [],
+    "pinji": "ànjegon",
+    "falsevion": "àngegon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00266",
+    "sh": "anjegonais",
+    "it": "saldare",
+    "en": "to weld",
+    "faukon": [],
+    "pinji": "anjegonàis",
+    "falsevion": "angegonàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00267",
+    "sh": "anjegòna",
+    "it": "saldatrice",
+    "en": "welder",
+    "faukon": [],
+    "pinji": "dugan anjegòna - saldatrice ad arco - arc welder",
+    "falsevion": "angegòna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00268",
+    "sh": "anjegòner",
+    "it": "saldatore",
+    "en": "soldering iron",
+    "faukon": [],
+    "pinji": "nonsay i anjegòner - mi serve il saldatore - I need to borrow the soldering iron",
+    "falsevion": "angegòner",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00269",
+    "sh": "anjer",
+    "it": "calmante",
+    "en": "painkiller",
+    "faukon": [],
+    "pinji": "mo, aute, fin geviàr an anjer - ora però gli daremo un calmante - now, however, we will give him a sedative",
+    "falsevion": "ànger",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00270",
+    "sh": "anjer",
+    "it": "tranquillante",
+    "en": "tranquillizer",
+    "faukon": [],
+    "pinji": "i saigon gol duà hay gevàr an satin sile anjer - l'ultima volta ti ho dato un tranquillante abbastanza forte - last time I gave you a fairly strong tranquilliser",
+    "falsevion": "ànger",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00271",
+    "sh": "anjevais",
+    "it": "calmarsi",
+    "en": "to calm down",
+    "faukon": [],
+    "pinji": "anjevàis",
+    "falsevion": "angevàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00272",
+    "sh": "anjeven",
+    "it": "tranquillamente",
+    "en": "peacefully",
+    "faukon": [],
+    "pinji": "ànjeven",
+    "falsevion": "àngeven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00273",
+    "sh": "anji",
+    "it": "calma",
+    "en": "quietness",
+    "faukon": [],
+    "pinji": "as an anji shenna val i fan - è un giorno di calma nel negozio - it's a quiet day in the shop\n on tomì i kanari aika - fai con calma - take your time",
+    "falsevion": "àngi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00274",
+    "sh": "anjon",
+    "it": "placido",
+    "en": "placid",
+    "faukon": [],
+    "pinji": "i anjon Don, vinti banti - il placido Don, seconda parte - Quiet flows the Don, Part Two",
+    "falsevion": "àngion",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00275",
+    "sh": "anjoneven",
+    "it": "placidamente",
+    "en": "peacefully",
+    "faukon": [],
+    "pinji": "anjòneven",
+    "falsevion": "àngion",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00276",
+    "sh": "anjur",
+    "it": "calmata",
+    "en": "settle down",
+    "faukon": [],
+    "pinji": "ves vin on gevun dèin an anjur pon chani - voi due dovreste darvi una calmata per un po' - you both should take it down a notch for a while",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00277",
+    "sh": "anka",
+    "it": "vita",
+    "en": "life",
+    "faukon": [
+      105,
+      651,
+      1010,
+      1168,
+      1335,
+      1515,
+      1599,
+      1666,
+      1898
+    ],
+    "pinji": "menais i anka - perdere la vita - to lose one's life",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00278",
+    "sh": "ankais",
+    "it": "vivere",
+    "en": "to live",
+    "faukon": [
+      539,
+      694,
+      943,
+      1063,
+      1188,
+      1340,
+      1561,
+      1574,
+      1599,
+      1603,
+      1765,
+      1873,
+      1884
+    ],
+    "pinji": "ankàis\n shetais i juba ankatan - avere il sufficiente per vivere - to have enough to live on",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00279",
+    "sh": "ankalinda",
+    "it": "biologia",
+    "en": "biology",
+    "faukon": [],
+    "pinji": "as an ankalinda seberian - è un professore di biologia - he's a professor of biology",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00280",
+    "sh": "ankalinde",
+    "it": "biologico",
+    "en": "biological, organic",
+    "faukon": [],
+    "pinji": "ankalinde sul - guerra biologica - biological warfare",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00281",
+    "sh": "ankalinder",
+    "it": "biologo",
+    "en": "bilogist",
+    "faukon": [],
+    "pinji": "senè, saman paris su deri ankalinder - vedete, mio padre è biologo marino - see, my dad's a marine biologist",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00282",
+    "sh": "ankamìna",
+    "it": "vitamina",
+    "en": "vitamin",
+    "faukon": [],
+    "pinji": "no aizonu ankamìna E, an pione peltauanker - ma contiene vitamina E, un potente antiossidante - but it contains vitamin E, a powerful antioxidant",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00283",
+    "sh": "anke",
+    "it": "vita, di",
+    "en": "life, of",
+    "faukon": [
+      646
+    ],
+    "pinji": "she anke manna - centri vitali - vital organs",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00284",
+    "sh": "ankeklon",
+    "it": "biografia",
+    "en": "biography",
+    "faukon": [],
+    "pinji": "ànkeklon, da anke (di vita) klon (racconto)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00285",
+    "sh": "anker",
+    "it": "vivente",
+    "en": "living",
+    "faukon": [
+      708
+    ],
+    "pinji": "et anker - i viventi - the living",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00286",
+    "sh": "ankon",
+    "it": "vivo",
+    "en": "alive",
+    "faukon": [],
+    "pinji": "i sakana sevin nuva ankon - il pesce era ancora vivo - the fish was still alive",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00287",
+    "sh": "ankunna",
+    "it": "attributo",
+    "en": "attribute",
+    "faukon": [],
+    "pinji": "ankùnna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00288",
+    "sh": "ankunnais",
+    "it": "attribuire",
+    "en": "to attribute",
+    "faukon": [],
+    "pinji": "ankunnàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00289",
+    "sh": "ankunni",
+    "it": "attribuzione",
+    "en": "attribution",
+    "faukon": [],
+    "pinji": "ankùnni",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00290",
+    "sh": "ankunpor",
+    "it": "vivibile",
+    "en": "livable",
+    "faukon": [],
+    "pinji": "ankùnpor",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00291",
+    "sh": "ankunpora",
+    "it": "vivibilità",
+    "en": "liveability",
+    "faukon": [],
+    "pinji": "ankùnpora",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00292",
+    "sh": "ankùn",
+    "it": "evviva",
+    "en": "long live",
+    "faukon": [],
+    "pinji": "ankùn i laber! - viva il re! - long live the king!",
+    "falsevion": "",
+    "grammarTypes": [
+      "esc"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00293",
+    "sh": "ankùn",
+    "it": "viva",
+    "en": "long live",
+    "faukon": [],
+    "pinji": "ankùn e frentanà! - viva gli sposi! - to the bride and groom!",
+    "falsevion": "",
+    "grammarTypes": [
+      "esc"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00294",
+    "sh": "annais",
+    "it": "unire",
+    "en": "to unite",
+    "faukon": [],
+    "pinji": "annàis",
+    "falsevion": "annàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00295",
+    "sh": "annarkune",
+    "it": "americano",
+    "en": "American",
+    "faukon": [],
+    "pinji": "annarkùne",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00296",
+    "sh": "annarkune",
+    "it": "statunitense",
+    "en": "United States",
+    "faukon": [],
+    "pinji": "annarkùne",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00297",
+    "sh": "Annarkunia",
+    "it": "America_Stati Uniti",
+    "en": "America_USA",
+    "faukon": [
+      1713
+    ],
+    "pinji": "annarkùnia",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00298",
+    "sh": "annarkunian",
+    "it": "americano",
+    "en": "American",
+    "faukon": [],
+    "pinji": "annarkùnian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00299",
+    "sh": "anne",
+    "it": "io",
+    "en": "I",
+    "faukon": [
+      988,
+      1226,
+      1397
+    ],
+    "pinji": "anne say - io sono - I am\n anne funsày - io sto facendo - I am doing\n anne seva - io ero - I was\n anne suy - io fui - I was\n anne suàr - io sarò - I'll be\n anne sèan - io sarei - I would be\n anne seànna - (che) io sia - (that) I am",
+    "falsevion": "",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00300",
+    "sh": "anni",
+    "it": "unità",
+    "en": "unit",
+    "faukon": [],
+    "pinji": "an vati maur keban i buràni anni - un passo avanti verso l'uinone europea - a step towards European unity",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00301",
+    "sh": "annifais",
+    "it": "unificare",
+    "en": "to unify",
+    "faukon": [],
+    "pinji": "annifàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00302",
+    "sh": "annifon",
+    "it": "unificazione",
+    "en": "unification",
+    "faukon": [],
+    "pinji": "ànnifon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00303",
+    "sh": "annon",
+    "it": "unione",
+    "en": "union",
+    "faukon": [],
+    "pinji": "it annon fu i silon - l'unione fa la forza - strength through unity",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00304",
+    "sh": "anò",
+    "it": "do",
+    "en": "C",
+    "faukon": [],
+    "pinji": "chendòri pahan - nota musicale - musical note",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00305",
+    "sh": "anshin",
+    "it": "sollievo",
+    "en": "relief",
+    "faukon": [],
+    "pinji": "gi saman sunde anshin - con mio grande sollievo - to my great relief",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00306",
+    "sh": "anshine",
+    "it": "sollievo, di",
+    "en": "relief, of",
+    "faukon": [
+      28
+    ],
+    "pinji": "ànshine",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00307",
+    "sh": "Antar",
+    "it": "Antar",
+    "en": "Antar",
+    "faukon": [
+      199
+    ],
+    "pinji": "nome maschile - male name",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00308",
+    "sh": "Antaral",
+    "it": "figlio di Antar",
+    "en": "Antar, son of",
+    "faukon": [],
+    "pinji": "àntaral",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00309",
+    "sh": "antauayma",
+    "it": "automobilismo",
+    "en": "motoring",
+    "faukon": [],
+    "pinji": "antauàyma",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00310",
+    "sh": "antauayman",
+    "it": "automobilista",
+    "en": "motorist",
+    "faukon": [],
+    "pinji": "antauàyman",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00311",
+    "sh": "antauàizon",
+    "it": "box per auto",
+    "en": "garage",
+    "faukon": [],
+    "pinji": "hàl vuzàr i kurùma pan i antauàizon? - hai messo la macchina in garage? - have you put the car in the garage?",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00312",
+    "sh": "antàua",
+    "it": "auto",
+    "en": "car",
+    "faukon": [],
+    "pinji": "hay rufàr i antàua u i kamilerian - ho lasciato l'auto al parcheggiatore - I left my car with the valet",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00313",
+    "sh": "antàuer",
+    "it": "automobilista",
+    "en": "driver",
+    "faukon": [],
+    "pinji": "hey teikemàr al an everni antàuer - sono stati travolti da un automobilista ubriaco - they were hit by a drunk driver",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00314",
+    "sh": "Antel",
+    "it": "Antel",
+    "en": "Antel",
+    "faukon": [],
+    "pinji": "nome femminile - female name",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00315",
+    "sh": "antenna",
+    "it": "antenna",
+    "en": "aerial",
+    "faukon": [],
+    "pinji": "akuàne antenna - antenna satellitare - satellite aerial",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00316",
+    "sh": "Anthamil",
+    "it": "Anthamil",
+    "en": "Anthamil",
+    "faukon": [],
+    "pinji": "ànthamìl, nome femminile - female name",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00317",
+    "sh": "Anthàres",
+    "it": "Anthares",
+    "en": "Anthares",
+    "faukon": [],
+    "pinji": "nome femminile - female name",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00318",
+    "sh": "Anthàris",
+    "it": "Antharis",
+    "en": "Antharis",
+    "faukon": [],
+    "pinji": "nome maschile - male name",
+    "falsevion": "",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00319",
+    "sh": "anti",
+    "it": "primo",
+    "en": "first",
+    "faukon": [
+      75,
+      193,
+      416,
+      1487,
+      1652,
+      1678,
+      1878
+    ],
+    "pinji": "al i anti doin i saigon fol - dalla prima all'ultima pagina - from beginning to end",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg",
+      "num"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00320",
+    "sh": "anti daijin",
+    "it": "primo ministro",
+    "en": "prime minister",
+    "faukon": [],
+    "pinji": "ànti dàijin\n i anti daijin pocheku an shennùza -  il primo ministro attende un aggiornamento - the prime minister’s waiting for an update",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00321",
+    "sh": "anti pomoshe (antàua)",
+    "it": "autoambulanza",
+    "en": "ambulance",
+    "faukon": [
+      193,
+      343
+    ],
+    "pinji": "nonsay an anti pomoshe (antàua) - ho bisogno di un'autoambulanza - I need an ambulance",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00322",
+    "sh": "anti pomoshe kurùma",
+    "it": "autoambulanza",
+    "en": "ambulance",
+    "faukon": [],
+    "pinji": "keman vidu, i anti pomoshe hu shetàr she mondàn - a quanto pare, l'autoambulanza ha avuto problemi - apparently, the ambulance had problems",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00323",
+    "sh": "anti tazi",
+    "it": "serie A",
+    "en": "first division",
+    "faukon": [],
+    "pinji": "vauteshegàr pan anti tazi - benvenuto in serie A - welcome to the big leagues",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00324",
+    "sh": "antinoma",
+    "it": "aperitivo",
+    "en": "apéritif",
+    "faukon": [
+      1355
+    ],
+    "pinji": "antinòma",
+    "falsevion": "antinòma",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00325",
+    "sh": "antiseni",
+    "it": "previsione",
+    "en": "forecast",
+    "faukon": [],
+    "pinji": "antisèni",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00326",
+    "sh": "antishà",
+    "it": "primo del mese",
+    "en": "first of the month",
+    "faukon": [],
+    "pinji": "i bainekser sanpen shubu val antishà - lo squartatore attacca sempre il primo del mese - Ripper's pattern is to attack the first of the month",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00327",
+    "sh": "antishenna",
+    "it": "capodanno",
+    "en": "New Year's Day",
+    "faukon": [],
+    "pinji": "antishènna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00328",
+    "sh": "antitaban",
+    "it": "antipasto",
+    "en": "hors d'oeuvre",
+    "faukon": [],
+    "pinji": "antitàban",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00329",
+    "sh": "antur",
+    "it": "mese, un",
+    "en": "month, a",
+    "faukon": [],
+    "pinji": "pochekun paune, antur vatu skor - possiamo aspettare, un mese passa presto - we can wait, a month will be over in no time",
+    "falsevion": "àntur",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00330",
+    "sh": "anture",
+    "it": "mese, di un",
+    "en": "monthly",
+    "faukon": [],
+    "pinji": "an anture chauka - un bambino di un mese - a one-month-old baby",
+    "falsevion": "ànture",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00331",
+    "sh": "anurduna",
+    "it": "monarchia",
+    "en": "monarchy",
+    "faukon": [],
+    "pinji": "anurdùna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00332",
+    "sh": "anviguan",
+    "it": "participio",
+    "en": "participle",
+    "faukon": [],
+    "pinji": "ànviguan\n bemùtan anviguan - participio presente - present participle",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00333",
+    "sh": "apasmàra",
+    "it": "epilessia",
+    "en": "epilepsy",
+    "faukon": [],
+    "pinji": "vulain, e shokon mutey apasmàra - comunque, i sintomi indicano epilessia - by the way, the symptoms are of epilepsy",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00334",
+    "sh": "apasmàre",
+    "it": "epilettico",
+    "en": "epileptic",
+    "faukon": [],
+    "pinji": "apasmàre veji - crisi epilettica - epileptic fit",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00335",
+    "sh": "apentais",
+    "it": "aprire",
+    "en": "to open",
+    "faukon": [
+      91,
+      411,
+      729,
+      1216,
+      1457,
+      1669,
+      1702,
+      1712
+    ],
+    "pinji": "apentàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00336",
+    "sh": "apenteven",
+    "it": "apertamente",
+    "en": "openly",
+    "faukon": [],
+    "pinji": "apènteven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00337",
+    "sh": "apènta",
+    "it": "apertura",
+    "en": "opening",
+    "faukon": [],
+    "pinji": "apènta faràikon - orario di apertura - opening times",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00338",
+    "sh": "apènte",
+    "it": "aperto",
+    "en": "open",
+    "faukon": [
+      486
+    ],
+    "pinji": "hàl rufàr i mona apente - hai lasciato la porta aperta - you've left the door open",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00339",
+    "sh": "aplonais",
+    "it": "distendere",
+    "en": "to stretch",
+    "faukon": [],
+    "pinji": "aplonàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00340",
+    "sh": "aplòna",
+    "it": "distesa",
+    "en": "expanse",
+    "faukon": [],
+    "pinji": "i derian aplòna - la distesa del mare - the expanse of the sea",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00341",
+    "sh": "aplòne",
+    "it": "disteso",
+    "en": "stretched out",
+    "faukon": [],
+    "pinji": "sevin aplòne shar i nedokon - era distesa sul letto - she was lying on the bed",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00342",
+    "sh": "apodian",
+    "it": "efficiente",
+    "en": "efficient, effective",
+    "faukon": [],
+    "pinji": "àpodian",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00343",
+    "sh": "apodion",
+    "it": "efficienza",
+    "en": "efficiency",
+    "faukon": [],
+    "pinji": "àpodion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00344",
+    "sh": "apollonarion",
+    "it": "sala dell’oratorio",
+    "en": "Parish Hall",
+    "faukon": [],
+    "pinji": "apollonàrion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00345",
+    "sh": "apollòne",
+    "it": "oratorio",
+    "en": "oratory",
+    "faukon": [],
+    "pinji": "an apollòne as an kristàna arion tanomatan, al latain orare, tanomais - un oratorio è una stanza cristiana per pregare, dal latino orare, pregare - An oratory is a Christian room for prayer, from the Latin orare, to pray",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00346",
+    "sh": "apollòni",
+    "it": "oratore",
+    "en": "orator",
+    "faukon": [],
+    "pinji": "mo vataune sho u tainishe apollòni - ora passiamo al prossimo oratore - now let us move on to the next speaker",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00347",
+    "sh": "apollònia",
+    "it": "oratoria",
+    "en": "oratory",
+    "faukon": [],
+    "pinji": "en shetay i mahari un apollònia - non possiedo il dono dell’oratoria - I have no gift for oratory",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00348",
+    "sh": "apollònion",
+    "it": "orazione",
+    "en": "oration, speech, prayer",
+    "faukon": [],
+    "pinji": "shutine apollònion - orazione funebre - funeral oration",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00349",
+    "sh": "apon",
+    "it": "presso",
+    "en": "near(by)",
+    "faukon": [],
+    "pinji": "mevin apon i panjar - stava presso la finestra - she was standing near the window",
+    "falsevion": "",
+    "grammarTypes": [
+      "pre",
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00350",
+    "sh": "aprinvel",
+    "it": "patrimonio",
+    "en": "heritage",
+    "faukon": [],
+    "pinji": "àprinvel",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00351",
+    "sh": "aprinvèle",
+    "it": "patrimoniale",
+    "en": "patrimonial",
+    "faukon": [],
+    "pinji": "aprinvèle facha - rendita patrimoniale - income from property\n aprinvèle foranna - imposta patrimoniale - property tax\n aprinvèle giston - stato patrimoniale - balance sheet",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00352",
+    "sh": "arabian",
+    "it": "arabo",
+    "en": "Arab",
+    "faukon": [],
+    "pinji": "àrabian",
+    "falsevion": "àrabian",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00353",
+    "sh": "aramais",
+    "it": "pianificare",
+    "en": "to plan",
+    "faukon": [],
+    "pinji": "aramàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00354",
+    "sh": "arasais",
+    "it": "contendere",
+    "en": "to contend",
+    "faukon": [],
+    "pinji": "arasàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00355",
+    "sh": "aràmi",
+    "it": "piano",
+    "en": "plan",
+    "faukon": [],
+    "pinji": "banne akkùza aràmi - piano d'azione intermedio - mid-term action plan\n senta aràmi - piano di battaglia - battle plan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00356",
+    "sh": "aràson",
+    "it": "contesa",
+    "en": "dispute",
+    "faukon": [],
+    "pinji": "morìna aràson - contesa territoriale - land dispute",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00357",
+    "sh": "arbuz",
+    "it": "anguria",
+    "en": "watermelon",
+    "faukon": [],
+    "pinji": "shura ",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00358",
+    "sh": "archais",
+    "it": "raggiungere",
+    "en": "to reach",
+    "faukon": [
+      1745,
+      1801
+    ],
+    "pinji": "archàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00359",
+    "sh": "archi",
+    "it": "raggiungimento",
+    "en": "achievement",
+    "faukon": [],
+    "pinji": "fion tutan kanshin as it archi un i metelon - il suo unico interesse è il raggiungimento della pace - his only interest is in achieving peace",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00360",
+    "sh": "archivais",
+    "it": "acquisire",
+    "en": "to accomplish",
+    "faukon": [],
+    "pinji": "su kanari bakais ferasan tuan aika archivatan miki - è necessario lavorare sodo molto tempo per acquisire destrezza - hard work over time to accomplish skill",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00361",
+    "sh": "ardi",
+    "it": "acino",
+    "en": "grape",
+    "faukon": [],
+    "pinji": "gro e dila un an ardi - circa le dimensioni di un acino - it's about the size of a grape",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00362",
+    "sh": "arianna",
+    "it": "finanza",
+    "en": "finance",
+    "faukon": [],
+    "pinji": "ariànna\n arianna daijin - Ministro delle finanze - Minister of Finance\n takàn arianna - alta finanza - high finance",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00363",
+    "sh": "ariannais",
+    "it": "finanziare",
+    "en": "to finance",
+    "faukon": [],
+    "pinji": "ariannàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00364",
+    "sh": "ariannas",
+    "it": "finanziere",
+    "en": "financier",
+    "faukon": [],
+    "pinji": "ariànnas\n fion paris as an ariannas val i City - suo padre è un finanziere nella City - his father's a financier in the City",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00365",
+    "sh": "arianne",
+    "it": "di finanza",
+    "en": "finance",
+    "faukon": [],
+    "pinji": "ariànne",
+    "falsevion": "ariànne",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00366",
+    "sh": "arianni",
+    "it": "finanziere",
+    "en": "customs officer",
+    "faukon": [],
+    "pinji": "ariànni",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00367",
+    "sh": "arin",
+    "it": "tenda (campeggio)",
+    "en": "tent",
+    "faukon": [],
+    "pinji": "panvuzais e arin - piantare le tende - to pitch one’s tent (to settle down)\n su fara jamatan e arin - è ora di levare le tende - it’s time to hit the trail (pack up and go)\n tauàni arin - tenda ad ossigeno - oxigen tent",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00368",
+    "sh": "arion",
+    "it": "camera",
+    "en": "room",
+    "faukon": [
+      322,
+      323,
+      324,
+      329,
+      334,
+      1110,
+      1115,
+      1444
+    ],
+    "pinji": "àrion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00369",
+    "sh": "arion",
+    "it": "stanza_sala",
+    "en": "room_hall",
+    "faukon": [
+      17,
+      1120
+    ],
+    "pinji": "àrion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00370",
+    "sh": "arion",
+    "it": "locale",
+    "en": "club",
+    "faukon": [],
+    "pinji": "àrion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00371",
+    "sh": "arionètan",
+    "it": "cabina",
+    "en": "cabin",
+    "faukon": [],
+    "pinji": "arionètan\n diòre arionètan - cabina telefonica - phone box\n vibore arionètan - cabina elettorale - polling box",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00372",
+    "sh": "arka",
+    "it": "arca",
+    "en": "ark",
+    "faukon": [
+      755
+    ],
+    "pinji": "Noah arka - arca di Noè - Noah's Ark",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00373",
+    "sh": "armezhais",
+    "it": "economizzare",
+    "en": "to save",
+    "faukon": [],
+    "pinji": "armezhàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00374",
+    "sh": "armezhan",
+    "it": "economico",
+    "en": "economic",
+    "faukon": [
+      505,
+      1910
+    ],
+    "pinji": "àrmezhan",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00375",
+    "sh": "armezheven",
+    "it": "economicamente",
+    "en": "economically",
+    "faukon": [],
+    "pinji": "armèzheven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00376",
+    "sh": "armèzha",
+    "it": "economia",
+    "en": "economy",
+    "faukon": [],
+    "pinji": "armèzha",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00377",
+    "sh": "armèzhe",
+    "it": "economia, dell'",
+    "en": "of the economy, economic",
+    "faukon": [],
+    "pinji": "armèzhe nera - crescita dell'economia - economic growth",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00378",
+    "sh": "armezhor",
+    "it": "economista",
+    "en": "economist",
+    "faukon": [],
+    "pinji": "armezhor",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00379",
+    "sh": "arna",
+    "it": "ombra",
+    "en": "shadow",
+    "faukon": [
+      1790
+    ],
+    "pinji": "raude she arna - ombre rosse - red shadows (stagecoach)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00380",
+    "sh": "arnakama",
+    "it": "ombroso",
+    "en": "shadowy",
+    "faukon": [],
+    "pinji": "arnakàma, da arna (ombra) kama (pieno di)",
+    "falsevion": "arnakàma",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00381",
+    "sh": "arukan",
+    "it": "orca l’oca!",
+    "en": "blimey",
+    "faukon": [],
+    "pinji": "àrukan",
+    "falsevion": "àrukan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00382",
+    "sh": "as",
+    "it": "è",
+    "en": "is",
+    "faukon": [
+      106,
+      909,
+      1272,
+      1273,
+      1317,
+      1330,
+      1337,
+      1370,
+      1371,
+      1376,
+      1389,
+      1431,
+      1474,
+      1489,
+      1493,
+      1513,
+      1526,
+      1532,
+      1546,
+      1552,
+      1564,
+      1585,
+      1586,
+      1591,
+      1592,
+      1641,
+      1643,
+      1648,
+      1657,
+      1676,
+      1737,
+      1794,
+      1808,
+      1817,
+      1835,
+      1858,
+      1866,
+      1868,
+      1902,
+      1904
+    ],
+    "pinji": "su duan sevatan - è difficile a dirsi - (it's) hard to tell",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00383",
+    "sh": "asàri",
+    "it": "vongola",
+    "en": "clam",
+    "faukon": [],
+    "pinji": "hàl tabàr an pelvaute asàri? - hai mangiato una vongola cattiva? - did you get a bad scallop?",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00384",
+    "sh": "ashan",
+    "it": "piedi",
+    "en": "feet",
+    "faukon": [],
+    "pinji": "fin mochun dàl e ashan dune sekay - devi tenergli i piedi mentre taglio - you get to hold his feet while I cut",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00385",
+    "sh": "ashatavazais",
+    "it": "starnazzare",
+    "en": "to sqwack",
+    "faukon": [],
+    "pinji": "ashatavazàis, da ashàta (anatra) vaza (voce)",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00386",
+    "sh": "ashàta",
+    "it": "anatra",
+    "en": "duck",
+    "faukon": [],
+    "pinji": "flani ashàta - anatra all'arancia - duck with orange sauce",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00387",
+    "sh": "ashe",
+    "it": "piedi, a",
+    "en": "walking, on foot",
+    "faukon": [
+      1648
+    ],
+    "pinji": "melvauti rufais sen kin at ashe flainvais - meglio lasciarli qui e proseguire a piedi - then we'd best leave them here and carry on, on foot",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00388",
+    "sh": "asheven",
+    "it": "piedi, a",
+    "en": "foot, on",
+    "faukon": [],
+    "pinji": "àsheven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00389",
+    "sh": "ashi",
+    "it": "piede",
+    "en": "foot",
+    "faukon": [
+      74,
+      699,
+      789
+    ],
+    "pinji": "ashi nali - unghia del piede - toenail\n vais gi e tauankonvìne ashi - andare con i piedi di piombo - to tread carefully",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00390",
+    "sh": "ashifion",
+    "it": "pedata",
+    "en": "kick",
+    "faukon": [],
+    "pinji": "àshifion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00391",
+    "sh": "ashikubi",
+    "it": "caviglia",
+    "en": "ankle",
+    "faukon": [],
+    "pinji": "ashikùbi, da ashi (piede) kubi (collo)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00392",
+    "sh": "ashirais",
+    "it": "correre",
+    "en": "to run",
+    "faukon": [
+      1680
+    ],
+    "pinji": "ashiràis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00393",
+    "sh": "ashiresian",
+    "it": "corridore professionista",
+    "en": "professional runner",
+    "faukon": [],
+    "pinji": "ashìresian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00394",
+    "sh": "ashitakais",
+    "it": "alzarsi in piedi",
+    "en": "to stand up",
+    "faukon": [
+      1020,
+      1468
+    ],
+    "pinji": "ashitakàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00395",
+    "sh": "ashivais",
+    "it": "andare a piedi",
+    "en": "to walk",
+    "faukon": [],
+    "pinji": "ashivàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00396",
+    "sh": "ashiventais",
+    "it": "venire a piedi",
+    "en": "to come on foot",
+    "faukon": [],
+    "pinji": "ashiventàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00397",
+    "sh": "ashìba",
+    "it": "impalcatura_ponteggio",
+    "en": "scaffold",
+    "faukon": [
+      1744,
+      1745
+    ],
+    "pinji": "ani kerus al an ashìba at on frantus i kubi - uno cadde da un'impalcatura e si ruppe il collo - another fell from a scaffold and broke his neck",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00398",
+    "sh": "ashìra",
+    "it": "corsa",
+    "en": "race",
+    "faukon": [
+      961
+    ],
+    "pinji": "kì it ashìra - inizia la corsa - start the race",
+    "falsevion": "ashìra",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00399",
+    "sh": "ashìras",
+    "it": "corridore",
+    "en": "runner",
+    "faukon": [],
+    "pinji": "ashìres_ashiris - corridore - runner",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00400",
+    "sh": "ashìve",
+    "it": "podalico",
+    "en": "breech",
+    "faukon": [],
+    "pinji": "ashìve rodina - parto podalico - breech delivery",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00401",
+    "sh": "ashìvion",
+    "it": "andata",
+    "en": "outward journey",
+    "faukon": [
+      950,
+      952
+    ],
+    "pinji": "a piedi\n girone di andata - first half of the season",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00402",
+    "sh": "ashon",
+    "it": "piedi, in",
+    "en": "standing",
+    "faukon": [
+      1580
+    ],
+    "pinji": "ven ashon chare i fimeridon - quello in piedi vicino all'edicola - he's standing right next to the newsstand",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00403",
+    "sh": "asìlan",
+    "it": "altare",
+    "en": "altar",
+    "faukon": [],
+    "pinji": "melsunde asìlan - altare maggiore - high altar",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00404",
+    "sh": "aska",
+    "it": "vaso",
+    "en": "vase",
+    "faukon": [],
+    "pinji": "aska fan - negozio di vasi - pottery shop\n Pandora aska - vaso di Pandora - Pandora's box",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00405",
+    "sh": "askèta",
+    "it": "vasetto",
+    "en": "jar",
+    "faukon": [],
+    "pinji": "ven as i saigon pudin askèta - quello è l'ultimo vasetto di budino - that is the last pudding cup ",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00406",
+    "sh": "assais",
+    "it": "esserci",
+    "en": "there's",
+    "faukon": [
+      3,
+      38,
+      61,
+      87,
+      134,
+      191,
+      319,
+      340,
+      552,
+      839,
+      1002,
+      1293,
+      1444,
+      1467,
+      1469,
+      1491,
+      1550,
+      1606,
+      1702,
+      1706,
+      1739,
+      1744,
+      1749,
+      1774,
+      1801,
+      1851
+    ],
+    "pinji": "assàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00407",
+    "sh": "assuan",
+    "it": "spesso (agg.)",
+    "en": "thick",
+    "faukon": [],
+    "pinji": "àssuan",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00408",
+    "sh": "assuàni",
+    "it": "spessore",
+    "en": "thickness",
+    "faukon": [],
+    "pinji": "su vinkon estimin val assuàni - ha uno spessore di 20 cm - it is 20 cm thick",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00409",
+    "sh": "astinòmi",
+    "it": "questurino",
+    "en": "cop",
+    "faukon": [],
+    "pinji": "shine fayoner, astinòmi - piccolo funzionario, questurino - you petty_small clerk, copper_policeman",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00410",
+    "sh": "astinòmia",
+    "it": "questura",
+    "en": "police force_headquarters",
+    "faukon": [],
+    "pinji": "say al i astinòmia - sono della questura - I'm from police headquarters",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00411",
+    "sh": "astinòmian",
+    "it": "questore",
+    "en": "chief of police",
+    "faukon": [],
+    "pinji": "kueme astinòmian - in qualità di questore - as a quaestor",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00412",
+    "sh": "astion",
+    "it": "burro",
+    "en": "butter",
+    "faukon": [
+      1826
+    ],
+    "pinji": "àstion",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00413",
+    "sh": "astuàri",
+    "it": "istituto",
+    "en": "institute, department",
+    "faukon": [],
+    "pinji": "sulion astuàri - istituto di bellezza - beauty salon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00414",
+    "sh": "at",
+    "it": "e",
+    "en": "and",
+    "faukon": [],
+    "pinji": "dan at an dion - tu e un altro - you and another one",
+    "falsevion": "",
+    "grammarTypes": [
+      "con"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00415",
+    "sh": "Atalàne (tomo derian)",
+    "it": "atlantico",
+    "en": "Atlantic",
+    "faukon": [],
+    "pinji": "atalàne vatàron - la traversata dell'Atlantico - the crossing of the Atlantic",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00416",
+    "sh": "atamàchur",
+    "it": "mal di testa",
+    "en": "head ache",
+    "faukon": [],
+    "pinji": "atamàchur",
+    "falsevion": "atàma",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00417",
+    "sh": "atamin",
+    "it": "capolino",
+    "en": "peeping out",
+    "faukon": [],
+    "pinji": "àtamin",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00418",
+    "sh": "atamivais",
+    "it": "incapucciare",
+    "en": "to put a hood on",
+    "faukon": [],
+    "pinji": "atamivàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00419",
+    "sh": "atamivàr",
+    "it": "incapucciato",
+    "en": "Hood",
+    "faukon": [],
+    "pinji": "che si è",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00420",
+    "sh": "atamivemàr",
+    "it": "incapucciato",
+    "en": "hooded",
+    "faukon": [],
+    "pinji": "che è stato",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00421",
+    "sh": "atamìcha",
+    "it": "cappuccetto",
+    "en": "little riding hood",
+    "faukon": [],
+    "pinji": "raude atamìcha - cappuccetto rosso - little riding hood",
+    "falsevion": "atamìcia",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00422",
+    "sh": "atàma",
+    "it": "testa",
+    "en": "head",
+    "faukon": [
+      547,
+      1097,
+      1481,
+      1525
+    ],
+    "pinji": "as an karoni atàma - è una testa vuota - he’s an empty headed person\n atàma vuri - colpo di testa - header\n on getay i atama karoni - mi sento la testa vuota - my mind feels a complete blank",
+    "falsevion": "atàma",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00423",
+    "sh": "atàme",
+    "it": "testa, di",
+    "en": "head",
+    "faukon": [],
+    "pinji": "atàme chervian - mal di testa - head ache",
+    "falsevion": "atàme",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00424",
+    "sh": "atàmi",
+    "it": "cappuccio",
+    "en": "hood",
+    "faukon": [],
+    "pinji": "kimay an atàmi - indosso un cappuccio - I wear a hood",
+    "falsevion": "atàmi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00425",
+    "sh": "ate",
+    "it": "chiocciola",
+    "en": "at",
+    "faukon": [],
+    "pinji": "ate fen com - chiocciola punto com - at dot com",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00426",
+    "sh": "atèshan",
+    "it": "eppure",
+    "en": "and yet",
+    "faukon": [
+      1028
+    ],
+    "pinji": "vidu enpunpor, atèshan su jende - sembra impossibile, eppure è vero - it seems impossible, and yet it's true",
+    "falsevion": "atèshan",
+    "grammarTypes": [
+      "con"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00427",
+    "sh": "athinasar",
+    "it": "ateniese",
+    "en": "Athenian",
+    "faukon": [],
+    "pinji": "athìnasar",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00428",
+    "sh": "athìne",
+    "it": "ateniese",
+    "en": "Athenian",
+    "faukon": [],
+    "pinji": "tan, as an athìne taishon - sì, è un generale ateniese - yes, he is an Athenian general",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00429",
+    "sh": "atramènton",
+    "it": "inchiostro",
+    "en": "ink",
+    "faukon": [],
+    "pinji": "atramènton vancha shupper - stampante a getto d'inchiostro - ink jet printer",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00430",
+    "sh": "atti",
+    "it": "attinoidi",
+    "en": "actinides",
+    "faukon": [],
+    "pinji": "atti\n (89 tja) - tauankonjonàtti - attinio - actinium\n (90 jka) - jonekonàtti - torio - thorium\n (91 jaa) - jonkonanàtti - proattinio - protactinium\n (92 jva) - jonkonvinàtti - uranio - uranium\n (93 jsa) - jonkonsuanàtti - nettunio - neptunium\n (94 jba) - jonkonbainàtti - plutonio - plutonium\n  (95 jha) - jonkonshonàtti - americio - americium\n (96 jfa) - jonkonfonàtti - curio - curium\n (97 jca) - jokonchinàtti - berkelio - berkelium\n (98 jta) - jonkontauanàtti - californio - californium\n (99 jja) - jonkonjonàtti - einsteinio - einsteinium\n  (100 ea) - estonàtti - fermio - fermium\n (101 eaa) - stonanàtti - mendelevio - mendelevium\n  (102 eva) - stonvinàtti - nobelio - nobelium\n (103 esa) - stonsuanàtti - lurenzio - lawrencium",
+    "falsevion": "",
+    "grammarTypes": [
+      "esc"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00431",
+    "sh": "au",
+    "it": "ah",
+    "en": "ah",
+    "faukon": [],
+    "pinji": "àu",
+    "falsevion": "",
+    "grammarTypes": [
+      "esc"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00432",
+    "sh": "Aulan",
+    "it": "pianeta Terra",
+    "en": "planet Earth",
+    "faukon": [
+      740,
+      1272
+    ],
+    "pinji": "àulan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00433",
+    "sh": "Aulansar",
+    "it": "terrestre",
+    "en": "earthling",
+    "faukon": [],
+    "pinji": "àulansar",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00434",
+    "sh": "aule",
+    "it": "terrestre",
+    "en": "Earth's",
+    "faukon": [
+      94
+    ],
+    "pinji": "àule",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00435",
+    "sh": "auli",
+    "it": "corte",
+    "en": "court",
+    "faukon": [],
+    "pinji": "auli azàri - cerimoniale di corte - court etiquette",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00436",
+    "sh": "aulin",
+    "it": "limpido",
+    "en": "limpid",
+    "faukon": [],
+    "pinji": "àulin\n an aulin vauka - una persona solare - a sunny-natured person",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00437",
+    "sh": "aulìne",
+    "it": "limpidamente",
+    "en": "clearly",
+    "faukon": [],
+    "pinji": "i kamos su frenche, sane glazà auline seney - l'aria è fresca, i miei occhi vedono limpidamente - the air is sweet, I feel refreshed, and it's so quiet",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00438",
+    "sh": "aulos",
+    "it": "limpidezza",
+    "en": "clearness",
+    "faukon": [],
+    "pinji": "àulos",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00439",
+    "sh": "aushon",
+    "it": "asta",
+    "en": "auction",
+    "faukon": [],
+    "pinji": "àushon\n anbais val aushon - vendere all'asta - to auction off\n aushon anbian - vendita all'asta - auction sale\n choda aushon - asta fallimentare - bankruptcy sale\n vuzais pan aushon - mettere all'asta - to put up for auction",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00440",
+    "sh": "autais",
+    "it": "compiere",
+    "en": "to carry out",
+    "faukon": [
+      1884
+    ],
+    "pinji": "autàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00441",
+    "sh": "aute",
+    "it": "però",
+    "en": "but",
+    "faukon": [
+      536,
+      539,
+      542
+    ],
+    "pinji": "àute",
+    "falsevion": "",
+    "grammarTypes": [
+      "con"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00442",
+    "sh": "auti",
+    "it": "compito",
+    "en": "duty",
+    "faukon": [],
+    "pinji": "àuti",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00443",
+    "sh": "auton",
+    "it": "compimento",
+    "en": "fulfilment",
+    "faukon": [],
+    "pinji": "àuton",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00444",
+    "sh": "auy",
+    "it": "braccio",
+    "en": "arm",
+    "faukon": [
+      1807
+    ],
+    "pinji": "àuy",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00445",
+    "sh": "auyvais",
+    "it": "abbracciare",
+    "en": "to hug",
+    "faukon": [],
+    "pinji": "auyvàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00446",
+    "sh": "auyvan",
+    "it": "abbraccio",
+    "en": "hug",
+    "faukon": [],
+    "pinji": "àuyvan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00447",
+    "sh": "auzais",
+    "it": "osare",
+    "en": "to dare",
+    "faukon": [],
+    "pinji": "auzàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00448",
+    "sh": "auzon",
+    "it": "quartiere",
+    "en": "district",
+    "faukon": [
+      782,
+      1340
+    ],
+    "pinji": "àuzon\n auzon rendor - vigile di quartiere - local police officer",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00449",
+    "sh": "avadais",
+    "it": "frequentare",
+    "en": "to attend",
+    "faukon": [],
+    "pinji": "avadàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00450",
+    "sh": "avade",
+    "it": "frequente",
+    "en": "frequent",
+    "faukon": [],
+    "pinji": "àvade",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00451",
+    "sh": "avadeven",
+    "it": "frequentemente",
+    "en": "frequently",
+    "faukon": [],
+    "pinji": "avàdeven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00452",
+    "sh": "avais",
+    "it": "fare",
+    "en": "to let",
+    "faukon": [
+      857,
+      1045,
+      1084,
+      1111,
+      1210,
+      1215,
+      1220,
+      1276,
+      1310,
+      1323,
+      1440,
+      1451,
+      1460,
+      1619,
+      1692,
+      1767,
+      1827,
+      1879,
+      1880
+    ],
+    "pinji": "avàis",
+    "falsevion": "avàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00453",
+    "sh": "avais",
+    "it": "lasciare",
+    "en": "to let",
+    "faukon": [
+      292,
+      293,
+      294,
+      295,
+      907,
+      980,
+      1246,
+      1332,
+      1597,
+      1708
+    ],
+    "pinji": "avàis",
+    "falsevion": "avàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00454",
+    "sh": "avanais",
+    "it": "provocare",
+    "en": "to provoke",
+    "faukon": [],
+    "pinji": "avanàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00455",
+    "sh": "avantàshe",
+    "it": "indifeso",
+    "en": "defenceless",
+    "faukon": [],
+    "pinji": "an puvine avantàshe chauka - un povero bambino indifeso - a poor defenceless child",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00456",
+    "sh": "avarais",
+    "it": "rifiutare",
+    "en": "to refuse",
+    "faukon": [
+      1124
+    ],
+    "pinji": "avaràis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00457",
+    "sh": "avari",
+    "it": "rifiuto",
+    "en": "refusal",
+    "faukon": [],
+    "pinji": "àvari",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00458",
+    "sh": "avashallais",
+    "it": "prendere la mano",
+    "en": "to take the hand",
+    "faukon": [],
+    "pinji": "avashallàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00459",
+    "sh": "avà",
+    "it": "pronto",
+    "en": "hello",
+    "faukon": [
+      296,
+      297
+    ],
+    "pinji": "al tel",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00460",
+    "sh": "avàda",
+    "it": "frequenza",
+    "en": "frequency",
+    "faukon": [],
+    "pinji": "gi ton avàda? - con che frequenza? - how often?",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00461",
+    "sh": "avàna",
+    "it": "provocazione",
+    "en": "provocation",
+    "faukon": [],
+    "pinji": "lupìan be avàna - ucciderebbe senza provocazione - you'd be killing without provocation",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00462",
+    "sh": "avàrion",
+    "it": "rifiuto",
+    "en": "waste",
+    "faukon": [],
+    "pinji": "avàrion keston - cestino dei rifiuti - litter bin",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00463",
+    "sh": "ave",
+    "it": "annuale",
+    "en": "yearly",
+    "faukon": [],
+    "pinji": "ave sengon - dichiarazione annuale - yearly statement",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00464",
+    "sh": "avernais",
+    "it": "fregare",
+    "en": "to cheat",
+    "faukon": [],
+    "pinji": "avernàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00465",
+    "sh": "avèrna",
+    "it": "fregatura",
+    "en": "rip-off",
+    "faukon": [],
+    "pinji": "hu sàr an avèrna - è stata una fregatura - it's been a let-down\n suà hey fàr an avèrna - mi hanno tirato una fregatura - they ripped me off",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00466",
+    "sh": "avi",
+    "it": "anno",
+    "en": "year",
+    "faukon": [],
+    "pinji": "in riferimento all'età",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00467",
+    "sh": "avimàtur",
+    "it": "compleanno",
+    "en": "birthday",
+    "faukon": [],
+    "pinji": "vaute avimàtur - buon compleanno! - happy birthday!",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00468",
+    "sh": "avis",
+    "it": "anno",
+    "en": "year",
+    "faukon": [],
+    "pinji": "tainishe_nagàr avis - anno prossimo_scorso - next_last year",
+    "falsevion": "àviss",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00469",
+    "sh": "avisais",
+    "it": "avere xx anni",
+    "en": "to be xx years old",
+    "faukon": [
+      238,
+      239,
+      864,
+      1569
+    ],
+    "pinji": "avisàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00470",
+    "sh": "avishenna",
+    "it": "anniversario",
+    "en": "anniversary",
+    "faukon": [],
+    "pinji": "avishènna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00471",
+    "sh": "avokan",
+    "it": "avocado",
+    "en": "avocado",
+    "faukon": [],
+    "pinji": "àvokan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00472",
+    "sh": "avuronika",
+    "it": "avuronica",
+    "en": "avuronics",
+    "faukon": [],
+    "pinji": "i avuronika su zor - l’avuronica è difficile - avuronics is difficult",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00473",
+    "sh": "aya",
+    "it": "ahi",
+    "en": "ouch",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "esc"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00474",
+    "sh": "ayamachais",
+    "it": "aver torto",
+    "en": "to be wrong",
+    "faukon": [],
+    "pinji": "ayamachàis\n sinferun dàl kuan ayamachàl - devi convenire che hai torto - you must admit you are in the wrong",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00475",
+    "sh": "ayamais",
+    "it": "mancare",
+    "en": "to be missing",
+    "faukon": [
+      499,
+      1044,
+      1404
+    ],
+    "pinji": "ayamàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00476",
+    "sh": "ayamarais",
+    "it": "confutare",
+    "en": "to refute",
+    "faukon": [],
+    "pinji": "ayamaràis\n ayamarais an ronda - confutare un argomento - to refute an argument",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00477",
+    "sh": "ayamàchi",
+    "it": "torto",
+    "en": "wrong",
+    "faukon": [
+      549
+    ],
+    "pinji": "fais an ayamàchi u chere - fare un torto a qn - to wrong sb\n mervenais an ayamàchi - ricevere un torto - to be wronged\n shetais ayamàchi - avere torto - to be wrong",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00478",
+    "sh": "ayamàri",
+    "it": "confutazione",
+    "en": "confutation",
+    "faukon": [],
+    "pinji": "neshan hàl tizefàr udan ayamàri - non ha nemmeno ascoltato la nostra confutazione - you haven't even heard our rebuttal",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00479",
+    "sh": "ayashais",
+    "it": "sospettare",
+    "en": "to suspect",
+    "faukon": [],
+    "pinji": "ayashàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00480",
+    "sh": "ayashikama",
+    "it": "sospettoso",
+    "en": "suspicious",
+    "faukon": [],
+    "pinji": "ayashikàma",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00481",
+    "sh": "ayashikame",
+    "it": "sospettosamente",
+    "en": "suspiciously",
+    "faukon": [],
+    "pinji": "ayashikàme",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00482",
+    "sh": "ayàma",
+    "it": "mancanza",
+    "en": "lack of",
+    "faukon": [
+      1556
+    ],
+    "pinji": "gonjin_dapson ayàma - mancanza di rispetto_soldi - lack of respect_money",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00483",
+    "sh": "ayàshi",
+    "it": "sospetto",
+    "en": "suspicion",
+    "faukon": [
+      719
+    ],
+    "pinji": "sheteva sane ayàshi supun fi - avevo dei sospetti su di lui - I had my suspicions about him",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00484",
+    "sh": "aza",
+    "it": "aurora",
+    "en": "dawn",
+    "faukon": [],
+    "pinji": "su ponùri, tuan kor un it aza - è buio, molto prima dell'aurora - it's dark, before sunrise",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00485",
+    "sh": "azamukais",
+    "it": "mistificare",
+    "en": "to falsify",
+    "faukon": [],
+    "pinji": "azamukàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00486",
+    "sh": "azamùka",
+    "it": "mistificazione",
+    "en": "falsification",
+    "faukon": [],
+    "pinji": "en on kozu olan un azamùka - non si tratta solo di mistificazione - this is not just a misrepresentation",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00487",
+    "sh": "azàra",
+    "it": "cerimonia",
+    "en": "ceremony",
+    "faukon": [],
+    "pinji": "be some azàra - senza tante cerimonie - without so much as a by-your-leave",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00488",
+    "sh": "azàri",
+    "it": "cerimoniale",
+    "en": "ceremonial",
+    "faukon": [],
+    "pinji": "auli azàri - cerimoniale di corte - court etiquette",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00489",
+    "sh": "azikais",
+    "it": "sonnolenza, avere",
+    "en": "to feel drowsy",
+    "faukon": [],
+    "pinji": "azikàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00490",
+    "sh": "azìka",
+    "it": "sonnolenza",
+    "en": "drowsiness",
+    "faukon": [],
+    "pinji": "val i mate toya, deleney an deli azìka - nella giusta dose, causano una piacevole sonnolenza - in the right dosage, they cause a pleasent drowsiness",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00491",
+    "sh": "azìke",
+    "it": "sonnolento",
+    "en": "drowsy, sleepy",
+    "faukon": [],
+    "pinji": "getun pìan azìke man - potrebbe sentirsi sonnolento se - you might feel drowsy if",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00492",
+    "sh": "azonne",
+    "it": "immediato",
+    "en": "immediate",
+    "faukon": [
+      413,
+      1630
+    ],
+    "pinji": "azònne",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00493",
+    "sh": "azonneven",
+    "it": "immediatamente",
+    "en": "immediately",
+    "faukon": [],
+    "pinji": "azònneven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00494",
+    "sh": "azonni",
+    "it": "immediatezza",
+    "en": "immediacy",
+    "faukon": [],
+    "pinji": "azònni",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00495",
+    "sh": "azonnival",
+    "it": "immediatezza, nell'",
+    "en": "immediately",
+    "faukon": [],
+    "pinji": "azònnival",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00496",
+    "sh": "azukais",
+    "it": "depositare",
+    "en": "to deposit",
+    "faukon": [
+      465
+    ],
+    "pinji": "azukàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00497",
+    "sh": "azùka",
+    "it": "deposito",
+    "en": "deposit",
+    "faukon": [],
+    "pinji": "gunjùr azùka - deposito munizioni - ammunition dump\n gurion azùka - deposito bancario - bank deposit\n nimòti azùka - deposito bagagli - left-lugagge office\n rufais val azùka - lasciare in deposito - to store",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanA"
+  }
+]

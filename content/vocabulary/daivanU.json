@@ -1,0 +1,1431 @@
+[
+  {
+    "id": "daivanU-00001",
+    "sh": "u",
+    "it": "a",
+    "en": "to",
+    "faukon": [
+      6,
+      57,
+      111,
+      1093,
+      1284,
+      1585,
+      1624,
+      1647,
+      1686,
+      1721,
+      1736,
+      1802,
+      1807,
+      1860,
+      1897,
+      1906
+    ],
+    "pinji": "",
+    "falsevion": "u",
+    "grammarTypes": [
+      "pre"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00002",
+    "sh": "uan",
+    "it": "tardi",
+    "en": "late",
+    "faukon": [
+      1278,
+      1470,
+      1712
+    ],
+    "pinji": "on takais uan - alzarsi tyardi - to get up late",
+    "falsevion": "uan",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00003",
+    "sh": "uanais",
+    "it": "tardi, far",
+    "en": "to be late",
+    "faukon": [],
+    "pinji": "en uanun paune - non possiamo far tardi - we can't be late",
+    "falsevion": "uanais",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00004",
+    "sh": "uàne",
+    "it": "tardivo",
+    "en": "late, belated",
+    "faukon": [],
+    "pinji": "lon sumenì an uane avimàtur akavìl - consideralo un tardivo regalo di compleanno - consider it a belated birthday present",
+    "falsevion": "uàne",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00005",
+    "sh": "uàneven",
+    "it": "tardivamente",
+    "en": "late",
+    "faukon": [],
+    "pinji": "she aburi sey uàneven hopemàr - le olive sono raccolte tardivamente - the olives are harvested late",
+    "falsevion": "uàneven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00006",
+    "sh": "uban",
+    "it": "incenso",
+    "en": "incense",
+    "faukon": [],
+    "pinji": "fòan elukaune sho uban u Buddha - almeno offriamo incenso a Buddha - let's at least offer incense to Buddha",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00007",
+    "sh": "ubanais",
+    "it": "incensare",
+    "en": "incense",
+    "faukon": [],
+    "pinji": "ubanàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00008",
+    "sh": "uchulan",
+    "it": "allergico",
+    "en": "allergic",
+    "faukon": [],
+    "pinji": "kibay en as uchulan po vunbi - spero non sia allergico alla polvere - I hope youy're not allergic to dust\n say uchulan po ichigò - sono allergico alle fragole - I'm allergic to strawberries",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00009",
+    "sh": "uchulon",
+    "it": "allergia",
+    "en": "allergy",
+    "faukon": [],
+    "pinji": "huashin uchulon - allergia alle arachidi - allergy to peanuts",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00010",
+    "sh": "uda",
+    "it": "noi",
+    "en": "us",
+    "faukon": [
+      1098
+    ],
+    "pinji": "compl. ogg. con te",
+    "falsevion": "uda",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00011",
+    "sh": "udahan",
+    "it": "noi, a",
+    "en": "to us",
+    "faukon": [
+      1355,
+      1506,
+      1519
+    ],
+    "pinji": "",
+    "falsevion": "udahan",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00012",
+    "sh": "udahan",
+    "it": "ci",
+    "en": "to us",
+    "faukon": [
+      71,
+      768,
+      1052
+    ],
+    "pinji": "",
+    "falsevion": "udahan",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00013",
+    "sh": "udan",
+    "it": "nostro/a",
+    "en": "our",
+    "faukon": [
+      1269,
+      1281,
+      1811,
+      1906
+    ],
+    "pinji": "con te",
+    "falsevion": "udan",
+    "grammarTypes": [
+      "agg",
+      "pro"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00014",
+    "sh": "ude",
+    "it": "nostri/e",
+    "en": "our",
+    "faukon": [
+      546,
+      1804,
+      1912
+    ],
+    "pinji": "con te",
+    "falsevion": "ude",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00015",
+    "sh": "udème",
+    "it": "modo nostro, a",
+    "en": "",
+    "faukon": [],
+    "pinji": "con te",
+    "falsevion": "udème",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00016",
+    "sh": "uden",
+    "it": "noi, a",
+    "en": "to us",
+    "faukon": [
+      1803
+    ],
+    "pinji": "con te",
+    "falsevion": "uden",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00017",
+    "sh": "uden",
+    "it": "ci",
+    "en": "us",
+    "faukon": [],
+    "pinji": "con te",
+    "falsevion": "uden",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00018",
+    "sh": "udi",
+    "it": "noi",
+    "en": "we",
+    "faukon": [
+      7,
+      557,
+      997
+    ],
+    "pinji": "come in italiano - se vuoi escludere gli interlocutori, usa 'uni'\n udi saune - noi siamo - we are\n udi funsaune - noi stiamo facendo - we are doing\n udi sevahan - noi eravamo - we were\n udi sùhus - noi fummo - we were\n udi siàr - noi saremo - we'll be\n udi sèun - noi saremmo - we'd be\n udi seùnna - che noi siamo - that we are",
+    "falsevion": "udi",
+    "grammarTypes": [],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00019",
+    "sh": "ufo",
+    "it": "salvo, a meno di",
+    "en": "except (for)",
+    "faukon": [],
+    "pinji": "ufo fuzanna - salvo complicazioni - unless any difficulties arise, unless there are any difficulties",
+    "falsevion": "",
+    "grammarTypes": [
+      "pre"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00020",
+    "sh": "uhho",
+    "it": "orecchio",
+    "en": "ear",
+    "faukon": [],
+    "pinji": "uhho vuloman - tappi per le orecchie - earplugs",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00021",
+    "sh": "uja",
+    "it": "comandata",
+    "en": "comanded",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "uja",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00022",
+    "sh": "ujais",
+    "it": "comandare",
+    "en": "to order, command",
+    "faukon": [
+      540
+    ],
+    "pinji": "",
+    "falsevion": "ujais",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00023",
+    "sh": "ujer",
+    "it": "comandante",
+    "en": "commander, commandant, capotain",
+    "faukon": [],
+    "pinji": "liman ujer - comandante del porto - harbour master\n vinti ujer - comandante in seconda - second-in-command",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00024",
+    "sh": "ujerian",
+    "it": "comandante",
+    "en": "commander",
+    "faukon": [],
+    "pinji": "i deri taishon do senun shu, ujerian - l'ammiraglio vuole vedervi, comandante - the admiral wants to see you, commander",
+    "falsevion": "ujer",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00025",
+    "sh": "uji",
+    "it": "comando",
+    "en": "",
+    "faukon": [],
+    "pinji": "vingol uji - doppi comandi - dual controls",
+    "falsevion": "uji",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00026",
+    "sh": "uìn",
+    "it": "lettera w",
+    "en": "letter w",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "uìn",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00027",
+    "sh": "uìn",
+    "it": "quaglia",
+    "en": "quail",
+    "faukon": [],
+    "pinji": "shetay an repente uìn deza - ho un'improvvisa voglia di quaglia - I have a sudden craving for quail",
+    "falsevion": "uìn",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00028",
+    "sh": "ul",
+    "it": "a",
+    "en": "at",
+    "faukon": [
+      128,
+      202,
+      203,
+      1287,
+      1288,
+      1487,
+      1505
+    ],
+    "pinji": "",
+    "falsevion": "ul",
+    "grammarTypes": [
+      "pre"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00029",
+    "sh": "ul vega",
+    "it": "infine, alla fine",
+    "en": "finally, in short",
+    "faukon": [
+      128
+    ],
+    "pinji": "maltun shèan, ul vega - vorrei dire, infine - finally I would like to say",
+    "falsevion": "ul vega",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00030",
+    "sh": "ul ashìra",
+    "it": "corsa, di",
+    "en": "in a hurry",
+    "faukon": [],
+    "pinji": "tena sin hey tanpàr ul ashìra - questi devono essere scappati di corsa - these people must have left in a hurry",
+    "falsevion": "ul ashìra",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00031",
+    "sh": "ul nage",
+    "it": "lungo, a",
+    "en": "for a long time",
+    "faukon": [],
+    "pinji": "haune maltàr ul nage - abbiamo parlato a lungo - we talked for a long time",
+    "falsevion": "ul nage",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00032",
+    "sh": "ul hekseran",
+    "it": "rovescia, alla",
+    "en": "backwards, upside down",
+    "faukon": [],
+    "pinji": "val an kipsi ul hekseran, sunpu bentun sèun - in un mondo alla rovescia, forse staremmo facendo colazione - in the world upside down, we'd be having breakfast",
+    "falsevion": "ul hekseran",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00033",
+    "sh": "ul planne noda",
+    "it": "a squarciagola",
+    "en": "at the top of one's voice",
+    "faukon": [],
+    "pinji": "sakebevin ul planne noda - gridava a squarciagola - he was shouting at the top of his voice",
+    "falsevion": "ul planne noda",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00034",
+    "sh": "umarvenais",
+    "it": "mortificare",
+    "en": "to mortify",
+    "faukon": [],
+    "pinji": "umarvenàis",
+    "falsevion": "umarvenais",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00035",
+    "sh": "umarvèni",
+    "it": "mortificazione",
+    "en": "mortification",
+    "faukon": [],
+    "pinji": "rufè san ole gi i dalur a umarvèni - lasciami solo con la vergogna e la mortificazione - leave me nothing but the shame and mortification",
+    "falsevion": "umarvèni",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00036",
+    "sh": "umma",
+    "it": "tasca",
+    "en": "pocket",
+    "faukon": [],
+    "pinji": "lon hay vuzàr pan i stechi umma - l'ho messo nella tasca della giacca - I put it in my jacket pocket",
+    "falsevion": "umma",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00037",
+    "sh": "un",
+    "it": "di",
+    "en": "of",
+    "faukon": [
+      1438,
+      1496,
+      1502,
+      1519,
+      1542,
+      1546,
+      1551,
+      1552,
+      1556,
+      1557,
+      1591,
+      1633,
+      1649,
+      1655,
+      1657,
+      1663,
+      1664,
+      1665,
+      1683,
+      1722,
+      1758,
+      1759,
+      1762,
+      1776,
+      1781,
+      1790,
+      1794,
+      1800,
+      1804,
+      1807,
+      1816,
+      1820,
+      1835,
+      1837,
+      1864,
+      1871,
+      1872,
+      1874,
+      1881,
+      1901,
+      1904,
+      1905,
+      1906
+    ],
+    "pinji": "",
+    "falsevion": "un",
+    "grammarTypes": [
+      "pre"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00038",
+    "sh": "una",
+    "it": "noi",
+    "en": "us",
+    "faukon": [
+      1889
+    ],
+    "pinji": "compl. ogg. senza te",
+    "falsevion": "una",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00039",
+    "sh": "unda",
+    "it": "che ispira, provoca",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "unda",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00040",
+    "sh": "uni",
+    "it": "ci",
+    "en": "us",
+    "faukon": [],
+    "pinji": "con te",
+    "falsevion": "uni",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00041",
+    "sh": "unima",
+    "it": "essenza",
+    "en": "essence, gist",
+    "faukon": [],
+    "pinji": "ferun shèan i unima eton Gallia pan Anglekan - vorrei portare l'essenza dalla Francia all'Inghilterra - I wish to bring the essence of France to England",
+    "falsevion": "ùnima",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00042",
+    "sh": "unime",
+    "it": "essenziale",
+    "en": "essential",
+    "faukon": [
+      1835
+    ],
+    "pinji": "",
+    "falsevion": "ùnime",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00043",
+    "sh": "unimais",
+    "it": "esistere",
+    "en": "exist",
+    "faukon": [
+      1064,
+      1101
+    ],
+    "pinji": "unimàis",
+    "falsevion": "unimais",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00044",
+    "sh": "unimon",
+    "it": "esistenza",
+    "en": "existence, life",
+    "faukon": [],
+    "pinji": "tudaune un seman unimon eton kon fonta - sappiamo della loro esistenza da dieci anni - we've known of their existence for a decade",
+    "falsevion": "ùnimon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00045",
+    "sh": "unvegais",
+    "it": "smettere",
+    "en": "to stop, give up, stop wearing, cease",
+    "faukon": [],
+    "pinji": "unvegì! - smettila! - stop it!\n unvegì kiallatan! - smettila di urlare! - stop shouting!",
+    "falsevion": "unvegais",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00046",
+    "sh": "upa",
+    "it": "divisione",
+    "en": "division",
+    "faukon": [],
+    "pinji": "mil",
+    "falsevion": "upa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00047",
+    "sh": "upais",
+    "it": "dividere",
+    "en": "divide",
+    "faukon": [
+      549,
+      1121
+    ],
+    "pinji": "upazan pan ban - dividere a metà - split in half",
+    "falsevion": "upais",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00048",
+    "sh": "upe",
+    "it": "diviso",
+    "en": "divided",
+    "faukon": [],
+    "pinji": "i annarkune shestion upe po  Dreyfus zakonna- il pubblico americano diviso sulla legge Dreyfus - the American public is divided on the Dreyfus Act",
+    "falsevion": "upe",
+    "grammarTypes": [
+      "sos",
+      "ver"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00049",
+    "sh": "upion",
+    "it": "divisione",
+    "en": "division",
+    "faukon": [],
+    "pinji": "ùpion\n mat",
+    "falsevion": "ùpion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00050",
+    "sh": "uppais",
+    "it": "intervenire",
+    "en": "to intervene",
+    "faukon": [],
+    "pinji": "uppàis",
+    "falsevion": "uppàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00051",
+    "sh": "uppan",
+    "it": "intervento",
+    "en": "intervention, speech, participation, operation",
+    "faukon": [],
+    "pinji": "hey venàr i koban uppan - hanno chiesto l'intervento della polizia - they asked for police assistance, they asked the police to intervene",
+    "falsevion": "uppan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00052",
+    "sh": "uppanayma",
+    "it": "interventismo",
+    "en": "interventionism",
+    "faukon": [],
+    "pinji": "uppanàyma",
+    "falsevion": "uppanàyma",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00053",
+    "sh": "uppanayman",
+    "it": "interventista",
+    "en": "interventionist",
+    "faukon": [],
+    "pinji": "uppanàyman",
+    "falsevion": "uppanàyman",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00054",
+    "sh": "ura",
+    "it": "importanza",
+    "en": "importance",
+    "faukon": [],
+    "pinji": "an fari po saikon ura - un fatto della massima importanza - a matter of the greatest importance",
+    "falsevion": "ura",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00055",
+    "sh": "urais",
+    "it": "importare",
+    "en": "matter",
+    "faukon": [
+      313,
+      1254,
+      1297,
+      1387,
+      1405,
+      1454
+    ],
+    "pinji": "uràis",
+    "falsevion": "uràis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00056",
+    "sh": "uran",
+    "it": "importante",
+    "en": "important",
+    "faukon": [
+      498,
+      1035,
+      1152,
+      1845,
+      1846
+    ],
+    "pinji": "an uran persan - un personaggio di rilievo - an important person",
+    "falsevion": "uran",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00057",
+    "sh": "uranshan",
+    "it": "amore importante",
+    "en": "great love",
+    "faukon": [],
+    "pinji": "ùranshan",
+    "falsevion": "ùranshan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00058",
+    "sh": "uriva",
+    "it": "cessione",
+    "en": "transfer",
+    "faukon": [],
+    "pinji": "ùriva",
+    "falsevion": "ùriva",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00059",
+    "sh": "urivais",
+    "it": "cedere",
+    "en": "to give up, transfer",
+    "faukon": [],
+    "pinji": "urivàis",
+    "falsevion": "urivàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00060",
+    "sh": "urivion",
+    "it": "cedimento",
+    "en": "sinking, subsiding",
+    "faukon": [],
+    "pinji": "urìvion",
+    "falsevion": "urìvion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00061",
+    "sh": "urivunpor",
+    "it": "cedevole",
+    "en": "supple, pliable, yielding, soft",
+    "faukon": [],
+    "pinji": "urivùnpor",
+    "falsevion": "urivùnpor",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00062",
+    "sh": "urivunpora",
+    "it": "cedevolezza",
+    "en": "softness, compliance",
+    "faukon": [],
+    "pinji": "urivùnpora",
+    "falsevion": "urivùnpora",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00063",
+    "sh": "urùdion",
+    "it": "rame",
+    "en": "copper",
+    "faukon": [],
+    "pinji": "urùdion",
+    "falsevion": "urùdion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00064",
+    "sh": "urusan",
+    "it": "cattivo",
+    "en": "bad, wicked, naughty, nasty",
+    "faukon": [],
+    "pinji": "chunte urusan! - brutto cattivo! - you naughty boy!",
+    "falsevion": "ùrusan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00065",
+    "sh": "uruse",
+    "it": "cattivo",
+    "en": "bad",
+    "faukon": [],
+    "pinji": "chudais an uruse tall - farsi un cattivo nome - to earn a bad reputation for oneself",
+    "falsevion": "ùruse",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00066",
+    "sh": "usain",
+    "it": "lettera u",
+    "en": "letter U",
+    "faukon": [],
+    "pinji": "usàin",
+    "falsevion": "u sain",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00067",
+    "sh": "usèrdian",
+    "it": "diligente",
+    "en": "diligent, hard-working, assiduous",
+    "faukon": [],
+    "pinji": "an usèrdian tanuzer - uno studente diligente - a hard-working student",
+    "falsevion": "usèrdian",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00068",
+    "sh": "usèrdion",
+    "it": "diligenza",
+    "en": "diligence",
+    "faukon": [],
+    "pinji": "day saman anka u i usèrdion at i kugan un e vessan ",
+    "falsevion": "usèrdion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00069",
+    "sh": "ushe",
+    "it": "di dietro",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "ushe",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00070",
+    "sh": "ushèri",
+    "it": "invece",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "ushèri",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00071",
+    "sh": "usheven",
+    "it": "appresso",
+    "en": "",
+    "faukon": [],
+    "pinji": "ùsheven",
+    "falsevion": "ùsheven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00072",
+    "sh": "ushi",
+    "it": "dietro",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "ushi",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00073",
+    "sh": "ushil",
+    "it": "Sole",
+    "en": "sun",
+    "faukon": [
+      645,
+      1906
+    ],
+    "pinji": "ushil fenban - tempesta solare - sun flare\n ushil genta - energia solare - solar power\n ushil plocha - pannelli solari - solar panels\n ushil tindi - luce solare - sunlight\n ushil vuron - colpi di sole - highlights",
+    "falsevion": "ushil",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00074",
+    "sh": "ushilkama",
+    "it": "assolato, pieno di Sole",
+    "en": "",
+    "faukon": [],
+    "pinji": "ushilkàma",
+    "falsevion": "ushilkàma",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00075",
+    "sh": "ushilon",
+    "it": "solarità",
+    "en": "",
+    "faukon": [],
+    "pinji": "ùshilon",
+    "falsevion": "ùshilon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00076",
+    "sh": "ushina",
+    "it": "perdita",
+    "en": "",
+    "faukon": [],
+    "pinji": "ùshina",
+    "falsevion": "ùshina",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00077",
+    "sh": "ushinais",
+    "it": "perdere",
+    "en": "lose",
+    "faukon": [
+      116,
+      117
+    ],
+    "pinji": "ushinàis",
+    "falsevion": "ushinàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00078",
+    "sh": "ushinais",
+    "it": "smarrire",
+    "en": "lose",
+    "faukon": [
+      116
+    ],
+    "pinji": "ushinàis\n ushinemàr achi pezi - ufficio oggetti smarriti - lost property office (lost and found)",
+    "falsevion": "ushinais",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00079",
+    "sh": "ushini",
+    "it": "smarrimento",
+    "en": "loss, lost, bewilderment",
+    "faukon": [],
+    "pinji": "ùshini",
+    "falsevion": "ùshini",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00080",
+    "sh": "ushirais",
+    "it": "rincorrere",
+    "en": "to chase, run after",
+    "faukon": [],
+    "pinji": "ushiràis",
+    "falsevion": "ushiràis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00081",
+    "sh": "ushìle",
+    "it": "solare, di Sole",
+    "en": "",
+    "faukon": [],
+    "pinji": "an aulin vauka - una persona solare - a sunny-natured person\n ushìle gushi - sistema solare - solar system\n ushìle ruya - crema solare - sun cream",
+    "falsevion": "ushìle",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00082",
+    "sh": "ushìli",
+    "it": "soleggiato",
+    "en": "sunny, sun-drenched",
+    "faukon": [],
+    "pinji": "pon tenshenna koresenemu aulin a ushìli sora - per oggi è previsto cielo limpido e soleggiato - the weather today will be clear and sunny",
+    "falsevion": "ushìli",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00083",
+    "sh": "ushìlion",
+    "it": "solstizio",
+    "en": "Solstice",
+    "faukon": [],
+    "pinji": "melan ushìlion - solstizio estivo - Summer Solstice\n studion ushìlion - solstizio invernale - Winter Solstice",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00084",
+    "sh": "ushìra",
+    "it": "rincorsa",
+    "en": "running start, run-up",
+    "faukon": [],
+    "pinji": "nonsèr an ushìra - avrai bisogno di una rincorsa - you'll need a running start",
+    "falsevion": "ushira",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00085",
+    "sh": "ushivais",
+    "it": "retrocedere",
+    "en": "to move_go backwards",
+    "faukon": [],
+    "pinji": "ushivàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00086",
+    "sh": "ushivan",
+    "it": "retrocessione",
+    "en": "retrocession",
+    "faukon": [],
+    "pinji": "ùshivan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00087",
+    "sh": "usòda",
+    "it": "piscina",
+    "en": "(swimming) pool",
+    "faukon": [],
+    "pinji": "usòda grifemàr - piscina scoperta - indoor swimming-pool\n usòda pelgrifemàr - piscona coperta- open-air_outdoor swimming poolpiscina scoperta - ",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00088",
+    "sh": "utule",
+    "it": "acetico",
+    "en": "acetic",
+    "faukon": [],
+    "pinji": "utule suppe - acido acetico - acetic acid",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00089",
+    "sh": "utùl",
+    "it": "aceto",
+    "en": "vinegar",
+    "faukon": [],
+    "pinji": "lon vuzun dì ker utùl - devi metterla sotto aceto - you just got to pickle it",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00090",
+    "sh": "uvàza",
+    "it": "riguardo",
+    "en": "respect, regard, relation",
+    "faukon": [
+      118
+    ],
+    "pinji": "say tuan ayashikama uvazil ven vendeglon - sono molto sospettoso riguardo a quel ristorante - I'm very suspicious about that restaurant",
+    "falsevion": "uvàsa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00091",
+    "sh": "uvazais",
+    "it": "riguardare",
+    "en": "to concern",
+    "faukon": [
+      119,
+      854,
+      1390,
+      1535
+    ],
+    "pinji": "uvazàis",
+    "falsevion": "uvasàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00092",
+    "sh": "uvazil",
+    "it": "riguardo",
+    "en": "about, regarding",
+    "faukon": [
+      536
+    ],
+    "pinji": "ùvazil",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00093",
+    "sh": "uza",
+    "it": "cucciolo",
+    "en": "puppy",
+    "faukon": [],
+    "pinji": "no, olan as an uza, ron - ma è solo un cucciolo, signore - but he's only a puppy, sir",
+    "falsevion": "usa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00094",
+    "sh": "uzais",
+    "it": "fare una cucciolata",
+    "en": "to drop a litter",
+    "faukon": [],
+    "pinji": "uzàis",
+    "falsevion": "usàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00095",
+    "sh": "uzan",
+    "it": "pesto",
+    "en": "pesto, black",
+    "faukon": [],
+    "pinji": "hu plafumàr i uzan pon i anti gol - ha assaggiato il pesto per la prima volta - she tried pesto for the first time\n shetàl an uzan glaz, no en manimàl - hai un occhio pesto, ma non muori - do you have a black eye, but do not die",
+    "falsevion": "ùsan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00096",
+    "sh": "uzanais",
+    "it": "pestare",
+    "en": "to step on, beat up, stomp",
+    "faukon": [],
+    "pinji": "uzanais",
+    "falsevion": "usanàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00097",
+    "sh": "uzane",
+    "it": "pesto",
+    "en": "pitch black_dark",
+    "faukon": [],
+    "pinji": "ùzane\n su uzane ponùrian, lon tudèl - è buio pesto, lo sapete - it's pitch black, you know",
+    "falsevion": "usàne",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00098",
+    "sh": "uze",
+    "it": "cucciolo",
+    "en": "puppy,pet, cub",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "use",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanU"
+  },
+  {
+    "id": "daivanU-00099",
+    "sh": "uzi",
+    "it": "cucciolata",
+    "en": "litter",
+    "faukon": [],
+    "pinji": "sun pu i tauanti un an uzi - potrebbe essere l'ottavo di una cucciolata - he might have been born eighth in the litter",
+    "falsevion": "usi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanU"
+  }
+]

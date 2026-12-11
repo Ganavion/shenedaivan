@@ -1,0 +1,1757 @@
+[
+  {
+    "id": "daivanZ-00001",
+    "sh": "zaki",
+    "it": "causa",
+    "en": "case",
+    "faukon": [],
+    "pinji": "zakònter un e zaki menemàr - avvocato delle cause perse - defender of lost causes",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00002",
+    "sh": "zakon",
+    "it": "consuetudine",
+    "en": "custom",
+    "faukon": [],
+    "pinji": "vinte i zakon - secondo la consuetudine - according to custom",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00003",
+    "sh": "zakonais",
+    "it": "legiferare",
+    "en": "to legislate",
+    "faukon": [],
+    "pinji": "as auti un e shesti vala zakonais a guizonais - è dovere delle autorità pubbliche legiferare e regolamentare - it is duty ot the pubblic authorities to legislate and regulate",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00004",
+    "sh": "zakonna",
+    "it": "legge",
+    "en": "law",
+    "faukon": [
+      865,
+      1071
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00005",
+    "sh": "zakonne",
+    "it": "di legge",
+    "en": "law",
+    "faukon": [],
+    "pinji": "vinte i zakonna - a norma_termini di legge - according to the law",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00006",
+    "sh": "zakònta",
+    "it": "legalità",
+    "en": "legality",
+    "faukon": [],
+    "pinji": "gujaday kuan tovi sadun zakònta-val - insisto che rimanga tutto nella legalità - I insist that everything be legal",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00007",
+    "sh": "zakònte",
+    "it": "legale",
+    "en": "legal",
+    "faukon": [],
+    "pinji": "medicina legale - forensic medicine\n zakònter pezi - studio legale - lawyer's office\n numero legale - quorum\n corso legale delle monete - official exchange rate\n zakònte kami - carta da bollo - official stamped paper",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00008",
+    "sh": "zakònter",
+    "it": "legale",
+    "en": "lawyer",
+    "faukon": [],
+    "pinji": "zakònter un e zaki menemàr - avvocato delle cause perse - defender of lost causes",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00009",
+    "sh": "zakonterian",
+    "it": "avvocato",
+    "en": "lawyer",
+    "faukon": [
+      1310,
+      1311
+    ],
+    "pinji": "zakònterian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00010",
+    "sh": "zakòntil",
+    "it": "legalmente",
+    "en": "legally",
+    "faukon": [],
+    "pinji": "ankun shay zakòntil val ten kunia - voglio vivere legalmente in questo Paese - I want to survive in this country legally",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00011",
+    "sh": "zakùro",
+    "it": "melograno",
+    "en": "pomegranate",
+    "faukon": [],
+    "pinji": "zakùro puna - melograno (albero) - pomegranate tree",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00012",
+    "sh": "zalèta",
+    "it": "vantaggio",
+    "en": "advantage",
+    "faukon": [],
+    "pinji": "sàl val an zalèta dachi - sei in una posizione di vantaggio - you're at an advantage",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00013",
+    "sh": "zaletais",
+    "it": "avvantaggiare",
+    "en": "favour",
+    "faukon": [],
+    "pinji": "zaletàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00014",
+    "sh": "zalète",
+    "it": "vantaggio, di",
+    "en": "start, of advantage",
+    "faukon": [
+      867
+    ],
+    "pinji": "ten zalète pain - questo tipo di vantaggio - this type of advantage",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00015",
+    "sh": "zaleteven",
+    "it": "vantaggiosamente",
+    "en": "advantageously",
+    "faukon": [],
+    "pinji": "zalèteven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00016",
+    "sh": "zalèti",
+    "it": "vantaggioso",
+    "en": "advantageous",
+    "faukon": [],
+    "pinji": "suà hu fàr an tomo zalèti elukon - mi ha fatto un'offerta molto vantaggiosa - he made me a very good offer",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00017",
+    "sh": "zamavais",
+    "it": "prenotare",
+    "en": "book",
+    "faukon": [
+      138,
+      330,
+      363,
+      364,
+      402,
+      403,
+      1016,
+      1052
+    ],
+    "pinji": "zamavàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00018",
+    "sh": "zamavan",
+    "it": "prenotazione",
+    "en": "booking, reservation",
+    "faukon": [],
+    "pinji": "zàmavan\n fais an zamavan - fare una prenotazione - to make a booking_reservation",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00019",
+    "sh": "zamòka",
+    "it": "disegno (di legge)",
+    "en": "bill",
+    "faukon": [],
+    "pinji": "zamòka - disegno di legge - bill",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00020",
+    "sh": "zannais",
+    "it": "dispiacere",
+    "en": "be sorry",
+    "faukon": [
+      365,
+      403,
+      1016,
+      1032,
+      1177,
+      1261,
+      1302
+    ],
+    "pinji": "zannàis\n zannay - mi dispiace - I'm sorry",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00021",
+    "sh": "zanneven",
+    "it": "purtroppo",
+    "en": "unfortunately",
+    "faukon": [
+      1495
+    ],
+    "pinji": "zànneven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00022",
+    "sh": "zapa",
+    "it": "fazzoletto",
+    "en": "handkerchief",
+    "faukon": [],
+    "pinji": "kami zapa — fazzoletto di carta - paper tissue",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00023",
+    "sh": "zapais",
+    "it": "odorare",
+    "en": "to smell_perfume_scent",
+    "faukon": [],
+    "pinji": "zapàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00024",
+    "sh": "zape",
+    "it": "odore, di",
+    "en": "smell, odo(u)r",
+    "faukon": [],
+    "pinji": "be zapi - privo di odore - free of odour",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00025",
+    "sh": "zapesunna",
+    "it": "odorato",
+    "en": "sense of smell",
+    "faukon": [],
+    "pinji": "zapesùnna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00026",
+    "sh": "zapi",
+    "it": "odore",
+    "en": "smell_odour",
+    "faukon": [],
+    "pinji": "an vaute_pelvaute zapi - un buon_cattivo odore - a nice_bad smell",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00027",
+    "sh": "zapikama",
+    "it": "odoroso",
+    "en": "sweet-smelling",
+    "faukon": [],
+    "pinji": "zapikàma",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00028",
+    "sh": "zapon",
+    "it": "odori",
+    "en": "scent",
+    "faukon": [],
+    "pinji": "e lama rufey vadomon al e zapon - gli animali lasciano messaggi attraverso gli odori - animals do deliver messages through scent",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00029",
+    "sh": "zaponovais",
+    "it": "accendere",
+    "en": "to turn on",
+    "faukon": [
+      1878
+    ],
+    "pinji": "zaponovàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00030",
+    "sh": "zaponovi",
+    "it": "accensione",
+    "en": "switching_turning on",
+    "faukon": [],
+    "pinji": "zapònovi",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00031",
+    "sh": "zar",
+    "it": "dado",
+    "en": "dice",
+    "faukon": [
+      535
+    ],
+    "pinji": "zarà - dadi - dice",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00032",
+    "sh": "zarvais",
+    "it": "chiudere",
+    "en": "close",
+    "faukon": [
+      1179,
+      1457,
+      1679,
+      1766
+    ],
+    "pinji": "zarvàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00033",
+    "sh": "zarvan",
+    "it": "chiusura",
+    "en": "end_(closing down)",
+    "faukon": [],
+    "pinji": "zarvan faràikon - orario di chiusura - closing time",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00034",
+    "sh": "zarvàr",
+    "it": "chiuso, (ha)",
+    "en": "closed",
+    "faukon": [],
+    "pinji": "hu zarvàr tuena monda - ha chiuso molti casi - he closed a lot of cases",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00035",
+    "sh": "zarvemàr",
+    "it": "chiuso",
+    "en": "closed",
+    "faukon": [
+      410,
+      878
+    ],
+    "pinji": ", è stato\n an panjar zarvemàr - una finestra chiusa - a closed window",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00036",
+    "sh": "zatais",
+    "it": "celare",
+    "en": "to conceal",
+    "faukon": [],
+    "pinji": "zatàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00037",
+    "sh": "zatàllas",
+    "it": "littore",
+    "en": "lictorial",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00038",
+    "sh": "zaulon",
+    "it": "vicolo",
+    "en": "alley",
+    "faukon": [],
+    "pinji": "zàulon\n be dion travan zaulon - vicolo cieco - blind alley",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00039",
+    "sh": "zaura",
+    "it": "ferita",
+    "en": "wound",
+    "faukon": [],
+    "pinji": "zàura",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00040",
+    "sh": "zaurais",
+    "it": "ferire",
+    "en": "to injure",
+    "faukon": [
+      1677
+    ],
+    "pinji": "zauràis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00041",
+    "sh": "zaurètan",
+    "it": "ferita superficiale",
+    "en": "scratch",
+    "faukon": [],
+    "pinji": "zaurètan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00042",
+    "sh": "zauri",
+    "it": "ferito",
+    "en": "casualty",
+    "faukon": [],
+    "pinji": "zàuri",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00043",
+    "sh": "zavèna",
+    "it": "tazza a due manici",
+    "en": "two-handled cup",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00044",
+    "sh": "zavèna",
+    "it": "kantharos",
+    "en": "kantharos",
+    "faukon": [],
+    "pinji": "an zavèna as an pain un norman helle chuka akamemàr nomatan - un kantharos è un tipo di coppa greca antica usata per bere - a kantharos is a type of ancient Greek cup used for drinking",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00045",
+    "sh": "zavenùza",
+    "it": "zavena, piccola",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00046",
+    "sh": "zavutan",
+    "it": "mestiere",
+    "en": "job",
+    "faukon": [],
+    "pinji": "su venche_tare un i zavutan - è giovane_vecchio del mestiere - he’s new to the job, he’s and old hand at the job",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00047",
+    "sh": "ze",
+    "it": "(forma il plurale)",
+    "en": "",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "art"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00048",
+    "sh": "zekal",
+    "it": "intelligenza",
+    "en": "intelligence",
+    "faukon": [],
+    "pinji": "tike zekal - intelligenza artificiale - artificial intelligence",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00049",
+    "sh": "zekan",
+    "it": "intelligente",
+    "en": "intelligent_clever",
+    "faukon": [],
+    "pinji": "zekan teluman - missile intelligente - smart missile",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00050",
+    "sh": "zeri",
+    "it": "rito",
+    "en": "rite_ritual",
+    "faukon": [],
+    "pinji": "en as an kristàna zeri - non è un rito cristiano - this isn't a Christian ceremony",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00051",
+    "sh": "zetta",
+    "it": "assoluto",
+    "en": "absolute",
+    "faukon": [],
+    "pinji": "i zetta - l'assoluto - the absolute",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00052",
+    "sh": "zettayma",
+    "it": "assolutismo",
+    "en": "absolutism",
+    "faukon": [],
+    "pinji": "zettàyma",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00053",
+    "sh": "zette",
+    "it": "assoluto",
+    "en": "absolute",
+    "faukon": [],
+    "pinji": "monda-val un zette kanara - in caso di assoluta necessità - if absolutely essential",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00054",
+    "sh": "zette nenda",
+    "it": "umidità assoluta",
+    "en": "absolute humidity",
+    "faukon": [],
+    "pinji": "i zette nenda as i tovinne neza un vize paronbemùtan val an gevemàr rumma okon neza un kamos - l'umidità assoluta è la massa totale di vapor acqueo presente in un dato volume o massa d'aria - absolute humidity is the total mass of water vapor present in a given volume or mass of air",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00055",
+    "sh": "zetteven",
+    "it": "assolutamente",
+    "en": "absolutely",
+    "faukon": [
+      1509,
+      1512,
+      1524,
+      1543
+    ],
+    "pinji": "zètteven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00056",
+    "sh": "zhaba",
+    "it": "rana",
+    "en": "frog",
+    "faukon": [],
+    "pinji": "zhaba plava - nuoto a rana - breaststroke",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00057",
+    "sh": "zhaba sakàna",
+    "it": "rana pescatrice",
+    "en": "frog_angler fish",
+    "faukon": [],
+    "pinji": "en say an zhaba sakàna - non sono una rana pescatrice - I'm not a monkfish",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00058",
+    "sh": "zhala",
+    "it": "pietà",
+    "en": "pi(e)ty",
+    "faukon": [],
+    "pinji": "an shay daman zhala - non voglio la tua pietà - I don't want your pity",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00059",
+    "sh": "zhabavaza",
+    "it": "gracchiare, il",
+    "en": "croak",
+    "faukon": [],
+    "pinji": "zhabavàza, da zhaba (rana) vaza (voce)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00060",
+    "sh": "zhabavazais",
+    "it": "gracchiare",
+    "en": "croak",
+    "faukon": [],
+    "pinji": "zhabavazàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00061",
+    "sh": "zhalafais",
+    "it": "impietosire",
+    "en": "to move (to pity)",
+    "faukon": [],
+    "pinji": "zhalafàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00062",
+    "sh": "zhalavais",
+    "it": "impietosirsi",
+    "en": "to be moved (to pity)",
+    "faukon": [],
+    "pinji": "zhalavàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00063",
+    "sh": "zhale",
+    "it": "pietà, di",
+    "en": "of mercy_pi(e)ty",
+    "faukon": [],
+    "pinji": "an zhale jessi - un gesto di pietà - an act of mercy",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00064",
+    "sh": "zhaleven",
+    "it": "pietosamente",
+    "en": "compassionately_pitifully",
+    "faukon": [],
+    "pinji": "zhàleven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00065",
+    "sh": "zhali",
+    "it": "pietoso",
+    "en": "compassionate, pitiful, pitying",
+    "faukon": [],
+    "pinji": "an zhali mirion - uno spettacolo pietoso - a pitiful sight",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00066",
+    "sh": "zhalova",
+    "it": "lamento",
+    "en": "groan, moan, lament",
+    "faukon": [],
+    "pinji": "zhàlova",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00067",
+    "sh": "zhalovais",
+    "it": "lamentare",
+    "en": "to lament",
+    "faukon": [],
+    "pinji": "zhalovàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00068",
+    "sh": "zhalovi",
+    "it": "lamentevole",
+    "en": "plaintive_mournful",
+    "faukon": [],
+    "pinji": "zhàlovi",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00069",
+    "sh": "zidàn",
+    "it": "cartuccia",
+    "en": "cartridge",
+    "faukon": [],
+    "pinji": "zidàn\n (per stampanti)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00070",
+    "sh": "zigais",
+    "it": "eseguire",
+    "en": "to carry out",
+    "faukon": [
+      925,
+      1549
+    ],
+    "pinji": "zigàis\n i bimon guìzon pu veganil zigemais - la regolazione del fascio può essere eseguita strumentalmente - the beam adjustement may be performed instrumentally",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00071",
+    "sh": "zigur",
+    "it": "esecuzione",
+    "en": "carrying out",
+    "faukon": [],
+    "pinji": "i zigur un i programma val fashivion - l’esecuzione del programma in corso - the implementation of the current programme",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00072",
+    "sh": "zikais",
+    "it": "dipingere",
+    "en": "to paint",
+    "faukon": [],
+    "pinji": "zikàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00073",
+    "sh": "ziker",
+    "it": "pittore",
+    "en": "painter",
+    "faukon": [],
+    "pinji": "klaivan ziker - bravo pittore - good at painting",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00074",
+    "sh": "zikeràn",
+    "it": "pittura",
+    "en": "painting",
+    "faukon": [],
+    "pinji": "frenche zikeràn - pittura fresca - wet paint",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00075",
+    "sh": "zikial",
+    "it": "pennello",
+    "en": "(paint)brush",
+    "faukon": [],
+    "pinji": "lifa zikial - pennello da barba - shaving brush",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00076",
+    "sh": "zikon",
+    "it": "incidente",
+    "en": "accident",
+    "faukon": [
+      445,
+      1076,
+      1077
+    ],
+    "pinji": "don zikon - incidente stradale - road accident\n kurùme zikon - incidente d’auto - car crash\n manimunfer zikon - incidente mortale - fatal accident\n olan tudaune kuan hu fashàr an zikon - sappiamo solo che è successo un incidente - we only know that an accident occurred\n sorefarkos zikon - incidente aereo - plane crash\n vashandòne zikon - incidente ferroviario - train crash",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00077",
+    "sh": "zikur",
+    "it": "dipinto",
+    "en": "painting",
+    "faukon": [],
+    "pinji": "bevauka zikur - natura morta - still life",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00078",
+    "sh": "zilàta",
+    "it": "pretura",
+    "en": "magistrate's court",
+    "faukon": [],
+    "pinji": "pon san, vey vegatan tovan pan zilàta - per me vanno a finire tutti in pretura - to me all end up in court",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00079",
+    "sh": "zilaton",
+    "it": "pretore",
+    "en": "magistrate",
+    "faukon": [],
+    "pinji": "zìlaton",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00080",
+    "sh": "zimubian",
+    "it": "alfabeto",
+    "en": "alphabet",
+    "faukon": [],
+    "pinji": "tonemàr val i rune zimubian - scritto nell’alfabeto runico - written in rune",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00081",
+    "sh": "zinakais",
+    "it": "dedicare",
+    "en": "to dedicate",
+    "faukon": [],
+    "pinji": "zinakàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00082",
+    "sh": "zinake",
+    "it": "dedica, con",
+    "en": "with a dedication",
+    "faukon": [],
+    "pinji": "zìnake",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00083",
+    "sh": "zinakon",
+    "it": "dedica",
+    "en": "dedication",
+    "faukon": [],
+    "pinji": "zìnakon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00084",
+    "sh": "ziva",
+    "it": "lago",
+    "en": "lake",
+    "faukon": [],
+    "pinji": "Garda Ziva - Lago di Garda - Lake Garda",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00085",
+    "sh": "zive",
+    "it": "lago, del",
+    "en": "of the lake",
+    "faukon": [],
+    "pinji": "i dion jani un i ziva - l'altro lato del lago - the other side of the lake",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00086",
+    "sh": "zivi",
+    "it": "lacustre",
+    "en": "lake_lacustrine",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00087",
+    "sh": "zivinna",
+    "it": "nutrimento",
+    "en": "nourishment_food",
+    "faukon": [],
+    "pinji": "zivìnna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00088",
+    "sh": "zivinnais",
+    "it": "nutrire",
+    "en": "to feed_harbo(u)r",
+    "faukon": [],
+    "pinji": "zivinnàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00089",
+    "sh": "zivinnial",
+    "it": "nutrizionale",
+    "en": "nutritional",
+    "faukon": [],
+    "pinji": "zivìnnial",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00090",
+    "sh": "zlovàke",
+    "it": "slovacco",
+    "en": "Slovak",
+    "faukon": [],
+    "pinji": "an zlovàke yogoron - uno yoghurt slovacco - a Slovakian yogurt",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00091",
+    "sh": "zlovakèmi",
+    "it": "slovacco",
+    "en": "Slovak",
+    "faukon": [],
+    "pinji": "lingua",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00092",
+    "sh": "zlovàki",
+    "it": "slovacco",
+    "en": "Slovakian",
+    "faukon": [],
+    "pinji": "al kuane sàl an teme sunde Zlovàki? - da quando sei un così grande Slovacco? - since when are you sucha great Slovak?",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00093",
+    "sh": "zlovène",
+    "it": "sloveno",
+    "en": "Slovene",
+    "faukon": [],
+    "pinji": "i zlovène thingor - il parlamento sloveno - the Slovenian parliament",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00094",
+    "sh": "zlovenèmi",
+    "it": "sloveno",
+    "en": "Slovene",
+    "faukon": [],
+    "pinji": "lingua",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00095",
+    "sh": "zlovèni",
+    "it": "sloveno",
+    "en": "Slovenian",
+    "faukon": [],
+    "pinji": "talemu Zoran, su zlovèni - si chiama Zoran, è Solveno - his name's Zoran, he's Slovenian",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00096",
+    "sh": "zola",
+    "it": "cenere",
+    "en": "ash(es)",
+    "faukon": [],
+    "pinji": "zola sarashàne - biondo cenere - ash blonde",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00097",
+    "sh": "zolais",
+    "it": "incenerire",
+    "en": "to incinerate",
+    "faukon": [],
+    "pinji": "zolàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00098",
+    "sh": "zole",
+    "it": "cenere, di",
+    "en": "of ash(es)",
+    "faukon": [],
+    "pinji": "an sulon zole eburi - un bel mucchio di cenere - a heap_mountain of ashes",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00099",
+    "sh": "zon",
+    "it": "lettera z",
+    "en": "letter Z",
+    "faukon": [],
+    "pinji": "vegeven ani gi i zo-sain - finalmente una con la lettera z - finally one for the z's",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00100",
+    "sh": "zora",
+    "it": "difficoltà",
+    "en": "difficulty",
+    "faukon": [],
+    "pinji": "on gemais pan zora - trovarsi in difficoltà - to have problems",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00101",
+    "sh": "zorais",
+    "it": "difficile, rendere",
+    "en": "",
+    "faukon": [],
+    "pinji": "zoràis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00102",
+    "sh": "zor",
+    "it": "difficile",
+    "en": "difficult",
+    "faukon": [
+      1397,
+      1493
+    ],
+    "pinji": "hu sàr an zor rodina - è stato un parto difficile - it was a difficult birth",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos",
+      "agg"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00103",
+    "sh": "zore",
+    "it": "difficile",
+    "en": "difficult",
+    "faukon": [],
+    "pinji": "liansi",
+    "falsevion": "an zore liansi - un esercizio difficile - a difficult exercise",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00104",
+    "sh": "zorèn",
+    "it": "facile",
+    "en": "easy",
+    "faukon": [],
+    "pinji": "su mel zorèn sevematan kuan fematan - è più facile a dirsi che a farsi - it's easier said than done",
+    "falsevion": "",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00105",
+    "sh": "zorenais",
+    "it": "facilitare",
+    "en": "to facilitate, to make easier",
+    "faukon": [],
+    "pinji": "zorenàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00106",
+    "sh": "zorène",
+    "it": "facilmente",
+    "en": "easily_probably",
+    "faukon": [],
+    "pinji": "en tudey kuan fun pay lon zorène - non sanno che posso farlo facilmente - nobody knows how easily I can do this",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00107",
+    "sh": "zoreven",
+    "it": "difficilmente",
+    "en": "with difficulty",
+    "faukon": [],
+    "pinji": "zòreven",
+    "falsevion": "",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00108",
+    "sh": "zuba",
+    "it": "morso",
+    "en": "bite_sting",
+    "faukon": [],
+    "pinji": "goda she zuba - i morsi della fame - hunger pangs",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00109",
+    "sh": "zubais",
+    "it": "mordere",
+    "en": "to bite (into)",
+    "faukon": [
+      701
+    ],
+    "pinji": "zubàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00110",
+    "sh": "zubanna",
+    "it": "morsicatura",
+    "en": "biting",
+    "faukon": [],
+    "pinji": "zubànna",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00111",
+    "sh": "zubi",
+    "it": "dente",
+    "en": "tooth",
+    "faukon": [
+      1788
+    ],
+    "pinji": "zubi chervian - mal di denti - tootache\n tomoginais e zubi - serrare i denti - to clench one's teeth",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00112",
+    "sh": "zubichur",
+    "it": "mal di denti",
+    "en": "toothache",
+    "faukon": [],
+    "pinji": "zùbichur",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00113",
+    "sh": "zubin",
+    "it": "dentatura ",
+    "en": "(set of) teeth",
+    "faukon": [],
+    "pinji": "sharin zubin - dentatura - serration",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00114",
+    "sh": "zubion",
+    "it": "dentiera",
+    "en": "dentures",
+    "faukon": [],
+    "pinji": "zùbion\n shetu i zubion - porta la dentiera - he's got false teeth",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00115",
+    "sh": "zubirùya",
+    "it": "dentifricio",
+    "en": "toothpaste",
+    "faukon": [],
+    "pinji": "joni zubirùya - dentifricio al fluoro - fluoride toothpaste",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00116",
+    "sh": "zubìshan",
+    "it": "dentista",
+    "en": "dentist",
+    "faukon": [],
+    "pinji": "su an zubìshan - fa il dentista - he's a dentist",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00117",
+    "sh": "zubon",
+    "it": "imbracatura",
+    "en": "sling",
+    "faukon": [],
+    "pinji": "to, i zubon su frantàr - toh, l'imbracatura si è rotta - toh, the sling is broken",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00118",
+    "sh": "zujais",
+    "it": "tracciare",
+    "en": "to trace",
+    "faukon": [],
+    "pinji": "zujàis\n zujais an jara - tracciare una linea - to draw a line",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00119",
+    "sh": "zuji",
+    "it": "tracciato",
+    "en": "layout_plan",
+    "faukon": [],
+    "pinji": "an nage a po enguìze zuji don - una strada lunga e dal tracciato irregolare - a long and winding road\n don po enguìze zuji - strada dal tracciato irregolare - winding road",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00120",
+    "sh": "zujin",
+    "it": "traccia",
+    "en": "mark_trace",
+    "faukon": [],
+    "pinji": "funshus be rufazan zujin - è sparito senza lasciare tracce - he vanished without trace",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00121",
+    "sh": "zujinais",
+    "it": "rintracciare",
+    "en": "to trace, to track down",
+    "faukon": [],
+    "pinji": "zujinàis\n i koban kereshun su zujinatan e shogen - la polizia sta cercando di rintracciare i testimoni - the police are trying to trace the witnesses",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00122",
+    "sh": "zujon",
+    "it": "tracciamento",
+    "en": "trace,trac(k)ing",
+    "faukon": [],
+    "pinji": "pon i paragi zujon - per il tracciamento dei prodotti - to trace products",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00123",
+    "sh": "zulin",
+    "it": "tappeto",
+    "en": "carpet",
+    "faukon": [],
+    "pinji": "jamun dè dane bakan kor jeppatan supun i  zulin - dovete togliervi le scarpe prima di salire sul tappeto - you have to take off your shoes before you cross the mat\n persian zulin - tappeto persiano - persian rug",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00124",
+    "sh": "zulinfan",
+    "it": "tappeti",
+    "en": "carpets_rugs",
+    "faukon": [],
+    "pinji": "zùlinfan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00125",
+    "sh": "zumakon",
+    "it": "gorgo",
+    "en": "whirlpool",
+    "faukon": [],
+    "pinji": "zùmakon",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00126",
+    "sh": "zumin",
+    "it": "accusa",
+    "en": "accusation_charge",
+    "faukon": [
+      1231
+    ],
+    "pinji": "fais an zumin ellen chere - fare_muovere un’accusa a qn - to make an accusation against sb\n guani val un zumin - in stato di accusa - committed for trial",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00127",
+    "sh": "zuminais",
+    "it": "accusare",
+    "en": "to accuse",
+    "faukon": [],
+    "pinji": "zuminàis\n zuminais chere - mettere qualcuno sotto accusa - to indict sb",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00128",
+    "sh": "zuminer",
+    "it": "accusa",
+    "en": "the prosecution",
+    "faukon": [],
+    "pinji": "zùminer",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00129",
+    "sh": "zuri",
+    "it": "abete",
+    "en": "fir",
+    "faukon": [],
+    "pinji": "dian zuri - abete bianco - silver fir\n raude zuri - abete rosso - spruce",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  },
+  {
+    "id": "daivanZ-00130",
+    "sh": "zurivar",
+    "it": "abetaia",
+    "en": "fir wood",
+    "faukon": [],
+    "pinji": "zùrivar",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanZ"
+  }
+]

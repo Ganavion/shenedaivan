@@ -1,0 +1,1803 @@
+[
+  {
+    "id": "daivanH-00001",
+    "sh": "Haksar",
+    "it": "Haksar",
+    "en": "Haksar",
+    "faukon": [],
+    "pinji": "nome maschile - male name",
+    "falsevion": "Hàksar",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00002",
+    "sh": "Haksia",
+    "it": "Haksia",
+    "en": "Haksia",
+    "faukon": [],
+    "pinji": "nome femminile - female name",
+    "falsevion": "Hàksia",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00003",
+    "sh": "haksoran",
+    "it": "nobiltà",
+    "en": "nobleness",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hàksoran",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00004",
+    "sh": "halamon",
+    "it": "universo",
+    "en": "universe",
+    "faukon": [
+      536
+    ],
+    "pinji": "",
+    "falsevion": "hàlamon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00005",
+    "sh": "halo",
+    "it": "ciao ciao",
+    "en": "ta-ta",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hàlo",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00006",
+    "sh": "Haryan",
+    "it": "Haryan",
+    "en": "Haryan",
+    "faukon": [],
+    "pinji": "nome maschile - male name",
+    "falsevion": "Hàrjan",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00007",
+    "sh": "hatian",
+    "it": "capitano",
+    "en": "captain",
+    "faukon": [
+      1027
+    ],
+    "pinji": "",
+    "falsevion": "hàtjan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00008",
+    "sh": "hàz",
+    "it": "ciao",
+    "en": "hello",
+    "faukon": [
+      212
+    ],
+    "pinji": "una persona",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00009",
+    "sh": "habel",
+    "it": "illustre",
+    "en": "prominent",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hàbel",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00010",
+    "sh": "habelais",
+    "it": "illustrare",
+    "en": "illustrate",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "habelàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00011",
+    "sh": "habelon",
+    "it": "illustrazione",
+    "en": "illustration",
+    "faukon": [],
+    "pinji": "hàbelon",
+    "falsevion": "hàbelon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00012",
+    "sh": "hadàvia",
+    "it": "condanna",
+    "en": "sentence",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hadàvia",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00013",
+    "sh": "hadavais",
+    "it": "condannare",
+    "en": "to sentence",
+    "faukon": [],
+    "pinji": "hadavàis",
+    "falsevion": "hadavàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00014",
+    "sh": "hadavemàr",
+    "it": "condannato",
+    "en": "condemned",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hadavemàr",
+    "grammarTypes": [
+      "sos",
+      "ver"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00015",
+    "sh": "haidiàne",
+    "it": "piratesco",
+    "en": "pirate",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hajdjàne",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00016",
+    "sh": "haidian",
+    "it": "pirata",
+    "en": "pirate",
+    "faukon": [],
+    "pinji": "hàidian",
+    "falsevion": "hàjdjan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00017",
+    "sh": "haidion",
+    "it": "pirateria",
+    "en": "piracy",
+    "faukon": [],
+    "pinji": "hàidion",
+    "falsevion": "hàjdjon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00018",
+    "sh": "hais",
+    "it": "(v ausiliare)",
+    "en": "(auxiliary verb)",
+    "faukon": [
+      535,
+      1186
+    ],
+    "pinji": "hàis",
+    "falsevion": "hàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00019",
+    "sh": "hakon",
+    "it": "cassa (scatola)",
+    "en": "box",
+    "faukon": [
+      1760
+    ],
+    "pinji": "",
+    "falsevion": "hàkon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00020",
+    "sh": "hakonapenter",
+    "it": "apriscatole",
+    "en": "tin opener",
+    "faukon": [],
+    "pinji": "hakonapènter, da hakon (scatola) apenter (che apre)",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00021",
+    "sh": "Haksaral",
+    "it": "figlio di Haksar",
+    "en": "Haksar's son",
+    "faukon": [],
+    "pinji": "Hàksaral, da Haksar (Haksar) al (figlio di)",
+    "falsevion": "Hàksaral",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00022",
+    "sh": "hakson",
+    "it": "merito",
+    "en": "merit",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00023",
+    "sh": "haksonais",
+    "it": "meritare",
+    "en": "to deserve",
+    "faukon": [
+      1334,
+      1813
+    ],
+    "pinji": "haksonàis",
+    "falsevion": "haksonàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00024",
+    "sh": "haksonère",
+    "it": "meritorio",
+    "en": "praiseworthy",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "haksonère",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00025",
+    "sh": "haksoni",
+    "it": "premio",
+    "en": "prize",
+    "faukon": [
+      1833
+    ],
+    "pinji": "hàksoni",
+    "falsevion": "hàksoni",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00026",
+    "sh": "haksonifais",
+    "it": "premiare",
+    "en": "to reward",
+    "faukon": [],
+    "pinji": "haksonifàis, da haksoni (premio) fais (fare)",
+    "falsevion": "haksonifàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00027",
+    "sh": "haksonùnpor",
+    "it": "meritevole",
+    "en": "worthy",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "haksonùnpor",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00028",
+    "sh": "haksor",
+    "it": "nobile",
+    "en": "noble",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hàksor",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00029",
+    "sh": "haksorin",
+    "it": "gas nobile",
+    "en": "noble gas",
+    "faukon": [],
+    "pinji": "hàksorin\n vinàksa - elio - helium\n konàksa - neon - neon\n kontauanàksa - argon - argon\n suankonfonàksa - cripton - krypton\n shonkonbainàksa xenon - xenon\n tauankonfonàksa - radon - radon\n stonkontauàni - oganesson - oganesson",
+    "falsevion": "hàksor",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00030",
+    "sh": "Hales",
+    "it": "Hales",
+    "en": "Hales",
+    "faukon": [],
+    "pinji": "nome femminile - female name",
+    "falsevion": "Hàles",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00031",
+    "sh": "Halis",
+    "it": "Halis",
+    "en": "Halis",
+    "faukon": [],
+    "pinji": "nome maschile - male name",
+    "falsevion": "Hàlis",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00032",
+    "sh": "har",
+    "it": "dentro",
+    "en": "inside",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "har",
+    "grammarTypes": [
+      "avv",
+      "pre"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00033",
+    "sh": "haran",
+    "it": "aquila",
+    "en": "eagle",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hàran",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00034",
+    "sh": "hare",
+    "it": "dentro, di",
+    "en": "inside",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hàre",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00035",
+    "sh": "Hares",
+    "it": "Hares",
+    "en": "Hares",
+    "faukon": [],
+    "pinji": "nome femminile - female name",
+    "falsevion": "Hàres",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00036",
+    "sh": "hargàmi",
+    "it": "cartello",
+    "en": "poster",
+    "faukon": [],
+    "pinji": "shestìvie hargàmi - cartello pubblicitario - advertising poster",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00037",
+    "sh": "Haris",
+    "it": "Haris",
+    "en": "Haris",
+    "faukon": [],
+    "pinji": "nome maschile - male name",
+    "falsevion": "Hàris",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00038",
+    "sh": "hartimeventais",
+    "it": "rientrare",
+    "en": "to return",
+    "faukon": [
+      1316
+    ],
+    "pinji": "hartimeventàis, da har (dentro) time (di nuovo) ventais (venire)",
+    "falsevion": "har tìme ventàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00039",
+    "sh": "hartimevention",
+    "it": "rientro",
+    "en": "return",
+    "faukon": [],
+    "pinji": "hartimevèntion",
+    "falsevion": "har tìme vèntion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00040",
+    "sh": "harvais",
+    "it": "entrare",
+    "en": "go in",
+    "faukon": [],
+    "pinji": "harvàis, da harvais (dentro) vais (andare)\n senàr kuan haune harvàr pan i ronda - visto che siamo entrati in argomento - since we’re on the subject",
+    "falsevion": "harvàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00041",
+    "sh": "harventais",
+    "it": "entrare",
+    "en": "come in",
+    "faukon": [
+      923,
+      1113
+    ],
+    "pinji": "harventàis, da har (dentro) ventais (venire)",
+    "falsevion": "harventàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00042",
+    "sh": "harvion",
+    "it": "ingresso",
+    "en": "admission",
+    "faukon": [],
+    "pinji": "hàrvion\n befize harvion - ingresso gratis - admission free",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00043",
+    "sh": "Harya",
+    "it": "Harya",
+    "en": "Harya",
+    "faukon": [],
+    "pinji": "Hàrya, nome femminile - female name",
+    "falsevion": "Hàrya",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00044",
+    "sh": "hastain",
+    "it": "osso",
+    "en": "bone",
+    "faukon": [
+      1884
+    ],
+    "pinji": "hastàin",
+    "falsevion": "hastàin",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00045",
+    "sh": "hate",
+    "it": "capo, del",
+    "en": "head",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hate",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00046",
+    "sh": "hati",
+    "it": "capo",
+    "en": "head",
+    "faukon": [],
+    "pinji": "al atàma doin ashi - da capo a piedi - from head to foot\n Vaute Kiba saki - Capo di Buona Speranza - Cape of Good Hope",
+    "falsevion": "hati",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00047",
+    "sh": "hatiàne danka",
+    "it": "capitano, del",
+    "en": "captain's",
+    "faukon": [],
+    "pinji": "hatiàne danka - la figlia del - capitano - The Captain's Daughter",
+    "falsevion": "hatiàne",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00048",
+    "sh": "hatihujais",
+    "it": "capitanare",
+    "en": "to lead",
+    "faukon": [],
+    "pinji": "hatihujàis",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00049",
+    "sh": "hatihujemàr",
+    "it": "capitanato",
+    "en": "captained",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hatihugemàr",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00050",
+    "sh": "hatipur",
+    "it": "capoluogo",
+    "en": "administrative centre",
+    "faukon": [],
+    "pinji": "hàtipur, da hati (capo) pur (città)",
+    "falsevion": "hàtipur",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00051",
+    "sh": "Hattùza",
+    "it": "Hattusa",
+    "en": "Hattusa",
+    "faukon": [
+      425
+    ],
+    "pinji": "",
+    "falsevion": "Hattùsa",
+    "grammarTypes": [
+      "alt"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00052",
+    "sh": "hazhmais",
+    "it": "iniziare",
+    "en": "to begin_start",
+    "faukon": [],
+    "pinji": "i pil chu hazhmatan - il film sta per iniziare - the film is about to start",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00053",
+    "sh": "hazhmè",
+    "it": "hajimè_iniziate",
+    "en": "hajime",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00054",
+    "sh": "he",
+    "it": "eh",
+    "en": "huh",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "he",
+    "grammarTypes": [
+      "esc"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00055",
+    "sh": "hedan",
+    "it": "accanto",
+    "en": "nearby",
+    "faukon": [
+      38
+    ],
+    "pinji": "",
+    "falsevion": "hèdan",
+    "grammarTypes": [
+      "avv",
+      "pre"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00056",
+    "sh": "hekseral",
+    "it": "rovesciata",
+    "en": "overhead kick",
+    "faukon": [],
+    "pinji": "hèkseral",
+    "falsevion": "hèkseral",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00057",
+    "sh": "hekseran",
+    "it": "rovescio",
+    "en": "backwards",
+    "faukon": [],
+    "pinji": "hèkseran",
+    "falsevion": "hèkseran",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00058",
+    "sh": "hè",
+    "it": "ciao",
+    "en": "hello",
+    "faukon": [
+      212,
+      214
+    ],
+    "pinji": "più persone",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00059",
+    "sh": "hein",
+    "it": "ehi",
+    "en": "listen",
+    "faukon": [],
+    "pinji": "hein, suà zannu - ehi, mi dispiace - listen, I’m sorry",
+    "falsevion": "",
+    "grammarTypes": [
+      "esc"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00060",
+    "sh": "heishodan",
+    "it": "mafia",
+    "en": "mafia",
+    "faukon": [],
+    "pinji": "hèishodan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00061",
+    "sh": "heka",
+    "it": "magìa",
+    "en": "magic",
+    "faukon": [],
+    "pinji": "tainvèn, ene heka doksun piùs ves - dopodiché, nessuna magia potrà salvarvi - after that, no magic can save you",
+    "falsevion": "heka",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00062",
+    "sh": "hekal",
+    "it": "mago",
+    "en": "wizard",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hèkal",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00063",
+    "sh": "heke",
+    "it": "magico",
+    "en": "magic",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "heke",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00064",
+    "sh": "heke shikibon",
+    "it": "bacchetta magica",
+    "en": "magic wand",
+    "faukon": [],
+    "pinji": "heke shìkibon",
+    "falsevion": "heke shìkibon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00065",
+    "sh": "hekon",
+    "it": "magia",
+    "en": "magic",
+    "faukon": [],
+    "pinji": "hekon fan - negozio di magia - magic store\n noman hekon gi e runa - magia sacra con le rune - it’s a Druid rune spell",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00066",
+    "sh": "hekserais",
+    "it": "rovesciare",
+    "en": "to reverse",
+    "faukon": [],
+    "pinji": "hekseràis",
+    "falsevion": "hekseràis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00067",
+    "sh": "hekson",
+    "it": "pantaloni",
+    "en": "trousers",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00068",
+    "sh": "Heksonvauka",
+    "it": "Pantalone",
+    "en": "Pantaloon",
+    "faukon": [],
+    "pinji": "Heksonvàuka, da hekson (pantaloni) vauka (persona)",
+    "falsevion": "Heksonvàuka",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00069",
+    "sh": "Hellasar",
+    "it": "greco",
+    "en": "Greek",
+    "faukon": [
+      477
+    ],
+    "pinji": "Hèllasar\n Hellasarà - Greci - Greeks",
+    "falsevion": "Hèllassar",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00070",
+    "sh": "hellasian",
+    "it": "ellenico",
+    "en": "Hellenic",
+    "faukon": [],
+    "pinji": "hèllasian",
+    "falsevion": "hèllassian",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00071",
+    "sh": "hellasur",
+    "it": "ellenistico",
+    "en": "hellenistic",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hèllassur",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00072",
+    "sh": "hellasurayma",
+    "it": "ellenismo",
+    "en": "Hellenism",
+    "faukon": [],
+    "pinji": "hellasuràyma",
+    "falsevion": "hellassuràyma",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00073",
+    "sh": "hellasurayman",
+    "it": "ellenista",
+    "en": "Hellenist",
+    "faukon": [],
+    "pinji": "hellasuràyman",
+    "falsevion": "hella suràyman",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00074",
+    "sh": "helle",
+    "it": "greco",
+    "en": "Greek",
+    "faukon": [],
+    "pinji": "duvan pevetiàr e ponserian un i helle duna - domani incontreremo i rappresentanti del governo greco - tomorrow, we are meeting with the representative of the Greek Government",
+    "falsevion": "helle",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00075",
+    "sh": "hellèmi",
+    "it": "greco",
+    "en": "Greek",
+    "faukon": [],
+    "pinji": "en seva tuan sile val hellèmi - non ero molto forte in greco - I never was much of a hand at Greek\n shedevin e sumerian val hellèmi a latain - leggeva i filosofi in greco e latino - he read philosophers in Greek and Latin",
+    "falsevion": "hellèmi",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00076",
+    "sh": "Heluan",
+    "it": "Heluan",
+    "en": "Heluan",
+    "faukon": [],
+    "pinji": "Hèluan, nome maschile - male name",
+    "falsevion": "Hèluan",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00077",
+    "sh": "hemes",
+    "it": "femmina",
+    "en": "female",
+    "faukon": [
+      780,
+      1817
+    ],
+    "pinji": "",
+    "falsevion": "hemes",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00078",
+    "sh": "hemis",
+    "it": "maschio",
+    "en": "male",
+    "faukon": [
+      1817
+    ],
+    "pinji": "an dian hemis - un maschio bianco - a white male\n an sa purvuan - una tigre maschio - a male tiger\n e hemisà - i maschi - the men\n i hemis un i purvuan - il maschio della tigre - the male tiger\n neji hemis - maschio della vite - screw tap\n sane se dorion - i miei colleghi maschi - my male colleagues\n shetey an hemis at an hemes - hanno un maschio e una femmina - they’ve a boy and a girl",
+    "falsevion": "hèmis",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00079",
+    "sh": "Heneris",
+    "it": "Enrico",
+    "en": "Henry",
+    "faukon": [
+      771
+    ],
+    "pinji": "Hèneris",
+    "falsevion": "Hèneris",
+    "grammarTypes": [
+      "nom"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00080",
+    "sh": "henkes",
+    "it": "birra",
+    "en": "beer",
+    "faukon": [
+      379,
+      1339
+    ],
+    "pinji": "",
+    "falsevion": "hènkes",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00081",
+    "sh": "heta",
+    "it": "chi",
+    "en": "who",
+    "faukon": [
+      297,
+      307,
+      523,
+      1006,
+      1007,
+      1107,
+      1123,
+      1181,
+      1194,
+      1222,
+      1254,
+      1270,
+      1328,
+      1479,
+      1511
+    ],
+    "pinji": "",
+    "falsevion": "heta",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00082",
+    "sh": "hetepais",
+    "it": "calare del Sole,tramontare",
+    "en": "the sun to be set",
+    "faukon": [],
+    "pinji": "hetepàis",
+    "falsevion": "hetepàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00083",
+    "sh": "hetepan",
+    "it": "tramonto",
+    "en": "sunset_setting",
+    "faukon": [
+      1827,
+      1855
+    ],
+    "pinji": "hètepan",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00084",
+    "sh": "hetur",
+    "it": "di chi",
+    "en": "whose",
+    "faukon": [
+      143,
+      1217
+    ],
+    "pinji": "",
+    "falsevion": "",
+    "grammarTypes": [
+      "pro"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00085",
+    "sh": "hian",
+    "it": "genere",
+    "en": "gender",
+    "faukon": [
+      1078,
+      1643
+    ],
+    "pinji": "hiàn\n she toni un daksan hian - scritti di varia natura - writings of various kinds",
+    "falsevion": "hian",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00086",
+    "sh": "hianne",
+    "it": "generico",
+    "en": "generic",
+    "faukon": [],
+    "pinji": "hiànne",
+    "falsevion": "hianne",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00087",
+    "sh": "hianni",
+    "it": "genericità",
+    "en": "vagueness",
+    "faukon": [],
+    "pinji": "hiànni",
+    "falsevion": "hianni",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00088",
+    "sh": "hiji",
+    "it": "gomito",
+    "en": "elbow",
+    "faukon": [],
+    "pinji": "mane nomais - alzare il gomito - to drink too much",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00089",
+    "sh": "hijifion",
+    "it": "gomitata",
+    "en": "elbow",
+    "faukon": [
+      1892
+    ],
+    "pinji": "hìjifion\n gevais an hijifion pan chere - dare una gomitata a qn - to elbow sb",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00090",
+    "sh": "hilon",
+    "it": "[treno]",
+    "en": "train",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hìlon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00091",
+    "sh": "himmo",
+    "it": "parimenti",
+    "en": "likewise",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "himmo",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00092",
+    "sh": "hinta",
+    "it": "comprensione",
+    "en": "understanding",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hinta",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00093",
+    "sh": "hintàr",
+    "it": "compreso",
+    "en": "inclusive",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hintàr",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00094",
+    "sh": "hintais",
+    "it": "comprendere",
+    "en": "to understand",
+    "faukon": [
+      1037
+    ],
+    "pinji": "hintauan - per capire - to understand",
+    "falsevion": "hintàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00095",
+    "sh": "hintakama",
+    "it": "comprensivo",
+    "en": "understanding",
+    "faukon": [],
+    "pinji": "hintakàma",
+    "falsevion": "hintakàma",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00096",
+    "sh": "hintemàr",
+    "it": "compreso",
+    "en": "included",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hintemàr",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00097",
+    "sh": "hintunpor",
+    "it": "comprensibile",
+    "en": "understandable",
+    "faukon": [],
+    "pinji": "hintùnpor",
+    "falsevion": "hìntur",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00098",
+    "sh": "hintur",
+    "it": "comprendonio",
+    "en": "uptake",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hìntur",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00099",
+    "sh": "hinvenne",
+    "it": "(esclamazione)",
+    "en": "(an exclamation)",
+    "faukon": [],
+    "pinji": "hinvènne",
+    "falsevion": "hinvènne",
+    "grammarTypes": [
+      "esc"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00100",
+    "sh": "hissmur",
+    "it": "appena",
+    "en": "as soon as",
+    "faukon": [
+      1778,
+      1800
+    ],
+    "pinji": "",
+    "falsevion": "hissmur",
+    "grammarTypes": [
+      "avv",
+      "con"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00101",
+    "sh": "hobbin",
+    "it": "hobbit",
+    "en": "hobbit",
+    "faukon": [],
+    "pinji": "tovi dozan vedenun sheves ten hobbin kin - tutto perché volevi proteggere quest’ hobit qui - all because you wanted to protect the hobbit over here",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00102",
+    "sh": "hoil",
+    "it": "lettera h",
+    "en": "letter h",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hoil",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00103",
+    "sh": "hoil",
+    "it": "stoppino",
+    "en": "wick",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hòjl",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00104",
+    "sh": "hoilon",
+    "it": "stoppa",
+    "en": "tow",
+    "faukon": [],
+    "pinji": "hòilon",
+    "falsevion": "hòjlon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00105",
+    "sh": "hoka",
+    "it": "collina",
+    "en": "hill",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hoka",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00106",
+    "sh": "hokan",
+    "it": "colle",
+    "en": "hill",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hòkan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00107",
+    "sh": "hokùza",
+    "it": "collinetta",
+    "en": "hill",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hokùsa",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00108",
+    "sh": "hola",
+    "it": "roba",
+    "en": "stuff",
+    "faukon": [
+      196,
+      1683
+    ],
+    "pinji": "",
+    "falsevion": "hola",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00109",
+    "sh": "hola un fenkuàn",
+    "it": "roba da matti",
+    "en": "lunacy",
+    "faukon": [
+      196
+    ],
+    "pinji": "",
+    "falsevion": "hola un fenkuàn",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00110",
+    "sh": "hola un fenkuàn",
+    "it": "roba da pazzi",
+    "en": "it's sheer madness",
+    "faukon": [
+      196
+    ],
+    "pinji": "",
+    "falsevion": "hola un fenkuàn",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00111",
+    "sh": "homur",
+    "it": "aragosta",
+    "en": "lobster",
+    "faukon": [],
+    "pinji": "homur barva - color aragosta - bright orange",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00112",
+    "sh": "hondàmeven",
+    "it": "catastroficamente",
+    "en": "catastrophically",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hondàmeven",
+    "grammarTypes": [
+      "avv"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00113",
+    "sh": "hondamon",
+    "it": "calamità",
+    "en": "calamity",
+    "faukon": [],
+    "pinji": "hòndamon",
+    "falsevion": "hòndamon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00114",
+    "sh": "hondamon",
+    "it": "catastrofe",
+    "en": "catastrophe",
+    "faukon": [],
+    "pinji": "hòndamon",
+    "falsevion": "hòndamon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00115",
+    "sh": "hondamòni",
+    "it": "catastrofico",
+    "en": "catastrophic",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hondamòni",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00116",
+    "sh": "horsemon",
+    "it": "maledizione",
+    "en": "curse",
+    "faukon": [],
+    "pinji": "hòrsemon",
+    "falsevion": "hòrsemon",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00117",
+    "sh": "hopais",
+    "it": "raccogliere",
+    "en": "to pick",
+    "faukon": [],
+    "pinji": "hopàis",
+    "falsevion": "hopàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00118",
+    "sh": "hoper",
+    "it": "raccoglitore (persona)",
+    "en": "picker",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hòper",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00119",
+    "sh": "hopi",
+    "it": "raccolta",
+    "en": "collection",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hopi",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00120",
+    "sh": "hopion",
+    "it": "raccoglitore (oggetto)",
+    "en": "binder",
+    "faukon": [],
+    "pinji": "hòpion",
+    "falsevion": "hòpion",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00121",
+    "sh": "horsemais",
+    "it": "maledire",
+    "en": "to curse",
+    "faukon": [],
+    "pinji": "horsemàis",
+    "falsevion": "horsemàis",
+    "grammarTypes": [
+      "ver"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00122",
+    "sh": "hotinna",
+    "it": "barbaro",
+    "en": "barbarian",
+    "faukon": [],
+    "pinji": "hotìnna",
+    "falsevion": "hotìnna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00123",
+    "sh": "hotinne",
+    "it": "barbarico",
+    "en": "barbaric",
+    "faukon": [],
+    "pinji": "hotìnne",
+    "falsevion": "hotìnne",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00124",
+    "sh": "hotinni",
+    "it": "barbarie",
+    "en": "barbarity",
+    "faukon": [],
+    "pinji": "hotìnni",
+    "falsevion": "hotìnni",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00125",
+    "sh": "huashin",
+    "it": "arachidi",
+    "en": "peanuts",
+    "faukon": [],
+    "pinji": "huàshin",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00126",
+    "sh": "hum",
+    "it": "uhm",
+    "en": "uh",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hum",
+    "grammarTypes": [
+      "esc"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00127",
+    "sh": "hundigan",
+    "it": "cinico",
+    "en": "cynic",
+    "faukon": [],
+    "pinji": "hùndigan",
+    "falsevion": "hùndigan",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00128",
+    "sh": "hundige",
+    "it": "cinico",
+    "en": "cynical",
+    "faukon": [],
+    "pinji": "hùndige",
+    "falsevion": "hùndighe",
+    "grammarTypes": [
+      "agg"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00129",
+    "sh": "hundigor",
+    "it": "cinismo",
+    "en": "cynicism",
+    "faukon": [],
+    "pinji": "hùndigor",
+    "falsevion": "hùndigor",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00130",
+    "sh": "hunes",
+    "it": "pupilla",
+    "en": "pupil",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hùnes",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00131",
+    "sh": "hushur",
+    "it": "ragazzi",
+    "en": "guys",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "hùshur",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  },
+  {
+    "id": "daivanH-00132",
+    "sh": "huzùrna",
+    "it": "esercito",
+    "en": "army",
+    "faukon": [],
+    "pinji": "",
+    "falsevion": "husùrna",
+    "grammarTypes": [
+      "sos"
+    ],
+    "source": "daivanH"
+  }
+]
