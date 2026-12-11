@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getArticles } from "@/lib/articles";
 import { getPhrases } from "@/lib/phrases";
+import { sitePath } from "@/lib/site-path";
 import { getVocabulary } from "@/lib/vocabulary";
 
 export default function HomePage() {
@@ -19,7 +20,7 @@ export default function HomePage() {
             <p className="hero-lede">
               Entra nello Shenedaivan: esplora le parole, scopri le regole e ascolta la voce di una lingua nata per essere flessibile e precisa.
             </p>
-            <form action="/vocabolario" className="hero-search" role="search">
+            <form action={sitePath("/vocabolario/")} className="hero-search" role="search">
               <span className="search-symbol" aria-hidden="true">⌕</span>
               <input name="q" type="search" placeholder="Cerca in Shenedaivan, italiano o inglese" aria-label="Cerca nel vocabolario" />
               <button type="submit" aria-label="Avvia la ricerca">Cerca <span aria-hidden="true">→</span></button>

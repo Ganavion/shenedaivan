@@ -7,8 +7,8 @@
     "node": ">=20.9"
   },
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "node scripts/prepare-public-data.mjs && next dev --webpack",
+    "build": "node scripts/prepare-public-data.mjs && next build --webpack",
     "start": "next start",
     "import:legacy": "node scripts/import-legacy.mjs"
   },

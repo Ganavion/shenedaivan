@@ -2,6 +2,8 @@
 
 import { useEffect, useState } from "react";
 import type { VocabularyEntry } from "@/lib/vocabulary";
+import { normalizeForSearch, vocabularyRank } from "@/lib/search-ranking";
+import { sitePath } from "@/lib/site-path";
 
 const typeNames: Record<string, string> = {
   agg: "Aggettivo",
@@ -21,16 +23,38 @@ type SearchResponse = {
   entries: VocabularyEntry[];
 };
 
+type PublicManifest = { vocabulary: string[]; vocabularyByLetter: Record<string, string[]> };
+let manifestRequest: Promise<PublicManifest> | undefined;
+const vocabularyRequests = new Map<string, Promise<VocabularyEntry[]>>();
+
+function getPublicManifest() {
+  manifestRequest ??= fetch(sitePath("/data/manifest.json")).then((response) => {
+    if (!response.ok) throw new Error("Non riesco a caricare l’indice del vocabolario.");
+    return response.json() as Promise<PublicManifest>;
+  });
+  return manifestRequest;
+}
+
+function loadVocabularyFile(file: string) {
+  let request = vocabularyRequests.get(file);
+  if (!request) {
+    request = fetch(sitePath(`/data/vocabulary/${encodeURIComponent(file)}`)).then((response) => {
+      if (!response.ok) throw new Error("Non riesco a caricare una parte del vocabolario.");
+      return response.json() as Promise<VocabularyEntry[]>;
+    });
+    vocabularyRequests.set(file, request);
+  }
+  return request;
+}
+
 export function VocabularyBrowser({
-  initialQuery = "",
   letters,
   grammarTypes,
 }: {
-  initialQuery?: string;
   letters: string[];
   grammarTypes: string[];
 }) {
-  const [query, setQuery] = useState(initialQuery);
+  const [query, setQuery] = useState("");
   const [letter, setLetter] = useState("");
   const [grammarType, setGrammarType] = useState("");
   const [response, setResponse] = useState<SearchResponse | null>(null);
@@ -39,30 +63,63 @@ export function VocabularyBrowser({
   const [error, setError] = useState("");
 
   useEffect(() => {
-    const controller = new AbortController();
+    const urlQuery = new URLSearchParams(window.location.search).get("q");
+    if (urlQuery) setQuery(urlQuery);
+  }, []);
+
+  useEffect(() => {
+    let active = true;
     const timeout = window.setTimeout(async () => {
       setLoading(true);
       setError("");
-      const params = new URLSearchParams({ q: query, page: String(page) });
-      if (letter) params.set("letter", letter);
-      if (grammarType) params.set("type", grammarType);
+
+      if (!query.trim() && !letter && !grammarType) {
+        setResponse({ total: 0, page, pageSize: 60, entries: [] });
+        setLoading(false);
+        return;
+      }
 
       try {
-        const result = await fetch(`/api/vocabulary?${params.toString()}`, { signal: controller.signal });
-        if (!result.ok) throw new Error("La ricerca non è disponibile in questo momento.");
-        setResponse((await result.json()) as SearchResponse);
+        const manifest = await getPublicManifest();
+        const files = query.trim() || grammarType
+          ? manifest.vocabulary
+          : manifest.vocabularyByLetter[letter] ?? [];
+        const chunks = await Promise.all(files.map(loadVocabularyFile));
+        if (!active) return;
+
+        const normalizedQuery = normalizeForSearch(query);
+        const normalizedLetter = normalizeForSearch(letter);
+        const matching = chunks.flat().filter((entry) => {
+          if (normalizedLetter && !normalizeForSearch(entry.sh).startsWith(normalizedLetter)) return false;
+          if (grammarType && !entry.grammarTypes.includes(grammarType)) return false;
+          if (!normalizedQuery) return true;
+          return [entry.sh, entry.it, entry.en, entry.pinji, entry.falsevion]
+            .some((value) => normalizeForSearch(value).includes(normalizedQuery));
+        });
+
+        matching.sort((left, right) => {
+          if (normalizedQuery) {
+            const scoreDifference = vocabularyRank(left, normalizedQuery) - vocabularyRank(right, normalizedQuery);
+            if (scoreDifference !== 0) return scoreDifference;
+          }
+          return left.sh.localeCompare(right.sh, "it") || left.it.localeCompare(right.it, "it");
+        });
+        setResponse({
+          total: matching.length,
+          page,
+          pageSize: 60,
+          entries: matching.slice((page - 1) * 60, page * 60),
+        });
       } catch (reason) {
-        if (reason instanceof Error && reason.name !== "AbortError") {
-          setError(reason.message);
-        }
+        if (active && reason instanceof Error) setError(reason.message);
       } finally {
-        if (!controller.signal.aborted) setLoading(false);
+        if (active) setLoading(false);
       }
     }, 180);
 
     return () => {
+      active = false;
       window.clearTimeout(timeout);
-      controller.abort();
     };
   }, [query, letter, grammarType, page]);
 
@@ -127,7 +184,14 @@ export function VocabularyBrowser({
       </div>
 
       {error ? <div className="notice notice--error" role="alert">{error}</div> : null}
-      {!loading && response?.entries.length === 0 ? (
+      {!loading && !query.trim() && !letter && !grammarType ? (
+        <div className="empty-state">
+          <span className="empty-leaf" aria-hidden="true">⌁</span>
+          <h2>Da dove iniziamo?</h2>
+          <p>Scrivi una parola o scegli un’iniziale per esplorare il vocabolario.</p>
+        </div>
+      ) : null}
+      {!loading && (query.trim() || letter || grammarType) && response?.entries.length === 0 ? (
         <div className="empty-state">
           <span className="empty-leaf" aria-hidden="true">⌁</span>
           <h2>Nessuna voce trovata</h2>

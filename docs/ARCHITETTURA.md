@@ -4,9 +4,9 @@
 
 Il progetto usa Next.js App Router, React e TypeScript in un unico codice applicativo. Le route sono organizzate nel filesystem sotto `app/`: `/` è la home, `/vocabolario` consulta il lessico, `/frasi` mostra il frasario, `/grammatica` elenca i materiali e `/grammatica/[slug]` mostra un articolo.
 
-Le pagine sono componenti server e possono essere generate in HTML durante la build. La ricerca è un componente client leggero che invia query all’endpoint Node `GET /api/vocabulary`; l’endpoint filtra i JSON sul server e restituisce pagine di risultati, così il dizionario completo non entra nel bundle JavaScript scaricato dal visitatore. Il confronto normalizza maiuscole e accenti.
+Le pagine e gli articoli sono generati in HTML durante la build. GitHub Pages non esegue un runtime Node, quindi la ricerca è client-side: prima della build uno script copia i JSON in `public/data/`; il browser carica i file necessari, applica filtri e ordinamento per rilevanza, e mostra 60 risultati per pagina. Il confronto normalizza maiuscole e accenti. Una ricerca testuale può caricare tutti i gruppi alfabetici una volta sola; le ricerche successive usano la cache in memoria del browser.
 
-La build include esplicitamente gli archivi JSON e Markdown nel file tracing di Next.js, necessario quando il codice server li legge dal filesystem in produzione. L’applicazione richiede un runtime Node.js per l’API di ricerca; non è configurata come esportazione statica pura.
+La build usa `output: "export"` e `trailingSlash: true`. `basePath` viene impostato a `/shenedaivan` nel workflow per il project site GitHub Pages; `next/link` applica automaticamente il prefisso ai collegamenti interni. I fetch verso i JSON aggiungono lo stesso prefisso tramite `lib/site-path.ts`.
 
 ## Modello dei dati
 
@@ -16,7 +16,7 @@ Le voci del vocabolario sono JSON con identificativo, lemma (`sh`), traduzioni (
 
 ## Area privata e pubblicazione Git
 
-La directory non ha ancora `.git` né un remote. Il flusso **Pubblica** dipende anche dal provider Git e dall’hosting scelti; per questo non viene simulato con una scrittura locale non persistente.
+La directory Git è il repository `Ganavion/shenedaivan`; il sito pubblico viene distribuito da GitHub Actions. GitHub Pages serve solo file statici, quindi non può ospitare l’editor privato o un endpoint che scrive commit.
 
 Disegno previsto:
 

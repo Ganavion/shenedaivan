@@ -2,8 +2,33 @@
 
 import { useEffect, useState } from "react";
 import type { PhraseEntry } from "@/lib/phrases";
+import { normalizeForSearch, phraseRank } from "@/lib/search-ranking";
+import { sitePath } from "@/lib/site-path";
 
 type PhraseResponse = { total: number; page: number; pageSize: number; entries: PhraseEntry[] };
+type PublicManifest = { phrases: string[] };
+let manifestRequest: Promise<PublicManifest> | undefined;
+const phraseRequests = new Map<string, Promise<PhraseEntry[]>>();
+
+function getPublicManifest() {
+  manifestRequest ??= fetch(sitePath("/data/manifest.json")).then((response) => {
+    if (!response.ok) throw new Error("Non riesco a caricare l’indice delle frasi.");
+    return response.json() as Promise<PublicManifest>;
+  });
+  return manifestRequest;
+}
+
+function loadPhraseFile(file: string) {
+  let request = phraseRequests.get(file);
+  if (!request) {
+    request = fetch(sitePath(`/data/phrases/${encodeURIComponent(file)}`)).then((response) => {
+      if (!response.ok) throw new Error("Non riesco a caricare una parte del frasario.");
+      return response.json() as Promise<PhraseEntry[]>;
+    });
+    phraseRequests.set(file, request);
+  }
+  return request;
+}
 
 export function PhraseBrowser() {
   const [query, setQuery] = useState("");
@@ -13,26 +38,42 @@ export function PhraseBrowser() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    const controller = new AbortController();
+    let active = true;
     const timeout = window.setTimeout(async () => {
       setLoading(true);
       setError("");
+      if (!query.trim()) {
+        setResponse({ total: 0, page: 1, pageSize: 60, entries: [] });
+        setLoading(false);
+        return;
+      }
+
       try {
-        const params = new URLSearchParams({ q: query, page: String(page) });
-        const result = await fetch(`/api/phrases?${params.toString()}`, { signal: controller.signal });
-        if (!result.ok) throw new Error("La ricerca non è disponibile in questo momento.");
-        const nextPage = (await result.json()) as PhraseResponse;
-        setResponse((current) => page === 1 ? nextPage : current ? { ...nextPage, entries: [...current.entries, ...nextPage.entries] } : nextPage);
+        const manifest = await getPublicManifest();
+        const chunks = await Promise.all(manifest.phrases.map(loadPhraseFile));
+        if (!active) return;
+        const normalizedQuery = normalizeForSearch(query);
+        const matching = chunks.flat().filter((entry) =>
+          [entry.sh, entry.it, entry.en, entry.pinji]
+            .some((value) => normalizeForSearch(value).includes(normalizedQuery)),
+        );
+        matching.sort((left, right) =>
+          phraseRank(left, normalizedQuery) - phraseRank(right, normalizedQuery) ||
+          left.sh.localeCompare(right.sh, "it") || left.it.localeCompare(right.it, "it"),
+        );
+        setResponse({
+          total: matching.length,
+          page,
+          pageSize: 60,
+          entries: matching.slice((page - 1) * 60, page * 60),
+        });
       } catch (reason) {
-        if (reason instanceof Error && reason.name !== "AbortError") setError(reason.message);
+        if (active && reason instanceof Error) setError(reason.message);
       } finally {
-        if (!controller.signal.aborted) setLoading(false);
+        if (active) setLoading(false);
       }
     }, 180);
-    return () => {
-      window.clearTimeout(timeout);
-      controller.abort();
-    };
+    return () => { active = false; window.clearTimeout(timeout); };
   }, [query, page]);
 
   function changeQuery(value: string) {
@@ -41,7 +82,7 @@ export function PhraseBrowser() {
     setQuery(value);
   }
 
-  const hasMore = Boolean(response && response.entries.length < response.total);
+  const hasMore = Boolean(response && page * response.pageSize < response.total);
 
   return (
     <div className="dictionary-browser">
@@ -53,10 +94,13 @@ export function PhraseBrowser() {
       </label>
       <div className="results-heading" aria-live="polite">
         <p>{loading ? "Cerco nelle frasi…" : response ? `${response.total.toLocaleString("it-IT")} frasi disponibili` : ""}</p>
-        {response && response.total > 0 ? <span>Visualizzate {Math.min(response.entries.length, response.total).toLocaleString("it-IT")}</span> : null}
+        {response && response.total > 0 ? <span>Voci {(page - 1) * 60 + 1}–{Math.min(page * 60, response.total)}</span> : null}
       </div>
       {error ? <div className="notice notice--error" role="alert">{error}</div> : null}
-      {!loading && response?.entries.length === 0 ? (
+      {!loading && !query.trim() ? (
+        <div className="empty-state"><span className="empty-leaf" aria-hidden="true">⌁</span><h2>Cerca una frase</h2><p>Scrivi una frase o una traduzione per esplorare il frasario.</p></div>
+      ) : null}
+      {!loading && query.trim() && response?.entries.length === 0 ? (
         <div className="empty-state"><span className="empty-leaf" aria-hidden="true">⌁</span><h2>Nessuna frase trovata</h2><p>Prova una forma diversa o una traduzione.</p></div>
       ) : null}
       <div className="phrase-list">

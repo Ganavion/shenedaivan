@@ -7,12 +7,7 @@ export const metadata: Metadata = {
   description: "Cerca le parole dello Shenedaivan in lingua originale, italiano e inglese.",
 };
 
-export default async function VocabularyPage({
-  searchParams,
-}: {
-  searchParams: Promise<{ q?: string }>;
-}) {
-  const { q = "" } = await searchParams;
+export default function VocabularyPage() {
   const letters = [...new Set(getVocabulary().map((entry) => entry.sh.trim().charAt(0).toLocaleUpperCase("it")))].filter(Boolean).sort();
 
   return (
@@ -22,7 +17,7 @@ export default async function VocabularyPage({
         <h1>Il <em>vocabolario.</em></h1>
         <p>Cerca in Shenedaivan, italiano o inglese. Ogni voce conserva esempi, varianti e riferimenti originali.</p>
       </div>
-      <VocabularyBrowser initialQuery={q} letters={letters} grammarTypes={getGrammarTypes()} />
+      <VocabularyBrowser letters={letters} grammarTypes={getGrammarTypes()} />
     </section>
   );
 }

@@ -22,8 +22,14 @@ Poi apri `http://localhost:3000`.
 
 La conversione iniziale si può ripetere su macOS con `pnpm import:legacy`. Lo script usa `/usr/bin/textutil`; prima di ripeterla dopo aver iniziato a modificare i JSON o i Markdown, conservare le modifiche perché il reimport rigenera i file convertiti dai documenti originali.
 
+## Pubblicazione su GitHub Pages
+
+Il sito pubblico è esportato come file statici. Prima della build, `scripts/prepare-public-data.mjs` copia il vocabolario e le frasi sotto `public/data/`, da cui la ricerca li carica nel browser. La cartella generata è ignorata da Git e viene ricreata a ogni `pnpm dev` o `pnpm build`.
+
+Il workflow `.github/workflows/pages.yml` pubblica `out/` su GitHub Pages a ogni push su `main`. Per il repository `Ganavion/shenedaivan` il percorso del sito è `/shenedaivan/`.
+
 ## Pubblicazione e amministrazione
 
-La cartella iniziale non contiene ancora un repository Git remoto. Il sito pubblico e i contenuti sono la prima base; il pannello privato e il flusso Git di pubblicazione vanno collegati quando sarà disponibile il repository e sarà scelto il provider Git/hosting. I segreti Git e di autenticazione dovranno restare in variabili d’ambiente lato server.
+GitHub Pages ospita solo il sito pubblico statico. L’editor privato richiederà un servizio separato con autenticazione e accesso server-side al repository; i segreti Git non andranno mai nel browser.
 
 Vedi [docs/ARCHITETTURA.md](docs/ARCHITETTURA.md) per il disegno tecnico e i passaggi successivi.
