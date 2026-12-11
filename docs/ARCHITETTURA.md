@@ -32,3 +32,11 @@ Per un hosting serverless, il collegamento al repository dovrà passare dalle AP
 Il tema “Erbario linguistico” è costruito con CSS custom e variabili globali in `app/globals.css`: verde bosco per struttura e azioni, salvia per superfici secondarie, avorio caldo per lo sfondo e un accento ottone tenue. I titoli usano una famiglia serif disponibile nel sistema; il testo usa una sans serif di sistema. Non ci sono immagini remote, Tailwind o component library: il marchio botanico è SVG inline e gli ornamenti principali sono tracciati CSS.
 
 Le griglie si adattano con breakpoint CSS a tablet e telefono; focus visibile, HTML semantico, label per i controlli e `prefers-reduced-motion` sono inclusi nella base.
+
+## Backoffice online
+
+`admin/` è un’app Next.js server-side separata, pensata per un progetto Vercel con Root Directory `admin`. Il sito pubblico in root mantiene `output: export` per GitHub Pages. La protezione di produzione e Preview va impostata in Vercel su **Vercel Authentication → All Deployments**, con accesso concesso solo all’account del proprietario. La configurazione non è nel codice e deve essere verificata prima di aggiungere credenziali.
+
+L’API legge `content/vocabulary`, `content/phrases` e `content/articles` tramite una GitHub App installata esclusivamente su `Ganavion/shenedaivan` con permessi Repository Contents read/write e Metadata read-only. App ID, installation ID e chiave privata sono variabili server-side Vercel. Il browser riceve solo i contenuti editoriali, mai credenziali Git.
+
+Alla pubblicazione, il server valida i file consentiti, crea blob/tree/commit e aggiorna `main` senza force push. Un singolo commit contiene tutti i file modificati; il workflow Pages pubblica poi l’aggiornamento. I dettagli di installazione sono in `admin/README.md`.

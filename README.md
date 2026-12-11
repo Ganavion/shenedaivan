@@ -30,6 +30,6 @@ Il workflow `.github/workflows/pages.yml` pubblica `out/` su GitHub Pages a ogni
 
 ## Pubblicazione e amministrazione
 
-GitHub Pages ospita solo il sito pubblico statico. L’editor privato richiederà un servizio separato con autenticazione e accesso server-side al repository; i segreti Git non andranno mai nel browser.
+GitHub Pages ospita il sito pubblico statico. Il backoffice è l’app Next.js server-side in `admin/`, da distribuire come progetto Vercel separato impostando la Root Directory su `admin`. Prima di inserire credenziali, proteggere tutti i deployment con Vercel Authentication e concedere l’accesso solo al proprio account. La chiave della GitHub App resta sul server e il pulsante Pubblica crea un commit su `main`.
 
-Vedi [docs/ARCHITETTURA.md](docs/ARCHITETTURA.md) per il disegno tecnico e i passaggi successivi.
+La configurazione del provider e della GitHub App è descritta in [admin/README.md](admin/README.md). Vedi [docs/ARCHITETTURA.md](docs/ARCHITETTURA.md) per i dettagli tecnici.
