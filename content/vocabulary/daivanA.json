@@ -6881,5 +6881,18 @@
       "sos"
     ],
     "source": "daivanA"
+  },
+  {
+    "id": "daivanA-00498",
+    "sh": "paluzer",
+    "it": "cavaliere",
+    "en": "knight",
+    "pinji": "e paluzer un y sora\ni cavalieri del cielo\nthe knights of the sky",
+    "source": "daivanA",
+    "falsevion": "",
+    "grammarTypes": [
+      "sos"
+    ],
+    "faukon": []
   }
 ]
