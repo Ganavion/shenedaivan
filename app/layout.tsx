@@ -1,23 +1,23 @@
 import type { Metadata } from "next";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
+import { LocaleProvider } from "@/components/LocaleProvider";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: {
-    default: "Shenedaivan — una lingua da esplorare",
-    template: "%s · Shenedaivan",
-  },
-  description: "Il vocabolario, la grammatica e le storie dello Shenedaivan.",
+  title: { default: "Shenedaivan — a language to explore", template: "%s · Shenedaivan" },
+  description: "The vocabulary, grammar, and stories of Shenedaivan.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="it">
+    <html lang="en">
       <body>
-        <SiteHeader />
-        <main>{children}</main>
-        <SiteFooter />
+        <LocaleProvider>
+          <SiteHeader />
+          <main>{children}</main>
+          <SiteFooter />
+        </LocaleProvider>
       </body>
     </html>
   );

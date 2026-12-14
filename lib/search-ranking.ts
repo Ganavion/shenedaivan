@@ -20,25 +20,21 @@ function fieldRank(value: string, query: string, weights: [number, number, numbe
 }
 
 export function vocabularyRank(entry: VocabularySearchEntry, query: string, searchIn: "sh" | "it" | "en" = "sh"): number {
-  const ranks = {
-    sh: fieldRank(entry.sh, query, [0, 10, 30, 50]),
-    falsevion: fieldRank(entry.falsevion, query, [1, 11, 31, 51]),
-    it: fieldRank(entry.it, query, [2, 20, 40, 60]),
-    en: fieldRank(entry.en, query, [3, 21, 41, 61]),
-    pinji: fieldRank(entry.pinji, query, [4, 45, 65, 70]),
-  };
-  const preferred = ranks[searchIn];
-  const fallback = Math.min(...Object.entries(ranks)
-    .filter(([field]) => field !== searchIn)
-    .map(([, rank]) => rank));
-  return Math.min(preferred, fallback + 100);
-}
-
-export function phraseRank(entry: SearchEntry, query: string): number {
+  if (searchIn === "sh") {
+    return Math.min(
+      fieldRank(entry.sh, query, [0, 10, 30, 50]),
+      fieldRank(entry.falsevion, query, [1, 11, 31, 51]),
+    );
+  }
   return Math.min(
     fieldRank(entry.sh, query, [0, 10, 30, 50]),
-    fieldRank(entry.it, query, [1, 20, 40, 60]),
-    fieldRank(entry.en, query, [2, 21, 41, 61]),
-    fieldRank(entry.pinji, query, [3, 45, 65, 70]),
+    fieldRank(searchIn === "it" ? entry.it : entry.en, query, [1, 11, 31, 51]),
+    fieldRank(entry.falsevion, query, [1, 11, 31, 51]),
   );
+}
+
+export function phraseRank(entry: SearchEntry, query: string, searchIn: "it" | "en" = "en"): number {
+  const preferred = fieldRank(searchIn === "it" ? entry.it : entry.en, query, [1, 11, 31, 51]);
+  const shenedaivan = fieldRank(entry.sh, query, [0, 10, 30, 50]);
+  return Math.min(preferred, shenedaivan);
 }
