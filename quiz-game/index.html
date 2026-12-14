@@ -153,7 +153,21 @@
 
   function installData(entries) {
     const unique = new Map();
-    for (const entry of entries.filter((item) => item?.sh && item?.id)) {
+    const compatibleEntries = entries.map((entry) => {
+      if (!entry?.lemma || !Array.isArray(entry.senses)) return entry;
+      const translations = (language) => entry.senses.map((sense) => sense.translations?.[language]?.text ?? "").filter(Boolean).join("; ");
+      return {
+        id: entry.legacyId ?? entry.id,
+        sh: entry.lemma.text,
+        it: translations("it"),
+        en: translations("en"),
+        falsevion: (entry.variants ?? []).map((variant) => variant.text).filter(Boolean).join(", "),
+        pinji: entry.senses.map((sense) => sense.legacyNotes ?? "").filter(Boolean).join("\n"),
+        grammarTypes: [...new Set(entry.senses.flatMap((sense) => sense.legacyCategoryCodes ?? []))],
+        faukon: entry.senses.flatMap((sense) => sense.references.map((reference) => reference.legacyNumber).filter(Number.isInteger)),
+      };
+    });
+    for (const entry of compatibleEntries.filter((item) => item?.sh && item?.id)) {
       const key = norm(entry.sh);
       if (key && !unique.has(key)) unique.set(key, entry);
     }
