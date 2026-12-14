@@ -70,8 +70,8 @@
   const grammarQuestions = window.SHENEDAIVAN_GRAMMAR_QUIZ || [];
   const locales = ["it", "en", "de", "es", "ru", "ar", "ja"];
   const languageNames = { it: "Italiano", en: "English", de: "Deutsch", es: "Español", ru: "Русский", ar: "العربية", ja: "日本語" };
-  const $ = (selector) => document.querySelector(selector);
-  const $ = (selector) => [...document.querySelectorAll(selector)];
+  const query = (selector) => document.querySelector(selector);
+  const queryAll = (selector) => [...document.querySelectorAll(selector)];
   const norm = (value) => String(value ?? "").toLocaleLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim().replace(/\s+/g, " ");
   const escapeHtml = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
   const read = (key, fallback) => { try { return JSON.parse(localStorage.getItem(`shq-${key}`)) ?? fallback; } catch { return fallback; } };
@@ -114,15 +114,15 @@
     document.title = t("pageTitle");
     const description = document.querySelector('meta[name="description"]');
     if (description) description.content = t("pageDescription");
-    const selector = $("#gameLanguage");
+    const selector = query("#gameLanguage");
     if (selector) { selector.value = locale; selector.setAttribute("aria-label", t("language")); }
-    $(".nav")?.setAttribute("aria-label", t("learn"));
-    $('[data-i18n]').forEach((element) => { element.textContent = t(element.dataset.i18n); });
-    $('[data-i18n-aria]').forEach((element) => element.setAttribute("aria-label", t(element.dataset.i18nAria)));
-    $("#dataStatus").textContent = dataStatusKey === "dataOk"
+    query(".nav")?.setAttribute("aria-label", t("learn"));
+    queryAll('[data-i18n]').forEach((element) => { element.textContent = t(element.dataset.i18n); });
+    queryAll('[data-i18n-aria]').forEach((element) => element.setAttribute("aria-label", t(element.dataset.i18nAria)));
+    query("#dataStatus").textContent = dataStatusKey === "dataOk"
       ? `${t("dataOk")} · ${formatNumber(words.length)} ${t("entriesFound")}`
       : t(dataStatusKey);
-    const search = $("#wordSearch");
+    const search = query("#wordSearch");
     if (search) {
       search.placeholder = t("wordSearch", { language: currentLanguageName() });
       search.setAttribute("aria-label", t("searchWords"));
@@ -141,7 +141,7 @@
 
   function setDataStatus(key) {
     dataStatusKey = key;
-    $("#dataStatus").textContent = key === "dataOk"
+    query("#dataStatus").textContent = key === "dataOk"
       ? `${t("dataOk")} · ${formatNumber(words.length)} ${t("entriesFound")}`
       : t(key);
   }
@@ -171,31 +171,31 @@
   function best(key) { return read(`best-${key}`, 0); }
 
   function refreshStats() {
-    $("#xpTop").textContent = `${formatNumber(xp)} XP`;
-    $("#streakTop").textContent = formatNumber(streak);
-    $("#streakSide").textContent = `${formatNumber(streak)} ${t(streak === 1 ? "streakDay" : "streakDays")}`;
-    $("#profileXp").textContent = `${formatNumber(xp)} ${t("experience")}`;
-    $("#learnedCount").textContent = `${formatNumber(seen)} ${t(seen === 1 ? "wordSeen" : "wordsSeen")}`;
-    $("#sideProgress").style.width = `${Math.min(100, seen / Math.max(1, words.length) * 1800)}%`;
+    query("#xpTop").textContent = `${formatNumber(xp)} XP`;
+    query("#streakTop").textContent = formatNumber(streak);
+    query("#streakSide").textContent = `${formatNumber(streak)} ${t(streak === 1 ? "streakDay" : "streakDays")}`;
+    query("#profileXp").textContent = `${formatNumber(xp)} ${t("experience")}`;
+    query("#learnedCount").textContent = `${formatNumber(seen)} ${t(seen === 1 ? "wordSeen" : "wordsSeen")}`;
+    query("#sideProgress").style.width = `${Math.min(100, seen / Math.max(1, words.length) * 1800)}%`;
     const personalBest = best(currentBestKey());
-    $("#bestScore").textContent = formatNumber(personalBest);
-    $("#bestScoreSide").textContent = formatNumber(personalBest);
+    query("#bestScore").textContent = formatNumber(personalBest);
+    query("#bestScoreSide").textContent = formatNumber(personalBest);
   }
 
   function toast(message) {
-    const element = $("#toast");
+    const element = query("#toast");
     element.textContent = message;
     element.classList.add("show");
     window.setTimeout(() => element.classList.remove("show"), 2200);
   }
 
   function navigate(name) {
-    $("#appShell").style.display = "grid";
-    $("#quizScreen").classList.remove("active");
-    $(".screen").forEach((screen) => screen.classList.remove("active"));
-    $(`#${name}Page`).classList.add("active");
-    $(".nav button").forEach((button) => button.classList.toggle("active", button.dataset.page === name));
-    if (name === "words") renderWords($("#wordSearch").value);
+    query("#appShell").style.display = "grid";
+    query("#quizScreen").classList.remove("active");
+    queryAll(".screen").forEach((screen) => screen.classList.remove("active"));
+    query(`#${name}Page`).classList.add("active");
+    queryAll(".nav button").forEach((button) => button.classList.toggle("active", button.dataset.page === name));
+    if (name === "words") renderWords(query("#wordSearch").value);
     if (name === "saved") renderSaved();
     if (name === "profile") renderWeek();
     window.scrollTo(0, 0);
@@ -235,8 +235,8 @@
     index = 0; score = 0; correctCount = 0; locked = false;
     if (lesson !== "grammar") seen += deck.length;
     persist();
-    $("#appShell").style.display = "none";
-    $("#quizScreen").classList.add("active");
+    query("#appShell").style.display = "none";
+    query("#quizScreen").classList.add("active");
     renderQuestion();
     window.scrollTo(0, 0);
   }
@@ -257,13 +257,13 @@
       const answers = mode === "write"
         ? `<form id="answerForm" class="write-answer"><input id="typedAnswer" autocomplete="off" type="text" placeholder="${escapeHtml(t("answer"))}" aria-label="${escapeHtml(t("answer"))}" required><button class="primary" type="submit">${escapeHtml(t("check"))}</button></form>`
         : `<div class="answers">${shuffled.map((option, order) => `<button class="answer" data-answer="${order}"><span class="letter">${String.fromCharCode(65 + order)}</span>${escapeHtml(option.label)}</button>`).join("")}</div>`;
-      $("#quizScreen").innerHTML = `<div class="quiz-top"><button class="close-quiz" id="exitQuiz" aria-label="${escapeHtml(t("exit"))}">×</button><div class="progress"><i style="width:${percent}%"></i></div><div class="quiz-meta">${index + 1}/${deck.length} · ${formatNumber(score)} ${escapeHtml(t("points"))}</div></div><div class="question-card"><div class="question-label">${escapeHtml(t(mode === "write" ? "questionWrite" : "grammarQuestion", { language: currentLanguageName() }))}</div><h2>${escapeHtml(question)}</h2>${answers}<div class="feedback" id="feedback"></div><div class="quiz-footer"><span>✦ <b>${escapeHtml(t("oneWord"))}</b></span><span>${escapeHtml(lessonName(lesson))}</span></div></div>`;
-      $("#exitQuiz").onclick = () => navigate("home");
+      query("#quizScreen").innerHTML = `<div class="quiz-top"><button class="close-quiz" id="exitQuiz" aria-label="${escapeHtml(t("exit"))}">×</button><div class="progress"><i style="width:${percent}%"></i></div><div class="quiz-meta">${index + 1}/${deck.length} · ${formatNumber(score)} ${escapeHtml(t("points"))}</div></div><div class="question-card"><div class="question-label">${escapeHtml(t(mode === "write" ? "questionWrite" : "grammarQuestion", { language: currentLanguageName() }))}</div><h2>${escapeHtml(question)}</h2>${answers}<div class="feedback" id="feedback"></div><div class="quiz-footer"><span>✦ <b>${escapeHtml(t("oneWord"))}</b></span><span>${escapeHtml(lessonName(lesson))}</span></div></div>`;
+      query("#exitQuiz").onclick = () => navigate("home");
       if (mode === "write") {
-        $("#answerForm").onsubmit = (event) => { event.preventDefault(); choose($("#answerForm button"), { correct: norm($("#typedAnswer").value) === norm(currentCorrect) }, currentCorrect, item); };
-        $("#typedAnswer").focus();
+        query("#answerForm").onsubmit = (event) => { event.preventDefault(); choose(query("#answerForm button"), { correct: norm(query("#typedAnswer").value) === norm(currentCorrect) }, currentCorrect, item); };
+        query("#typedAnswer").focus();
       } else {
-        $(".answer").forEach((button, order) => button.onclick = () => choose(button, shuffled[order], currentCorrect, item));
+        queryAll(".answer").forEach((button, order) => button.onclick = () => choose(button, shuffled[order], currentCorrect, item));
       }
       return;
     }
@@ -282,38 +282,38 @@
       const options = [{ label: currentCorrect, correct: true }, ...randomItems(candidates, 3).map((entry) => ({ label: reverse ? entry.sh : entry[langKey], correct: false }))].sort(() => Math.random() - .5);
       answerArea = `<div class="answers">${options.map((option, order) => `<button class="answer" data-answer="${order}"><span class="letter">${String.fromCharCode(65 + order)}</span>${escapeHtml(option.label)}</button>`).join("")}</div>`;
       currentCorrect = options.find((option) => option.correct).label;
-      window.setTimeout(() => $(".answer").forEach((button, order) => button.onclick = () => choose(button, options[order], currentCorrect)), 0);
+      window.setTimeout(() => queryAll(".answer").forEach((button, order) => button.onclick = () => choose(button, options[order], currentCorrect)), 0);
     }
-    $("#quizScreen").innerHTML = `<div class="quiz-top"><button class="close-quiz" id="exitQuiz" aria-label="${escapeHtml(t("exit"))}">×</button><div class="progress"><i style="width:${percent}%"></i></div><div class="quiz-meta">${index + 1}/${deck.length} · ${formatNumber(score)} ${escapeHtml(t("points"))}</div></div><div class="question-card"><div class="question-label">${escapeHtml(t(mode === "write" ? "questionWrite" : "questionChoice", { language: answerLang }))}</div><h2>${questionText}</h2>${answerArea}<div class="feedback" id="feedback"></div><div class="quiz-footer"><span>✦ <b>${escapeHtml(t("oneWord"))}</b></span><span>${escapeHtml(lessonName(lesson))}</span></div></div>`;
-    $("#exitQuiz").onclick = () => navigate("home");
+    query("#quizScreen").innerHTML = `<div class="quiz-top"><button class="close-quiz" id="exitQuiz" aria-label="${escapeHtml(t("exit"))}">×</button><div class="progress"><i style="width:${percent}%"></i></div><div class="quiz-meta">${index + 1}/${deck.length} · ${formatNumber(score)} ${escapeHtml(t("points"))}</div></div><div class="question-card"><div class="question-label">${escapeHtml(t(mode === "write" ? "questionWrite" : "questionChoice", { language: answerLang }))}</div><h2>${questionText}</h2>${answerArea}<div class="feedback" id="feedback"></div><div class="quiz-footer"><span>✦ <b>${escapeHtml(t("oneWord"))}</b></span><span>${escapeHtml(lessonName(lesson))}</span></div></div>`;
+    query("#exitQuiz").onclick = () => navigate("home");
     if (mode === "write") {
-      $("#answerForm").onsubmit = (event) => {
+      query("#answerForm").onsubmit = (event) => {
         event.preventDefault();
-        const answer = $("#typedAnswer").value;
+        const answer = query("#typedAnswer").value;
         const accepted = currentCorrect.split(/\s*(?:;|\/|,)\s*/).map(norm);
-        choose($("#answerForm button"), { correct: accepted.includes(norm(answer)) }, currentCorrect);
+        choose(query("#answerForm button"), { correct: accepted.includes(norm(answer)) }, currentCorrect);
       };
-      $("#typedAnswer").focus();
+      query("#typedAnswer").focus();
     }
   }
 
   function choose(button, option, correct, grammarItem) {
     if (locked) return;
     locked = true;
-    const buttons = $(".answer");
+    const buttons = queryAll(".answer");
     buttons.forEach((element) => { element.disabled = true; });
     if (button.classList.contains("answer")) button.classList.add(option.correct ? "correct" : "wrong");
     if (!option.correct && buttons.length) {
       buttons.forEach((element) => { if (element.textContent.trim().slice(1).trim() === correct) element.classList.add("correct"); });
     }
     if (option.correct) { correctCount++; score += lesson === "grammar" ? (mode === "write" ? 30 : 15) : mode === "write" ? 20 : 10; }
-    if ($("#typedAnswer")) $("#typedAnswer").disabled = true;
-    if ($("#answerForm button")) $("#answerForm button").disabled = true;
+    if (query("#typedAnswer")) query("#typedAnswer").disabled = true;
+    if (query("#answerForm button")) query("#answerForm button").disabled = true;
     const explanation = grammarItem ? grammarItem.explanation[locale] || grammarItem.explanation.en : "";
-    const feedback = $("#feedback");
+    const feedback = query("#feedback");
     feedback.className = `feedback show ${option.correct ? "good" : "bad"}`;
     feedback.innerHTML = `<span>${option.correct ? escapeHtml(t("correct")) : `${escapeHtml(t("almost"))} ${escapeHtml(t("answerWas"))} <b>${escapeHtml(correct)}</b>.`}${explanation ? `<small class="feedback-note">${escapeHtml(explanation)}</small>` : ""}</span><button class="primary continue" id="continue">${index === deck.length - 1 ? escapeHtml(t("finish")) : escapeHtml(t("continue"))}</button>`;
-    $("#continue").onclick = () => { index++; renderQuestion(); };
+    query("#continue").onclick = () => { index++; renderQuestion(); };
   }
 
   function finish() {
@@ -325,35 +325,35 @@
     if (record) write(`best-${key}`, earned);
     persist();
     const percent = Math.round(correctCount / Math.max(1, deck.length) * 100);
-    $("#quizScreen").innerHTML = `<div class="result"><div class="trophy">${percent === 100 ? "🏆" : "🌟"}</div><div class="eyebrow">${escapeHtml(t("completed"))}</div><h2>${percent === 100 ? escapeHtml(t("perfect")) : escapeHtml(t("great"))}</h2><p>${escapeHtml(t("progressCopy"))}</p>${record ? `<p class="new-record">${escapeHtml(t("newRecord"))}</p>` : ""}<div class="result-stats"><div><b>${correctCount}/${deck.length}</b><small>${escapeHtml(t("rightAnswers"))}</small></div><div><b>+${formatNumber(earned)}</b><small>${escapeHtml(t("earned"))}</small></div><div><b>${formatNumber(Math.max(previousBest, earned))}</b><small>${escapeHtml(t("bestResult"))}</small></div></div><button class="primary" id="backHome">${escapeHtml(t("back"))}</button> <button class="mini-cta" id="again">${escapeHtml(t("again"))}</button></div>`;
-    $("#backHome").onclick = () => navigate("home");
-    $("#again").onclick = () => start(lastLesson, lastMode);
+    query("#quizScreen").innerHTML = `<div class="result"><div class="trophy">${percent === 100 ? "🏆" : "🌟"}</div><div class="eyebrow">${escapeHtml(t("completed"))}</div><h2>${percent === 100 ? escapeHtml(t("perfect")) : escapeHtml(t("great"))}</h2><p>${escapeHtml(t("progressCopy"))}</p>${record ? `<p class="new-record">${escapeHtml(t("newRecord"))}</p>` : ""}<div class="result-stats"><div><b>${correctCount}/${deck.length}</b><small>${escapeHtml(t("rightAnswers"))}</small></div><div><b>+${formatNumber(earned)}</b><small>${escapeHtml(t("earned"))}</small></div><div><b>${formatNumber(Math.max(previousBest, earned))}</b><small>${escapeHtml(t("bestResult"))}</small></div></div><button class="primary" id="backHome">${escapeHtml(t("back"))}</button> <button class="mini-cta" id="again">${escapeHtml(t("again"))}</button></div>`;
+    query("#backHome").onclick = () => navigate("home");
+    query("#again").onclick = () => start(lastLesson, lastMode);
   }
 
   function renderWords(query = "") {
     const language = vocabularyKey();
     const normalized = norm(query);
     const rows = words.filter((entry) => !normalized || norm(entry.sh).includes(normalized) || norm(entry[language]).includes(normalized)).slice(0, 80);
-    $("#wordList").innerHTML = rows.length ? rows.map((entry) => `<div class="word-row"><strong>${escapeHtml(entry.sh)}</strong><span>${escapeHtml(entry[language])}</span><button class="save-word ${saved.includes(entry.id) ? "saved" : ""}" data-save="${escapeHtml(entry.id)}" aria-label="${escapeHtml(t(saved.includes(entry.id) ? "removeSavedWord" : "saveWord"))}">${saved.includes(entry.id) ? "★" : "☆"}</button></div>`).join("") : `<div class="empty">${escapeHtml(words.length ? t("noWords") : t("loadingWords"))}</div>`;
-    $('[data-save]').forEach((button) => button.onclick = () => {
+    query("#wordList").innerHTML = rows.length ? rows.map((entry) => `<div class="word-row"><strong>${escapeHtml(entry.sh)}</strong><span>${escapeHtml(entry[language])}</span><button class="save-word ${saved.includes(entry.id) ? "saved" : ""}" data-save="${escapeHtml(entry.id)}" aria-label="${escapeHtml(t(saved.includes(entry.id) ? "removeSavedWord" : "saveWord"))}">${saved.includes(entry.id) ? "★" : "☆"}</button></div>`).join("") : `<div class="empty">${escapeHtml(words.length ? t("noWords") : t("loadingWords"))}</div>`;
+    queryAll('[data-save]').forEach((button) => button.onclick = () => {
       const id = button.dataset.save;
       saved = saved.includes(id) ? saved.filter((value) => value !== id) : [...saved, id];
-      persist(); renderWords($("#wordSearch").value);
+      persist(); renderWords(query("#wordSearch").value);
       if (saved.includes(id)) toast(t("addedSaved"));
     });
   }
 
   function renderSaved() {
-    if (!$("#savedList")) return;
+    if (!query("#savedList")) return;
     const language = vocabularyKey();
     const entries = saved.map((id) => all.find((entry) => entry.id === id)).filter((entry) => entry && entry[language]);
-    $("#savedList").innerHTML = entries.length ? entries.map((entry) => `<div class="word-row"><strong>${escapeHtml(entry.sh)}</strong><span>${escapeHtml(entry[language])}</span><button class="mini-cta" data-remove="${escapeHtml(entry.id)}">${escapeHtml(t("remove"))}</button></div>`).join("") : `<div class="empty">${escapeHtml(t("emptySaved"))}</div>`;
-    $('[data-remove]').forEach((button) => button.onclick = () => { saved = saved.filter((id) => id !== button.dataset.remove); persist(); renderSaved(); });
+    query("#savedList").innerHTML = entries.length ? entries.map((entry) => `<div class="word-row"><strong>${escapeHtml(entry.sh)}</strong><span>${escapeHtml(entry[language])}</span><button class="mini-cta" data-remove="${escapeHtml(entry.id)}">${escapeHtml(t("remove"))}</button></div>`).join("") : `<div class="empty">${escapeHtml(t("emptySaved"))}</div>`;
+    queryAll('[data-remove]').forEach((button) => button.onclick = () => { saved = saved.filter((id) => id !== button.dataset.remove); persist(); renderSaved(); });
   }
 
   function renderWeek() {
     const weekdays = locale === "it" ? ["L", "M", "M", "G", "V", "S", "D"] : locale === "ja" ? ["月", "火", "水", "木", "金", "土", "日"] : ["M", "T", "W", "T", "F", "S", "S"];
-    $("#profileWeek").innerHTML = weekdays.map((day, index) => `<div class="day ${index === 0 ? "today" : ""}"><span>${day}</span><i>${index === 0 ? "✓" : "·"}</i></div>`).join("");
+    query("#profileWeek").innerHTML = weekdays.map((day, index) => `<div class="day ${index === 0 ? "today" : ""}"><span>${day}</span><i>${index === 0 ? "✓" : "·"}</i></div>`).join("");
   }
 
   async function loadPublishedData() {
@@ -384,19 +384,19 @@
     }
   }
 
-  $(".nav button").forEach((button) => button.onclick = () => navigate(button.dataset.page));
-  $("#gameLanguage").onchange = (event) => setLocale(event.target.value);
-  $("#startLesson").onclick = () => start("basics", mode);
-  $(".unit").forEach((element) => element.onclick = () => start(element.dataset.lesson, mode));
-  $(".mode-button").forEach((button) => button.onclick = () => {
+  queryAll(".nav button").forEach((button) => button.onclick = () => navigate(button.dataset.page));
+  query("#gameLanguage").onchange = (event) => setLocale(event.target.value);
+  query("#startLesson").onclick = () => start("basics", mode);
+  queryAll(".unit").forEach((element) => element.onclick = () => start(element.dataset.lesson, mode));
+  queryAll(".mode-button").forEach((button) => button.onclick = () => {
     mode = button.dataset.mode;
-    $(".mode-button").forEach((candidate) => candidate.classList.toggle("active", candidate === button));
+    queryAll(".mode-button").forEach((candidate) => candidate.classList.toggle("active", candidate === button));
     refreshStats();
   });
-  $("#practiceAgain").onclick = () => start("basics", mode);
-  $("#allUnits").onclick = () => toast(t("allUnits"));
-  $("#wordSearch").oninput = (event) => renderWords(event.target.value);
-  $("#resetProgress").onclick = () => {
+  query("#practiceAgain").onclick = () => start("basics", mode);
+  query("#allUnits").onclick = () => toast(t("allUnits"));
+  query("#wordSearch").oninput = (event) => renderWords(event.target.value);
+  query("#resetProgress").onclick = () => {
     if (!confirm(t("resetConfirm"))) return;
     xp = 0; streak = 1; seen = 0; saved = [];
     ["choice", "write", "grammar-choice", "grammar-write"].forEach((key) => { try { localStorage.removeItem(`shq-best-${key}`); } catch { /* optional */ } });
