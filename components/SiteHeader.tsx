@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { BrandMark } from "@/components/BrandMark";
+import { sitePath } from "@/lib/site-path";
 
 export function SiteHeader() {
   return (
@@ -16,6 +17,7 @@ export function SiteHeader() {
           <Link href="/vocabolario">Vocabolario</Link>
           <Link href="/frasi">Frasi</Link>
           <Link href="/grammatica">Grammatica</Link>
+          <a href={sitePath("/gioca/")}>Gioca</a>
         </nav>
       </div>
     </header>

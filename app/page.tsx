@@ -22,10 +22,16 @@ export default function HomePage() {
             </p>
             <form action={sitePath("/vocabolario/")} className="hero-search" role="search">
               <span className="search-symbol" aria-hidden="true">⌕</span>
-              <input name="q" type="search" placeholder="Cerca in Shenedaivan, italiano o inglese" aria-label="Cerca nel vocabolario" />
+              <label className="sr-only" htmlFor="home-search-language">Lingua da cui partire</label>
+              <select id="home-search-language" className="hero-search-language" name="in" defaultValue="it">
+                <option value="it">Italiano</option>
+                <option value="en">English</option>
+                <option value="sh">Shenedaivan</option>
+              </select>
+              <input name="q" type="search" placeholder="Scrivi una parola o traduzione…" aria-label="Cerca nel vocabolario" />
               <button type="submit" aria-label="Avvia la ricerca">Cerca <span aria-hidden="true">→</span></button>
             </form>
-            <p className="search-hint">Prova una parola, una traduzione o una forma scritta.</p>
+            <p className="search-hint">Scegli Italiano o English per partire da una traduzione e trovare la voce Shenedaivan.</p>
           </div>
 
           <aside className="featured-card" aria-label="Una parola in evidenza">

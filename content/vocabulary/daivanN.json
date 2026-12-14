@@ -4315,5 +4315,18 @@
       "sos"
     ],
     "source": "daivanN"
+  },
+  {
+    "id": "daivanN-00316",
+    "sh": "ne",
+    "it": "articolo plurale indeterminato",
+    "en": "indefinite plural article",
+    "faukon": [],
+    "pinji": "ne vauka - persone, senza specificare quali o quante - people, without specifying which or how many\ne vauka - le persone - the people\nseme vauka - alcune persone - some people\nne monte danborà - tamburi lontani - distant drums",
+    "falsevion": "",
+    "grammarTypes": [
+      "art"
+    ],
+    "source": "daivanN"
   }
 ]

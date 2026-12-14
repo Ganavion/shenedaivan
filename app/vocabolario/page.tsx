@@ -15,7 +15,7 @@ export default function VocabularyPage() {
       <div className="page-intro">
         <p className="eyebrow">Esplora le parole</p>
         <h1>Il <em>vocabolario.</em></h1>
-        <p>Cerca in Shenedaivan, italiano o inglese. Ogni voce conserva esempi, varianti e riferimenti originali.</p>
+        <p>Parti dalla lingua che conosci e trova la parola corrispondente in Shenedaivan. Puoi cercare in italiano, inglese o Shenedaivan.</p>
       </div>
       <VocabularyBrowser letters={letters} grammarTypes={getGrammarTypes()} />
     </section>

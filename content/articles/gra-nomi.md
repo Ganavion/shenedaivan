@@ -28,3 +28,12 @@ vaber - cuoco
 vaberà - cuochi
 è vaber - i cuochi
 è vaberà - i cuochi
+
+
+Per indicare un plurale indeterminato senza sottolineare una quantità, si può usare l'articolo **ne** davanti al sintagma nominale. Ne segnala che si parla di più elementi, senza specificare quali o quanti.
+
+ne vauka - persone, senza specificare quali o quante
+e vauka - le persone
+seme vauka - alcune persone
+
+Ne non sostituisce le normali forme plurali del nome. Si può quindi trovare insieme al plurale in -à, come in **ne monte danborà** (tamburi lontani). L'articolo **seme** mantiene invece il significato più esplicito di “alcuni”.

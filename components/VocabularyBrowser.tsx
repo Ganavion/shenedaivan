@@ -13,6 +13,7 @@ const typeNames: Record<string, string> = {
   pre: "Preposizione",
   pro: "Pronome",
   sos: "Sostantivo",
+  art: "Articolo",
   ver: "Verbo",
 };
 
@@ -55,6 +56,7 @@ export function VocabularyBrowser({
   grammarTypes: string[];
 }) {
   const [query, setQuery] = useState("");
+  const [searchIn, setSearchIn] = useState<"sh" | "it" | "en">("it");
   const [letter, setLetter] = useState("");
   const [grammarType, setGrammarType] = useState("");
   const [response, setResponse] = useState<SearchResponse | null>(null);
@@ -63,8 +65,11 @@ export function VocabularyBrowser({
   const [error, setError] = useState("");
 
   useEffect(() => {
-    const urlQuery = new URLSearchParams(window.location.search).get("q");
+    const params = new URLSearchParams(window.location.search);
+    const urlQuery = params.get("q");
+    const urlSearchIn = params.get("in");
     if (urlQuery) setQuery(urlQuery);
+    if (urlSearchIn === "sh" || urlSearchIn === "it" || urlSearchIn === "en") setSearchIn(urlSearchIn);
   }, []);
 
   useEffect(() => {
@@ -99,7 +104,7 @@ export function VocabularyBrowser({
 
         matching.sort((left, right) => {
           if (normalizedQuery) {
-            const scoreDifference = vocabularyRank(left, normalizedQuery) - vocabularyRank(right, normalizedQuery);
+            const scoreDifference = vocabularyRank(left, normalizedQuery, searchIn) - vocabularyRank(right, normalizedQuery, searchIn);
             if (scoreDifference !== 0) return scoreDifference;
           }
           return left.sh.localeCompare(right.sh, "it") || left.it.localeCompare(right.it, "it");
@@ -121,7 +126,7 @@ export function VocabularyBrowser({
       active = false;
       window.clearTimeout(timeout);
     };
-  }, [query, letter, grammarType, page]);
+  }, [query, searchIn, letter, grammarType, page]);
 
   function updateQuery(value: string) {
     setQuery(value);
@@ -130,6 +135,11 @@ export function VocabularyBrowser({
 
   function updateLetter(value: string) {
     setLetter(value);
+    setPage(1);
+  }
+
+  function updateSearchIn(value: "sh" | "it" | "en") {
+    setSearchIn(value);
     setPage(1);
   }
 
@@ -144,6 +154,21 @@ export function VocabularyBrowser({
 
   return (
     <div className="dictionary-browser">
+      <div className="search-language-control">
+        <span className="search-language-label">Da quale lingua parti?</span>
+        <div className="search-language-options" role="group" aria-label="Lingua di partenza della ricerca">
+          {([["sh", "Shenedaivan"], ["it", "Italiano"], ["en", "English"]] as const).map(([value, label]) => (
+            <button
+              className={searchIn === value ? "search-language-option is-selected" : "search-language-option"}
+              type="button"
+              key={value}
+              aria-pressed={searchIn === value}
+              onClick={() => updateSearchIn(value)}
+            >{label}</button>
+          ))}
+        </div>
+        <p className="search-language-hint">Scrivi una parola o un significato: nei risultati vedrai subito la voce in Shenedaivan.</p>
+      </div>
       <div className="dictionary-toolbar">
         <label className="dictionary-search">
           <span className="search-symbol" aria-hidden="true">⌕</span>
@@ -152,7 +177,7 @@ export function VocabularyBrowser({
             autoComplete="off"
             value={query}
             onChange={(event) => updateQuery(event.target.value)}
-            placeholder="Parola, significato o esempio…"
+            placeholder={searchIn === "sh" ? "Scrivi una parola in Shenedaivan…" : searchIn === "it" ? "Scrivi una parola o traduzione in italiano…" : "Type a word or meaning in English…"}
           />
           {query ? <button className="clear-search" type="button" onClick={() => updateQuery("")} aria-label="Cancella la ricerca">×</button> : null}
         </label>
@@ -165,7 +190,8 @@ export function VocabularyBrowser({
         </label>
       </div>
 
-      <div className="letter-filter" aria-label="Filtra per iniziale">
+      <div className="letter-filter" aria-label="Filtra per iniziale Shenedaivan">
+        <span className="letter-filter-hint">Oppure sfoglia le voci Shenedaivan per iniziale</span>
         <button className={!letter ? "letter-button is-selected" : "letter-button"} type="button" onClick={() => updateLetter("")}>Tutte</button>
         {letters.map((value) => (
           <button
@@ -205,6 +231,7 @@ export function VocabularyBrowser({
             <div className="entry-main">
               <div className="entry-heading">
                 <div>
+                  <p className="entry-language">Shenedaivan</p>
                   <h2>{entry.sh}</h2>
                   {entry.falsevion ? <p className="entry-variant">Variante: <span>{entry.falsevion}</span></p> : null}
                 </div>

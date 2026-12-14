@@ -7,8 +7,8 @@
     "node": ">=20.9"
   },
   "scripts": {
-    "dev": "node scripts/prepare-public-data.mjs && next dev --webpack",
-    "build": "node scripts/prepare-public-data.mjs && next build --webpack",
+    "dev": "node scripts/prepare-public-data.mjs && node quiz-game/build.mjs && next dev --webpack",
+    "build": "node scripts/prepare-public-data.mjs && node quiz-game/build.mjs && next build --webpack",
     "start": "next start",
     "import:legacy": "node scripts/import-legacy.mjs"
   },

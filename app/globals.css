@@ -111,6 +111,7 @@ h1, h2, h3, p { margin-top: 0; }
 .search-symbol { flex: 0 0 auto; padding-inline: 14px; color: var(--moss-600); font-family: var(--serif); font-size: 29px; line-height: 1; transform: rotate(-15deg); }
 .hero-search input, .dictionary-search input { width: 100%; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--ink); font-size: 13px; }
 .hero-search input::placeholder, .dictionary-search input::placeholder { color: #8a9289; }
+.hero-search-language { flex: 0 0 auto; max-width: 118px; min-height: 38px; padding: 0 8px; border: 0; border-right: 1px solid var(--line); background: transparent; color: var(--forest-800); font-size: 11px; }
 .hero-search button { flex: 0 0 auto; min-height: 46px; padding: 0 18px; border: 0; border-radius: 2px; background: var(--forest-800); color: white; font-size: 12px; font-weight: 600; transition: background 160ms ease; }
 .hero-search button:hover { background: var(--forest-950); }
 .hero-search button span { margin-left: 9px; color: #c8d3be; }
@@ -159,12 +160,20 @@ h1, h2, h3, p { margin-top: 0; }
 .page-intro h1 { margin: 14px 0 15px; font-size: clamp(47px, 5.2vw, 67px); }
 .page-intro > p:last-child { max-width: 590px; margin: 0; color: var(--muted); font-size: 14px; line-height: 1.75; }
 .dictionary-browser { padding-top: 28px; border-top: 1px solid var(--line); }
+.search-language-control { display: flex; flex-wrap: wrap; align-items: center; gap: 9px 14px; margin-bottom: 15px; }
+.search-language-label { color: var(--forest-900); font-size: 12px; font-weight: 700; }
+.search-language-options { display: inline-flex; gap: 3px; padding: 3px; border: 1px solid var(--line); background: #f0f1e9; }
+.search-language-option { min-height: 32px; padding: 0 13px; border: 1px solid transparent; background: transparent; color: #657166; font-size: 11px; font-weight: 600; }
+.search-language-option:hover { color: var(--forest-900); }
+.search-language-option.is-selected { border-color: #cfd7ca; background: #fdfcf8; color: var(--forest-900); box-shadow: 0 1px 3px #20382b12; }
+.search-language-hint { flex-basis: 100%; margin: -4px 0 1px; color: var(--muted); font-size: 11px; }
 .dictionary-toolbar { display: grid; grid-template-columns: minmax(0, 1fr) 220px; gap: 12px; }
 .dictionary-search { min-height: 55px; display: flex; align-items: center; border: 1px solid #cfd7ca; background: #fdfcf8; }
 .dictionary-search input { height: 100%; padding: 0 10px 0 0; }
 .clear-search { flex: 0 0 auto; width: 36px; height: 38px; margin-right: 7px; border: 0; background: transparent; color: var(--muted); font-size: 21px; }
 .filter-select select { width: 100%; height: 55px; padding: 0 15px; border: 1px solid #cfd7ca; border-radius: 0; background: #fdfcf8; color: var(--forest-800); font-size: 12px; }
 .letter-filter { display: flex; flex-wrap: wrap; gap: 6px; margin: 17px 0 24px; }
+.letter-filter-hint { flex-basis: 100%; color: var(--muted); font-size: 10px; }
 .letter-button { min-width: 34px; min-height: 32px; padding: 0 9px; border: 1px solid transparent; background: transparent; color: #637065; font-size: 10px; font-weight: 650; transition: color 140ms ease, background 140ms ease; }
 .letter-button:hover { background: var(--sage-200); color: var(--forest-900); }
 .letter-button.is-selected { border-color: var(--forest-800); background: var(--forest-800); color: white; }
@@ -176,6 +185,7 @@ h1, h2, h3, p { margin-top: 0; }
 .entry-card:hover { border-color: #bdc9b5; box-shadow: 0 6px 18px rgba(32, 56, 43, 0.04); }
 .entry-main { min-width: 0; flex: 1; }
 .entry-heading { display: flex; align-items: start; justify-content: space-between; gap: 24px; }
+.entry-language { margin: 0 0 4px; color: #8c968b; font-size: 8px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; }
 .entry-heading h2 { margin: 0; color: var(--forest-900); font-family: var(--serif); font-size: 25px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.2; }
 .entry-variant { margin: 5px 0 0; color: #838b82; font-size: 10px; }
 .entry-variant span { color: var(--forest-700); font-style: italic; }
@@ -281,6 +291,10 @@ h1, h2, h3, p { margin-top: 0; }
   .page-intro h1 { font-size: 48px; }
   .page-intro > p:last-child { font-size: 12px; }
   .dictionary-toolbar { grid-template-columns: 1fr; }
+  .search-language-control { gap: 8px; }
+  .search-language-label { flex-basis: 100%; }
+  .search-language-option { padding-inline: 10px; }
+  .hero-search-language { max-width: 90px; font-size: 10px; }
   .letter-filter { gap: 2px; margin-block: 14px 19px; }
   .letter-button { min-width: 30px; min-height: 30px; padding-inline: 7px; }
   .entry-card { padding: 17px 15px 15px; }
