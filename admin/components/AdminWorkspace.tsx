@@ -43,7 +43,7 @@ export default function AdminWorkspace() {
   const [selectedId, setSelectedId] = useState(""); const [selectedArticle, setSelectedArticle] = useState("");
   const [query, setQuery] = useState(""); const [sort, setSort] = useState("lemma"); const [locale, setLocale] = useState("it");
   const [phraseQuery, setPhraseQuery] = useState(""); const [phraseOptions, setPhraseOptions] = useState<Entry[]>([]);
-  const [notice, setNotice] = useState(""); const [busy, setBusy] = useState(false); const [commitMessage, setCommitMessage] = useState(""); const loaded = useRef(new Set<string>());
+  const [notice, setNotice] = useState(""); const [busy, setBusy] = useState(false); const loaded = useRef(new Set<string>());
   const dataSection = section === "review" ? "vocabulary" : section;
 
   async function load(target: Exclude<Section, "review">, force = false) {
@@ -78,7 +78,14 @@ export default function AdminWorkspace() {
   function updateEntry(path: string, entry: Entry, edit: (copy: Entry) => Entry) {
     setDrafts((value) => { const files = value[dataSection] as FileEntries; return { ...value, [dataSection]: { ...files, [path]: files[path].map((item) => item.id === entry.id ? stamp(edit(structuredClone(item))) : item) } }; });
   }
-  function updateSense(path: string, entry: Entry, edit: (sense: Sense) => Sense) { updateEntry(path, entry, (copy) => ({ ...copy, senses: (copy.senses ?? []).map((sense, index) => index ? sense : edit(sense)) })); }
+  function updateSense(path: string, entry: Entry, edit: (sense: Sense) => Sense) {
+    updateEntry(path, entry, (copy) => {
+      const senses = copy.senses ?? [];
+      if (senses.length) return { ...copy, senses: senses.map((sense, index) => index ? sense : edit(sense)) };
+      const sense: Sense = { id: `sense_${crypto.randomUUID().replaceAll("-", "")}`, categories: [], labels: [], translations: {}, examples: [], notes: {}, references: [] };
+      return { ...copy, senses: [edit(sense)] };
+    });
+  }
   function addEntry() {
     const files = current as FileEntries; if (!files || isArticles(current)) return;
     const path = section === "phrases" ? Object.keys(files)[0] : Object.keys(files).find((name) => name.includes("daivanA")) ?? Object.keys(files)[0]; if (!path) return;
@@ -104,7 +111,7 @@ export default function AdminWorkspace() {
   }
   async function publish() {
     if (!dirty.length) return; setBusy(true); setNotice("");
-    try { const response = await fetch("/api/publish", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ files: dirty, message: commitMessage || `Aggiorna ${details[section].label.toLowerCase()} dal backoffice` }) }); const result = await response.json(); if (!response.ok) throw new Error(result.error ?? "Pubblicazione non riuscita."); setOriginals((value) => ({ ...value, [dataSection]: structuredClone(drafts[dataSection]!) })); setNotice(`Commit ${result.sha.slice(0, 7)} creato.`); setCommitMessage(""); }
+    try { const now = new Date(); const pad = (value: number) => String(value).padStart(2, "0"); const message = `backoffice-${now.getUTCFullYear()}${pad(now.getUTCMonth() + 1)}${pad(now.getUTCDate())}-${pad(now.getUTCHours())}:${pad(now.getUTCMinutes())}:${pad(now.getUTCSeconds())}`; const response = await fetch("/api/publish", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ files: dirty, message }) }); const result = await response.json(); if (!response.ok) throw new Error(result.error ?? "Pubblicazione non riuscita."); setOriginals((value) => ({ ...value, [dataSection]: structuredClone(drafts[dataSection]!) })); setNotice(`Commit ${result.sha.slice(0, 7)} creato · ${message}.`); }
     catch (error) { setNotice(error instanceof Error ? error.message : "Pubblicazione non riuscita."); } finally { setBusy(false); }
   }
   const activeSense = active?.entry.senses?.[0]; const head = active?.entry;
@@ -142,7 +149,7 @@ export default function AdminWorkspace() {
             <label className="field wide"><span>{section === "phrases" ? "Frase Shenedaivan" : "Lemma Shenedaivan"}</span><input value={head.lemma?.text ?? head.shenedaivan ?? ""} onChange={(event) => updateEntry(active!.path, head, (copy) => copy.lemma ? { ...copy, lemma: { ...copy.lemma, text: event.target.value } } : { ...copy, shenedaivan: event.target.value })} /></label>
             {section === "phrases" && <label className="field"><span>Pronuncia</span><input value={head.pronunciation ?? ""} onChange={(event) => updateEntry(active!.path, head, (copy) => ({ ...copy, pronunciation: event.target.value || null }))} /></label>}
             {locales.map((language) => <label className="field" key={language}><span>Traduzione · {language}</span><input value={section === "phrases" ? text(head.translations, language) : text(activeSense?.translations, language)} onChange={(event) => setLocalized(head, active!.path, "translations", language, event.target.value)} /></label>)}
-            {section === "vocabulary" && <div className="field wide"><span>Categoria grammaticale</span><div className="category-options">{categories.map((category) => <label key={category}><input type="checkbox" checked={activeSense?.categories.includes(category) ?? false} onChange={(event) => updateSense(active!.path, head, (sense) => ({ ...sense, categories: event.target.checked ? [...sense.categories, category] : sense.categories.filter((id) => id !== category) }))} />{labels[category]}</label>)}</div></div>}
+            {section === "vocabulary" && <div className="field wide"><span>Categoria grammaticale</span>{!activeSense?.categories.length && <small className="category-hint">Nessuna categoria assegnata: seleziona quella corretta.</small>}<div className="category-options">{categories.map((category) => <label key={category}><input type="checkbox" checked={activeSense?.categories.includes(category) ?? false} onChange={(event) => updateSense(active!.path, head, (sense) => ({ ...sense, categories: event.target.checked ? [...sense.categories, category] : sense.categories.filter((id) => id !== category) }))} /><span>{labels[category]}</span></label>)}</div></div>}
             {section === "vocabulary" && <label className="field wide"><span>Varianti (una per riga)</span><textarea rows={3} value={(head.variants ?? []).map((variant) => variant.text).join("\n")} onChange={(event) => updateEntry(active!.path, head, (copy) => ({ ...copy, variants: event.target.value.split("\n").map((line, index) => ({ id: copy.variants?.[index]?.id ?? `var_${crypto.randomUUID().replaceAll("-", "")}`, text: line.trim(), kind: "legacy_unclassified" })).filter((variant) => variant.text) }))} /></label>}
             {section === "vocabulary" && <div className="field wide"><span>Riferimenti Faukon · seleziona le frasi collegate</span><input value={phraseQuery} onChange={(event) => setPhraseQuery(event.target.value)} placeholder="Filtra per Shenedaivan, italiano o ID legacy" /><select multiple size={5} value={(activeSense?.references ?? []).flatMap((reference) => reference.targetId ? [reference.targetId] : [])} onChange={(event) => { const ids = [...event.currentTarget.selectedOptions].map((option) => option.value); updateSense(active!.path, head, (sense) => ({ ...sense, references: [...sense.references.filter((reference) => !reference.targetId), ...ids.map((targetId) => ({ type: "phrase" as const, targetId }))] })); }}>{phraseOptions.filter((phrase) => `${phrase.shenedaivan ?? ""} ${phrase.legacyId} ${text(phrase.translations, "it")}`.toLocaleLowerCase().includes(phraseQuery.toLocaleLowerCase())).map((phrase) => <option value={phrase.id} key={phrase.id}>{phrase.shenedaivan} · {text(phrase.translations, "it")} · {phrase.legacyId}</option>)}</select></div>}
             {section === "vocabulary" && <label className="field wide"><span>Note legacy</span><textarea rows={4} value={activeSense?.legacyNotes ?? ""} onChange={(event) => updateSense(active!.path, head, (sense) => ({ ...sense, legacyNotes: event.target.value }))} /></label>}
@@ -164,7 +171,7 @@ export default function AdminWorkspace() {
       <div className="page-heading"><div><p className="admin-eyebrow">EDITOR · CONTENUTI</p><h1>{details[section].title}<span>.</span></h1><p>{details[section].description}</p></div><div className="content-count"><strong>{section === "articles" ? articles?.index.entries.length ?? "—" : section === "review" ? filtered.length : entries.length}</strong><span>{section === "articles" ? "capitoli" : section === "phrases" ? "frasi" : "voci"}</span></div></div>
       {notice && <div className="notice" role="status">{notice}</div>}
       {contentPanel}
-      <footer className="publish-bar"><div className="publish-info"><span className={`draft-indicator ${dirty.length ? "unsaved" : ""}`} /><div><strong>{dirty.length ? `${dirty.length} file modificati` : "Tutto salvato"}</strong><small>La pubblicazione crea un commit Git. Le voci Bozza non appaiono nel sito.</small></div></div><input aria-label="Messaggio commit" value={commitMessage} onChange={(event) => setCommitMessage(event.target.value)} placeholder="Messaggio del commit" /><button className="publish-button" disabled={!dirty.length || busy} onClick={() => void publish()}>{busy ? "Pubblico…" : "Pubblica"} ↗</button></footer>
+      <footer className="publish-bar"><div className="publish-info"><span className={`draft-indicator ${dirty.length ? "unsaved" : ""}`} /><div><strong>{dirty.length ? `${dirty.length} file modificati` : "Tutto salvato"}</strong><small>La pubblicazione crea un commit Git. Le voci Bozza non appaiono nel sito.</small></div></div><button className="publish-button" disabled={!dirty.length || busy} onClick={() => void publish()}>{busy ? "Pubblico…" : "Pubblica"} ↗</button></footer>
     </div></section>
   </main>;
 }
