@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "id": "art_aa4e124c465e4c3fb2857bb1acf33638",
+  "slug": "gra-avverbi",
+  "group": "grammatica",
+  "title": {
+    "it": {
+      "text": "Avverbi",
+      "status": "reviewed"
+    }
+  },
+  "body": {
+    "it": {
+      "text": "Gli avverbi\npossono formarsi in vari modi\ni più comuni sono in -even o -il\nes.:\nsereven - lentamente - slowly\nfaundil - in fondo - at the end of\n\ngli avverbi che finiscono in -even possono anche essere scritti facendoli finire in -il e viceversa\nes.:\nseril - lentamente - slowly\nfaundeven - in fondo - at the end of\n\nanche se una delle due forme non è sempre riportata nel vocabolario.\nTendenzialmente -even è evitato nelle forme troppo lunghe, essendo più adatto a forme brevi\n\nin pratica la forma in -il è la forma breve della forma in -even\n\ngli aggettivi in -kama formano l'avverbio in -kame\nes.:\n\nfenkuankama - pazzesco - crazy\nfenkuankame - pazzescamente - crazily\nshumonkama - rumoroso - noisy\nshumonkame - rumorosamente - noisily",
+      "status": "reviewed"
+    }
+  },
+  "status": "reviewed",
+  "review": {
+    "flag": "clear",
+    "note": null,
+    "lastReviewedAt": null
+  },
+  "timestamps": {
+    "createdAt": null,
+    "updatedAt": null
+  },
+  "provenance": {
+    "sourceFile": "gra/graAvverbi.rtf"
+  }
+}

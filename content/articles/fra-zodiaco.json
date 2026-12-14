@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "id": "art_e5d219c516524ae885d7a67e36a83b3e",
+  "slug": "fra-zodiaco",
+  "group": "approfondimenti",
+  "title": {
+    "it": {
+      "text": "Zodiaco",
+      "status": "reviewed"
+    }
+  },
+  "body": {
+    "it": {
+      "text": "jutan - zodiaco - zodiac\n\nmesa - ariete - Aries\nvesàba - toro - Taurus\nmitùna - gemelli - Gemini\nkarka - cancro - Cancer\nsima - leone - Leo\nkanyan - vergine - Virgo\ntula - bilancia - Libra\ndanur - sagittario - Sagittarius\nmakàra - capricorno - Capricorn\nveshikan - scorpione - Scorpio\nkunba - acquario - Aquarius\nminan - pesci - Pisces",
+      "status": "reviewed"
+    }
+  },
+  "status": "reviewed",
+  "review": {
+    "flag": "clear",
+    "note": null,
+    "lastReviewedAt": null
+  },
+  "timestamps": {
+    "createdAt": null,
+    "updatedAt": null
+  },
+  "provenance": {
+    "sourceFile": "gra/fraZodiaco.rtf"
+  }
+}

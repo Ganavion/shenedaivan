@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "id": "art_3df4d7fb176a42949fa1f86aeb51272b",
+  "slug": "gra-accenti",
+  "group": "grammatica",
+  "title": {
+    "it": {
+      "text": "Accenti",
+      "status": "reviewed"
+    }
+  },
+  "body": {
+    "it": {
+      "text": "L'accento\nva indicato nelle parole tronche non monosillabiche\nes.\nchagì (calcio)\ntakàn (alto)\nsamàr (numerato)\n\nnon viene indicato nelle parole piane bisillabiche\nes.\nraude (rosso)\ndachi (posizione)\nnomi (santo)\nshenna (giorno)\n\nma\nbonsìdi (marito)\ntenshènna (oggi)\n\nnon viene indicato nelle parole sdrucciole se accentate sulla prima sillaba\n\nnedokon (letto)\nvendeglon (ristorante)\nsheterian (proprietario)\n\nnon viene indicato nei verbi all'infinito, perché \"ais\" è sempre accentato\n\nfalsevais (falsevàis, pronunciare)\n\nvais (vàis, andare)\nventais (ventàis, venire)\nbenkais (benkàis, studiare)\nanche aisur, unpor, evin, aune, uvon sono sempre accentati\nshedaisur (shedàisur, leggendo), ventaisur (venendo, ventàisur)\nenverunpor (incredibile, enverùnpor), sheledunfor (incantevole, sheledùnfor), malenevin (malenèvin, specchiava),\nenpochekeven (enpochèkeven, inaspettatamente),\nbuzubaisur (buzubàisur, borbottando)\n\nanche -kama -kame -kami sono sempre accentati\nes\nbegujikame (begujikàme, senza scrupoli)\n\n-farkos è accentato (sorefàrkos, derifàrkos, rimefàrkos)\n\nla posposizione val (in) è atona; anche en (non) è atono nelle parole composte, cioè quando si aggiunge ad altre parole, ma non in quelle formate a partire da en stesso, come ene (ène, nessuno), eneme (èneme, in nessun modo), eni (èni, niente), enian (ènian, di nessun genere)\nes\nVeredònia val (in Norvegia)\nenbakon (enbàkon, sciopero)\nenchorokon (enchòrokon, scontento)\nenfrenthàr (scapolo)\n\natan e even vogliono l'accento sulla sillaba che li precede\nes\nsakanatan (a pescare, sakànatan), mirioneven (miriòneven, spettacolarmente), \n\ni dittonghi formati da a,e,o con i,u hanno l'accento su a,e,o\nes\ntain (tàin), pion (piòn), vauka (vàuka), suan (suàn), farain (faràin), diontal (diòntal)\nnon è dunque necessario segnare l'accento\n\nle doppie consonanti tendono ad essere accentate\nes\nsunpunna (sunpùnna, magari), \n\nnei commenti troverete parole con due accenti, come\ndòzày\nshètày\nGànaviòn\nvuol dire che ammettono entrambe le pronunce\ndòzay o dozày\nshètay o shetày\nGànavion o Ganaviòn\n-------ENG--------",
+      "status": "reviewed"
+    }
+  },
+  "status": "reviewed",
+  "review": {
+    "flag": "clear",
+    "note": null,
+    "lastReviewedAt": null
+  },
+  "timestamps": {
+    "createdAt": null,
+    "updatedAt": null
+  },
+  "provenance": {
+    "sourceFile": "gra/graAccenti.rtf"
+  }
+}

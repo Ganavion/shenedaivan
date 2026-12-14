@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "id": "art_63e5e525cb9043b1863f24cd8b9120eb",
+  "slug": "fra-correlativi",
+  "group": "approfondimenti",
+  "title": {
+    "it": {
+      "text": "Correlativi",
+      "status": "reviewed"
+    }
+  },
+  "body": {
+    "it": {
+      "text": "Correlativi\nQuesta pagina vuole offrire un quadro (facoltativo) che possa essere di aiuto.\nTermini di domanda e di relativa risposta sono ordinati in un proprio sistema. Esso è formato da sette diversi prefissi e da nove suffissi combinabili in diversi modi.\n\nprefissi\nku- - domanda\nten- - indicazione vicina\npen- - vicino l’interlocutore\nven- - indicazione lontana\ncher- - indefinitezza\ntov- - totalità\nen- - negazione\n\nsuffissi\n-i cosa indefinita\n-e aggettivo\n-ian qualità\n-eme modo, maniera\n-ìn luogo\n-ane tempo\n-even quantità\n-al motivo\n-ur possesso\n\nku - domanda\nche cosa?, che - kuì?\nchi? - kuè, heta?\ndi che genere? - kuìhan?\ncome, in che modo? - kueme, eme, keman?\ndove - kuìn, sthin?\nquando - kuane?\nquanto - kuaneven?\nperchè, per che motivo? - kual ?\ndi chi? - kur, hetur?\n\nTEN - indicazione vicina\nVEN  - indicazione lontana\nPEN - vicino l’interlocutore\nciò, questa cosa - teni, tendùz\nquella cosa - veni, vendùz\ncodesta cosa - peni, pendùz\n\nquesto/a - ten, tene, tehen\nquello/a - ven\ncodesto/a - pen\n\ndi questo genere - tenian\ndi quel genere - venian\ndi codesto genere - penian\n\ncosì, in questo modo - teme\nin quel modo - veme\nin codesto modo - peme\n\nlà, lì, in quel luogo - venìn, tian\nqui, in questo luogo - tenìn, kin\nin codesto luogo - penìn\n\nallora, in quel momento - venàne, naman\nora, in questo momento - tenàne\nin codesto momento - penàne\n\ntanto - teneven, somo\n\nperciò, per questo motivo - tenal, danshe\nper quel motivo - venal\nper codesto motivo - penal\n\ndi quello/a - venur\ndi questo/a - tenur\ndi codesto/a - penur\n\nCHER - indefinitezza\nqualcosa - cheri\nqualcuno - chere\ndi un qualche genere - cherian\nin qualche modo -cherme\nin qualche luogo - cherìn\nun tempo, una volta - cheràne\nun po' - chaneven\nper qualche motivo - cheral\ndi qualcuno - cherul\n\nTOV\ntutto - tovi\nogni - tove\ndi qualsiasi genere - tovian\nin ogni modo - toveme\nin ogni luogo - tovìn\nsempre - tovàne, sanpen\ndel tutto, interamente - toven\nper ogni motivo - toval\ndi tutti - tovur\n\nen - negazione\nniente - eni\nnessuno/a - ene\ndi nessun genere - enian\nin nessun modo - eneme\nin nessun luogo - enìn\nmai - enàne, nane\nper niente, affatto - eneven\nper nessun motivo - enal\ndi nessuno - enur\n\n-i cosa indefinita\nche cosa?, che - kuì?\nciò, questa cosa - teni, tendùz\nquella cosa - veni, vendùz\ncodesta cosa - peni, pendùz\nqualcosa - cheri\ntutto - tovi\nniente - eni\n\n-e aggettivo\nchi? - kuè, heta?\nquesto/a - ten, tene, tehen\nquello/a - ven\ncodesto/a - pen\nqualcuno - chere\nogni - tove\nnessuno/a - ene\n\n-ian qualità\ndi che genere? - kuìhan?\ndi questo genere - tenian\ndi quel genere - venian\ndi codesto genere - penian\ndi un qualche genere - cherian\ndi qualsiasi genere - tovian\ndi nessun genere - enian\n\n-eme modo, maniera\ncome, in che modo? - kueme, eme, keman?\ncosì, in questo modo - teme\nin quel modo - veme\nin codesto modo - peme\nin qualche modo -cherme\nin ogni modo - toveme\nin nessun modo - eneme\n\n-ìn luogo\ndove - kuìn, sthin?\nlà, lì, in quel luogo - venìn, tian\nqui, in questo luogo - tenìn, kin\nin codesto luogo - penìn\nin qualche luogo - cherìn\nin ogni luogo - tovìn\nin nessun luogo - enìn\n\n-ane tempo\nquando - kuane?\nallora, in quel momento - venàne, naman\nora, in questo momento - tenàne\nin codesto momento - penàne\nun tempo, una volta - cheràne\nsempre - tovàne, sanpen\nmai - enàne, nane\n\n-even quantità\nquanto - kuaneven, pane?\ntanto - teneven, somo\nun po' - chaneven\ndel tutto, interamente - toven\nper niente, affatto - eneven\n\n-al motivo\nperchè, per che motivo? - kual ?\nperciò, per questo motivo - tenal, danshe\nper quel motivo - venal\nper codesto motivo - penal\nper qualche motivo - cheral\nper ogni motivo - toval\nper nessun motivo - enal\n\n-ur possesso\ndi chi? - kur, hetur?\ndi quello/a - venur\ndi questo/a - tenur\ndi codesto/a - penur\ndi qualcuno - cherul\ndi tutti - tovur\ndi nessuno - enur",
+      "status": "reviewed"
+    }
+  },
+  "status": "reviewed",
+  "review": {
+    "flag": "clear",
+    "note": null,
+    "lastReviewedAt": null
+  },
+  "timestamps": {
+    "createdAt": null,
+    "updatedAt": null
+  },
+  "provenance": {
+    "sourceFile": "gra/fraCorrelativi.rtf"
+  }
+}

@@ -1,0 +1,6202 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "phr_9cf815919e584b679810a03b8470ce07",
+    "legacyId": "faukonA-01000",
+    "shenedaivan": "kor tabatan, shomaune sho Aisa pon i tabi men shetaune maureven",
+    "pronunciation": "kor tàbatan, shomàune sho àisa pon i tàbi men shetàune màureven",
+    "translations": {
+      "it": {
+        "text": "prima di mangiare, ringraziamo Dio per il cibo che abbiamo davanti",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "before we eat, let us thank God for the food in front of us",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-01000"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_ca74e65483b4417b8d531adfebade344",
+    "legacyId": "faukonB-01001",
+    "shenedaivan": "aika pamu",
+    "pronunciation": "àika pàmu",
+    "translations": {
+      "it": {
+        "text": "il tempo vola",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "time flies",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01001"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_b3937ace2a0f47d793a08e34ed8b9624",
+    "legacyId": "faukonB-01002",
+    "shenedaivan": "assu chane aika",
+    "pronunciation": "àssu chàne àika",
+    "translations": {
+      "it": {
+        "text": "il tempo stringe",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "time is short",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01002"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_0a4a6acea97747cf8ade87fac67147e5",
+    "legacyId": "faukonB-01003",
+    "shenedaivan": "shetaune vin shennon un aika",
+    "pronunciation": "shetàune vin shènnon un àika",
+    "translations": {
+      "it": {
+        "text": "abbiamo due giorni di tempo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "we have two days",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01003"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_8a28a166ceae43c892c67f763e4ebb0f",
+    "legacyId": "faukonB-01004",
+    "shenedaivan": "suvi, mo en shetay aika",
+    "pronunciation": "sùvi, mo en shètay àika",
+    "translations": {
+      "it": {
+        "text": "scusa, adesso non ho tempo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "sorry, I haven't got time at the moment",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01004"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_4d66ee57b4c240ddb915c3e3bb2bc8c5",
+    "legacyId": "faukonB-01005",
+    "shenedaivan": "lauti aika",
+    "pronunciation": "làuti àika",
+    "translations": {
+      "it": {
+        "text": "tempo libero",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "spare time",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01005"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_d8c51858d8d84a2192f2179d47f7592a",
+    "legacyId": "faukonB-01006",
+    "shenedaivan": "heta sevin ven sa kapion?",
+    "pronunciation": "hèta sèvin ven sa kàpion?",
+    "translations": {
+      "it": {
+        "text": "chi era quel tizio?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "who was that guy?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01006"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_170a0caa450f406f9d04d63283d7f8d4",
+    "legacyId": "faukonB-01007",
+    "shenedaivan": "heta sevin ven va kapion?",
+    "pronunciation": "hèta sèvin ven va kàpion?",
+    "translations": {
+      "it": {
+        "text": "chi era quella tizia?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "who was that girl?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01007"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_d656bdd772ef467cb046f1a2eef145d8",
+    "legacyId": "faukonB-01008",
+    "shenedaivan": "vile rechinà",
+    "pronunciation": "vìle rechinà",
+    "translations": {
+      "it": {
+        "text": "gli affetti familiari",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "one's nearest and dearest",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01008"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_d6b8ff46d1d7447d88f43c267129c674",
+    "legacyId": "faukonB-01009",
+    "shenedaivan": "duz fàl pon viletal?",
+    "pronunciation": "duz fàl pon vìletal?",
+    "translations": {
+      "it": {
+        "text": "come ti chiami di cognome?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "what's your surname?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01009"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_66d474dc655b4f038c449c3fc3aa05e4",
+    "legacyId": "faukonB-01010",
+    "shenedaivan": "sahan gevì daman faràn okon daman anka!",
+    "pronunciation": "sàhan gevì dàman faràn òkon dàman ànka!",
+    "translations": {
+      "it": {
+        "text": "o la borsa o la vita!",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "your money or your life!",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01010"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_d14d6ab06b8344508187561b4f1f6589",
+    "legacyId": "faukonB-01011",
+    "shenedaivan": "manba faila",
+    "pronunciation": "mànba fàila",
+    "translations": {
+      "it": {
+        "text": "lacrime di coccodrillo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "crocodile tears",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01011"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_18cc91ad716e443297d4610003fb44db",
+    "legacyId": "faukonB-01012",
+    "shenedaivan": "pane sàl takàn?",
+    "pronunciation": "pàne sàl takàn?",
+    "translations": {
+      "it": {
+        "text": "quanto sei alto?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "how tall are you?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01012"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_37aef2cf389146b9b3b47cc5a53405c9",
+    "legacyId": "faukonB-01013",
+    "shenedaivan": "say nuva takàn derian-val",
+    "pronunciation": "say nùva takàn dèrian-val",
+    "translations": {
+      "it": {
+        "text": "sono ancora in alto mare",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I still have a long way to go",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01013"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_5e285180e2a741d99c3896b1baba3742",
+    "legacyId": "faukonB-01014",
+    "shenedaivan": "vaute vadion!",
+    "pronunciation": "vàute vàdion!",
+    "translations": {
+      "it": {
+        "text": "buon viaggio!",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Have a good journey!",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01014"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_9e631174a0a444a2b647d1e11320592d",
+    "legacyId": "faukonB-01015",
+    "shenedaivan": "purun pay dan tabatan?",
+    "pronunciation": "pùrun pày dan tàbatan?",
+    "translations": {
+      "it": {
+        "text": "Posso invitarti a mangiare?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Can I invite you for a meal?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01015"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_c3adb285890246ad9f8c068908af4620",
+    "legacyId": "faukonB-01016",
+    "shenedaivan": "sahan zannu, no tovan e sheri sey jo zamavemàr",
+    "pronunciation": "sàhan zànnu, no tòvan e shèri sèy jo zamavemàr",
+    "translations": {
+      "it": {
+        "text": "Spiacente, ma tutti i posti sono già prenotati",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Sorry, but the flight is fully booked",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01016"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_024459db51554b10a5fc8c4caa0ef0ad",
+    "legacyId": "faukonB-01017",
+    "shenedaivan": "suvi, e bunshorà at i kippon",
+    "pronunciation": "sùvi, e bunshorà at i kìppon",
+    "translations": {
+      "it": {
+        "text": "Per favore, i documenti e il biglietto",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Your personal documents and ticket, please",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01017"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_2bfffa1f0423407492e90aa54827ddfb",
+    "legacyId": "faukonB-01018",
+    "shenedaivan": "e tukàna un i pama xxx sey dozemàr on tenasatan u travan",
+    "pronunciation": "e tukàna un i pàma xxx sèy dozemàr on tenàsatan u tràvan",
+    "translations": {
+      "it": {
+        "text": "I passeggeri del volo xxx sono pregati di presentarsi all'uscita",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Passengers on flight xxx please proceed to gate",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01018"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_4d63017608dd4357b5a773d14cbfb9ad",
+    "legacyId": "faukonB-01019",
+    "shenedaivan": "ron ... su dozemàr vatan èpigil u travan ...",
+    "pronunciation": "ron ... su dozemàr vàtan èpigil u tràvan ...",
+    "translations": {
+      "it": {
+        "text": "Il signor... è pregato di recarsi urgentemente all'uscita... per imbarco immediato",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Mr. ..is kindly requested to urgently proceed to gate..for immediate boarding",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01019"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_9205c90486b64172a03420e9104b046d",
+    "legacyId": "faukonB-01020",
+    "shenedaivan": "moni, en ashitakì",
+    "pronunciation": "moni, en ashitakì",
+    "translations": {
+      "it": {
+        "text": "prego, stia comodo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "please, don't get up",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01020"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_1aef4c60f1174169b342e50ad9c96a65",
+    "legacyId": "faukonB-01021",
+    "shenedaivan": "i pama xxx kuniùs an garban un zzz perchan pon pelvaute mur_enbakon",
+    "pronunciation": "i pàma xxx kuniùs an gàrban un zzz pèrchan pon pelvàute mur_enbàkon",
+    "translations": {
+      "it": {
+        "text": "Il volo xxx subirà un ritardo di zzz minuti_ore causa maltempo_sciopero",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Owing to bad weather_strike action flight xxx will be delayed zzz minutes_hours",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01021"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_50a070c2047349969edfac80e1a72567",
+    "legacyId": "faukonB-01022",
+    "shenedaivan": "Dozaune tovan e tukàna en rufatan e nimòti enjanguanàr",
+    "pronunciation": "Dozàune tòvan e tukàna en rùfatan e nimòti enjanguanàr",
+    "translations": {
+      "it": {
+        "text": "A tutti i passeggeri, si prega di non lasciare i bagagli incustoditi",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "To all passengers, please do not leave your luggage unattended",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01022"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_0889a46fa6774dd4a7084c2df9f5aff2",
+    "legacyId": "faukonB-01023",
+    "shenedaivan": "i kamilon as enjanguanàr",
+    "pronunciation": "i kàmilon as enjanguanàr",
+    "translations": {
+      "it": {
+        "text": "il parcheggio è incustodito",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "the car park is unattended",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01023"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_2f02780913bf4076a158d06073dcc474",
+    "legacyId": "faukonB-01024",
+    "shenedaivan": "lauta shegevin al tove sheri",
+    "pronunciation": "làuta shegèvin al tòve shèri",
+    "translations": {
+      "it": {
+        "text": "la gente arrivava da ogni dove",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "people where arriving from all over",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01024"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_2b82bf4b0c804b008848b08b481f9182",
+    "legacyId": "faukonB-01025",
+    "shenedaivan": "dozaune tomaratan e saibonna_ferunpor fajjinà",
+    "pronunciation": "dozàune tomàratan e saibònna_ferùnpor fajjinà",
+    "translations": {
+      "it": {
+        "text": "Vi preghiamo di spegnere i cellulari_i computer portatili_gli apparecchi elettronici",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "please turn your mobiles, laptops, electronic devices off",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01025"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_a87d787ba0364371932707a63f8a0fca",
+    "legacyId": "faukonB-01026",
+    "shenedaivan": "suvi, falay tra sheri",
+    "pronunciation": "sùvi, fàlay tra shèri",
+    "translations": {
+      "it": {
+        "text": "Scusate, parlo fuori luogo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Sorry, I speak out of place",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01026"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_886af632b3b748469e2fc49c8a794f89",
+    "legacyId": "faukonB-01027",
+    "shenedaivan": "essu sunpu cheri un tanosher, hatian? Un forese, maltèan",
+    "pronunciation": "èssu sùnpu chèri un tànosher, hàtian? Un fòrese, maltèan",
+    "translations": {
+      "it": {
+        "text": "c'è forse qualcosa di divertente, capitano? Di strano, direi",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "is there something amusing, captain? Strange, I'd say",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01027"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_d987ef89013f4a0da15df43ae15909b5",
+    "legacyId": "faukonB-01028",
+    "shenedaivan": "atèshan i dishi tonval sanna miru, i dishi tonval tianvu gi san..",
+    "pronunciation": "atèshan i dìshi tonval sànna mìru, i dìshi tonval tiànvu gi san..",
+    "translations": {
+      "it": {
+        "text": "eppure il modo in cui mi guarda, il modo in cui balla con me..",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "and yet the way he looks at me, the way he dances with me..",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01028"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_ad8da89c6ed9489f9bfd586669151047",
+    "legacyId": "faukonB-01029",
+    "shenedaivan": "doyonàl somo damen mares",
+    "pronunciation": "doyonàl sòmo dàmen màres",
+    "translations": {
+      "it": {
+        "text": "assomigliate tanto a vostra madre",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "you look so much like your mother",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01029"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_374d08167ce349ff909f97bb6cfc6537",
+    "legacyId": "faukonB-01030",
+    "shenedaivan": "keman lon tudun pàl?",
+    "pronunciation": "kèman lon tùdun pàl?",
+    "translations": {
+      "it": {
+        "text": "come puoi saperlo?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "how would you know that?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01030"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_7726f5b7b7c04b42bdc1096e1770af45",
+    "legacyId": "faukonB-01031",
+    "shenedaivan": "daman mares sùn dume un dan",
+    "pronunciation": "dàman màres sùn dùme un dan",
+    "translations": {
+      "it": {
+        "text": "vostra madre sarebbe fiera di voi",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "your mother would be proud of you",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01031"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_3967d89c681f4cb29ad1b1eb013cf0b7",
+    "legacyId": "faukonB-01032",
+    "shenedaivan": "sahan zannu, lon en chapenun pay",
+    "pronunciation": "sàhan zànnu, lon en chàpenun pày",
+    "translations": {
+      "it": {
+        "text": "mi dispiace, non posso accettarla",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I'm sorry, I cannot accept it",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01032"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_8380737ea97047d0b89a8fb76b271190",
+    "legacyId": "faukonB-01033",
+    "shenedaivan": "lon supì",
+    "pronunciation": "lon supì",
+    "translations": {
+      "it": {
+        "text": "fattene una ragione",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "put it aside",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01033"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_17ab9f91a8e941058465eccf8735b22e",
+    "legacyId": "faukonB-01034",
+    "shenedaivan": "anne, en ventay gi dan",
+    "pronunciation": "ànne, en ventay gi dan",
+    "translations": {
+      "it": {
+        "text": "io non vengo con te",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I'm not going with you",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01034"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_f8d06c637ca343b6bc3c807c5376a9a7",
+    "legacyId": "faukonB-01035",
+    "shenedaivan": "en mizì kuan evi en su uran pon dan",
+    "pronunciation": "en mizì kuàn èvi en su ùran pon dan",
+    "translations": {
+      "it": {
+        "text": "non fingere che non sia importante per te",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "don't pretend she means nothing to you",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01035"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_22547fa3483541ab9b8b2b3c139fe007",
+    "legacyId": "faukonB-01036",
+    "shenedaivan": "sevin tovi an klamian?",
+    "pronunciation": "sèvin tòvi an klàmian?",
+    "translations": {
+      "it": {
+        "text": "era tutta una bugia?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "was that all a lie?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01036"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_7201545ba5664e1084254afd80cdc0e3",
+    "legacyId": "faukonB-01037",
+    "shenedaivan": "sàl mane venche, hintauan",
+    "pronunciation": "sàl màne vènche, hìntauan",
+    "translations": {
+      "it": {
+        "text": "sei troppo giovane per capire",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "you are too young to undderstand",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01037"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_7b2bb0d13f5d40d48f68011d3fbbd84d",
+    "legacyId": "faukonB-01038",
+    "shenedaivan": "hay maltàr kuan ben gemuàr. Jelentu kuan lon fuàr",
+    "pronunciation": "hày maltàr kuàn ben gemuàr. Jelèntu kuàn lon fuàr",
+    "translations": {
+      "it": {
+        "text": "ho detto che lo troverò. Vuol dire che lo farò",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I said I'll find him. That means I will",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01038"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_58774d130f5a42e8b63582b08fc3297b",
+    "legacyId": "faukonB-01039",
+    "shenedaivan": "en on lautèr semi, un san",
+    "pronunciation": "en do lautèr sèmi, un san",
+    "translations": {
+      "it": {
+        "text": "non ti libererai mai di me",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "you will never be rid of me",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01039"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_80d68292bf0a41f19d431937c5bb3f57",
+    "legacyId": "faukonB-01040",
+    "shenedaivan": "en pàl tutivais keman hay menshàr ten aksi",
+    "pronunciation": "en pàl tutivàis kèman hày menshàr ten àksi",
+    "translations": {
+      "it": {
+        "text": "non puoi immaginare come ho sognato questo momento",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "you cannot imagine how I have dreamed of this moment",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01040"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_a0b3e74ef4e54daaaf62ed0efb769437",
+    "legacyId": "faukonB-01041",
+    "shenedaivan": "duzi fun sàl?",
+    "pronunciation": "dùzi fun sàl?",
+    "translations": {
+      "it": {
+        "text": "che state facendo?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "what are you doing?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01041"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_fafeb918d27942aebd51928cfec77f56",
+    "legacyId": "faukonB-01042",
+    "shenedaivan": "sahan sevazan duz? Duzi fashun su?",
+    "pronunciation": "sàhan sèvazan duz? Dùzi fàshun su?",
+    "translations": {
+      "it": {
+        "text": "Dirmi cosa? Cosa sta succedendo?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "tell me what? What is going on?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01042"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_68a9c8de388f436494836b8a0cfbf3bd",
+    "legacyId": "faukonB-01043",
+    "shenedaivan": "olan an kueza. Jendeven? A ton?",
+    "pronunciation": "òlan an kuèza. Jèndeven? A ton?",
+    "translations": {
+      "it": {
+        "text": "soltanto una domanda. Davvero? E quale?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "only one question. Really? What is that?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01043"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_bdc03bd730734042a2db77c2520c00bb",
+    "legacyId": "faukonB-01044",
+    "shenedaivan": "hay dahan ayamàr?",
+    "pronunciation": "hày dàhan ayamàr?",
+    "translations": {
+      "it": {
+        "text": "ti sono mancato?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "did you missed me?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01044"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_586f0d0cfbbe482c8318ef7ba3db11d1",
+    "legacyId": "faukonB-01045",
+    "shenedaivan": "avì traveren",
+    "pronunciation": "avì tràveren",
+    "translations": {
+      "it": {
+        "text": "falli uscire",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "get them out",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01045"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_df2c9c7eb6bd48c8b33e0a83f48fb073",
+    "legacyId": "faukonB-01046",
+    "shenedaivan": "a teme sus, an fruntetindi jelus i sora",
+    "pronunciation": "a tème sus, an fruntetìndi jèlus i sòra",
+    "translations": {
+      "it": {
+        "text": "e così fu, un lampo squarciò il cielo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "and so it was, lightning split the sky",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01046"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_aeefb2e395ea4fb5a49c9a558aeb0ac9",
+    "legacyId": "faukonB-01047",
+    "shenedaivan": "i fruntevul furisus i kamos, a tain tovi gerus",
+    "pronunciation": "i frùntevul fùrisus i kàmos, a tàin tòvi gèrus",
+    "translations": {
+      "it": {
+        "text": "il tuono scosse l'aria. Poi, tutto tacque",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "thunder shook the air, and then all was quiet",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01047"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_20dd89be08a34db18926596083e35b14",
+    "legacyId": "faukonB-01048",
+    "shenedaivan": "i mel sunde men che hevin senàr",
+    "pronunciation": "i mel sùnde men che hèvin senàr",
+    "translations": {
+      "it": {
+        "text": "il più grande che si fosse visto",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "the largest anyone had ever seen",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01048"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_115e3784738d420081f8b012d919dc21",
+    "legacyId": "faukonB-01049",
+    "shenedaivan": "ventuvon al tove banti sevatan razgò u i kugankama a haksor neksi",
+    "pronunciation": "ventùvon al tòve bànti sèvatan razgò u i kugankàma a hàksor nèksi",
+    "translations": {
+      "it": {
+        "text": "vennero da ogni parte a dire addio al coraggioso e nobile campione",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "they came from far and wide to say farewell to the brave and noble champion",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01049"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_1c791089de764bd8a8ccc5efb8e755d4",
+    "legacyId": "faukonB-01050",
+    "shenedaivan": "paluzaisur kine keman i chaui",
+    "pronunciation": "paluzàisur kìne kèman i chàui",
+    "translations": {
+      "it": {
+        "text": "cavalcando veloce come il vento",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "riding like the wind",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01050"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_a5ecc5811a2f407e946d3bd57585ded8",
+    "legacyId": "faukonB-01051",
+    "shenedaivan": "on getay cherve: sahan sevun tudàl stin gemun pay an ishan?",
+    "pronunciation": "on gètay chèrve: sàhan sèvun tùdàl stin gèmun pày an ìshan?",
+    "translations": {
+      "it": {
+        "text": "Mi sento male: sa dirmi dove posso trovare un dottore?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I feel ill: can you tell me where I can find a doctor?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01051"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_aa271df8de3f4a40a13f2f5d3f87577c",
+    "legacyId": "faukonB-01052",
+    "shenedaivan": "udahan zamavun pèl an sallodan?",
+    "pronunciation": "ùdahan zàmavun pèl an sàllodan?",
+    "translations": {
+      "it": {
+        "text": "potete prenotarci un albergo?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "could you book a hotel for us?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01052"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_196ba45cfba8443a83a7a00177c76b1c",
+    "legacyId": "faukonB-01053",
+    "shenedaivan": "paune suvarais stin shaune?",
+    "pronunciation": "pàune suvaràis stin shàune?\n si sarebbe potuto dire anche: suvurun paune stin shaune",
+    "translations": {
+      "it": {
+        "text": "possiamo sedere dove vogliamo?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "can we sit where we want?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01053"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_29c871f828494860b5439b0fb6dff7bd",
+    "legacyId": "faukonB-01054",
+    "shenedaivan": "hun fàr tonsùni duz soke chudatan ven bakon",
+    "pronunciation": "hun fàr tonsùni duz sòke chùdatan ven bàkon",
+    "translations": {
+      "it": {
+        "text": "avrebbe fatto carte false pur di ottenere quel posto",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "she would have gone to any lengths to get that job",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01054"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_be0d10587e8a40d7b30da2a1089cd6d1",
+    "legacyId": "faukonB-01055",
+    "shenedaivan": "fais i dreka zakònter",
+    "pronunciation": "fàis i drèka zakònter",
+    "translations": {
+      "it": {
+        "text": "fare l'avvocato del diavolo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "to play devil's advocate",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01055"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_1866c1578d8a477ebaec3e6b14975ea4",
+    "legacyId": "faukonB-01056",
+    "shenedaivan": "monì e bunshorà",
+    "pronunciation": "monì e bunshorà",
+    "translations": {
+      "it": {
+        "text": "Favorisca i documenti",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "show your papers",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01056"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_acdf8b4003cf43478738f68904b43ea2",
+    "legacyId": "faukonB-01057",
+    "shenedaivan": "shèan an kippon",
+    "pronunciation": "shèan an kìppon",
+    "translations": {
+      "it": {
+        "text": "Vorrei un biglietto",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I'd like a (single fare) ticket",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01057"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_35d5e22d9ee44a6283a0eee4c8a527bd",
+    "legacyId": "faukonB-01058",
+    "shenedaivan": "shèan an forgale kippon",
+    "pronunciation": "shèan an fòrgale kìppon",
+    "translations": {
+      "it": {
+        "text": "Vorrei un biglietto turistico",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I'd like a visitor ticket",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01058"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_87061fda5a224c3a94b7d5cc4bf5ce3e",
+    "legacyId": "faukonB-01059",
+    "shenedaivan": "deifevàl",
+    "pronunciation": "deifevàl",
+    "translations": {
+      "it": {
+        "text": "mi fai schifo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "you make me sick",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01059"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_0f726fea4fba4e9fb4f7d66da62a885b",
+    "legacyId": "faukonB-01060",
+    "shenedaivan": "kuane fay vauteven getay vauteven; kuane fay cherve, getay cherve. Ten as saman feja",
+    "pronunciation": "kuàne fày vàuteven gètay vàuteven; kuàne fày chèrve, gètay chèrve. Ten as sàman fèja",
+    "translations": {
+      "it": {
+        "text": "quando faccio bene mi sento bene; quando faccio male mi sento male. Questa e' la mia religione.",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "When I do good, I feel good; when I do bad, I feel bad. That's my religion",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01060"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_691dc22e0ea946a1ad8c5fef80fa430d",
+    "legacyId": "faukonB-01061",
+    "shenedaivan": "i falazan en vabu i satìva",
+    "pronunciation": "i fàlazan en vàbu i satìva",
+    "translations": {
+      "it": {
+        "text": "il parlare non cuoce il riso",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "talk doesn't cook rice",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01061"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_e891da1ea9c94e9ebf2a27c0ac06c78e",
+    "legacyId": "faukonB-01062",
+    "shenedaivan": "taipa en fu tobi",
+    "pronunciation": "tàipa en fu tòbi",
+    "translations": {
+      "it": {
+        "text": "la natura non fa salti",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "nature does not make jumps",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01062"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_8861ef7370054d9f900a880c63c799d6",
+    "legacyId": "faukonB-01063",
+    "shenedaivan": "ankais taipa-val",
+    "pronunciation": "ankàis tàipa-val",
+    "translations": {
+      "it": {
+        "text": "vivere a contatto con la natura",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "to live close to nature",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01063"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_ff46363839c449bcbae9ed15fe846a37",
+    "legacyId": "faukonB-01064",
+    "shenedaivan": "ten buyon en unimu taipa-val",
+    "pronunciation": "ten bùyon en ùnimu tàipa-val",
+    "translations": {
+      "it": {
+        "text": "questa sostanza non esiste in natura",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "this substance does not exist naturally",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01064"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_8265754c95f2446e8609b13d71f9a441",
+    "legacyId": "faukonB-01065",
+    "shenedaivan": "as taipa-val un e duz",
+    "pronunciation": "as tàipa-val un e duz",
+    "translations": {
+      "it": {
+        "text": "è nella natura delle cose",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "it's in the nature of things",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01065"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_62f4e5af9e134dcf9045829d086d1c27",
+    "legacyId": "faukonB-01066",
+    "shenedaivan": "en su val fion taipa fais teme",
+    "pronunciation": "en su val fiòn tàipa fàis tème",
+    "translations": {
+      "it": {
+        "text": "non è nella sua natura fare così",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "he's not the sort of person who would do that",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01066"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_fda527502be14536a2c671be6ba887f2",
+    "legacyId": "faukonB-01067",
+    "shenedaivan": "ude kizùna sey val eriàne taipa",
+    "pronunciation": "ùde kizùna sèy val eriàne tàipa",
+    "translations": {
+      "it": {
+        "text": "i nostri rapporti sono di natura professionale",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "our relationship is of a professional nature",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01067"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_ba3743a94c7f406d876c6e0437126438",
+    "legacyId": "faukonB-01068",
+    "shenedaivan": "man sumenaisur",
+    "pronunciation": "man sumenàisur",
+    "translations": {
+      "it": {
+        "text": "se si prende in considerazione",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "if taken into account",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01068"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_2c638f09732647ca949274800ef7f5a8",
+    "legacyId": "faukonB-01069",
+    "shenedaivan": "daksànil al keman che sumu",
+    "pronunciation": "dàksanil al kèman che sùmu",
+    "translations": {
+      "it": {
+        "text": "diversamente da come si pensa",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "contrary to popular belief",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01069"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_ea9ef275a411405a8642d80e7a6a8fd2",
+    "legacyId": "faukonB-01070",
+    "shenedaivan": "keman che sevun pu?",
+    "pronunciation": "kèman che sèvun pu?",
+    "translations": {
+      "it": {
+        "text": "come si può dire?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "how do I put this?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01070"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_95242ffefb9949f28aee4278b37a8bc5",
+    "legacyId": "faukonB-01071",
+    "shenedaivan": "vinte zakonna",
+    "pronunciation": "vìnte zakònna",
+    "translations": {
+      "it": {
+        "text": "ai sensi di legge",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "in compliance with the law",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01071"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_b3ad21947b0949eaba058d09a5de520b",
+    "legacyId": "faukonB-01072",
+    "shenedaivan": "an tutan purion don",
+    "pronunciation": "an tùtan pùrion don",
+    "translations": {
+      "it": {
+        "text": "una via a senso unico",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "a one-way street",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01072"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_4948bbf82f414c02819e793297d8dea2",
+    "legacyId": "faukonB-01073",
+    "shenedaivan": "purion kinsimemàr",
+    "pronunciation": "pùrion kinsimemàr",
+    "translations": {
+      "it": {
+        "text": "senso vietato",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "no entry",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01073"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_a94e05b173ec449ab6d535deccd96b35",
+    "legacyId": "faukonB-01074",
+    "shenedaivan": "falun pèan pon ole pon an aksi, moni?",
+    "pronunciation": "fàlun pèan pon òle pon an àksi, mòni?",
+    "translations": {
+      "it": {
+        "text": "potrei parlarti da sola per un minuto, per favore?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "may I talk to you alone for a moment, please?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01074"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_f6d76976391c4c68b6f2c4d621fc713f",
+    "legacyId": "faukonB-01075",
+    "shenedaivan": "en sahan vidu mate",
+    "pronunciation": "en sàhan vìdu màte",
+    "translations": {
+      "it": {
+        "text": "non mi sembra giusto",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "it doesn't seem fair to me",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01075"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_991d0c41e4184161b02a481193099241",
+    "legacyId": "faukonB-01076",
+    "shenedaivan": "en su mate, katu sanpen evi",
+    "pronunciation": "en su màte, kàtu sànpen èvi",
+    "translations": {
+      "it": {
+        "text": "non è giusto, vince sempre lei",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "it's not fair, she always wins",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01076"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_7b9a96c83baf432aabd9b111cbf53d45",
+    "legacyId": "faukonB-01077",
+    "shenedaivan": "tudun shèan cheri suphun dan",
+    "pronunciation": "tùdun shèan chèri sùphun dan",
+    "translations": {
+      "it": {
+        "text": "vorrei sapere qualcosa di te",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I would like to know about you",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01077"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_2aff483d7ae94b28a22bc80d5c75031d",
+    "legacyId": "faukonB-01078",
+    "shenedaivan": "ton hian un chendòra delàl?",
+    "pronunciation": "ton-hiàn un chendòra delàl?",
+    "translations": {
+      "it": {
+        "text": "che genere di musica ti piace?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "what kind of music do you like?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01078"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_66bf1c90525a4e1f97ee5051d6abe2a3",
+    "legacyId": "faukonB-01079",
+    "shenedaivan": "tudun delèan duzi delàl",
+    "pronunciation": "tùdun delèan dùzi delàl",
+    "translations": {
+      "it": {
+        "text": "mi piacerebbe sapere cosa ti piace",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I'd like to know what you like",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01079"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_634d96ac7d954912a84430ea82ced915",
+    "legacyId": "faukonB-01080",
+    "shenedaivan": "ton su daman koreshetàr spanti? Tonsùni spanti delàl",
+    "pronunciation": "ton su dàman koreshetàr spànti? Tonsùni spànti delàl",
+    "translations": {
+      "it": {
+        "text": "qual è il tuo piatto preferito? Qualunque piatto ti piaccia",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "what is your favorite food? Whatever food you like",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01080"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_90b6b200aec7480980a3207f9c4bcfc3",
+    "legacyId": "faukonB-01081",
+    "shenedaivan": "Al ten aksi",
+    "pronunciation": "Al ten àksi",
+    "translations": {
+      "it": {
+        "text": "da questo momento",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "from this moment on",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01081"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_376100da229d4826a11721db4300d13a",
+    "legacyId": "faukonB-01082",
+    "shenedaivan": "sahan sevun sàl kuan tonsùni duz dahan sevèan fatan, dan lon fèr?",
+    "pronunciation": "sàhan sèvun sàl kuàn tonsùni duz dàhan sevèan fàtan, dan lon fèr?",
+    "translations": {
+      "it": {
+        "text": "mi stai dicendo che qualsiasi cosa ti dica di fare, tu lo farai?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "are you saying that no matter what I tell you to do, you will do?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01082"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_bc54bf9603f644f2a79626b9fe9c5d6e",
+    "legacyId": "faukonB-01083",
+    "shenedaivan": "dahan malteva en on danshais",
+    "pronunciation": "dàhan maltèva en on danshàis",
+    "translations": {
+      "it": {
+        "text": "te lo dicevo di non preoccuparti",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I told you not to worry",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01083"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_3fb095de0a3a450f97ec568247662c9e",
+    "legacyId": "faukonB-01084",
+    "shenedaivan": "et epuler pochekey. avì pochèkeren, falun say gi saman klan",
+    "pronunciation": "et èpuler pochekèy. avì pochèkeren, fàlun sày gi sàman klan",
+    "translations": {
+      "it": {
+        "text": "gli invitati attendono. Falli aspettare, sto parlando con mio figlio",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "the guests are waiting. Let them wait, I'm talking to my son",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01084"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_930257e31aa5478387b6ed84544a8d33",
+    "legacyId": "faukonB-01085",
+    "shenedaivan": "vaune sho fatan an guli",
+    "pronunciation": "vàune sho fàtan an gùli",
+    "translations": {
+      "it": {
+        "text": "andiamo a fare due passi",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "let's go for a stroll",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01085"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_d8103d7ea85c4b66969e3b290318573b",
+    "legacyId": "faukonB-01086",
+    "shenedaivan": "aika nagu kine",
+    "pronunciation": "àika nàgu kìne",
+    "translations": {
+      "it": {
+        "text": "il tempo scorre veloce",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "time does fly fast",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01086"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_83db560afe804d678f47f4bd3cb98aa6",
+    "legacyId": "faukonB-01087",
+    "shenedaivan": "en say kale satan keze",
+    "pronunciation": "en sày kàle sàtan kèze",
+    "translations": {
+      "it": {
+        "text": "non sono sicuro di essere pronto",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I am not sure if I am ready",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01087"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_775a97abe2e24071a9cad1f006444a18",
+    "legacyId": "faukonB-01088",
+    "shenedaivan": "su karevas",
+    "pronunciation": "su kàrevas",
+    "translations": {
+      "it": {
+        "text": "è deciso",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "it is settled",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01088"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_e15908c608bc413099af053c17aa043c",
+    "legacyId": "faukonB-01089",
+    "shenedaivan": "eni as nuva karevas",
+    "pronunciation": "èni as nùva kàrevas",
+    "translations": {
+      "it": {
+        "text": "non c'è ancora niente di deciso",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "nothing has been decided yet",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01089"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_0d3924ad666e45c8a1787271800f5de6",
+    "legacyId": "faukonB-01090",
+    "shenedaivan": "sàl akrìvon karevis?",
+    "pronunciation": "sàl akrìvon kàrevis?",
+    "translations": {
+      "it": {
+        "text": "sei proprio deciso?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "are you quite sure?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01090"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_ef895c940b2f42d895b879f736045ad4",
+    "legacyId": "faukonB-01091",
+    "shenedaivan": "shetun jay vessan kava?",
+    "pronunciation": "shètun jày vèssan kàva?",
+    "translations": {
+      "it": {
+        "text": "posso avere la vostra attenzione, per favore?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "may I have your attention, please?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01091"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_7a16a0701d784d0787830aa02dc38411",
+    "legacyId": "faukonB-01092",
+    "shenedaivan": "shetay cheri dion chaika-val",
+    "pronunciation": "shètay chèri diòn chàika-val",
+    "translations": {
+      "it": {
+        "text": "Ho qualcos'altro in mente",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I have something else in mind",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01092"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_4243e8541eb44ab6ba7c6e0f6714ef7d",
+    "legacyId": "faukonB-01093",
+    "shenedaivan": "lon sevì u ene",
+    "pronunciation": "lon sevì u ène",
+    "translations": {
+      "it": {
+        "text": "non dirlo a nessuno",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "tell no one of this",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01093"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_c6f731b1e3f548ef89179edfe949c017",
+    "legacyId": "faukonB-01094",
+    "shenedaivan": "duz en vu gi ven men shetàl mo?",
+    "pronunciation": "duz en vu gi ven men shetàl mo?",
+    "translations": {
+      "it": {
+        "text": "cos'è che non va con quella che hai ora?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "what's wrong with the one you have now?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01094"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_bf9049dcd14a4aabbac7bfadd172ab10",
+    "legacyId": "faukonB-01095",
+    "shenedaivan": "stin va ben gemàl?",
+    "pronunciation": "stin va ben gemàl?",
+    "translations": {
+      "it": {
+        "text": "dove la trovi?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "where will you find her?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01095"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_d2052a5ab57e4b789eb04b8992524d97",
+    "legacyId": "faukonB-01096",
+    "shenedaivan": "stinna vaune?",
+    "pronunciation": "stìnna vàune?",
+    "translations": {
+      "it": {
+        "text": "dove andiamo?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "where shall we go?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01096"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_83c3a8327b3846e7aed18eee6a2591d8",
+    "legacyId": "faukonB-01097",
+    "shenedaivan": "atàma Shene Yoor, kruz Los Angeles",
+    "pronunciation": "atàma Shène Yòor, kruz Los àngeles",
+    "translations": {
+      "it": {
+        "text": "testa New York, croce Los Angeles",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "heads New York, tails Los Angeles",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01097"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_ebe851600c1543d397d515ca26f6221b",
+    "legacyId": "faukonB-01098",
+    "shenedaivan": "ferì una staute pan Queens",
+    "pronunciation": "ferì ùna stàute pan Queens",
+    "translations": {
+      "it": {
+        "text": "portaci subito nel Queens",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "take us to Queens at once",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01098"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_5b943947d1d145469f707b7b1f86a3fe",
+    "legacyId": "faukonB-01099",
+    "shenedaivan": "sèl kale, gamarà, shatan vais pan Queens?",
+    "pronunciation": "sèl kàle, gamarà, shàtan vàis pan Queens?",
+    "translations": {
+      "it": {
+        "text": "siete sicuri, ragazzi, di voler andare nel Queens?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "are you sure you guys want to go to Queens?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01099"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_0f05d8076c204953aa4b9d471686bbcf",
+    "legacyId": "faukonB-01100",
+    "shenedaivan": "man lon sevàl dan",
+    "pronunciation": "man lon sevàl dan",
+    "translations": {
+      "it": {
+        "text": "se lo dici tu",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "whatever you say",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01100"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_73599ea46b954867938a255237557101",
+    "legacyId": "faukonB-01101",
+    "shenedaivan": "Sugar Ray Robinson as i mel sunde kuperian semmeven unimàr",
+    "pronunciation": "Sugar Ray Robinson as i mel sùnde kùperian sèmmeven unimàr",
+    "translations": {
+      "it": {
+        "text": "Sugar Ray Robinson è il più grande pugile mai esistito",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Sugar Ray Robinson's the greatest fighter that ever lived",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01101"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_d798986f7366428fb1420a3f6ad01d4c",
+    "legacyId": "faukonB-01102",
+    "shenedaivan": "tehen as an lauti kunia",
+    "pronunciation": "tèhen as an làuti kùnia",
+    "translations": {
+      "it": {
+        "text": "questo è un Paese libero",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "this is a free country",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01102"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_c57eb1541e244566aea2f21ba018170f",
+    "legacyId": "faukonB-01103",
+    "shenedaivan": "sefon hay femàr an chirane seniva",
+    "pronunciation": "sèfon hày femàr an chìrane sèniva",
+    "translations": {
+      "it": {
+        "text": "ieri ho fatto una visita medica",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "yesterday I had a medical examination",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01103"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_0b7beafeea43490faab58d2c3c6bc047",
+    "legacyId": "faukonB-01104",
+    "shenedaivan": "sefon it ishan sanna hu senivàr",
+    "pronunciation": "sèfon it ìshan sànna hu senivàr",
+    "translations": {
+      "it": {
+        "text": "ieri il dottore mi ha visitato",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "yesterday the doctor gave me the examination",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01104"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_fbbeb2a8b78944ad9ef0fd2b3c6c663f",
+    "legacyId": "faukonB-01105",
+    "shenedaivan": "vì pan ishan",
+    "pronunciation": "vì pan ìshan",
+    "translations": {
+      "it": {
+        "text": "vai dal dottore",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "go to the doctor",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01105"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_6f0b725dfe7f4b8298ad5cf224db99c9",
+    "legacyId": "faukonB-01106",
+    "shenedaivan": "nonsay an gen danpiàn",
+    "pronunciation": "nonsày an gen danpiàn",
+    "translations": {
+      "it": {
+        "text": "mi serve un paio di forbici",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I need a pair of scissors",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01106"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_ecaec110090f43acb058b81b34076e9e",
+    "legacyId": "faukonB-01107",
+    "shenedaivan": "heta su daman flavimer ishan?",
+    "pronunciation": "hèta su dàman flàvimer ìshan?",
+    "translations": {
+      "it": {
+        "text": "chi è il tuo medico curante?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "who's your doctor?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01107"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_50c41a456f16441eaf3f99179443a9bb",
+    "legacyId": "faukonB-01108",
+    "shenedaivan": "dan sàl an pustian",
+    "pronunciation": "dan sàl an pùstian",
+    "translations": {
+      "it": {
+        "text": "sei un quaquaraquà",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "you are a putz",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01108"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_91a0ffc7a9e84e11aaea73d264a7f703",
+    "legacyId": "faukonB-01109",
+    "shenedaivan": "kuì kapusian shèl?",
+    "pronunciation": "kuì kàpusian shèl?",
+    "translations": {
+      "it": {
+        "text": "che cavolo volete?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "what the fuck do you want?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01109"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_fac9fedb797b41f89dc9f4ee0c55fccd",
+    "legacyId": "faukonB-01110",
+    "shenedaivan": "dezaune an arion",
+    "pronunciation": "dezàune an àrion",
+    "translations": {
+      "it": {
+        "text": "desideriamo una stanza",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "we desire a room",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01110"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_8f8bbdea00db46a592f8ec61500f562a",
+    "legacyId": "faukonB-01111",
+    "shenedaivan": "melvauti kuan en avèl menèan saman aika",
+    "pronunciation": "melvàuti kuàn en avèl menèan sàman àika",
+    "translations": {
+      "it": {
+        "text": "sentite, non fatemi perdere tempo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "better not waste my time",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01111"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_d67c36f08dfb402083ae5b93672b98da",
+    "legacyId": "faukonB-01112",
+    "shenedaivan": "shetàl dapson?",
+    "pronunciation": "shetàl dàpson?",
+    "translations": {
+      "it": {
+        "text": "hai soldi?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "you got money?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01112"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_9124bc8b00924320ae0fdd6668ba61e5",
+    "legacyId": "faukonB-01113",
+    "shenedaivan": "sho harventè, rontuèna",
+    "pronunciation": "sho harventè, rontuèna",
+    "translations": {
+      "it": {
+        "text": "entrate, signori",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "come on in, gentlemen",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01113"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_202ee9dc56754dcc9a5f10b654281ee3",
+    "legacyId": "faukonB-01114",
+    "shenedaivan": "sanna suvinè man hay sàr chani turan",
+    "pronunciation": "sànna suvinè man hày sàr chàni tùran",
+    "translations": {
+      "it": {
+        "text": "scusatemi se sono stato un po' duro",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "excuse me if I was brusque",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01114"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_7ada75c821e54855b7e2df25dba57fdf",
+    "legacyId": "faukonB-01115",
+    "shenedaivan": "shetèl an lauti arion pon tenpùzan?",
+    "pronunciation": "shetèl an làuti àrion pon tenpùzan?",
+    "translations": {
+      "it": {
+        "text": "avete una camera libera per questa sera?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "have you got a room available for tonight?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01115"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_413d345bdc444a20a72adf523d40cb0a",
+    "legacyId": "faukonB-01116",
+    "shenedaivan": "sàl lauti duvan puzan?",
+    "pronunciation": "sàl làuti dùvan pùzan?",
+    "translations": {
+      "it": {
+        "text": "sei libera domani sera?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "are you free tomorrow evening?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01116"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_402c069a1cd84da58eeee8813636ff42",
+    "legacyId": "faukonB-01117",
+    "shenedaivan": "sàl lauti vatan",
+    "pronunciation": "sàl làuti vàtan",
+    "translations": {
+      "it": {
+        "text": "sei libero di andartene",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "you are free to go",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01117"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_6fcaac6ea5f64119a66ee8e04a61d944",
+    "legacyId": "faukonB-01118",
+    "shenedaivan": "tovan turà i pion potènpi koton",
+    "pronunciation": "tòvan turà i piòn potènpi kòton",
+    "translations": {
+      "it": {
+        "text": "tutti i mesi la stessa dannata storia",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "every month, the same damn thing",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01118"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_c82792945dd248f89d310af0cdee14bb",
+    "legacyId": "faukonB-01119",
+    "shenedaivan": "essu olan an vizàrion val tehen vor",
+    "pronunciation": "èssu òlan an vizàrion val tèhen vor",
+    "translations": {
+      "it": {
+        "text": "c’è un solo bagno a questo piano",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "there’s only one bathroom on this floor",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01119"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_6b60b60f4dda465c9f28236cf7f634bd",
+    "legacyId": "faukonB-01120",
+    "shenedaivan": "ten as it arion men sumeva vessen gevatan",
+    "pronunciation": "ten as it àrion men sumèva vèssen gèvatan",
+    "translations": {
+      "it": {
+        "text": "questa è la stanza che pensavo di darvi",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "this is the place I was telling you about",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01120"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_bb3c795c794a4f2fa4d075861d334081",
+    "legacyId": "faukonB-01121",
+    "shenedaivan": "teme, lon upun diès gi e dion",
+    "pronunciation": "tème, lon ùpun diès gi e diòn",
+    "translations": {
+      "it": {
+        "text": "lo dividerete con gli altri",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "so you’re going to have to share it",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01121"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_8d6b116ac4914197aa6af39b9cf0366e",
+    "legacyId": "faukonB-01122",
+    "shenedaivan": "en akamè i kereshàri, as an manimùnfer tanbo",
+    "pronunciation": "en akamè i kereshàri, as an manimùnfer tànbo",
+    "translations": {
+      "it": {
+        "text": "non usate l’ascensore, è una trappola mortale",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "don’t use the elevator, it’s a death trap",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01122"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_c24d44fe2524486cb736f0445bb15fe7",
+    "legacyId": "faukonB-01123",
+    "shenedaivan": "heta su i tainishe?",
+    "pronunciation": "hèta su i tàinishe?",
+    "translations": {
+      "it": {
+        "text": "chi è il prossimo?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "who’s next?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01123"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_31f9e37035d44d13beb98e42985d9253",
+    "legacyId": "faukonB-01124",
+    "shenedaivan": "sàl lauti avaratan",
+    "pronunciation": "sàl làuti avàratan",
+    "translations": {
+      "it": {
+        "text": "sei libero di rifiutare",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "you are at liberty to refuse",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01124"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_6a1f37eb40d346f7b003c5aa85452ad9",
+    "legacyId": "faukonB-01125",
+    "shenedaivan": "duz fàl val daman lauti aika?",
+    "pronunciation": "duz fàl val dàman làuti àika?",
+    "translations": {
+      "it": {
+        "text": "cosa fai nel tempo libero?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "what do you do in your spare time?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01125"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_0fb3fbad2be848e7ab9f929fe6df7ac0",
+    "legacyId": "faukonB-01126",
+    "shenedaivan": "hay mirenàr dan tovi puzan",
+    "pronunciation": "hày mirenàr dan tòvi pùzan",
+    "translations": {
+      "it": {
+        "text": "ti ho osservata tutta la sera",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I’ve been watching you all evening",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01126"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_919f11d60ca54548bece7f75cb2794ee",
+    "legacyId": "faukonB-01127",
+    "shenedaivan": "mo, vun paune des?",
+    "pronunciation": "mo, vun pàune des?",
+    "translations": {
+      "it": {
+        "text": "possiamo andarcene ora?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "may we leave now?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01127"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_72315aaf4b7f432ab69557be21412e67",
+    "legacyId": "faukonB-01128",
+    "shenedaivan": "ganjinun dèl i vabarion polon vingol pon shenna",
+    "pronunciation": "gànjinun dèl i vabàrion pòlon vìngol pon shènna",
+    "translations": {
+      "it": {
+        "text": "dovete pulire il pavimento della cucina due volte al giorno",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "you gotta mop the kitchen floor twice a day",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01128"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_d89effa2701e47d983cb4cbfb841ac8f",
+    "legacyId": "faukonB-01129",
+    "shenedaivan": "delon do rekatan",
+    "pronunciation": "dèlon do rèkatan",
+    "translations": {
+      "it": {
+        "text": "lieto di conoscerti",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "it’s nice to meet you",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01129"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_547429e8fadf488b91958a4d91eedfb8",
+    "legacyId": "faukonB-01130",
+    "shenedaivan": "hey talàr i koban",
+    "pronunciation": "hèy talàr i kòban",
+    "translations": {
+      "it": {
+        "text": "hanno chiamato la polizia",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "they called the police",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01130"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_f9bd5190c4ca4044869c56d44631701e",
+    "legacyId": "faukonB-01131",
+    "shenedaivan": "tehen talemu ponekon",
+    "pronunciation": "tèhen tàlemu pònekon",
+    "translations": {
+      "it": {
+        "text": "questa si chiama fortuna",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "that's what I call luck",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01131"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_8056d5aec3d545858e27cfcd99056f22",
+    "legacyId": "faukonB-01132",
+    "shenedaivan": "lon dahan sevuàr olan an gol",
+    "pronunciation": "lon dàhan sevuàr òlan an gol",
+    "translations": {
+      "it": {
+        "text": "te lo dirò una volta sola",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I’m just going to tell you this one time",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01132"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_0df4aa9ddb3e4a45b1ae4022e37072fc",
+    "legacyId": "faukonB-01133",
+    "shenedaivan": "mì monte al i mayàka",
+    "pronunciation": "mì mònte al i mayàka",
+    "translations": {
+      "it": {
+        "text": "stai lontano dalla droga",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "stay off the drugs",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01133"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_6b0fcd3911c7417c93ac404793974739",
+    "legacyId": "faukonB-01134",
+    "shenedaivan": "tain, shay kuan mishèl tovan panjarà",
+    "pronunciation": "tàin, shày kuàn mishèl tòvan panjarà",
+    "translations": {
+      "it": {
+        "text": "poi voglio che laviate tutte le finestre",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "then I want you to wash all the windows",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01134"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_0409ace854d4444d97afe4d7c5f2d23d",
+    "legacyId": "faukonB-01135",
+    "shenedaivan": "kuane hèl vegàr kin, ferì tra i semitan",
+    "pronunciation": "kuàne hèl vegàr kin, ferì tra i sèmitan",
+    "translations": {
+      "it": {
+        "text": "quando hai finito qui, porta fuori la spazzatura",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "when you get through here, you take out the trash",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01135"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_10f13b2b2ef94a70904c4a318ef21a66",
+    "legacyId": "faukonB-01136",
+    "shenedaivan": "as sulon sais kin",
+    "pronunciation": "as sùlon sàis kin",
+    "translations": {
+      "it": {
+        "text": "è bello essere qui",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "it’s so lovely to be here",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01136"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_1706cc4b6e8a424a864810c50d028f3a",
+    "legacyId": "faukonB-01137",
+    "shenedaivan": "ton sekon shàl?",
+    "pronunciation": "ton sèkon shàl?",
+    "translations": {
+      "it": {
+        "text": "che taglio vuoi?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "how do you want it cut?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01137"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_51fff65d4f2a426e99002ef7e6cd3961",
+    "legacyId": "faukonB-01138",
+    "shenedaivan": "ventì gi san, shetay an duan bakon pon dan",
+    "pronunciation": "ventì gi san, shètay an duàn bàkon pon dan",
+    "translations": {
+      "it": {
+        "text": "vieni con me, ho un lavoro facile per te",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "come with me, I’ve got an easy job for you",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01138"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_0caffe90153f4b1d99d8ae8afceeb5bd",
+    "legacyId": "faukonB-01139",
+    "shenedaivan": "vuley nefer, en sèl gaute?",
+    "pronunciation": "vulèy nèfer, en sèl gàute?",
+    "translations": {
+      "it": {
+        "text": "suonano bene, non siete d’accordo?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "they play fine, don’t you agree?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01139"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_b36a9ad64ef040f689221ebba2d5b376",
+    "legacyId": "faukonB-01140",
+    "shenedaivan": "tove bekan ganjiniès ten jarda",
+    "pronunciation": "tòve bèkan ganjiniès ten jàrda",
+    "translations": {
+      "it": {
+        "text": "ogni mattina pulirete questo marciapiede",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "every morning you’ll sweep this walkway",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01140"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_209618e1147a4734a0eae1a986adbcd3",
+    "legacyId": "faukonB-01141",
+    "shenedaivan": "hay shegàr mate aika-val",
+    "pronunciation": "hày shegàr màte àika-val",
+    "translations": {
+      "it": {
+        "text": "sono arrivato giusto in tempo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I arrived just in time",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01141"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_65b037191e7e459f89569833f86906fa",
+    "legacyId": "faukonB-01142",
+    "shenedaivan": "en gemay i mate fal",
+    "pronunciation": "en gèmay i màte fal",
+    "translations": {
+      "it": {
+        "text": "non trovo la parola giusta",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I can't find the right word",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01142"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_9d5e7b385e1044a995524963af228220",
+    "legacyId": "faukonB-01143",
+    "shenedaivan": "shay bakun flais",
+    "pronunciation": "shày bàkun flàis",
+    "translations": {
+      "it": {
+        "text": "voglio continuare a lavorare",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I want to keep working",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01143"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_5be7b26c491d442aa91c285b73e1851f",
+    "legacyId": "faukonB-01144",
+    "shenedaivan": "duzi fun sàl?",
+    "pronunciation": "dùzi fun sàl?",
+    "translations": {
+      "it": {
+        "text": "che stai facendo?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "what are you doing?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01144"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_32b2b650b8e24bbe8e667865223d2950",
+    "legacyId": "faukonB-01145",
+    "shenedaivan": "fay i melvauti men pay",
+    "pronunciation": "fày i melvàuti men pày",
+    "translations": {
+      "it": {
+        "text": "faccio del mio meglio",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I do my best",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01145"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_e002b823c5fc471abdb36b59c5fd88b5",
+    "legacyId": "faukonB-01146",
+    "shenedaivan": "on trigì kuan en seney do",
+    "pronunciation": "on trigì kuàn en senèy do",
+    "translations": {
+      "it": {
+        "text": "fa in modo che non ti vedano",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "make sure they don't see you",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01146"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_b355f529cc9549e4923123178026bcdb",
+    "legacyId": "faukonB-01147",
+    "shenedaivan": "pùn even kaimonais tonsùni duz fi shùn",
+    "pronunciation": "pùn èven kaimonàis tonsùni duz fi shùn",
+    "translations": {
+      "it": {
+        "text": "potrebbe comprarle tutto quello che vuole",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "he could buy her anything he wants",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01147"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_e8a21260eacc436d8120a297ca935647",
+    "legacyId": "faukonB-01148",
+    "shenedaivan": "an sutùmi pon roni Diala",
+    "pronunciation": "an sutùmi pon ròni Diàla",
+    "translations": {
+      "it": {
+        "text": "un pacco per la signorina Diala",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "delivery for miss Diala",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01148"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_9e994850748540e1bbd68e18dad20026",
+    "legacyId": "faukonB-01149",
+    "shenedaivan": "lon chapay san, say evan delfi",
+    "pronunciation": "lon chàpay san, sày èvan dèlfi",
+    "translations": {
+      "it": {
+        "text": "lo prendo io, sono sua sorella",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I'll take it. I'm her sister",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01149"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_9b4fb0463a8a4baea7399aa2985b1295",
+    "legacyId": "faukonB-01150",
+    "shenedaivan": "moni, taltonì kin",
+    "pronunciation": "moni, taltonì kin",
+    "translations": {
+      "it": {
+        "text": "mi firmi qui, per favore",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "would you sign here, please?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01150"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_70544cfe2ffa4114a57f0865e732fe8a",
+    "legacyId": "faukonB-01151",
+    "shenedaivan": "duz as? cheri pon dan",
+    "pronunciation": "duz as? chèri pon dan",
+    "translations": {
+      "it": {
+        "text": "che cos'è? qualcosa per te",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "what is it? something for you",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01151"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_6fec59c12e6148e393c5c1bfb3a78851",
+    "legacyId": "faukonB-01152",
+    "shenedaivan": "vendùz, kuan dahan sevun shay, as uran",
+    "pronunciation": "vendùz, kuàn dàhan sèvun shày, as ùran",
+    "translations": {
+      "it": {
+        "text": "ciò che voglio dirti è importante",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "what I want to tell you is important",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01152"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_d33fc3f0b86e4b2c91da30b9cb83ff6b",
+    "legacyId": "faukonB-01153",
+    "shenedaivan": "tehen as tadàshil vendùz suphun ton bakun daune",
+    "pronunciation": "tèhen as tadàshil vendùz sùphun ton bàkun dàune",
+    "translations": {
+      "it": {
+        "text": "questo è esattamente ciò su cui dobbiamo lavorare",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "this is exactly the kind of thing that we need to work on",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01153"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_ef4d9a2801214ae8a6fd6f2cda186e09",
+    "legacyId": "faukonB-01154",
+    "shenedaivan": "a gi tehen vay des",
+    "pronunciation": "a gi tèhen vày des",
+    "translations": {
+      "it": {
+        "text": "e con ciò me ne vado",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "and now I’m off!",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01154"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_977b366657544864b81c38d9e90517e4",
+    "legacyId": "faukonB-01155",
+    "shenedaivan": "say an benker, vay u feluman",
+    "pronunciation": "sày an bènker, vày u fèluman",
+    "translations": {
+      "it": {
+        "text": "sono uno studente, vado all'università",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I'm a student, I go to the university",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01155"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_67459b6d5ee44668b102ec053be371ce",
+    "legacyId": "faukonB-01156",
+    "shenedaivan": "tehen en as mate",
+    "pronunciation": "tèhen en as màte",
+    "translations": {
+      "it": {
+        "text": "questo non è giusto",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "this is not fair",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01156"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_16eb1d3861724e18997c09b59fbd50f2",
+    "legacyId": "faukonB-01157",
+    "shenedaivan": "tendùz jelentu kuan",
+    "pronunciation": "tendùz jelèntu kuàn",
+    "translations": {
+      "it": {
+        "text": "ciò significa che",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "this means that",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01157"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_c4d29531512043a78811d15abb6308fe",
+    "legacyId": "faukonB-01158",
+    "shenedaivan": "even sanpen sunpakuàr pon i ton men hu fàr",
+    "pronunciation": "èven sànpen sunpakuàr pon i ton men hu fàr",
+    "translations": {
+      "it": {
+        "text": "le sarò sempre grato per ciò che ha fatto",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I’ll always be grateful to her for what she’s done",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01158"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_ff34d78bbb054ff888c12d635814b700",
+    "legacyId": "faukonB-01159",
+    "shenedaivan": "su ten tovi i duz men hàl fàr?",
+    "pronunciation": "su ten tòvi i duz men hàl fàr?",
+    "translations": {
+      "it": {
+        "text": "è questo tutto ciò che hai fatto?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "is this all you’ve done?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01159"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_6ddc0d42c8f747c78df9c7b808d859bb",
+    "legacyId": "faukonB-01160",
+    "shenedaivan": "a gi ten?",
+    "pronunciation": "a gi ten?",
+    "translations": {
+      "it": {
+        "text": "e con ciò?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "so what?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01160"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_732bec928bb04195a2688183c1a308e7",
+    "legacyId": "faukonB-01161",
+    "shenedaivan": "nane lon hay tizàr",
+    "pronunciation": "nàne lon hày tizàr",
+    "translations": {
+      "it": {
+        "text": "non l'ho mai sentita",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I never heard of that",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01161"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_da2bf537a5ab47b79871b409bb205fc5",
+    "legacyId": "faukonB-01162",
+    "shenedaivan": "ventun shàl?",
+    "pronunciation": "vèntun shàl?",
+    "translations": {
+      "it": {
+        "text": "vuoi venire?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "do you want to come?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01162"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_15f3656690f24c8abc36e2039a5b438c",
+    "legacyId": "faukonB-01163",
+    "shenedaivan": "fiès tamerion u san a Dair",
+    "pronunciation": "fiès tàmerion u san a Dàir\n (you'll keep me and Dair company)",
+    "translations": {
+      "it": {
+        "text": "farete compagnia a me e Dair",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "you can double date with me and Dair",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01163"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_862171df29264e26aa078babc1d93ca2",
+    "legacyId": "faukonB-01164",
+    "shenedaivan": "jamì daman stechi",
+    "pronunciation": "jamì dàman stèchi",
+    "translations": {
+      "it": {
+        "text": "togliti la giacca",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "take off your jacket",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01164"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_d0116c5ae834464ca7b47e76b69107f6",
+    "legacyId": "faukonB-01165",
+    "shenedaivan": "ton pain un she vanja fèl Gavària-val?",
+    "pronunciation": "ton pàin un she vànja fèl Gavària-val?",
+    "translations": {
+      "it": {
+        "text": "che tipo di giochi fate in Russia?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "what kind of pgames do you play in Russia?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01165"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_6b58e4eb85a645fd993572c4edd2492f",
+    "legacyId": "faukonB-01166",
+    "shenedaivan": "suvinun pèl san pon an aksi?",
+    "pronunciation": "sùvinun pèl san pon an àksi?",
+    "translations": {
+      "it": {
+        "text": "volete scusarmi per un momento?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "will you excuse me for a moment?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01166"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_e9683efe4eda428a9d039f80a3c93db1",
+    "legacyId": "faukonB-01167",
+    "shenedaivan": "timeventay fuan an perchan",
+    "pronunciation": "timevèntay fuàn an pèrchan",
+    "translations": {
+      "it": {
+        "text": "torno tra un minuto",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I’ll be back in a minute",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01167"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_0a06083ed8114cfb8d34ac3dc3885e63",
+    "legacyId": "faukonB-01168",
+    "shenedaivan": "ten as i mel sunde shenna un saman anka",
+    "pronunciation": "ten as i mel sùnde shènna un sàman ànka",
+    "translations": {
+      "it": {
+        "text": "questo è il più grande giorno della mia vita",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "this is the greatest day of my life",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01168"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_95a6c196a7d9496c95d61b15e7b9f679",
+    "legacyId": "faukonB-01169",
+    "shenedaivan": "eshan pon san hu sàr an jende delon pevetazan dan",
+    "pronunciation": "èshan pon san hu sàr an jènde dèlon pevètazan dan",
+    "translations": {
+      "it": {
+        "text": "anche per me è stato un vero piacere incontrarti",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "it was very nice meeting you, too",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01169"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_d4b5149b3770458dab45ace98dd6ba87",
+    "legacyId": "faukonB-01170",
+    "shenedaivan": "Varon sevàl ten?",
+    "pronunciation": "Vàron sevàl ten?",
+    "translations": {
+      "it": {
+        "text": "perché dici così?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "why do you say that?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01170"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_250aac5b686d4d08b1193e1773f964c7",
+    "legacyId": "faukonB-01171",
+    "shenedaivan": "mè anje at ene femiùs cherve",
+    "pronunciation": "mè ànje at ène femiùs chèrve",
+    "translations": {
+      "it": {
+        "text": "state calmi e nessuno si farà male",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "stay cool and nobody gets hurt",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01171"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_6c60793c6fca4a429f8b1d225a57de70",
+    "legacyId": "faukonB-01172",
+    "shenedaivan": "vuzè tra e dapson!",
+    "pronunciation": "vuzè tra e dàpson!",
+    "translations": {
+      "it": {
+        "text": "fuori i soldi!",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "get the money out!",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01172"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_47eae8589fdd49dab52a3d9c52479563",
+    "legacyId": "faukonB-01173",
+    "shenedaivan": "fun pay an janpiàn gi dan?",
+    "pronunciation": "fun pày an janpiàn gi dan?",
+    "translations": {
+      "it": {
+        "text": "posso fare una foto con te?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "may I just have my picture taken with you?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01173"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_b03160d35e3c44e6b6283886300b1334",
+    "legacyId": "faukonB-01174",
+    "shenedaivan": "mè tovan gere a fè keman sevay",
+    "pronunciation": "mè tòvan gère a fè kèman sèvay",
+    "translations": {
+      "it": {
+        "text": "tutti zitti e fate quel che dico",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "everybody shut up and do like I say",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01174"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_3b932d7589d0475bb76e051747f06215",
+    "legacyId": "faukonB-01175",
+    "shenedaivan": "ven i ton shey e seta",
+    "pronunciation": "ven i ton shèy e sèta",
+    "translations": {
+      "it": {
+        "text": "quello che vogliono le donne",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "what women want",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01175"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_daff3adb84ef4abbbfbfc35ea6830571",
+    "legacyId": "faukonB-01176",
+    "shenedaivan": "o, saman aisa!",
+    "pronunciation": "o, sàman àisa!",
+    "translations": {
+      "it": {
+        "text": "oh, mio Dio!",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "oh, my God!",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01176"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_41fd5c3a6cda4457bc94e11fa5e8a048",
+    "legacyId": "faukonB-01177",
+    "shenedaivan": "suà zannu, on hay menàr",
+    "pronunciation": "suà zànnu, on hày menàr",
+    "translations": {
+      "it": {
+        "text": "mi dispiace, mi sono perso",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I’m sorry, I got lost",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01177"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_a4ab5835b4c0473090082f7f637ba239",
+    "legacyId": "faukonB-01178",
+    "shenedaivan": "eme shenna",
+    "pronunciation": "ème shènna",
+    "translations": {
+      "it": {
+        "text": "che giornata",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "what a day",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01178"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_424c640851b145818f1c4ce4c6bc12eb",
+    "legacyId": "faukonB-01179",
+    "shenedaivan": "zarviàr fuan chane",
+    "pronunciation": "zarviàr fuàn chàne",
+    "translations": {
+      "it": {
+        "text": "chiudiamo tra poco",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "we are about to close",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01179"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_f2a6c3969ecd460f8af94622398d3602",
+    "legacyId": "faukonB-01180",
+    "shenedaivan": "duz fun sèl kin?",
+    "pronunciation": "duz fun sèl kin?",
+    "translations": {
+      "it": {
+        "text": "che state facendo qui?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "what are you doing here?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01180"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_80e7753d77f94145a9bda2ba283f14a1",
+    "legacyId": "faukonB-01181",
+    "shenedaivan": "tudàl heta say",
+    "pronunciation": "tudàl hèta sày",
+    "translations": {
+      "it": {
+        "text": "sai chi sono",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "you know who I am",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01181"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_3f9119936e504bc58253a252047f1405",
+    "legacyId": "faukonB-01182",
+    "shenedaivan": "nane diona pevetùhus prinne, mate?",
+    "pronunciation": "nàne diòna pevetùhus prìnne, màte?",
+    "translations": {
+      "it": {
+        "text": "non ci siamo mai incontrati prima, giusto?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "we’ve never met before, right?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01182"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_1c2aaffa3698460388bd5c90e4d81555",
+    "legacyId": "faukonB-01183",
+    "shenedaivan": "en fun pay lon",
+    "pronunciation": "en fun pày lon",
+    "translations": {
+      "it": {
+        "text": "non lo posso fare",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I can’t do that",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01183"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_00acd0d1e4e2497c8260b6d40e4a52b6",
+    "legacyId": "faukonB-01184",
+    "shenedaivan": "en tudàl stin say",
+    "pronunciation": "en tudàl stin sày",
+    "translations": {
+      "it": {
+        "text": "non sai dove sono",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "you don’t know where I am",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01184"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_27f45701298b42e58173f16726148b5e",
+    "legacyId": "faukonB-01185",
+    "shenedaivan": "shetàl an sulon per, ron",
+    "pronunciation": "shetàl an sùlon per, ron",
+    "translations": {
+      "it": {
+        "text": "ha una bella casa, signore",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "you have a fine house, sir",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01185"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_df69bfe644494c87b4c6a53c66f83a15",
+    "legacyId": "faukonB-01186",
+    "shenedaivan": "so hu kandonàr",
+    "pronunciation": "so hu kandonàr",
+    "translations": {
+      "it": {
+        "text": "mi ha commosso",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "it broke my heart",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01186"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_88175a33e8544ef29b641577861d1ece",
+    "legacyId": "faukonB-01187",
+    "shenedaivan": "tudàl un duz saune kepi",
+    "pronunciation": "tudàl un duz sàune kèpi",
+    "translations": {
+      "it": {
+        "text": "sa di cosa siamo capaci",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "you know what we’re capable of",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01187"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_85619327660448579988251268b95892",
+    "legacyId": "faukonB-01188",
+    "shenedaivan": "fi ankun as pion saigon shenna da lauti vauka",
+    "pronunciation": "fi ànkun as piòn sàigon shènna da làuti vàuka",
+    "translations": {
+      "it": {
+        "text": "sta vivendo il suo ultimo giorno da uomo libero",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "he is living his last day as a free man",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01188"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_d408e54b4a25419fbf7da28d334f9d37",
+    "legacyId": "faukonB-01189",
+    "shenedaivan": "stin kaune?",
+    "pronunciation": "stin kàune?\n stain kaune? - da dove cominciamo? - where from do we start?",
+    "translations": {
+      "it": {
+        "text": "dove cominciamo?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "where do we start?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01189"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_78b1f1cf4fdd41d4b6a876438e6398b6",
+    "legacyId": "faukonB-01190",
+    "shenedaivan": "mate, a keman eva gemaune?",
+    "pronunciation": "màte, a kèman èva gemàune?",
+    "translations": {
+      "it": {
+        "text": "giusto, e come la troviamo?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "right, and how do we find her?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01190"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_e63b019e493d452d9d806025ef7ac87b",
+    "legacyId": "faukonB-01191",
+    "shenedaivan": "dan sanna sendàl fatan an bakon, sanne lon fay, no sanème, en danème",
+    "pronunciation": "dan sànna sendàl fàtan an bàkon, sànne lon fày, no sanème, en danème",
+    "translations": {
+      "it": {
+        "text": "mi mandi a fare un lavoro, lo faccio. Ma a modo mio, non a modo tuo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "you send me to do a job, I do it. But my way, not yours",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01191"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_273eb3162e8441f2b33a49f93e9dced5",
+    "legacyId": "faukonB-01192",
+    "shenedaivan": "shetevahan an gauta",
+    "pronunciation": "shetèvahan an gàuta",
+    "translations": {
+      "it": {
+        "text": "avevamo un accordo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "we had an agreement",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01192"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_05ff371f4a0e4c7f9609b8054228097c",
+    "legacyId": "faukonB-01193",
+    "shenedaivan": "sahan gevì i skambia",
+    "pronunciation": "sàhan gevì i skàmbia",
+    "translations": {
+      "it": {
+        "text": "dammi la pistola",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "give me the gun",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01193"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_2d75e01a32d640ecb0934faa7e832e4a",
+    "legacyId": "faukonB-01194",
+    "shenedaivan": "heta kapusian as ten bonkion?",
+    "pronunciation": "hèta kàpusian as ten bònkion?",
+    "translations": {
+      "it": {
+        "text": "chi cavolo è questo stronzo?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "what the fuck is this asshole?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01194"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_914a94698b8042ccad9abbc9fe47c30d",
+    "legacyId": "faukonB-01195",
+    "shenedaivan": "suitì san",
+    "pronunciation": "suitì san",
+    "translations": {
+      "it": {
+        "text": "seguimi",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "follow me",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01195"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_9717e4448e2f4924b9762f49a2468038",
+    "legacyId": "faukonB-01196",
+    "shenedaivan": "sho, fun sàl chulumais saman aika",
+    "pronunciation": "sho, fun sàl chulumàis sàman àika",
+    "translations": {
+      "it": {
+        "text": "su, mi stai facendo sprecare tempo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "come on, you are wasting my time",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01196"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_67225d70e7f94b91a307d7bc397a6109",
+    "legacyId": "faukonB-01197",
+    "shenedaivan": "pane shemu fatan an tako?",
+    "pronunciation": "pàne shèmu fàtan an tàko?",
+    "translations": {
+      "it": {
+        "text": "quanto ci vuole per fare un taco?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "how long does it take to make a taco?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01197"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_e2a70107927b40e3a88617b1fef5aaed",
+    "legacyId": "faukonB-01198",
+    "shenedaivan": "gevaune an mirètan?",
+    "pronunciation": "gevàune an mirètan?",
+    "translations": {
+      "it": {
+        "text": "diamo un’occhiata?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "(do you) want to take a peek?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01198"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_e52460c3ca4940b087af5f26ff8316b6",
+    "legacyId": "faukonB-01199",
+    "shenedaivan": "varon en gevì san daman sami?",
+    "pronunciation": "vàron en gevì san dàman sàmi?",
+    "translations": {
+      "it": {
+        "text": "perché non mi dai il tuo numero?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "why don’t you give me your number?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonB.json",
+      "sourceRecordId": "faukonB-01199"
+    }
+  }
+]

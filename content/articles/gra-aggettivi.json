@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "id": "art_5c5fce44c19b4e47830fdc02607ca1b0",
+  "slug": "gra-aggettivi",
+  "group": "grammatica",
+  "title": {
+    "it": {
+      "text": "Aggettivi",
+      "status": "reviewed"
+    }
+  },
+  "body": {
+    "it": {
+      "text": "GLI AGGETTIVI\n\nGli aggettivi sono invariabili (come in inglese) ed in genere precedono il nome. Anche un sostantivo può avere una funzione aggettivale (come in inglese), e in questo caso l’ultimo sostantivo definisce l’oggetto, quelli che lo precedono fungono da aggettivi.\n\nes.:\nmia moglie - saman (mia) puya (moglie)\nstazione ferroviaria - vashandòne (ferroviaria) allomas (stazione)\nbella spiaggia - sule (bella) kuma (spiaggia)\npartita di calcio - tuzone (di calcio) jamma (partita)\nbicicletta da donna - sete (da donna) kerepan (bicicletta)\nbuon ristorante  - vaute (buon) vendeglon (ristorante)\nbirra chiara - vilajan (chiara) pevakur (birra)\ncarta di credito - pekùne (di credito) kami (carta)\nil livello dell’olio - it abure sinton\n\nma si può anche dire\npartita di calcio - jamma (partita) un tuzeràn (calcio)\nbicicletta da donna - kerepan (bicicletta) pon seta (donna)\ncarta di credito - kami (carta) un pekùna (credito)\nil livello dell’olio -  sinton (livello) un it abura (olio)\n\nLa stessa logica la troviamo in espressioni come\nKilliman Don (via Killiman), perché è una via (don);\nKuzon Tor (Piazza delle Erbe), perché è una piazza (tor);\nDiane Shasta (Monte Bianco), perché è un monte (shasta);\nKare Derian (Mar Nero), perché è un mare (derian), ecc.",
+      "status": "reviewed"
+    }
+  },
+  "status": "reviewed",
+  "review": {
+    "flag": "clear",
+    "note": null,
+    "lastReviewedAt": null
+  },
+  "timestamps": {
+    "createdAt": null,
+    "updatedAt": null
+  },
+  "provenance": {
+    "sourceFile": "gra/graAggettivi.rtf"
+  }
+}

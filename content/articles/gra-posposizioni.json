@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "id": "art_37ba5ecf7bc94484b5ba6d0657c2c8c9",
+  "slug": "gra-posposizioni",
+  "group": "grammatica",
+  "title": {
+    "it": {
+      "text": "Posposizioni",
+      "status": "reviewed"
+    }
+  },
+  "body": {
+    "it": {
+      "text": "Posposizioni\n\nLe posposizioni sono semplicemente delle preposizioni messe dopo (pos-posizioni) invece che prima (pre-posizioni).\nQualche esempio chiarirà il concetto:\nval (in) come preposizione\nval an tomon puni - in una selva oscura - in a gloomy wood\nval (in) come posposizione\nan tomon puni val\n\ni saula val i skauan - la spada nella roccia - The Sword in the Stone\ni saula skauan val\n\nsteuveban val i rimi - odissea nello spazio - A Space Odyssey\nsteuveban rimi val\n\nval i derian - nel mare - in the sea\nderian val\n\nqualche esempio con l'altra preposizione (pan - in - into) che viene usata come posposizione\n(altre preposizioni sono molto più rare)\n\npan i stola! - a tavola! - come to the table!\nstola pan!\n\nframpuzus pan it arion - irruppe nella stanza - he broke into the room\nframpuzus arion pan\n\ndagli esempi si vede chiaramente che la posposizione è una possibilità, non un obbligo.\nLa grammatica shenedaivan crea possibilità piuttosto che obblighi",
+      "status": "reviewed"
+    }
+  },
+  "status": "reviewed",
+  "review": {
+    "flag": "clear",
+    "note": null,
+    "lastReviewedAt": null
+  },
+  "timestamps": {
+    "createdAt": null,
+    "updatedAt": null
+  },
+  "provenance": {
+    "sourceFile": "gra/graPosposizioni.rtf"
+  }
+}

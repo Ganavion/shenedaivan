@@ -1,0 +1,908 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "lex_f8a985540cf2472ab9b1735f2b71200e",
+    "legacyId": "daivanZ-00113",
+    "lemma": {
+      "languageId": "shenedaivan",
+      "text": "zubin"
+    },
+    "variants": [],
+    "senses": [
+      {
+        "id": "sense_b5c665a877a64d5e87f7fbfb282c27be",
+        "categories": [
+          "noun"
+        ],
+        "labels": [],
+        "translations": {
+          "it": {
+            "text": "dentatura",
+            "status": "reviewed"
+          },
+          "en": {
+            "text": "(set of) teeth",
+            "status": "reviewed"
+          }
+        },
+        "examples": [],
+        "notes": {},
+        "legacyNotes": "sharin zubin - dentatura - serration",
+        "references": [],
+        "legacyCategoryCodes": [
+          "sos"
+        ]
+      }
+    ],
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "daivanZ.rtf",
+      "sourceRecordId": "daivanZ-00113"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "lex_1903f2a94b6a41cfb3145acf0ab87917",
+    "legacyId": "daivanZ-00114",
+    "lemma": {
+      "languageId": "shenedaivan",
+      "text": "zubion"
+    },
+    "variants": [],
+    "senses": [
+      {
+        "id": "sense_df1a8ef3647640c491f0f9d1ffea8f9a",
+        "categories": [
+          "noun"
+        ],
+        "labels": [],
+        "translations": {
+          "it": {
+            "text": "dentiera",
+            "status": "reviewed"
+          },
+          "en": {
+            "text": "dentures",
+            "status": "reviewed"
+          }
+        },
+        "examples": [],
+        "notes": {},
+        "legacyNotes": "zùbion\n shetu i zubion - porta la dentiera - he's got false teeth",
+        "references": [],
+        "legacyCategoryCodes": [
+          "sos"
+        ]
+      }
+    ],
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "daivanZ.rtf",
+      "sourceRecordId": "daivanZ-00114"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "lex_25fda949206b491da17b46a38178a996",
+    "legacyId": "daivanZ-00115",
+    "lemma": {
+      "languageId": "shenedaivan",
+      "text": "zubirùya"
+    },
+    "variants": [],
+    "senses": [
+      {
+        "id": "sense_55d55e86e9c5495f905875a1b8a3e236",
+        "categories": [
+          "noun"
+        ],
+        "labels": [],
+        "translations": {
+          "it": {
+            "text": "dentifricio",
+            "status": "reviewed"
+          },
+          "en": {
+            "text": "toothpaste",
+            "status": "reviewed"
+          }
+        },
+        "examples": [],
+        "notes": {},
+        "legacyNotes": "joni zubirùya - dentifricio al fluoro - fluoride toothpaste",
+        "references": [],
+        "legacyCategoryCodes": [
+          "sos"
+        ]
+      }
+    ],
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "daivanZ.rtf",
+      "sourceRecordId": "daivanZ-00115"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "lex_082a38ff1aa248f38dde1eb6dd14d678",
+    "legacyId": "daivanZ-00116",
+    "lemma": {
+      "languageId": "shenedaivan",
+      "text": "zubìshan"
+    },
+    "variants": [],
+    "senses": [
+      {
+        "id": "sense_266dd42ae6e84b2faaad7a6f157449e4",
+        "categories": [
+          "noun"
+        ],
+        "labels": [],
+        "translations": {
+          "it": {
+            "text": "dentista",
+            "status": "reviewed"
+          },
+          "en": {
+            "text": "dentist",
+            "status": "reviewed"
+          }
+        },
+        "examples": [],
+        "notes": {},
+        "legacyNotes": "su an zubìshan - fa il dentista - he's a dentist",
+        "references": [],
+        "legacyCategoryCodes": [
+          "sos"
+        ]
+      }
+    ],
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "daivanZ.rtf",
+      "sourceRecordId": "daivanZ-00116"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "lex_b1fa870da26c42ae9ba6c67ec222538b",
+    "legacyId": "daivanZ-00117",
+    "lemma": {
+      "languageId": "shenedaivan",
+      "text": "zubon"
+    },
+    "variants": [],
+    "senses": [
+      {
+        "id": "sense_d7bb046c82dc4443bfa43c755b9eb9eb",
+        "categories": [
+          "noun"
+        ],
+        "labels": [],
+        "translations": {
+          "it": {
+            "text": "imbracatura",
+            "status": "reviewed"
+          },
+          "en": {
+            "text": "sling",
+            "status": "reviewed"
+          }
+        },
+        "examples": [],
+        "notes": {},
+        "legacyNotes": "to, i zubon su frantàr - toh, l'imbracatura si è rotta - toh, the sling is broken",
+        "references": [],
+        "legacyCategoryCodes": [
+          "sos"
+        ]
+      }
+    ],
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "daivanZ.rtf",
+      "sourceRecordId": "daivanZ-00117"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "lex_9df2d804ccf842a08f59eb26ef73ad41",
+    "legacyId": "daivanZ-00118",
+    "lemma": {
+      "languageId": "shenedaivan",
+      "text": "zujais"
+    },
+    "variants": [],
+    "senses": [
+      {
+        "id": "sense_85feb12cdd7a448f9566db9837e4a57e",
+        "categories": [
+          "verb"
+        ],
+        "labels": [],
+        "translations": {
+          "it": {
+            "text": "tracciare",
+            "status": "reviewed"
+          },
+          "en": {
+            "text": "to trace",
+            "status": "reviewed"
+          }
+        },
+        "examples": [],
+        "notes": {},
+        "legacyNotes": "zujàis\n zujais an jara - tracciare una linea - to draw a line",
+        "references": [],
+        "legacyCategoryCodes": [
+          "ver"
+        ]
+      }
+    ],
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "daivanZ.rtf",
+      "sourceRecordId": "daivanZ-00118"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "lex_1474fc9458fd4ffa96821fbc24d1e2de",
+    "legacyId": "daivanZ-00119",
+    "lemma": {
+      "languageId": "shenedaivan",
+      "text": "zuji"
+    },
+    "variants": [],
+    "senses": [
+      {
+        "id": "sense_f572dd4521544fdaa6387bee7324f3aa",
+        "categories": [
+          "noun"
+        ],
+        "labels": [],
+        "translations": {
+          "it": {
+            "text": "tracciato",
+            "status": "reviewed"
+          },
+          "en": {
+            "text": "layout_plan",
+            "status": "reviewed"
+          }
+        },
+        "examples": [],
+        "notes": {},
+        "legacyNotes": "an nage a po enguìze zuji don - una strada lunga e dal tracciato irregolare - a long and winding road\n don po enguìze zuji - strada dal tracciato irregolare - winding road",
+        "references": [],
+        "legacyCategoryCodes": [
+          "sos"
+        ]
+      }
+    ],
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "daivanZ.rtf",
+      "sourceRecordId": "daivanZ-00119"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "lex_8c53d40855c148eb8054f6afb5fc0de4",
+    "legacyId": "daivanZ-00120",
+    "lemma": {
+      "languageId": "shenedaivan",
+      "text": "zujin"
+    },
+    "variants": [],
+    "senses": [
+      {
+        "id": "sense_e5a61c8933ba46b4825244607966ee58",
+        "categories": [
+          "noun"
+        ],
+        "labels": [],
+        "translations": {
+          "it": {
+            "text": "traccia",
+            "status": "reviewed"
+          },
+          "en": {
+            "text": "mark_trace",
+            "status": "reviewed"
+          }
+        },
+        "examples": [],
+        "notes": {},
+        "legacyNotes": "funshus be rufazan zujin - è sparito senza lasciare tracce - he vanished without trace",
+        "references": [],
+        "legacyCategoryCodes": [
+          "sos"
+        ]
+      }
+    ],
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "daivanZ.rtf",
+      "sourceRecordId": "daivanZ-00120"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "lex_2cd7904efd9b4f488578a76b4e334f2f",
+    "legacyId": "daivanZ-00121",
+    "lemma": {
+      "languageId": "shenedaivan",
+      "text": "zujinais"
+    },
+    "variants": [],
+    "senses": [
+      {
+        "id": "sense_fdc5df9b3c7a43c4a9a420f6dd770972",
+        "categories": [
+          "verb"
+        ],
+        "labels": [],
+        "translations": {
+          "it": {
+            "text": "rintracciare",
+            "status": "reviewed"
+          },
+          "en": {
+            "text": "to trace, to track down",
+            "status": "reviewed"
+          }
+        },
+        "examples": [],
+        "notes": {},
+        "legacyNotes": "zujinàis\n i koban kereshun su zujinatan e shogen - la polizia sta cercando di rintracciare i testimoni - the police are trying to trace the witnesses",
+        "references": [],
+        "legacyCategoryCodes": [
+          "ver"
+        ]
+      }
+    ],
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "daivanZ.rtf",
+      "sourceRecordId": "daivanZ-00121"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "lex_52435729755e49dabefcf8d69be07392",
+    "legacyId": "daivanZ-00122",
+    "lemma": {
+      "languageId": "shenedaivan",
+      "text": "zujon"
+    },
+    "variants": [],
+    "senses": [
+      {
+        "id": "sense_73989fd710ad4b098e5ea7e71cc15851",
+        "categories": [
+          "noun"
+        ],
+        "labels": [],
+        "translations": {
+          "it": {
+            "text": "tracciamento",
+            "status": "reviewed"
+          },
+          "en": {
+            "text": "trace,trac(k)ing",
+            "status": "reviewed"
+          }
+        },
+        "examples": [],
+        "notes": {},
+        "legacyNotes": "pon i paragi zujon - per il tracciamento dei prodotti - to trace products",
+        "references": [],
+        "legacyCategoryCodes": [
+          "sos"
+        ]
+      }
+    ],
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "daivanZ.rtf",
+      "sourceRecordId": "daivanZ-00122"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "lex_1ac0a9639fd64c66b02c8ca1979b4db4",
+    "legacyId": "daivanZ-00123",
+    "lemma": {
+      "languageId": "shenedaivan",
+      "text": "zulin"
+    },
+    "variants": [],
+    "senses": [
+      {
+        "id": "sense_b78913edd14747f191d6ae1570525ca8",
+        "categories": [
+          "noun"
+        ],
+        "labels": [],
+        "translations": {
+          "it": {
+            "text": "tappeto",
+            "status": "reviewed"
+          },
+          "en": {
+            "text": "carpet",
+            "status": "reviewed"
+          }
+        },
+        "examples": [],
+        "notes": {},
+        "legacyNotes": "jamun dè dane bakan kor jeppatan supun i  zulin - dovete togliervi le scarpe prima di salire sul tappeto - you have to take off your shoes before you cross the mat\n persian zulin - tappeto persiano - persian rug",
+        "references": [],
+        "legacyCategoryCodes": [
+          "sos"
+        ]
+      }
+    ],
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "daivanZ.rtf",
+      "sourceRecordId": "daivanZ-00123"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "lex_58b621d75d344f31a9f56b430499f1aa",
+    "legacyId": "daivanZ-00124",
+    "lemma": {
+      "languageId": "shenedaivan",
+      "text": "zulinfan"
+    },
+    "variants": [],
+    "senses": [
+      {
+        "id": "sense_bfd2787be0104846824ad986047b4c61",
+        "categories": [
+          "noun"
+        ],
+        "labels": [],
+        "translations": {
+          "it": {
+            "text": "tappeti",
+            "status": "reviewed"
+          },
+          "en": {
+            "text": "carpets_rugs",
+            "status": "reviewed"
+          }
+        },
+        "examples": [],
+        "notes": {},
+        "legacyNotes": "zùlinfan",
+        "references": [],
+        "legacyCategoryCodes": [
+          "sos"
+        ]
+      }
+    ],
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "daivanZ.rtf",
+      "sourceRecordId": "daivanZ-00124"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "lex_c2acc36b95574762b8dd38b83a957a6e",
+    "legacyId": "daivanZ-00125",
+    "lemma": {
+      "languageId": "shenedaivan",
+      "text": "zumakon"
+    },
+    "variants": [],
+    "senses": [
+      {
+        "id": "sense_7c16b2073caa4699bf7a6b1912589e4c",
+        "categories": [
+          "noun"
+        ],
+        "labels": [],
+        "translations": {
+          "it": {
+            "text": "gorgo",
+            "status": "reviewed"
+          },
+          "en": {
+            "text": "whirlpool",
+            "status": "reviewed"
+          }
+        },
+        "examples": [],
+        "notes": {},
+        "legacyNotes": "zùmakon",
+        "references": [],
+        "legacyCategoryCodes": [
+          "sos"
+        ]
+      }
+    ],
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "daivanZ.rtf",
+      "sourceRecordId": "daivanZ-00125"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "lex_e9442bb2d51c4df2afb2933e9d3cd9d3",
+    "legacyId": "daivanZ-00126",
+    "lemma": {
+      "languageId": "shenedaivan",
+      "text": "zumin"
+    },
+    "variants": [],
+    "senses": [
+      {
+        "id": "sense_a7f1686988f04416af16dd40710cd77d",
+        "categories": [
+          "noun"
+        ],
+        "labels": [],
+        "translations": {
+          "it": {
+            "text": "accusa",
+            "status": "reviewed"
+          },
+          "en": {
+            "text": "accusation_charge",
+            "status": "reviewed"
+          }
+        },
+        "examples": [],
+        "notes": {},
+        "legacyNotes": "fais an zumin ellen chere - fare_muovere un’accusa a qn - to make an accusation against sb\n guani val un zumin - in stato di accusa - committed for trial",
+        "references": [
+          {
+            "type": "phrase",
+            "targetId": "phr_c71769cf860e4b9891fb2336515cba1d",
+            "legacyNumber": 1231
+          }
+        ],
+        "legacyCategoryCodes": [
+          "sos"
+        ]
+      }
+    ],
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "daivanZ.rtf",
+      "sourceRecordId": "daivanZ-00126"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "lex_2c2b660ae1f04ee7ae5d6ff6ae7dccb2",
+    "legacyId": "daivanZ-00127",
+    "lemma": {
+      "languageId": "shenedaivan",
+      "text": "zuminais"
+    },
+    "variants": [],
+    "senses": [
+      {
+        "id": "sense_cbd05ae1e2cf4878977530df57f36e99",
+        "categories": [
+          "verb"
+        ],
+        "labels": [],
+        "translations": {
+          "it": {
+            "text": "accusare",
+            "status": "reviewed"
+          },
+          "en": {
+            "text": "to accuse",
+            "status": "reviewed"
+          }
+        },
+        "examples": [],
+        "notes": {},
+        "legacyNotes": "zuminàis\n zuminais chere - mettere qualcuno sotto accusa - to indict sb",
+        "references": [],
+        "legacyCategoryCodes": [
+          "ver"
+        ]
+      }
+    ],
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "daivanZ.rtf",
+      "sourceRecordId": "daivanZ-00127"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "lex_713b1e8cd83243518f34b699e01be05b",
+    "legacyId": "daivanZ-00128",
+    "lemma": {
+      "languageId": "shenedaivan",
+      "text": "zuminer"
+    },
+    "variants": [],
+    "senses": [
+      {
+        "id": "sense_e8cf2cf2baec40fc81a054754a80ff2f",
+        "categories": [
+          "verb"
+        ],
+        "labels": [],
+        "translations": {
+          "it": {
+            "text": "accusa",
+            "status": "reviewed"
+          },
+          "en": {
+            "text": "the prosecution",
+            "status": "reviewed"
+          }
+        },
+        "examples": [],
+        "notes": {},
+        "legacyNotes": "zùminer",
+        "references": [],
+        "legacyCategoryCodes": [
+          "ver"
+        ]
+      }
+    ],
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "daivanZ.rtf",
+      "sourceRecordId": "daivanZ-00128"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "lex_7b7cf120d21f4d0fa7bda31446c49d15",
+    "legacyId": "daivanZ-00129",
+    "lemma": {
+      "languageId": "shenedaivan",
+      "text": "zuri"
+    },
+    "variants": [],
+    "senses": [
+      {
+        "id": "sense_219f646249794c808b5afdb7d1ee35f5",
+        "categories": [
+          "noun"
+        ],
+        "labels": [],
+        "translations": {
+          "it": {
+            "text": "abete",
+            "status": "reviewed"
+          },
+          "en": {
+            "text": "fir",
+            "status": "reviewed"
+          }
+        },
+        "examples": [],
+        "notes": {},
+        "legacyNotes": "dian zuri - abete bianco - silver fir\n raude zuri - abete rosso - spruce",
+        "references": [],
+        "legacyCategoryCodes": [
+          "sos"
+        ]
+      }
+    ],
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "daivanZ.rtf",
+      "sourceRecordId": "daivanZ-00129"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "lex_adee4ea34b8a46329b48376627f98305",
+    "legacyId": "daivanZ-00130",
+    "lemma": {
+      "languageId": "shenedaivan",
+      "text": "zurivar"
+    },
+    "variants": [],
+    "senses": [
+      {
+        "id": "sense_18417703bc664024bd4fe41164afbfee",
+        "categories": [
+          "noun"
+        ],
+        "labels": [],
+        "translations": {
+          "it": {
+            "text": "abetaia",
+            "status": "reviewed"
+          },
+          "en": {
+            "text": "fir wood",
+            "status": "reviewed"
+          }
+        },
+        "examples": [],
+        "notes": {},
+        "legacyNotes": "zùrivar",
+        "references": [],
+        "legacyCategoryCodes": [
+          "sos"
+        ]
+      }
+    ],
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "daivanZ.rtf",
+      "sourceRecordId": "daivanZ-00130"
+    }
+  }
+]

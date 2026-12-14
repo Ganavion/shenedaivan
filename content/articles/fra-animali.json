@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "id": "art_a56937a21f484776bd519ad6c63d2191",
+  "slug": "fra-animali",
+  "group": "approfondimenti",
+  "title": {
+    "it": {
+      "text": "Animali",
+      "status": "reviewed"
+    }
+  },
+  "body": {
+    "it": {
+      "text": "Animali\ni nomi relativi agli animali sono molto facili, e dal nome generico dell'animale si ottengono il nome del maschio (premettendo sa), della femmina (premettendo va), della coppia (premettendo gen), del piccolo (premettendo chen). Inoltre si ottengono le voci e il verbo relativo alla voce.\nSi confronti con la difficoltà in altre lingue di ricordare i vari versi dei vari animali. Per esempio, ci si perdoni la facezia, in shenedaivan i bambini non hanno il problema di come faccia il coccodrillo:  i manba manbavazu\n\nes\nchen kura - pulcino\ngen kura - gallo e gallina - cock and hen\nsa kura - gallo - cock\nva kura - gallina - hen\nchen gatuman - agnello - lamb\nsa gatuman - montone - ram\nva gatuman - pecora - sheep\nchen guri - topolino - baby mouse\nsa guri - topo - male mouse\nva guri - topo femmina - female mouse\nchen inka - vitello - calf\nsa inka - bue, manzo, toro - steer, ox, bull\nva inka - mucca, vacca - cow\nnekon - gatto - cat\nsa nekon - gatto - tomcat\nva nekon - gatta - she-cat\npalùza - cavallo - horse\nchen palùza - puledro - colt\nsa palùza - cavallo (maschio) - (male) horse\nva palùza - giumenta - mare\nchen pùrvuan - tigrotto - tiger cub\nsa purvuan - tigre - tiger\nva purvuan - tigre femmina - tigress\nsabàka - cane - dog\nchen sabàka - cagnolino - puppy\nsa sabàka - cane - dog\nva sabàka - cagna - bitch\nchen temur - leoncino - lion cub\ngen temur - leone e leonessa - lion and lioness\nsa temur - leone - lion\nva temur - leonessa - lioness\nchen vayan - lupetto - wolf cub\nsa vayan - lupo - wolf\nva vayan - lupa - she-wolf\necc.\n\nesempi della voce:\nandamunda - elefante - elephant\nandamundavaza - barrito - trumpeting\nandamundavazais - barrire - trumpet\nan vayan vayanvazu - un lupo ulula - a wolf howls\n\ngli accenti non si scrivono perché cadono sempre su vàza e vazàis\nes\nandamundavàza, andamundavazàis\n\nle varie sfumature della voce vengono rese con aggettivi o avverbi\n(allegro, allegramente, furioso, affamato, minaccioso, minacciosamente ecc.)\n\naltri esempi\nashatavazais - starnazzare - sqwack\nashàta - anatra - duck\nchen kura - pulcino - chick\nchenkuravaza - pigolio - cheeping\nchenkuravazais - pigolare - cheep\nemikon - asino - donkey\nemikonvaza - raglio - bray\nemikonvazais - ragliare - bray\ngatuman - pecora - sheep\ngatumanvaza - belato - bleating\ngatumanvazais - belare - bleat\ngelvan - passero - sparrow\ngelvanvaza - cinguettio - twittering\ngelvanvazais - cinguettare - twitter\nguri - topo - mouse\ngurivaza - squittìo - squeak\ngurivazais - squittire - squeak\nguzi - oca - goose\nguzivazais - starnazzare - squawk\ninka - mucca - cow\ninkavaza - muggito - lowing\ninkavazais - muggire - low\nkebi - maiale - pig\nkebivaza - grugnito - grunt\nkebivazais - grugnire - grunt\nkima - scimmia - monkey\nkimavaza - grido - call\nkimavazais - gridare - call\nkunpi - zanzara - mosquito\nkunpivaza - ronzio - buzzing\nkunpivazais - ronzare - to buzz\nmaivi - gabbiano - seagull\nmaivivaza - stridìo - screeching\nmaivivazais - stridere - screech\nminjan - cervo - deer\nminjanvazais - bramire - bell\nnekon - gatto - cat\nnekonvaza - miagolio - meow\nnekonvazais - miagolare - meow\nsabàka - cane - dog\nsabakavaza - abbaiata - barking\nsabakavazais - abbaiare - bark\nshastia - capra - goat\nshastiavaza - belato - bleating\nshastiavazais - belare - bleat\nshindor - usignolo - nightingale\nshindorvazais - gorgheggiare - warble\nskondi - insetto - insect\nskondivaza - brusìo - buzz\nskondivazais - brusire - buzz\nstiarna - uccello - bird\nstiarnavaza - cinguettìo - twittering\nstiarnavazais - cinguettare - twitter\nvayan - lupo - wolf\nvayanvaza - ululato - howl\nvayanvazais - ululare - howl\nzhaba - rana - frog\nzhabavaza - gracchiare, il - croak\nzhabavazais - gracchiare - croak",
+      "status": "reviewed"
+    }
+  },
+  "status": "reviewed",
+  "review": {
+    "flag": "clear",
+    "note": null,
+    "lastReviewedAt": null
+  },
+  "timestamps": {
+    "createdAt": null,
+    "updatedAt": null
+  },
+  "provenance": {
+    "sourceFile": "gra/fraAnimali.rtf"
+  }
+}

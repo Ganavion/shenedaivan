@@ -1,0 +1,6202 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "phr_429662f604434a218942fc320aabe371",
+    "legacyId": "faukonA-00600",
+    "shenedaivan": "dune i metulon rufevin i tor",
+    "pronunciation": "dùne i mètulon rùfevin i tor",
+    "translations": {
+      "it": {
+        "text": "mentre il popolo lasciava la piazza",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "while the people was leaving the square",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00600"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_eff57248b2d44e64b778c99d0804faa0",
+    "legacyId": "faukonA-00601",
+    "shenedaivan": "i metulduna hevin shorinàr",
+    "pronunciation": "i metuldùna hèvin shorinàr",
+    "translations": {
+      "it": {
+        "text": "la democrazia aveva trionfato",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "democracy had triumphed",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00601"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_ea668c7b6d1045f7ae5b915d7a3a7685",
+    "legacyId": "faukonA-00602",
+    "shenedaivan": "fuan jalli a repentàr vudàn",
+    "pronunciation": "fuàn jàlli a repentàr vudàn",
+    "translations": {
+      "it": {
+        "text": "tra canti e danze improvvisate",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "among spontaneous song and dance",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00602"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_3191c677d7b44aa9a8a9ed286be64b39",
+    "legacyId": "faukonA-00603",
+    "shenedaivan": "gitàr kueme man vun dùn u fujàne matur",
+    "pronunciation": "gitàr kuème man vun dùn u fujàne màtur",
+    "translations": {
+      "it": {
+        "text": "vestito come se dovesse andare ad una festa in costume",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "dressed up like he was going to a costume party",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00603"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_9bdff82b1e9c4239ad9e45f2df387dae",
+    "legacyId": "faukonA-00604",
+    "shenedaivan": "frampuzus pan it arion sakebaisur",
+    "pronunciation": "frampùzus pan it àrion sakebàisur",
+    "translations": {
+      "it": {
+        "text": "irruppe nella stanza gridando",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "he broke into the room shouting",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00604"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_2b156c2032cf4e28af94a12c18815962",
+    "legacyId": "faukonA-00605",
+    "shenedaivan": "tain sahan hais vanchàr an miron stubemàr",
+    "pronunciation": "tàin sàhan hàis vanchàr an mìron stubemàr",
+    "translations": {
+      "it": {
+        "text": "dopo avermi lanciato uno sguardo deluso",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "after having given me a disappointed look",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00605"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_51f82ab0df4c46e1ba338fc31b2c6e81",
+    "legacyId": "faukonA-00606",
+    "shenedaivan": "vanchuy an mirètan u janpiàn un saman neje shinpùya",
+    "pronunciation": "vanchùy an mirètan u janpiàn un sàman nèje shinpùya",
+    "translations": {
+      "it": {
+        "text": "lanciai un'occhiata alla foto della mia dolce mogliettina",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I gave a look to the picture of my sweet wife",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00606"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_1ab61cf3497a495483f75eb105e22f12",
+    "legacyId": "faukonA-00607",
+    "shenedaivan": "nejeven tanchaisur",
+    "pronunciation": "nèjeven tanchàisur",
+    "translations": {
+      "it": {
+        "text": "sospirando dolcemente",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "softly sighing",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00607"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_b0ffbd3ef620441bb398b39dc8503960",
+    "legacyId": "faukonA-00608",
+    "shenedaivan": "kimippus pan saman arion an seta tuane venche a sulon",
+    "pronunciation": "kimìppus pan sàman àrion an sèta tuàne vènche a sùlon",
+    "translations": {
+      "it": {
+        "text": "piombò nella stanza una donna molto giovane e bella",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "a very young and beautiful woman plunged into the room",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00608"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_31d560cafebe40f28c2e758ecf41d05a",
+    "legacyId": "faukonA-00609",
+    "shenedaivan": "bizuy kepatan an shendian kinni a mukanshàr",
+    "pronunciation": "bizùy kèpatan an shèndian kìnni a mukanshàr",
+    "translations": {
+      "it": {
+        "text": "cercai di mantenere un tono neutro e distaccato",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I tried to keep a neutral and detached tone",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00609"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_211613ae18ac47f78a942aae7bd95a12",
+    "legacyId": "faukonA-00610",
+    "shenedaivan": "kueme fun pus kizatan kuan",
+    "pronunciation": "kuème fun pus kìzatan kuàn",
+    "translations": {
+      "it": {
+        "text": "come avrà fatto ad accorgersi che",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "how'd she noticed that",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00610"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_8e5f4d99a4194761b35bb49d6bb26e49",
+    "legacyId": "faukonA-00611",
+    "shenedaivan": "Shel hu màr kin, jende?",
+    "pronunciation": "Shel hu màr kin, jènde?",
+    "translations": {
+      "it": {
+        "text": "Shel è stato qui, vero?",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Shel's been here, hasn't he?",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00611"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_d825a8643da44625a2382bf3bf667c68",
+    "legacyId": "faukonA-00612",
+    "shenedaivan": "tutay kuan sunpu su ven kapion shegàr an aksi kora",
+    "pronunciation": "tùtay kuàn sunpu su ven kàpion shegàr an àksi kòra",
+    "translations": {
+      "it": {
+        "text": "immagino che sia quel tizio arrivato un  istante fa",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I guess it was that dude who showed up a moment ago",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00612"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_9feef16c593149ecb32678234cfdf1ca",
+    "legacyId": "faukonA-00613",
+    "shenedaivan": "ponson en fin heva mondàr",
+    "pronunciation": "pònson en fin hèva mondàr",
+    "translations": {
+      "it": {
+        "text": "non ci avevo quasi fatto caso",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I almost hadn't noticed",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00613"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_372d0c8d6cf94546951f175c739ea126",
+    "legacyId": "faukonA-00614",
+    "shenedaivan": "ayamey chene aksi",
+    "pronunciation": "ayamèy chène àksi",
+    "translations": {
+      "it": {
+        "text": "mancano pochi istanti",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "we are moments away",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00614"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_80558e4bc7bc403a9cf76e8345fbec70",
+    "legacyId": "faukonA-00615",
+    "shenedaivan": "un tehen demo vessen kluàr i tainishe gol",
+    "pronunciation": "un tèhen dèmo vèssen kluàr i tàinishe gol",
+    "translations": {
+      "it": {
+        "text": "ma di questo vi racconterò la prossima volta",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "but I'll tell you next time about this",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00615"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_ec2a7702b80e467aaf93e011e5b5964d",
+    "legacyId": "faukonA-00616",
+    "shenedaivan": "banur u kezanta un udan anka",
+    "pronunciation": "bànur u kezànta un ùdan ànka",
+    "translations": {
+      "it": {
+        "text": "nel mezzo del cammin di nostra vita",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "When half way through the journey of our life",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00616"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_9876b51cc3e84e6784bc9c3e2006be79",
+    "legacyId": "faukonA-00617",
+    "shenedaivan": "so timegemuy val an tomon puni",
+    "pronunciation": "sànna timegèmuy val an tòmon pùni",
+    "translations": {
+      "it": {
+        "text": "mi ritrovai in una selva oscura",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I found that I was in a gloomy wood,",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00617"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_71817a6ee1fe4fb092515acd37ecf7ff",
+    "legacyId": "faukonA-00618",
+    "shenedaivan": "dozan i tesian don sevin ushinàr",
+    "pronunciation": "dòzan i tèsian don sèvin ushinàr",
+    "translations": {
+      "it": {
+        "text": "ché la diritta via era smarrita",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "because the path which led aright was lost",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00618"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_f9275b14c0d240a2b145a090d5b33fb7",
+    "legacyId": "faukonA-00619",
+    "shenedaivan": "tovi nagu",
+    "pronunciation": "tòvi nàgu",
+    "translations": {
+      "it": {
+        "text": "tutto scorre",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "everything changes and nothing remains still",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00619"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_0fcf195656b34f84abc946f9e037626e",
+    "legacyId": "faukonA-00620",
+    "shenedaivan": "anka as sulon",
+    "pronunciation": "ànka as sùlon",
+    "translations": {
+      "it": {
+        "text": "la vita è bella",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Life Is Beautiful",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00620"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_c5e88d4000724b76a55f0e10853fd9a4",
+    "legacyId": "faukonA-00621",
+    "shenedaivan": "i fara mel ponùri",
+    "pronunciation": "i fàra mel ponùri",
+    "translations": {
+      "it": {
+        "text": "l'ora più buia",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "the darkest hour",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00621"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_9e69524936a34520bd918c3ac376540a",
+    "legacyId": "faukonA-00622",
+    "shenedaivan": "tovan e dapson un i kipsi",
+    "pronunciation": "tòvan e dàpson un i kìpsi",
+    "translations": {
+      "it": {
+        "text": "tutti i soldi del mondo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "all the money of the world",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00622"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_e812c022b91a4051b0d584e1a5e3c850",
+    "legacyId": "faukonA-00623",
+    "shenedaivan": "e obichan entudemàr",
+    "pronunciation": "e òbichan entudemàr",
+    "translations": {
+      "it": {
+        "text": "i soliti ignoti",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "the usual unknown",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00623"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_1af0fc7b1cb84b9fad93c85b03eb2734",
+    "legacyId": "faukonA-00624",
+    "shenedaivan": "i seta kuan ankus vingol",
+    "pronunciation": "i sèta kuàn ànkus vìngol",
+    "translations": {
+      "it": {
+        "text": "la donna che visse due volte",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "the woman that lived twice (Vertigo)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00624"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_4f53d938118446e89c25ef50f024db98",
+    "legacyId": "faukonA-00625",
+    "shenedaivan": "va nekon suphun i stegi kuan tanshanu",
+    "pronunciation": "va nèkon sùphun i stègi kuàn tanshànu",
+    "translations": {
+      "it": {
+        "text": "la gatta sul tetto che scotta",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Cat on a Hot Tin Roof",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00625"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_ccfc79afa09f4b828b1642483840360c",
+    "legacyId": "faukonA-00626",
+    "shenedaivan": "dianti pon i skafol",
+    "pronunciation": "diànti pon i skàfol",
+    "translations": {
+      "it": {
+        "text": "ascensore per il patibolo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Lift to the Scaffold",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00626"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_eb0c56ad9e684d5a96bd619168ae8ab6",
+    "legacyId": "faukonA-00627",
+    "shenedaivan": "se venche temurà",
+    "pronunciation": "se vènche temurà",
+    "translations": {
+      "it": {
+        "text": "i giovani leoni",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "the young lions",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00627"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_90a6912f2b954137b15fd7e311d1e2c6",
+    "legacyId": "faukonA-00628",
+    "shenedaivan": "i taron at i derian",
+    "pronunciation": "i tàron at i dèrian",
+    "translations": {
+      "it": {
+        "text": "il vecchio e il mare",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Old Man and the Sea",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00628"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_6e128870150f488490489d7f22d19725",
+    "legacyId": "faukonA-00629",
+    "shenedaivan": "i mele ferèna melan",
+    "pronunciation": "i mèle ferèna mèlan",
+    "translations": {
+      "it": {
+        "text": "la lunga estate calda",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Long, Hot Summer",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00629"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_ebe73531b1e14353aaae8631150e833f",
+    "legacyId": "faukonA-00630",
+    "shenedaivan": "i sunda kunia",
+    "pronunciation": "i sùnda kùnia",
+    "translations": {
+      "it": {
+        "text": "il grande Paese",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Big Country",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00630"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_dfa0da179fd54b1d82de22f0d7e2dfac",
+    "legacyId": "faukonA-00631",
+    "shenedaivan": "yabane funna",
+    "pronunciation": "yàbane fùnna",
+    "translations": {
+      "it": {
+        "text": "furia selvaggia",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "(The Left Handed Gun)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00631"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_b17b69b44ad44c4999060fc2348abb4a",
+    "legacyId": "faukonA-00632",
+    "shenedaivan": "e kuron un Eraklan",
+    "pronunciation": "e kùron un èraklan",
+    "translations": {
+      "it": {
+        "text": "le fatiche di Ercole",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Labours of Hercules",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00632"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_44bd35a902e94f1a8c99d8f513736a5a",
+    "legacyId": "faukonA-00633",
+    "shenedaivan": "melàne she klon",
+    "pronunciation": "melàne she klon",
+    "translations": {
+      "it": {
+        "text": "racconti d'estate",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "(Girls for the Summer)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00633"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_ef173bde6d62415482a5f1daa03d26dc",
+    "legacyId": "faukonA-00634",
+    "shenedaivan": "keman frentafais an danka",
+    "pronunciation": "kèman frentafàis an dànka",
+    "translations": {
+      "it": {
+        "text": "come sposare una figlia",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "(The Reluctant Debutante)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00634"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_0a8fe9ae2e86432a82a04229de6b7082",
+    "legacyId": "faukonA-00635",
+    "shenedaivan": "mele derian",
+    "pronunciation": "mèle dèrian",
+    "translations": {
+      "it": {
+        "text": "mare caldo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Hot sea (Run Silent, Run Deep)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00635"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_390c80598fbd443882a8d99e8f814205",
+    "legacyId": "faukonA-00636",
+    "shenedaivan": "i yado un i fonti fellìni",
+    "pronunciation": "i yàdo un i fònti fellìni",
+    "translations": {
+      "it": {
+        "text": "la locanda della sesta felicità",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Inn of the Sixth Happiness",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00636"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_9c35d98d7e344b7085c86bdea560b7e0",
+    "legacyId": "faukonA-00637",
+    "shenedaivan": "i silivion muinemàr",
+    "pronunciation": "i sìlivion muinemàr",
+    "translations": {
+      "it": {
+        "text": "la fortezza nascosta",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Hidden Fortress",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00637"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_7a95edf5c4b64eeb8026ca5cfaaebff4",
+    "legacyId": "faukonA-00638",
+    "shenedaivan": "an mavàna soranna-val",
+    "pronunciation": "an mavàna sorànna-val",
+    "translations": {
+      "it": {
+        "text": "una strega in paradiso",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "a witch in Paradise (Bell, Book and Candle)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00638"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_44c95890eb454edb8ba2465f3587af34",
+    "legacyId": "faukonA-00639",
+    "shenedaivan": "china as sampen china",
+    "pronunciation": "chìna as sàmpen chìna",
+    "translations": {
+      "it": {
+        "text": "domenica è sempre dopmenica",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Sunday is always Sunday",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00639"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_616f0381265e4cbea782e86f2c01bf75",
+    "legacyId": "faukonA-00640",
+    "shenedaivan": "i daine sul",
+    "pronunciation": "i dàine sul",
+    "translations": {
+      "it": {
+        "text": "la grande guerra",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Great War",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00640"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_2adfac8e18144638a7701fa93f2cc535",
+    "legacyId": "faukonA-00641",
+    "shenedaivan": "chere delu mele",
+    "pronunciation": "chère dèlu mèle",
+    "translations": {
+      "it": {
+        "text": "a qualcuno piace caldo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Some Like It Hot",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00641"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_f551ad6c61104eb6bdf99be3d43b2505",
+    "legacyId": "faukonA-00642",
+    "shenedaivan": "fuankùne sakubon",
+    "pronunciation": "fuankùne sàkubon",
+    "translations": {
+      "it": {
+        "text": "intrigo internazionale",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "(North by Northwest)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00642"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_aca26391527a4996857d9375649c4369",
+    "legacyId": "faukonA-00643",
+    "shenedaivan": "va sulon vetervàr val punavar",
+    "pronunciation": "va sùlon vetervàr val pùnavar",
+    "translations": {
+      "it": {
+        "text": "la bella addormentata nel bosco",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Sleeping Beauty (in the wood)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00643"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_52be95c33d2d43e89d9c24b5536536cc",
+    "legacyId": "faukonA-00644",
+    "shenedaivan": "i shennetain un Anna Frank",
+    "pronunciation": "i shennetàin un Anna Frank",
+    "translations": {
+      "it": {
+        "text": "il diario di Anna Frank",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Diary of Anne Frank",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00644"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_187540fc51d74984a2305839674071b8",
+    "legacyId": "faukonA-00645",
+    "shenedaivan": "gonfèna val ushìl",
+    "pronunciation": "gonfèna val ushìl",
+    "translations": {
+      "it": {
+        "text": "scandalo al Sole",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "(A Summer Place)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00645"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_b1a2f30c900e4b99a88829571b7f89b0",
+    "legacyId": "faukonA-00646",
+    "shenedaivan": "i anke malèna",
+    "pronunciation": "i ànke malèna",
+    "translations": {
+      "it": {
+        "text": "lo specchio della vita",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "the mirror of life (Imitation of Life)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00646"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_344a41e5d8b44f66a70f8fbe15c7e4b9",
+    "legacyId": "faukonA-00647",
+    "shenedaivan": "keregìton kanur",
+    "pronunciation": "keregìton kànur",
+    "translations": {
+      "it": {
+        "text": "operazione sottoveste",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Operation Petticoat",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00647"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_7f7244a5f7504ae4bdd20d6fd020444a",
+    "legacyId": "faukonA-00648",
+    "shenedaivan": "an dollar un meyan",
+    "pronunciation": "an dòllar un mèyan",
+    "translations": {
+      "it": {
+        "text": "un dollaro d'onore",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "(Rio Bravo)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00648"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_8506af8d238d4918b4d0b267bf2f2ab8",
+    "legacyId": "faukonA-00649",
+    "shenedaivan": "an chervemaltemàr gomakàshi",
+    "pronunciation": "an chervemaltemàr gomakàshi",
+    "translations": {
+      "it": {
+        "text": "un maledetto imbroglio",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "(The Facts of Murder)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00649"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_0528758e6fa545949ecb9cf8dd626a4a",
+    "legacyId": "faukonA-00650",
+    "shenedaivan": "she ul palùza shibin",
+    "pronunciation": "she ul palùza shìbin",
+    "translations": {
+      "it": {
+        "text": "soldati a cavallo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Horse Soldiers",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00650"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_b14cd28c5d9d4e0a9b70b741f701db85",
+    "legacyId": "faukonA-00651",
+    "shenedaivan": "i neje anka",
+    "pronunciation": "i nèje ànka",
+    "translations": {
+      "it": {
+        "text": "la dolce vita",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "the sweet life",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00651"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_70dd67669d9d449eb6e8a9a5a74038d3",
+    "legacyId": "faukonA-00652",
+    "shenedaivan": "nebar che kipsu",
+    "pronunciation": "nèbar che kìpsu",
+    "translations": {
+      "it": {
+        "text": "signori si nasce",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Gentlemen Are Born",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00652"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_91670688c2094a89888511b20eb76978",
+    "legacyId": "faukonA-00653",
+    "shenedaivan": "Rokko a pionna ruvasà",
+    "pronunciation": "Ròkko a piònna ruvasà",
+    "translations": {
+      "it": {
+        "text": "Rocco e i suoi fratelli",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Rocco and His Brothers",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00653"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_3833183402eb431ab0a286e9a03ec785",
+    "legacyId": "faukonA-00654",
+    "shenedaivan": "tovan perenna",
+    "pronunciation": "tòvan perènna",
+    "translations": {
+      "it": {
+        "text": "tutti a casa",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Everybody Go Home",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00654"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_37c1c2d364e54361af2fb82a03203e36",
+    "legacyId": "faukonA-00655",
+    "shenedaivan": "e nagishan chin",
+    "pronunciation": "e nàgishan chin",
+    "translations": {
+      "it": {
+        "text": "i magnifici sette",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Magnificent Seven",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00655"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_0700e7eaf6784ae09c3fb14501164974",
+    "legacyId": "faukonA-00656",
+    "shenedaivan": "doin i saigon duhhan",
+    "pronunciation": "dòin i sàigon dùhhan",
+    "translations": {
+      "it": {
+        "text": "fino all'ultimo respiro",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Breathless",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00656"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_cdc8a91f691a406ebfb416e03b17d27a",
+    "legacyId": "faukonA-00657",
+    "shenedaivan": "kani vuron un e obichan entudemàr",
+    "pronunciation": "kàni vùron un e òbichan entudemàr",
+    "translations": {
+      "it": {
+        "text": "audace colpo dei soliti ignoti",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Audace colpo dei soliti ignoti",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00657"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_1e56ebeda84c4d08a70a9de38676a5ad",
+    "legacyId": "faukonA-00658",
+    "shenedaivan": "beke taban po Tiffany",
+    "pronunciation": "bèke tàban po Tìffany",
+    "translations": {
+      "it": {
+        "text": "colazione da Tiffany",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Breakfast at Tiffany's",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00658"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_6fbf369244134e0bb8bb7f8cccc2c412",
+    "legacyId": "faukonA-00659",
+    "shenedaivan": "it inkàrin gi i frenti boruchi",
+    "pronunciation": "it inkàrin gi i frènti borùchi",
+    "translations": {
+      "it": {
+        "text": "il cowboy con il velo da sposa",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Parent Trap",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00659"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_957a54c396954105b8201712cf361209",
+    "legacyId": "faukonA-00660",
+    "shenedaivan": "she tenshi gi i skambia",
+    "pronunciation": "she tènshi gi i skàmbia",
+    "translations": {
+      "it": {
+        "text": "angeli con la pistola",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Pocketful of Miracles",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00660"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_e70b8f99325e46a19f0b1cf18e21efde",
+    "legacyId": "faukonA-00661",
+    "shenedaivan": "i toshinna un e sto an",
+    "pronunciation": "i toshìnna un e sto an",
+    "translations": {
+      "it": {
+        "text": "la carica dei 101",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "One Hundred and One Dalmatians",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00661"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_3c21330137e74070b0e272c1aa3e19b6",
+    "legacyId": "faukonA-00662",
+    "shenedaivan": "she kater a katemàr",
+    "pronunciation": "she kàter a katemàr",
+    "translations": {
+      "it": {
+        "text": "vincitori e vinti",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Judgment at Nuremberg",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00662"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_48dfb78be72c4045b3a6d26fe8d5d082",
+    "legacyId": "faukonA-00663",
+    "shenedaivan": "va daiman gi i shanta",
+    "pronunciation": "va dàiman gi i shànta",
+    "translations": {
+      "it": {
+        "text": "la ragazza con la valigia",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Girl with a Suitcase",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00663"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_2a799f1e81c742a7af0c41d7cf67dcd9",
+    "legacyId": "faukonA-00664",
+    "shenedaivan": "i laberian un e laber",
+    "pronunciation": "i làberian un e làber",
+    "translations": {
+      "it": {
+        "text": "il re dei re",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "King of Kings",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00664"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_bae419fb064940f2a915ffec3641e1eb",
+    "legacyId": "faukonA-00665",
+    "shenedaivan": "akkon 007, suja lupatan",
+    "pronunciation": "àkkon kuòn kuòn chin, sùja lùpatan",
+    "translations": {
+      "it": {
+        "text": "agente 007, licenza di uccidere",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Dr. No",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00665"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_fd36285ae00b404fbb8730b91c55839c",
+    "legacyId": "faukonA-00666",
+    "shenedaivan": "i mel ferèna shenna",
+    "pronunciation": "i mel ferèna shènna",
+    "translations": {
+      "it": {
+        "text": "il giorno più lungo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Longest Day",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00666"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_3ee4c74b80d048bdafd2888d53f36f09",
+    "legacyId": "faukonA-00667",
+    "shenedaivan": "i ponùrian duon i karàksi",
+    "pronunciation": "i ponùrian duòn i karàksi",
+    "translations": {
+      "it": {
+        "text": "il buio oltre la siepe",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "To Kill a Mockingbird",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00667"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_add77791076c472982d9ec8226bd1db5",
+    "legacyId": "faukonA-00668",
+    "shenedaivan": "i kenda un i numa",
+    "pronunciation": "i kènda un i nùma",
+    "translations": {
+      "it": {
+        "text": "la conquista del west",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "How the West Was Won",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00668"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_3394019d5dc046cab8eaeb5323a8d43c",
+    "legacyId": "faukonA-00669",
+    "shenedaivan": "i fenkuàne deza",
+    "pronunciation": "i fenkuàne dèza",
+    "translations": {
+      "it": {
+        "text": "la voglia matta",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Crazy Desire",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00669"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_a45b7355f4254006926b6b2712c2c9bf",
+    "legacyId": "faukonA-00670",
+    "shenedaivan": "e bain shennon un Shenpur",
+    "pronunciation": "e bàin shènnon un Shènpur",
+    "translations": {
+      "it": {
+        "text": "le quattro giornate di Napoli",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Four days of Naples",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00670"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_fd1bc7bc436c492e99a922b1be887289",
+    "legacyId": "faukonA-00671",
+    "shenedaivan": "i sunde tavàndi",
+    "pronunciation": "i sùnde tavàndi",
+    "translations": {
+      "it": {
+        "text": "la grande fuga",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Great Escape",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00671"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_bcd4c7577b5f438bb0454944d19f3b63",
+    "legacyId": "faukonA-00672",
+    "shenedaivan": "i saula val i skauan",
+    "pronunciation": "i sàula val i skàuan",
+    "translations": {
+      "it": {
+        "text": "la spada nella roccia",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Sword in the Stone",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00672"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_a44b9d7133174a618792a75afb2a8787",
+    "legacyId": "faukonA-00673",
+    "shenedaivan": "akkon 007, eton Gavària gi shan",
+    "pronunciation": "àkkon kuòn kuòn chin, èton Gavària gi shan",
+    "translations": {
+      "it": {
+        "text": "A 007, dalla Russia con amore",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "From Russia with Love",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00673"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_16a999d53b6e4ab180f7a3065b9d9899",
+    "legacyId": "faukonA-00674",
+    "shenedaivan": "sefon, tenshenna, duvan",
+    "pronunciation": "sèfon, tenshènna, dùvan",
+    "translations": {
+      "it": {
+        "text": "ieri, oggi, domani",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Yesterday, Today and Tomorrow",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00674"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_4ae68c1d90ff489aa15a3406eeb70781",
+    "legacyId": "faukonA-00675",
+    "shenedaivan": "e shall suphun i gates",
+    "pronunciation": "e shall sùphun i gàtes",
+    "translations": {
+      "it": {
+        "text": "le mani sulla città",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Hands over the City",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00675"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_0e228cb5e1b04299a6635282cb2328d4",
+    "legacyId": "faukonA-00676",
+    "shenedaivan": "pon an kupion un dollar",
+    "pronunciation": "pon an kùpion un dòllar",
+    "translations": {
+      "it": {
+        "text": "per un pugno di dollari",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "A Fistful of Dollars",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00676"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_a98c87a4c97c41389072e5535eb744d0",
+    "legacyId": "faukonA-00677",
+    "shenedaivan": "pionferemàr a dezeremàr",
+    "pronunciation": "pionferemàr a dezeremàr",
+    "translations": {
+      "it": {
+        "text": "sedotta e abbandonata",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Seduced and Abandoned",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00677"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_6e1809fd7d5e4ed2979d7c174a9364c5",
+    "legacyId": "faukonA-00678",
+    "shenedaivan": "so shuvì butis",
+    "pronunciation": "so shuvì bùtis",
+    "translations": {
+      "it": {
+        "text": "baciami stupido",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Kiss Me, Stupid",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00678"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_a1cdcfd3664f41b3b2e851344ce4964e",
+    "legacyId": "faukonA-00679",
+    "shenedaivan": "i raude kazètur",
+    "pronunciation": "i ràude kazètur",
+    "translations": {
+      "it": {
+        "text": "il deserto rosso",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Red Desert",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00679"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_e9d22aa569ff41c5ab6d22277e7a6e98",
+    "legacyId": "faukonA-00680",
+    "shenedaivan": "i lanka rubàs",
+    "pronunciation": "i lànka rubàs",
+    "translations": {
+      "it": {
+        "text": "la pantera rosa",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Pink Panther",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00680"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_90f2c644ab164603873c1f6fbb51207f",
+    "legacyId": "faukonA-00681",
+    "shenedaivan": "i sunde siàlon",
+    "pronunciation": "i sùnde siàlon",
+    "translations": {
+      "it": {
+        "text": "il grande sentiero",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Cheyenne Autumn",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00681"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_a157932a0b0040e38fef0c76878b27f9",
+    "legacyId": "faukonA-00682",
+    "shenedaivan": "yabane sialonà",
+    "pronunciation": "yàbane sialonà",
+    "translations": {
+      "it": {
+        "text": "sentieri selvaggi",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Searchers",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00682"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_c29e70a900da45eda9fa458ff2387c29",
+    "legacyId": "faukonA-00683",
+    "shenedaivan": "tovan tunke amonil",
+    "pronunciation": "tòvan tùnke àmonil",
+    "translations": {
+      "it": {
+        "text": "tutti insieme appassionatamente",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Sound of Music",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00683"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_01dfc5eb16494e108195b86bbdd8a9bb",
+    "legacyId": "faukonA-00684",
+    "shenedaivan": "pon cher dollar val mel",
+    "pronunciation": "pon cher dòllar val mel",
+    "translations": {
+      "it": {
+        "text": "per qualche dollaro in più",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "For a Few Dollars More",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00684"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_43a693ae41ce40e49cb4f47725ead7e8",
+    "legacyId": "faukonA-00685",
+    "shenedaivan": "i senta un e velikan",
+    "pronunciation": "i sènta un e vèlikan",
+    "translations": {
+      "it": {
+        "text": "la battaglia dei giganti",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Battle of the Bulge",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00685"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_6dc3e3dc358843c1805129987714db3a",
+    "legacyId": "faukonA-00686",
+    "shenedaivan": "i mel sunde koton semmeven klemàr",
+    "pronunciation": "i mel sùnde kòton sèmmeven klemàr",
+    "translations": {
+      "it": {
+        "text": "la più grande storia mai raccontata",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Greatest Story Ever Told",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00686"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_3e2d5785163b4058a5452f1a8d144ef9",
+    "legacyId": "faukonA-00687",
+    "shenedaivan": "sa vauka un i pleje gurion",
+    "pronunciation": "sa vàuka un i plèje gùrion",
+    "translations": {
+      "it": {
+        "text": "l'uomo del banco dei pegni",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Pawnbroker",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00687"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_c9dbd867275c42fdafa5f7c982d5338d",
+    "legacyId": "faukonA-00688",
+    "shenedaivan": "FBI nekon kanur",
+    "pronunciation": "FeBoIà nèkon kànur",
+    "translations": {
+      "it": {
+        "text": "FBI operazione gatto",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "That Darn Cat!",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00688"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_fe1083cc352442a48373c63ff55088e7",
+    "legacyId": "faukonA-00689",
+    "shenedaivan": "i konti patunna",
+    "pronunciation": "i kònti patùnna",
+    "translations": {
+      "it": {
+        "text": "la decima vittima",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The 10th Victim",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00689"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_db6541e60cf140adb274f3aada3fe274",
+    "legacyId": "faukonA-00690",
+    "shenedaivan": "anne van rekeva vauteven",
+    "pronunciation": "ànne van rekèva vàuteven",
+    "translations": {
+      "it": {
+        "text": "io la conoscevo bene",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I Knew Her Well",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00690"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_8ba595beb9a24dd58a9a98d6d06b810c",
+    "legacyId": "faukonA-00691",
+    "shenedaivan": "sa vauta, sa chunta, sa pelvauta",
+    "pronunciation": "sa vàuta, sa chùnta, sa pelvàuta",
+    "translations": {
+      "it": {
+        "text": "il buono, il brutto, il cattivo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Good, the Bad and the Ugly",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00691"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_abd107bf1e5c4091a54569a39d7e420d",
+    "legacyId": "faukonA-00692",
+    "shenedaivan": "suan vaukon tavandi-val",
+    "pronunciation": "suàn vàukon tavàndi-val",
+    "translations": {
+      "it": {
+        "text": "tre uomini in fuga",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Great Stroll",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00692"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_6f441299155c4ff1803ae0c73ce3620a",
+    "legacyId": "faukonA-00693",
+    "shenedaivan": "an sa vauka, an seta",
+    "pronunciation": "an sa vàuka, an sèta",
+    "translations": {
+      "it": {
+        "text": "un uomo, una donna",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "A Man and a Woman",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00693"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_ad6c4e8e2758444f8babc94fdcc4ffd5",
+    "legacyId": "faukonA-00694",
+    "shenedaivan": "keman nusumais an mari un dollar at ankazan fellin",
+    "pronunciation": "kèman nusumàis an màri un dòllar at ànkazan fèllin",
+    "translations": {
+      "it": {
+        "text": "come rubare un milione di dollari e vivere felici",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "How to Steal a Million",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00694"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_8495c103e8024cca8665e5fe539412fa",
+    "legacyId": "faukonA-00695",
+    "shenedaivan": "sa felumàr",
+    "pronunciation": "sa felumàr",
+    "translations": {
+      "it": {
+        "text": "il laureato",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Graduate",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00695"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_1da00155e8b14c21b971e4a0c4d9b004",
+    "legacyId": "faukonA-00696",
+    "shenedaivan": "genfì mi ventu ul puze taban",
+    "pronunciation": "genfì mi vèntu ul pùze tàban",
+    "translations": {
+      "it": {
+        "text": "indovina chi viene a cena",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Guess Who's Coming to Dinner",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00696"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_f4727e1cc6d84fb09b5fe28fd018317b",
+    "legacyId": "faukonA-00697",
+    "shenedaivan": "shenne sulon",
+    "pronunciation": "shènne sùlon",
+    "translations": {
+      "it": {
+        "text": "bella di giorno",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Belle de Jour",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00697"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_d705a689ac614b57b65ef7756cc6b5d6",
+    "legacyId": "faukonA-00698",
+    "shenedaivan": "ven vare junikon",
+    "pronunciation": "ven vàre jùnikon",
+    "translations": {
+      "it": {
+        "text": "quella sporca dozzina",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Dirty Dozen",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00698"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_a4066e9b09824564ab7e3de775fb6233",
+    "legacyId": "faukonA-00699",
+    "shenedaivan": "ul vendi ashi val i gonshan",
+    "pronunciation": "ul vèndi àshi val i gònshan",
+    "translations": {
+      "it": {
+        "text": "a piedi nudi nel parco",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Barefoot in the Park",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00699"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_1665230e6de54dea9b1e6cd3fe84b9a4",
+    "legacyId": "faukonA-00700",
+    "shenedaivan": "i sache vanion",
+    "pronunciation": "i sàche vànion",
+    "translations": {
+      "it": {
+        "text": "il libro della giungla",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Jungle Book",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00700"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_601773784dc749f6a7695673507d0133",
+    "legacyId": "faukonA-00701",
+    "shenedaivan": "moni... en sanna zubì shar i kubi",
+    "pronunciation": "moni... en sànna zubì shar i kùbi",
+    "translations": {
+      "it": {
+        "text": "per favore... non mordermi sul collo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Pardon Me, But Your Teeth Are in My Neck",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00701"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_f6dcd762621b48cd92b5abc822df2bb2",
+    "legacyId": "faukonA-00702",
+    "shenedaivan": "ve nuvuban un i chenbàn tuane deley fazan ven",
+    "pronunciation": "ve nùvuban un i chenbàn tuàne delèy fàzan ven",
+    "translations": {
+      "it": {
+        "text": "alle dame del castello piace molto fare quello",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "the ladies of the castle like very much to do that",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00702"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_1eb3ffb33b1848bdaa4dcd190e972bc5",
+    "legacyId": "faukonA-00703",
+    "shenedaivan": "i mele seli un kensiver Tibbs",
+    "pronunciation": "i mèle sèli un kènsiver Tibbs",
+    "translations": {
+      "it": {
+        "text": "la calda notte dell'ispettore Tibbs",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "(In the Heat of the Night)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00703"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_c20fa87ac5e943cbae23b91bff35cbbe",
+    "legacyId": "faukonA-00704",
+    "shenedaivan": "2001, steuveban val i rimi",
+    "pronunciation": "vin tìzon an, stèuveban val i rìmi",
+    "translations": {
+      "it": {
+        "text": "2001, odissea nello spazio",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "2001: A Space Odyssey",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00704"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_c2fce0c20c514f51bbb80ae215de01e8",
+    "legacyId": "faukonA-00705",
+    "shenedaivan": "essevin cheràne i numa",
+    "pronunciation": "essèvin cheràne i nùma",
+    "translations": {
+      "it": {
+        "text": "c'era una volta il west",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Once Upon a Time in the West",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00705"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_2c9feb29320840c487d19cb86080726a",
+    "legacyId": "faukonA-00706",
+    "shenedaivan": "i forese gen",
+    "pronunciation": "i fòrese gen",
+    "translations": {
+      "it": {
+        "text": "la strana coppia",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Odd Couple",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00706"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_3755a233fd7a48c291396e5958de572c",
+    "legacyId": "faukonA-00707",
+    "shenedaivan": "mule shenna",
+    "pronunciation": "mùle shènna",
+    "translations": {
+      "it": {
+        "text": "il giorno della civetta",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Day of the Owl",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00707"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_50d176fb61c24cdb95bb51ab5aad37a3",
+    "legacyId": "faukonA-00708",
+    "shenedaivan": "i seli un e anker manimàr",
+    "pronunciation": "i sèli un e ànker manimàr",
+    "translations": {
+      "it": {
+        "text": "la notte dei morti viventi",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Night of the Living Dead",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00708"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_03c71ff73e244e88a8cc889c2282c45c",
+    "legacyId": "faukonA-00709",
+    "shenedaivan": "kime pineshan",
+    "pronunciation": "kìme pìneshan",
+    "translations": {
+      "it": {
+        "text": "il pianeta delle scimmie",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Planet of the Apes",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00709"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_18f38907cea5487082de718b2f0a0242",
+    "legacyId": "faukonA-00710",
+    "shenedaivan": "i chiran un i mutua",
+    "pronunciation": "i chìran un i mùtua",
+    "translations": {
+      "it": {
+        "text": "il medico della mutua",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Be Sick... It's Free",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00710"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_5fe3a9fb5bf64fb4b5ce3ac423940422",
+    "legacyId": "faukonA-00711",
+    "shenedaivan": "moni, en fanvè ve tarèton",
+    "pronunciation": "moni, en fanvè ve tarèton",
+    "translations": {
+      "it": {
+        "text": "per favore non toccate le vecchiette",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Producers",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00711"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_8d6ab049363b4e54a5453c850c86ec4b",
+    "legacyId": "faukonA-00712",
+    "shenedaivan": "an jarde sa vauka",
+    "pronunciation": "an jàrde sa vàuka",
+    "translations": {
+      "it": {
+        "text": "un uomo da marciapiede",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Midnight Cowboy",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00712"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_a178c41f95e34713934970a224cf495a",
+    "legacyId": "faukonA-00713",
+    "shenedaivan": "i yabane eburi",
+    "pronunciation": "i yàbane èburi",
+    "translations": {
+      "it": {
+        "text": "il mucchio selvaggio",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Wild Bunch",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00713"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_90b60d211b4f4c0192556a4a322e66f2",
+    "legacyId": "faukonA-00714",
+    "shenedaivan": "i keron un e necher",
+    "pronunciation": "i kèron un e nècher",
+    "translations": {
+      "it": {
+        "text": "la caduta degli dèi",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Fall of the Gods",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00714"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_e98c2337b0b844ff8ef56a4616b542b3",
+    "legacyId": "faukonA-00715",
+    "shenedaivan": "val i fonta un i nebenècher",
+    "pronunciation": "val i fònta un i nebenècher",
+    "translations": {
+      "it": {
+        "text": "nell'anno del Signore",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "in the year A.D.",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00715"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_d3b9729acf11463b9cbf89e0d2ff9587",
+    "legacyId": "faukonA-00716",
+    "shenedaivan": "chapì e dapson a tanpì",
+    "pronunciation": "chapì e dàpson a tanpì",
+    "translations": {
+      "it": {
+        "text": "prendi i soldi e scappa",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Take the Money and Run",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00716"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_1bd085262ed84b8b91831c3cecaca0be",
+    "legacyId": "faukonA-00717",
+    "shenedaivan": "e ferèna shennon un e vehhàli",
+    "pronunciation": "e ferèna shènnon un e vehhàli",
+    "translations": {
+      "it": {
+        "text": "i lunghi giorni delle aquile",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Battle of Britain",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00717"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_6e2a0a0250e24a35860183992431dee9",
+    "legacyId": "faukonA-00718",
+    "shenedaivan": "i villon un e Sichilian",
+    "pronunciation": "i vìllon un e Sìchilian",
+    "translations": {
+      "it": {
+        "text": "il clan dei siciliani",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Sicilian murderers",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00718"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_e1d945c8fed549a18586deebb861837c",
+    "legacyId": "faukonA-00719",
+    "shenedaivan": "diancha suphun an puresar shar tove ayàshi",
+    "pronunciation": "diàncha sùphun an pùresar shar tòve ayàshi",
+    "translations": {
+      "it": {
+        "text": "indagine su un cittadino al di sopra di ogni sospetto",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "investigation in respect of a citizen above suspicion",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00719"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_01b93484fbbd4fd6bcc05afe26e59df8",
+    "legacyId": "faukonA-00720",
+    "shenedaivan": "u suankon vintion eton i vega",
+    "pronunciation": "u suànkon vìntion èton i vèga",
+    "translations": {
+      "it": {
+        "text": "a 30 secondi dalla fine",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Runaway Train (at 30 seconds from the end)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00720"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_7471619d51c24a0bb4285cd51c470ae5",
+    "legacyId": "faukonA-00721",
+    "shenedaivan": "raude vuya en shetèr saman skalpi",
+    "pronunciation": "ràude vùya en shetèr sàman skàlpi\n film, chief Red Crowf è Mikaistowa, anche noto come Corvo Rosso, capo del popolo dei Kainah",
+    "translations": {
+      "it": {
+        "text": "corvo rosso non avrai il mio scalpo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Jeremiah Johnson (Red Crowf, you are not getting my scalp)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00721"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_9a6100295fdb4bc4863ce64795a85da7",
+    "legacyId": "faukonA-00722",
+    "shenedaivan": "tovi ven men hèin shar tudais suphun i nepazan",
+    "pronunciation": "tòvi ven men hèin shar tudàis sùphun i nèpazan\n film",
+    "translations": {
+      "it": {
+        "text": "tutto quello che avreste voluto sapere sul sesso",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Everything You Always Wanted to Know About Sex (But Were Afraid to Ask)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00722"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_02c0d5f1d06249b0baeab351b9f14ad6",
+    "legacyId": "faukonA-00723",
+    "shenedaivan": "an anje tanevèga un kova",
+    "pronunciation": "an ànje tanevèga un kòva\n film",
+    "translations": {
+      "it": {
+        "text": "un tranquillo weekend di paura",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Deliverance (a peaceful weekend of fear)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00723"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_b9c38eab84e24a26923a6f39361c67cf",
+    "legacyId": "faukonA-00724",
+    "shenedaivan": "i anti geran un kueni",
+    "pronunciation": "i ànti gèran un kuèni\n film",
+    "translations": {
+      "it": {
+        "text": "la prima notte di quiete",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Indian Summer (the first night of quietness)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00724"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_a58d1cf840934d72988cde6f6ef75a6e",
+    "legacyId": "faukonA-00725",
+    "shenedaivan": "i jinshène rapinal un i vikònia",
+    "pronunciation": "i jinshène ràpinal un i vikònia\n film",
+    "translations": {
+      "it": {
+        "text": "il fascino discreto della borghesia",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Discreet Charm of the Bourgeoisie",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00725"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_a3adaa9c93a54a499b66169ce2820db1",
+    "legacyId": "faukonA-00726",
+    "shenedaivan": "i kanònian tenkan vu pan soranna",
+    "pronunciation": "i kanònian tènkan vu pan sorànna\n film",
+    "translations": {
+      "it": {
+        "text": "la classe operaia va in paradiso",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Working Class Goes to Heaven",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00726"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_ccdc1e7717d748769919333c74ba2333",
+    "legacyId": "faukonA-00727",
+    "shenedaivan": "saman tall as ene",
+    "pronunciation": "sàman tall as ène\n film",
+    "translations": {
+      "it": {
+        "text": "il mio nome è Nessuno",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "My Name Is Nobody",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00727"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_f8201f241c46420886e21e42ea58f152",
+    "legacyId": "faukonA-00728",
+    "shenedaivan": "teikemàr al an enòbichan vanta val i lune tauanfòre derian",
+    "pronunciation": "teikemàr al an enòbichan vànta val i lùne tauanfòre dèrian\n film",
+    "translations": {
+      "it": {
+        "text": "travolti da un insolito destino nell'azzurro mare d'agosto",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Swept Away... by an Unusual Destiny in the Blue Sea of August",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00728"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_14dfb9e6891947088e1d12a7f8b80c10",
+    "legacyId": "faukonA-00729",
+    "shenedaivan": "en apentè ven mona",
+    "pronunciation": "en apentè ven mòna\n film",
+    "translations": {
+      "it": {
+        "text": "non aprite quella porta",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Texas Chain Saw Massacre (don't open that door)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00729"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_87818712a4ed41d19cf3a45473aae9b4",
+    "legacyId": "faukonA-00730",
+    "shenedaivan": "i sele monastùver",
+    "pronunciation": "i sèle monastùver\n film",
+    "translations": {
+      "it": {
+        "text": "il portiere di notte",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Night Porter",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00730"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_3858777b51a549f79c8e0dc1c3cd94c6",
+    "legacyId": "faukonA-00731",
+    "shenedaivan": "...dakse tessavaune",
+    "pronunciation": "...dàkse tessavàune\n film",
+    "translations": {
+      "it": {
+        "text": "...altrimenti ci arrabbiamo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Watch Out, We're Mad!",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00731"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_8196075f6d3a4f64a35a670a278cf2ab",
+    "legacyId": "faukonA-00732",
+    "shenedaivan": "fuvelian kurnujèa",
+    "pronunciation": "fùvelian kurnujèa\n film",
+    "translations": {
+      "it": {
+        "text": "l'inferno di cristallo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Towering Inferno",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00732"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_ea4369af4e5646b397f3ab6c4b8d2070",
+    "legacyId": "faukonA-00733",
+    "shenedaivan": "diona hevahan somo shanàr",
+    "pronunciation": "diòna hèvahan sòmo shanàr\n film",
+    "translations": {
+      "it": {
+        "text": "c'eravamo tanto amati",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "We All Loved Each Other So Much",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00733"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_6570a8d57fa14332a672bb384479176b",
+    "legacyId": "faukonA-00734",
+    "shenedaivan": "chere pamus suphun i gaukure folian",
+    "pronunciation": "chère pàmus sùphun i gàukure fòlian\n film",
+    "translations": {
+      "it": {
+        "text": "qualcuno volò sul nido del cuculo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "One Flew Over the Cuckoo's Nest",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00734"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_e96ef94102904522a83eb0147ca7c39e",
+    "legacyId": "faukonA-00735",
+    "shenedaivan": "Salò okon e sto vinekon sòdome shennon",
+    "pronunciation": "Salò òkon e sto vìnekon sòdome shènnon\n film",
+    "translations": {
+      "it": {
+        "text": "Salò o le 120 giornate di Sodoma",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Salò, or the 120 Days of Sodom",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00735"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_c7ac1c3262f34bc7a00e45d7df4d26c0",
+    "legacyId": "faukonA-00736",
+    "shenedaivan": "shestikurùmer",
+    "pronunciation": "shestikurùmer\n film",
+    "translations": {
+      "it": {
+        "text": "taxi driver",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "taxi driver",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00736"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_35d7ef4df2214af88af4b5f1acb55fd5",
+    "legacyId": "faukonA-00737",
+    "shenedaivan": "she chunta, vara a pelvauta",
+    "pronunciation": "she chùnta, vàra a pelvàuta\n film",
+    "translations": {
+      "it": {
+        "text": "brutti, sporchi e cattivi",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Down and Dirty (nasty, filthy and bad)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00737"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_588a13a88942424686d481fcf475df35",
+    "legacyId": "faukonA-00738",
+    "shenedaivan": "va seberian un taipi linda",
+    "pronunciation": "va sèberian un tàipi lìnda\n film",
+    "translations": {
+      "it": {
+        "text": "la professoressa di scienze naturali",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Professor of Natural Sciences",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00738"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_85605c513d64448bbca0398407065ba9",
+    "legacyId": "faukonA-00739",
+    "shenedaivan": "puron u puze taban gi fachina",
+    "pronunciation": "pùron u pùze tàban gi fàchina\n film",
+    "translations": {
+      "it": {
+        "text": "invito a cena con delitto",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Murder by Death (invitation to dine with murder)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00739"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_3810e8a8632648f6b3161ea406ecb8e3",
+    "legacyId": "faukonA-00740",
+    "shenedaivan": "sa vauka kuan kerus suphun it Aulan",
+    "pronunciation": "sa vàuka kuàn kèrus sùphun it àulan\n film",
+    "translations": {
+      "it": {
+        "text": "l'uomo che cadde sulla Terra",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Man Who Fell to Earth",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00740"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_2cdd4354ece44ab1b7fb7981193163bf",
+    "legacyId": "faukonA-00741",
+    "shenedaivan": "i suanti vore dionesàris",
+    "pronunciation": "i suànti vòre dionesàris\n film",
+    "translations": {
+      "it": {
+        "text": "l'inquilino del terzo piano",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Tenant (of the third floor)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00741"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_afa583966ec24a98826ef6e10ca6840b",
+    "legacyId": "faukonA-00742",
+    "shenedaivan": "binti sulà, bainti piandàn, an shene kiba",
+    "pronunciation": "bìnti sulà, bàinti piandàn, an shène kìba\n film",
+    "translations": {
+      "it": {
+        "text": "star wars, episodio IV, una nuova speranza",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Star Wars: Episode IV - A New Hope",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00742"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_deb034a1394742689a450b8daa1188e1",
+    "legacyId": "faukonA-00743",
+    "shenedaivan": "i gorachan un i foneshenne puzan",
+    "pronunciation": "i gòrachan un i foneshènne pùzan\n film",
+    "translations": {
+      "it": {
+        "text": "la febbre del sabato sera",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Saturday Night Fever",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00743"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_58fbef45187042e4b39cdd06455581e4",
+    "legacyId": "faukonA-00744",
+    "shenedaivan": "she tuanchàre pevetion un i suanti daran",
+    "pronunciation": "she tuanchàre pèvetion un i suànti dàran\n film",
+    "translations": {
+      "it": {
+        "text": "incontri ravvicinati del terzo tipo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Close Encounters of the Third Kind",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00744"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_ae5ea0501488413e83af3914d60bdc9a",
+    "legacyId": "faukonA-00745",
+    "shenedaivan": "an bantionna shenna",
+    "pronunciation": "an bantiònna shènna\n film",
+    "translations": {
+      "it": {
+        "text": "una giornata particolare",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "A Special Day",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00745"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_3351e6a1feec4999ade405cb66ea719d",
+    "legacyId": "faukonA-00746",
+    "shenedaivan": "akkon 007, va jamuzan kuan sanna shanevin",
+    "pronunciation": "àkkon kuòn kuòn chin, va jàmuzan kuàn sànna shanèvin\n film",
+    "translations": {
+      "it": {
+        "text": "agente 007, la spia che mi amava",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Spy Who Loved Me",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00746"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_b974ed11809246b0906d4bdbd3d37fe8",
+    "legacyId": "faukonA-00747",
+    "shenedaivan": "ven saigon mosti",
+    "pronunciation": "ven sàigon mòsti\n film",
+    "translations": {
+      "it": {
+        "text": "quell'ultimo ponte",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "A Bridge Too Far (that last bridge)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00747"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_0f41afd29a67429aab62954ac133fd52",
+    "legacyId": "faukonA-00748",
+    "shenedaivan": "ven tomon achi un i dezi",
+    "pronunciation": "ven tòmon àchi un i dèzi\n film",
+    "translations": {
+      "it": {
+        "text": "quel oscuro oggetto del desiderio",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "That Obscure Object of Desire",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00748"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_0d729fef58f644a79b0d551fb3d61904",
+    "legacyId": "faukonA-00749",
+    "shenedaivan": "i nebar un e jungan",
+    "pronunciation": "i nèbar un e jùngan\n film",
+    "translations": {
+      "it": {
+        "text": "il signore degli anelli",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Lord of the rings",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00749"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_c75b800639674b198a0828c5c2164cfc",
+    "legacyId": "faukonA-00750",
+    "shenedaivan": "i soranna pu pochekais",
+    "pronunciation": "i sorànna pu pochekàis\n film",
+    "translations": {
+      "it": {
+        "text": "il paradiso può attendere",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Heaven can wait",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00750"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_50963ec8b7e64220a9ecd13730251d57",
+    "legacyId": "faukonA-00751",
+    "shenedaivan": "e sullan un i geran",
+    "pronunciation": "e sùllan un i gèran\n film",
+    "translations": {
+      "it": {
+        "text": "i guerrieri della notte",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Warriors",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00751"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_1826fd11864b405e914ecc5923296606",
+    "legacyId": "faukonA-00752",
+    "shenedaivan": "it aika un e mali",
+    "pronunciation": "it àika un e màli\n film",
+    "translations": {
+      "it": {
+        "text": "il tempo delle mele",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "La boum",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00752"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_a8e0cde4a7c845cc90cecc0ff574be2d",
+    "legacyId": "faukonA-00753",
+    "shenedaivan": "binti sulà, shonti piandàn, i diguon vuru nuva",
+    "pronunciation": "bìnti sulà, shònti piandàn, i dìguon vùru nùva\n film",
+    "translations": {
+      "it": {
+        "text": "star wars, episodio V, l'impero colpisce ancora",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "star wars, episode V, the empire strikes back",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00753"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_df3c76a228b24043b83e74f400dc6684",
+    "legacyId": "faukonA-00754",
+    "shenedaivan": "she aksi un meàna",
+    "pronunciation": "she àksi un meàna\n film",
+    "translations": {
+      "it": {
+        "text": "momenti di gloria",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "glory days",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00754"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_a66b8896d017483aa658dc75b099b964",
+    "legacyId": "faukonA-00755",
+    "shenedaivan": "e busherian un i arka menemàr",
+    "pronunciation": "e bùsherian un i àrka menemàr\n film",
+    "translations": {
+      "it": {
+        "text": "i predatori dell'arca perduta",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Raiders of the Lost Ark",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00755"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_ece424a3a1954b3380ad2de62d956c8c",
+    "legacyId": "faukonA-00756",
+    "shenedaivan": "pezon a peyanvauka",
+    "pronunciation": "pèzon a peyanvàuka\n film",
+    "translations": {
+      "it": {
+        "text": "ufficiale e gentiluomo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "An Officer and a Gentleman",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00756"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_b83b3cd1904d4290b095745d110b21b9",
+    "legacyId": "faukonA-00757",
+    "shenedaivan": "i yubinvauka sanpen vulu vingol",
+    "pronunciation": "i yubinvàuka sànpen vùlu vìngol\n film",
+    "translations": {
+      "it": {
+        "text": "il postino suona sempre due volte",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Postman Always Rings Twice",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00757"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_52aa7c6d5bb245c18704bb62c6298c15",
+    "legacyId": "faukonA-00758",
+    "shenedaivan": "tavàndi katauan",
+    "pronunciation": "tavàndi kàtauan\n film",
+    "translations": {
+      "it": {
+        "text": "fuga per la vittoria",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Victory",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00758"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_2a7cac6139ab4124ab64e66dcc416614",
+    "legacyId": "faukonA-00759",
+    "shenedaivan": "timekay eton suan",
+    "pronunciation": "tìmekày èton suàn\n film",
+    "translations": {
+      "it": {
+        "text": "ricomincio da tre",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "I'm Starting from Three",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00759"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_4a04489c3a9d412fbdeec715826c926b",
+    "legacyId": "faukonA-00760",
+    "shenedaivan": "i sul un i versan",
+    "pronunciation": "i sul un i vèrsan\n film",
+    "translations": {
+      "it": {
+        "text": "la guerra del fuoco",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Quest for Fire",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00760"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_44ee171dfb464ed98e901c137256af27",
+    "legacyId": "faukonA-00761",
+    "shenedaivan": "i fenkuàne kipse kintor",
+    "pronunciation": "i fenkuàne kìpse kìntor\n film",
+    "translations": {
+      "it": {
+        "text": "la pazza storia del mondo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "History of the World, Part I (the mad history of the world)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00761"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_1b29e5b51e0b4a489bb6aabd909728c1",
+    "legacyId": "faukonA-00762",
+    "shenedaivan": "TA, i tra aule",
+    "pronunciation": "Te A, i tra àule\n film",
+    "translations": {
+      "it": {
+        "text": "ET, l,'extraterrestre",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "E.T. the Extra-Terrestrial",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00762"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_77de04be007a4c679f347206b9da44e7",
+    "legacyId": "faukonA-00763",
+    "shenedaivan": "ventì maur lition",
+    "pronunciation": "ventì màur lìtion\n film",
+    "translations": {
+      "it": {
+        "text": "vieni avanti cretino",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Come forward, idiot",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00763"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_7bf396a3a81c4cfa8de1f76261073cd1",
+    "legacyId": "faukonA-00764",
+    "shenedaivan": "deri kalàma",
+    "pronunciation": "dèri kalàma\n film",
+    "translations": {
+      "it": {
+        "text": "sapore di mare",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Time for Loving (taste of the sea)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00764"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_0ea744ac88b649e49fb8f3f96a47d198",
+    "legacyId": "faukonA-00765",
+    "shenedaivan": "e gamarà un i shonkon fonti don",
+    "pronunciation": "e gamarà un i shònkon fònti don\n film",
+    "translations": {
+      "it": {
+        "text": "i ragazzi della 56-ma strada",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Outsiders (the guys from the 56th street)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00765"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_fdadc847c8d546929691545ecb80a775",
+    "legacyId": "faukonA-00766",
+    "shenedaivan": "an kumiffa pon vin",
+    "pronunciation": "an kumìffa pon vin\n film",
+    "translations": {
+      "it": {
+        "text": "una poltrona per due",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Trading Places",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00766"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_71e91ff996a946f99d7ecd85ec5ebeee",
+    "legacyId": "faukonA-00767",
+    "shenedaivan": "i koton bevèga",
+    "pronunciation": "i kòton bevèga\n film",
+    "translations": {
+      "it": {
+        "text": "la storia infinita",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The NeverEnding Story",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00767"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_7cd293fc2c8f464d89780a8e43aae43c",
+    "legacyId": "faukonA-00768",
+    "shenedaivan": "en udahan sadu kuan failazan",
+    "pronunciation": "en ùdahan sàdu kuàn fàilazan\n film",
+    "translations": {
+      "it": {
+        "text": "non ci resta che piangere",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Nothing Left to Do But Cry",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00768"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_18d699b58e7e4c139a54ca10b4e15216",
+    "legacyId": "faukonA-00769",
+    "shenedaivan": "lupion u raude tindi",
+    "pronunciation": "lùpion u ràude tìndi\n film",
+    "translations": {
+      "it": {
+        "text": "omicidio a luci rosse",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Body Double",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00769"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_746bdf475f844c7691c7286c44b94d0d",
+    "legacyId": "faukonA-00770",
+    "shenedaivan": "fenbàne varfanà",
+    "pronunciation": "fenbàne varfanà\n film",
+    "translations": {
+      "it": {
+        "text": "cime tempestose",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Wuthering Heights",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00770"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_1581e09257fa4a639e89f084d923cbe8",
+    "legacyId": "faukonA-00771",
+    "shenedaivan": "Heneris tauanti a fina fon puya",
+    "pronunciation": "Hèneris tauànti a fìna fon pùya\n film",
+    "translations": {
+      "it": {
+        "text": "Enrico VIII e le sue sei mogli",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Henry VIII and his six wives",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00771"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_52b0af5fb55a4f3aa0e2e9a53b5efb27",
+    "legacyId": "faukonA-00772",
+    "shenedaivan": "dian tuska",
+    "pronunciation": "diàn tùska\n film",
+    "translations": {
+      "it": {
+        "text": "zanna bianca",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "White Fang",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00772"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_69c917b7e525467ea2843b23599747d7",
+    "legacyId": "faukonA-00773",
+    "shenedaivan": "suan vauka bauta-val",
+    "pronunciation": "suàn vàuka bàuta-val\n film",
+    "translations": {
+      "it": {
+        "text": "tre uomini in barca",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Three Men in a Boat",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00773"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_dc154cf9fcc7482a81c8f5cf9772c4a1",
+    "legacyId": "faukonA-00774",
+    "shenedaivan": "e vadion un Gulliver",
+    "pronunciation": "e vàdion un Gùlliver\n film",
+    "translations": {
+      "it": {
+        "text": "i viaggi di Gulliver",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Gulliver's Travels",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00774"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_1f928c10e9a94b209f6d23e85eb2537e",
+    "legacyId": "faukonA-00775",
+    "shenedaivan": "i tall un i meguàn",
+    "pronunciation": "i tall un i meguàn\n film",
+    "translations": {
+      "it": {
+        "text": "il nome della rosa",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Name of the Rose",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00775"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_467bc125f5e84c5ea822e570b464894c",
+    "legacyId": "faukonA-00776",
+    "shenedaivan": "jon tana a ban",
+    "pronunciation": "jon tàna a ban\n film",
+    "translations": {
+      "it": {
+        "text": "9 settimane e mezza",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "9½ Weeks",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00776"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_ab658d2375c0434ba856a4d888f54924",
+    "legacyId": "faukonA-00777",
+    "shenedaivan": "highlander, i saigon enmanimunpor",
+    "pronunciation": "highlander, i sàigon enmanimùnpor\n film",
+    "translations": {
+      "it": {
+        "text": "highlander, l'ultimo immortale",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Highlander",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00777"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_76a752cce5784f2d8c3e843cecd4658f",
+    "legacyId": "faukonA-00778",
+    "shenedaivan": "chenbàn sora-val",
+    "pronunciation": "chenbàn sòra-val\n film",
+    "translations": {
+      "it": {
+        "text": "il castello nel cielo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Castle in the Sky",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00778"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_8975d29c81e04f0d900870e3ae480731",
+    "legacyId": "faukonA-00779",
+    "shenedaivan": "sa vatonflajitayman, i nage don un i kova",
+    "pronunciation": "sa vatonflajitàyman, i nàge don un i kòva\n film",
+    "translations": {
+      "it": {
+        "text": "the hitcher, la lunga strada della paura",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The hitcher (the long way of fear)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00779"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_2338458e4ee24f57a54f662d6e3f1add",
+    "legacyId": "faukonA-00780",
+    "shenedaivan": "kibaune sho kuan siùs hemes",
+    "pronunciation": "film",
+    "translations": {
+      "it": {
+        "text": "speriamo che sia femmina",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Let's Hope It's a Girl",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00780"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_1ac357f89e6141b6a015a02a2d163b62",
+    "legacyId": "faukonA-00781",
+    "shenedaivan": "maza, stin tovi as punpor",
+    "pronunciation": "kibàune sho kuàn siùs hèmes\n film",
+    "translations": {
+      "it": {
+        "text": "labyrinth, dove tutto è possibile",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "labyrinth (where everything is possible)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00781"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_7566ad8f81a744bfb7c6a196144d1aa7",
+    "legacyId": "faukonA-00782",
+    "shenedaivan": "made gos val i junguan auzon",
+    "pronunciation": "màde gos val i jùnguan àuzon\n film",
+    "translations": {
+      "it": {
+        "text": "grosso guaio a Chinatown",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Big Trouble in Little China",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00782"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_6a0c4f02a77a4a8b821a705af4e38ce0",
+    "legacyId": "faukonA-00783",
+    "shenedaivan": "shene soranna pilarion",
+    "pronunciation": "shène sorànna pilàrion\n film",
+    "translations": {
+      "it": {
+        "text": "nuovo cinema paradiso",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "New Paradise Cinema",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00783"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_8e3447f730df42938d76c61f38367afd",
+    "legacyId": "faukonA-00784",
+    "shenedaivan": "fanne tunkerà",
+    "pronunciation": "fànne tunkerà\n film",
+    "translations": {
+      "it": {
+        "text": "compagni di scuola",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "classmates",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00784"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_c57d39cbaab54c59aa002de1188c66f8",
+    "legacyId": "faukonA-00785",
+    "shenedaivan": "seton val orian un an shinki veji",
+    "pronunciation": "sèton val òrian un an shìnki vèji\n film",
+    "translations": {
+      "it": {
+        "text": "donne sull'orlo di una crisi di nervi",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Women on the Verge of a Nervous Breakdown",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00785"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_8379cbceb561454f886e3fda9a0eca15",
+    "legacyId": "faukonA-00786",
+    "shenedaivan": "an seta val seikon",
+    "pronunciation": "an sèta val sèikon\n film",
+    "translations": {
+      "it": {
+        "text": "una donna in carriera",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "working girl",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00786"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_7bbee20c259f4b06bfa8d4e60d22dd7e",
+    "legacyId": "faukonA-00787",
+    "shenedaivan": "tavander aksi",
+    "pronunciation": "tàvander àksi\n film",
+    "translations": {
+      "it": {
+        "text": "l'attimo fuggente",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Dead Poets Society",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00787"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_e70ac19ac8be4aaf934fc5a732620e2b",
+    "legacyId": "faukonA-00788",
+    "shenedaivan": "kipsàr i bainti shà un chinfor",
+    "pronunciation": "kipsàr i bàinti shà un chìnfor\n film",
+    "translations": {
+      "it": {
+        "text": "nato il quattro luglio",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Born on the Fourth of July",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00788"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_adf52fbab27c4eba9bf6dff93d4ad60c",
+    "legacyId": "faukonA-00789",
+    "shenedaivan": "saman dare ashi",
+    "pronunciation": "sàman dàre àshi\n film",
+    "translations": {
+      "it": {
+        "text": "il mio piede sinistro",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "My Left Foot: The Story of Christy Brown",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00789"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_cf06f4a3aed54fe3ae18d44668b6f119",
+    "legacyId": "faukonA-00790",
+    "shenedaivan": "Indiana Jones at i saigon sulunkrùz",
+    "pronunciation": "Indiana Jones at i sàigon sulunkrùz\n film",
+    "translations": {
+      "it": {
+        "text": "Indiana Jones e l'ultima crociata",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Indiana Jones and the Last Crusade",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00790"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_0448a5a4451b40f48fa510acc90a7d05",
+    "legacyId": "faukonA-00791",
+    "shenedaivan": "fì i mate duz",
+    "pronunciation": "fì i màte duz\n film",
+    "translations": {
+      "it": {
+        "text": "fa' la cosa giusta",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Do the Right Thing",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00791"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_3e10280dd0c74d1bad70b5e0e40ef464",
+    "legacyId": "faukonA-00792",
+    "shenedaivan": "vena klaivan gamarà",
+    "pronunciation": "vèna klàivan gamarà\n film",
+    "translations": {
+      "it": {
+        "text": "quei bravi ragazzi",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Goodfellas",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00792"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_255848c108d94d32a5075ded6cdd2932",
+    "legacyId": "faukonA-00793",
+    "shenedaivan": "ma, hay menàr i sorefarkos",
+    "pronunciation": "ma, hay menàr i sorefàrkos\n film",
+    "translations": {
+      "it": {
+        "text": "mamma, ho perso l'aereo",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "home alone",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00793"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_c0d5206abb19403f9c6ad7494a88accb",
+    "legacyId": "faukonA-00794",
+    "shenedaivan": "tianvu gi e vayan",
+    "pronunciation": "tiànvu gi e vàyan\n film",
+    "translations": {
+      "it": {
+        "text": "balla coi lupi",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "dances with wolves",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00794"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_569b6c2666764fb3942c865587a2f54a",
+    "legacyId": "faukonA-00795",
+    "shenedaivan": "i cha val i kazètur",
+    "pronunciation": "i cha val i kazètur\n film",
+    "translations": {
+      "it": {
+        "text": "il tè nel deserto",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Sheltering Sky",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00795"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_08cfadc87d7d4e7b87eee1b660c9b95d",
+    "legacyId": "faukonA-00796",
+    "shenedaivan": "Misery en du manimais",
+    "pronunciation": "Misery en du manimàis\n film",
+    "translations": {
+      "it": {
+        "text": "Misery non deve morire",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Misery (must not die)",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00796"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_cb400c0e18fc4216bc06b78c069c4e3e",
+    "legacyId": "faukonA-00797",
+    "shenedaivan": "i ger un e kamichin",
+    "pronunciation": "i ger un e kàmichin\n film",
+    "translations": {
+      "it": {
+        "text": "il silenzio degli innocenti",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Silence of the Lambs",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00797"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_3637a3dc366641b7a0fba1d595dc340b",
+    "legacyId": "faukonA-00798",
+    "shenedaivan": "i mondia un sa sakaner laberian",
+    "pronunciation": "i mòndia un sa sàkaner làberian\n film",
+    "translations": {
+      "it": {
+        "text": "la leggenda del re pescatore",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "The Fisher King",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00798"
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "phr_f9c7e830b5e44a4292e0919ef5758684",
+    "legacyId": "faukonA-00799",
+    "shenedaivan": "Robin Hood, laberklan un e nusumer",
+    "pronunciation": "Robin Hood, làberklan un e nùsumer\n film",
+    "translations": {
+      "it": {
+        "text": "Robin Hood, principe dei ladri",
+        "status": "reviewed"
+      },
+      "en": {
+        "text": "Robin Hood: Prince of Thieves",
+        "status": "reviewed"
+      }
+    },
+    "status": "reviewed",
+    "review": {
+      "flag": "clear",
+      "note": null,
+      "lastReviewedAt": null
+    },
+    "timestamps": {
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "provenance": {
+      "sourceFile": "faukonA.json",
+      "sourceRecordId": "faukonA-00799"
+    }
+  }
+]

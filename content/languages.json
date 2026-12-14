@@ -1,0 +1,10 @@
+[
+  { "id": "it", "bcp47": "it", "labels": { "it": "Italiano", "en": "Italian", "de": "Italienisch", "es": "Italiano", "ru": "Итальянский", "ar": "الإيطالية", "ja": "イタリア語" }, "direction": "ltr", "contentEnabled": true },
+  { "id": "en", "bcp47": "en", "labels": { "it": "Inglese", "en": "English", "de": "Englisch", "es": "Inglés", "ru": "Английский", "ar": "الإنجليزية", "ja": "英語" }, "direction": "ltr", "contentEnabled": true },
+  { "id": "de", "bcp47": "de", "labels": { "it": "Tedesco", "en": "German", "de": "Deutsch", "es": "Alemán", "ru": "Немецкий", "ar": "الألمانية", "ja": "ドイツ語" }, "direction": "ltr", "contentEnabled": true },
+  { "id": "es", "bcp47": "es", "labels": { "it": "Spagnolo", "en": "Spanish", "de": "Spanisch", "es": "Español", "ru": "Испанский", "ar": "الإسبانية", "ja": "スペイン語" }, "direction": "ltr", "contentEnabled": true },
+  { "id": "ru", "bcp47": "ru", "labels": { "it": "Russo", "en": "Russian", "de": "Russisch", "es": "Ruso", "ru": "Русский", "ar": "الروسية", "ja": "ロシア語" }, "direction": "ltr", "contentEnabled": true },
+  { "id": "ar", "bcp47": "ar", "labels": { "it": "Arabo", "en": "Arabic", "de": "Arabisch", "es": "Árabe", "ru": "Арабский", "ar": "العربية", "ja": "アラビア語" }, "direction": "rtl", "contentEnabled": true },
+  { "id": "ja", "bcp47": "ja", "labels": { "it": "Giapponese", "en": "Japanese", "de": "Japanisch", "es": "Japonés", "ru": "Японский", "ar": "اليابانية", "ja": "日本語" }, "direction": "ltr", "contentEnabled": true },
+  { "id": "shenedaivan", "labels": { "it": "Shenedaivan", "en": "Shenedaivan", "de": "Shenedaivan", "es": "Shenedaivan", "ru": "Shenedaivan", "ar": "Shenedaivan", "ja": "Shenedaivan" }, "direction": "ltr", "contentEnabled": true }
+]

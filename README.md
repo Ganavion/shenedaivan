@@ -15,16 +15,17 @@ Poi apri `http://localhost:3000`.
 
 ## Contenuti
 
-- `content/vocabulary/`: voci `Fal` convertite in JSON, mantenute in gruppi corrispondenti ai file alfabetici originali.
-- `content/phrases/`: frasi `Fauka` convertite in JSON, consultabili in `/frasi`.
-- `content/articles/`: regole, approfondimenti e racconti convertiti in Markdown; `index.json` associa i file ai titoli e alle sezioni.
+- `content/vocabulary/`: voci lessicali JSON schema v2 in blocchi da 200 record. Ogni voce ha un ID stabile, il vecchio ID conservato, sensi, tassonomie, traduzioni localizzate, stato editoriale e informazioni di revisione.
+- `content/phrases/`: frasi Faukon JSON schema v2 in blocchi da 200 record; i riferimenti dal vocabolario puntano agli ID stabili.
+- `content/articles/`: articoli JSON con titolo e testo localizzabili; `index.json` conserva slug, gruppo e metadati editoriali.
+- `content/languages.json` e `content/taxonomies/`: registro delle lingue e categorie grammaticali controllate.
 - I file RTF originali restano nella cartella radice e in `gra/` come archivio di riferimento.
 
-La conversione iniziale si può ripetere su macOS con `pnpm import:legacy`. Lo script usa `/usr/bin/textutil`; prima di ripeterla dopo aver iniziato a modificare i JSON o i Markdown, conservare le modifiche perché il reimport rigenera i file convertiti dai documenti originali.
+`scripts/import-legacy.mjs` importa i documenti Swift/RTF; `scripts/migrate-content-v2.mjs` è la migrazione una tantum dei JSON legacy. La migrazione conserva gli ID originali in `legacyId` e produce blocchi v2. Non eseguire il convertitore legacy sopra i dati editoriali correnti: rigenera i contenuti dai documenti sorgente.
 
 ## Pubblicazione su GitHub Pages
 
-Il sito pubblico è esportato come file statici. Prima della build, `scripts/prepare-public-data.mjs` copia il vocabolario e le frasi sotto `public/data/`, da cui la ricerca li carica nel browser. La cartella generata è ignorata da Git e viene ricreata a ogni `pnpm dev` o `pnpm build`.
+Il sito pubblico è esportato come file statici. Prima della build, `scripts/prepare-public-data.mjs` pubblica sotto `public/data/` soltanto le voci con stato `reviewed`; `draft` rimane nei dati versionati ma non è consultabile. La cartella è ignorata da Git e viene rigenerata a ogni `pnpm dev` o `pnpm build`.
 
 Il workflow `.github/workflows/pages.yml` pubblica `out/` su GitHub Pages a ogni push su `main`. Per il repository `Ganavion/shenedaivan` il percorso del sito è `/shenedaivan/`.
 

@@ -1,0 +1,13 @@
+[
+  { "id": "noun", "labels": { "it": "Sostantivo", "en": "Noun", "de": "Substantiv", "es": "Sustantivo", "ru": "Существительное", "ar": "اسم", "ja": "名詞" } },
+  { "id": "adjective", "labels": { "it": "Aggettivo", "en": "Adjective", "de": "Adjektiv", "es": "Adjetivo", "ru": "Прилагательное", "ar": "صفة", "ja": "形容詞" } },
+  { "id": "adverb", "labels": { "it": "Avverbio", "en": "Adverb", "de": "Adverb", "es": "Adverbio", "ru": "Наречие", "ar": "ظرف", "ja": "副詞" } },
+  { "id": "verb", "labels": { "it": "Verbo", "en": "Verb", "de": "Verb", "es": "Verbo", "ru": "Глагол", "ar": "فعل", "ja": "動詞" } },
+  { "id": "pronoun", "labels": { "it": "Pronome", "en": "Pronoun", "de": "Pronomen", "es": "Pronombre", "ru": "Местоимение", "ar": "ضمير", "ja": "代名詞" } },
+  { "id": "conjunction", "labels": { "it": "Congiunzione", "en": "Conjunction", "de": "Konjunktion", "es": "Conjunción", "ru": "Союз", "ar": "حرف عطف", "ja": "接続詞" } },
+  { "id": "preposition", "labels": { "it": "Preposizione", "en": "Preposition", "de": "Präposition", "es": "Preposición", "ru": "Предлог", "ar": "حرف جر", "ja": "前置詞" } },
+  { "id": "article", "labels": { "it": "Articolo", "en": "Article", "de": "Artikel", "es": "Artículo", "ru": "Артикль", "ar": "أداة تعريف", "ja": "冠詞" } },
+  { "id": "proper_noun", "labels": { "it": "Nome proprio", "en": "Proper noun", "de": "Eigenname", "es": "Nombre propio", "ru": "Имя собственное", "ar": "اسم علم", "ja": "固有名詞" } },
+  { "id": "numeral", "labels": { "it": "Numerale", "en": "Numeral", "de": "Zahlwort", "es": "Numeral", "ru": "Числительное", "ar": "عدد", "ja": "数詞" } },
+  { "id": "interjection", "labels": { "it": "Interiezione", "en": "Interjection", "de": "Interjektion", "es": "Interjección", "ru": "Междометие", "ar": "صيغة تعجب", "ja": "間投詞" } }
+]

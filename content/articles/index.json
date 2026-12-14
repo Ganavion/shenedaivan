@@ -1,114 +1,405 @@
-[
-  {
-    "slug": "fra-animali",
-    "title": "Animali",
-    "group": "approfondimenti",
-    "source": "gra/fraAnimali.rtf",
-    "file": "fra-animali.md"
-  },
-  {
-    "slug": "fra-bialun-tamis",
-    "title": "Bialun Tamis",
-    "group": "approfondimenti",
-    "source": "gra/fraBialunTamis.rtf",
-    "file": "fra-bialun-tamis.md"
-  },
-  {
-    "slug": "fra-correlativi",
-    "title": "Correlativi",
-    "group": "approfondimenti",
-    "source": "gra/fraCorrelativi.rtf",
-    "file": "fra-correlativi.md"
-  },
-  {
-    "slug": "fra-geografia",
-    "title": "Geografia",
-    "group": "approfondimenti",
-    "source": "gra/fraGeografia.rtf",
-    "file": "fra-geografia.md"
-  },
-  {
-    "slug": "fra-pronom-pers",
-    "title": "Pronomi personali",
-    "group": "approfondimenti",
-    "source": "gra/fraPronomPers.rtf",
-    "file": "fra-pronom-pers.md"
-  },
-  {
-    "slug": "fra-zodiaco",
-    "title": "Zodiaco",
-    "group": "approfondimenti",
-    "source": "gra/fraZodiaco.rtf",
-    "file": "fra-zodiaco.md"
-  },
-  {
-    "slug": "gra-accenti",
-    "title": "Accenti",
-    "group": "grammatica",
-    "source": "gra/graAccenti.rtf",
-    "file": "gra-accenti.md"
-  },
-  {
-    "slug": "gra-aggettivi",
-    "title": "Aggettivi",
-    "group": "grammatica",
-    "source": "gra/graAggettivi.rtf",
-    "file": "gra-aggettivi.md"
-  },
-  {
-    "slug": "gra-avverbi",
-    "title": "Avverbi",
-    "group": "grammatica",
-    "source": "gra/graAvverbi.rtf",
-    "file": "gra-avverbi.md"
-  },
-  {
-    "slug": "gra-introduzione",
-    "title": "Introduzione",
-    "group": "grammatica",
-    "source": "gra/graIntroduzione.rtf",
-    "file": "gra-introduzione.md"
-  },
-  {
-    "slug": "gra-nomi",
-    "title": "Nomi",
-    "group": "grammatica",
-    "source": "gra/graNomi.rtf",
-    "file": "gra-nomi.md"
-  },
-  {
-    "slug": "gra-numeri",
-    "title": "Numeri",
-    "group": "grammatica",
-    "source": "gra/graNumeri.rtf",
-    "file": "gra-numeri.md"
-  },
-  {
-    "slug": "gra-posposizioni",
-    "title": "Posposizioni",
-    "group": "grammatica",
-    "source": "gra/graPosposizioni.rtf",
-    "file": "gra-posposizioni.md"
-  },
-  {
-    "slug": "gra-verbi",
-    "title": "Verbi",
-    "group": "grammatica",
-    "source": "gra/graVerbi.rtf",
-    "file": "gra-verbi.md"
-  },
-  {
-    "slug": "sto-diannedian",
-    "title": "Diannedian",
-    "group": "racconti",
-    "source": "gra/stoDiannedian.rtf",
-    "file": "sto-diannedian.md"
-  },
-  {
-    "slug": "sto-vlad",
-    "title": "Vlad",
-    "group": "racconti",
-    "source": "gra/stoVlad.rtf",
-    "file": "sto-vlad.md"
-  }
-]
+{
+  "schemaVersion": 2,
+  "entries": [
+    {
+      "id": "art_a56937a21f484776bd519ad6c63d2191",
+      "slug": "fra-animali",
+      "group": "approfondimenti",
+      "title": {
+        "it": {
+          "text": "Animali",
+          "status": "reviewed"
+        }
+      },
+      "status": "reviewed",
+      "review": {
+        "flag": "clear",
+        "note": null,
+        "lastReviewedAt": null
+      },
+      "timestamps": {
+        "createdAt": null,
+        "updatedAt": null
+      },
+      "provenance": {
+        "sourceFile": "gra/fraAnimali.rtf"
+      },
+      "file": "fra-animali.json"
+    },
+    {
+      "id": "art_2917122bffbc4e6681650829b920273e",
+      "slug": "fra-bialun-tamis",
+      "group": "approfondimenti",
+      "title": {
+        "it": {
+          "text": "Bialun Tamis",
+          "status": "reviewed"
+        }
+      },
+      "status": "reviewed",
+      "review": {
+        "flag": "clear",
+        "note": null,
+        "lastReviewedAt": null
+      },
+      "timestamps": {
+        "createdAt": null,
+        "updatedAt": null
+      },
+      "provenance": {
+        "sourceFile": "gra/fraBialunTamis.rtf"
+      },
+      "file": "fra-bialun-tamis.json"
+    },
+    {
+      "id": "art_63e5e525cb9043b1863f24cd8b9120eb",
+      "slug": "fra-correlativi",
+      "group": "approfondimenti",
+      "title": {
+        "it": {
+          "text": "Correlativi",
+          "status": "reviewed"
+        }
+      },
+      "status": "reviewed",
+      "review": {
+        "flag": "clear",
+        "note": null,
+        "lastReviewedAt": null
+      },
+      "timestamps": {
+        "createdAt": null,
+        "updatedAt": null
+      },
+      "provenance": {
+        "sourceFile": "gra/fraCorrelativi.rtf"
+      },
+      "file": "fra-correlativi.json"
+    },
+    {
+      "id": "art_745fefb3cc5b4c2b8bdd2be8a5d45c24",
+      "slug": "fra-geografia",
+      "group": "approfondimenti",
+      "title": {
+        "it": {
+          "text": "Geografia",
+          "status": "reviewed"
+        }
+      },
+      "status": "reviewed",
+      "review": {
+        "flag": "clear",
+        "note": null,
+        "lastReviewedAt": null
+      },
+      "timestamps": {
+        "createdAt": null,
+        "updatedAt": null
+      },
+      "provenance": {
+        "sourceFile": "gra/fraGeografia.rtf"
+      },
+      "file": "fra-geografia.json"
+    },
+    {
+      "id": "art_d0be7aec742d4584b09776e83f0a0480",
+      "slug": "fra-pronom-pers",
+      "group": "approfondimenti",
+      "title": {
+        "it": {
+          "text": "Pronomi personali",
+          "status": "reviewed"
+        }
+      },
+      "status": "reviewed",
+      "review": {
+        "flag": "clear",
+        "note": null,
+        "lastReviewedAt": null
+      },
+      "timestamps": {
+        "createdAt": null,
+        "updatedAt": null
+      },
+      "provenance": {
+        "sourceFile": "gra/fraPronomPers.rtf"
+      },
+      "file": "fra-pronom-pers.json"
+    },
+    {
+      "id": "art_e5d219c516524ae885d7a67e36a83b3e",
+      "slug": "fra-zodiaco",
+      "group": "approfondimenti",
+      "title": {
+        "it": {
+          "text": "Zodiaco",
+          "status": "reviewed"
+        }
+      },
+      "status": "reviewed",
+      "review": {
+        "flag": "clear",
+        "note": null,
+        "lastReviewedAt": null
+      },
+      "timestamps": {
+        "createdAt": null,
+        "updatedAt": null
+      },
+      "provenance": {
+        "sourceFile": "gra/fraZodiaco.rtf"
+      },
+      "file": "fra-zodiaco.json"
+    },
+    {
+      "id": "art_3df4d7fb176a42949fa1f86aeb51272b",
+      "slug": "gra-accenti",
+      "group": "grammatica",
+      "title": {
+        "it": {
+          "text": "Accenti",
+          "status": "reviewed"
+        }
+      },
+      "status": "reviewed",
+      "review": {
+        "flag": "clear",
+        "note": null,
+        "lastReviewedAt": null
+      },
+      "timestamps": {
+        "createdAt": null,
+        "updatedAt": null
+      },
+      "provenance": {
+        "sourceFile": "gra/graAccenti.rtf"
+      },
+      "file": "gra-accenti.json"
+    },
+    {
+      "id": "art_5c5fce44c19b4e47830fdc02607ca1b0",
+      "slug": "gra-aggettivi",
+      "group": "grammatica",
+      "title": {
+        "it": {
+          "text": "Aggettivi",
+          "status": "reviewed"
+        }
+      },
+      "status": "reviewed",
+      "review": {
+        "flag": "clear",
+        "note": null,
+        "lastReviewedAt": null
+      },
+      "timestamps": {
+        "createdAt": null,
+        "updatedAt": null
+      },
+      "provenance": {
+        "sourceFile": "gra/graAggettivi.rtf"
+      },
+      "file": "gra-aggettivi.json"
+    },
+    {
+      "id": "art_aa4e124c465e4c3fb2857bb1acf33638",
+      "slug": "gra-avverbi",
+      "group": "grammatica",
+      "title": {
+        "it": {
+          "text": "Avverbi",
+          "status": "reviewed"
+        }
+      },
+      "status": "reviewed",
+      "review": {
+        "flag": "clear",
+        "note": null,
+        "lastReviewedAt": null
+      },
+      "timestamps": {
+        "createdAt": null,
+        "updatedAt": null
+      },
+      "provenance": {
+        "sourceFile": "gra/graAvverbi.rtf"
+      },
+      "file": "gra-avverbi.json"
+    },
+    {
+      "id": "art_2433a9e5a5e342acac45eb722bd7cde9",
+      "slug": "gra-introduzione",
+      "group": "grammatica",
+      "title": {
+        "it": {
+          "text": "Introduzione",
+          "status": "reviewed"
+        }
+      },
+      "status": "reviewed",
+      "review": {
+        "flag": "clear",
+        "note": null,
+        "lastReviewedAt": null
+      },
+      "timestamps": {
+        "createdAt": null,
+        "updatedAt": null
+      },
+      "provenance": {
+        "sourceFile": "gra/graIntroduzione.rtf"
+      },
+      "file": "gra-introduzione.json"
+    },
+    {
+      "id": "art_fe39e23060b84f66b5382a25ac925c99",
+      "slug": "gra-nomi",
+      "group": "grammatica",
+      "title": {
+        "it": {
+          "text": "Nomi",
+          "status": "reviewed"
+        }
+      },
+      "status": "reviewed",
+      "review": {
+        "flag": "clear",
+        "note": null,
+        "lastReviewedAt": null
+      },
+      "timestamps": {
+        "createdAt": null,
+        "updatedAt": null
+      },
+      "provenance": {
+        "sourceFile": "gra/graNomi.rtf"
+      },
+      "file": "gra-nomi.json"
+    },
+    {
+      "id": "art_0d1b5719605c49d3962f263c4423e9ea",
+      "slug": "gra-numeri",
+      "group": "grammatica",
+      "title": {
+        "it": {
+          "text": "Numeri",
+          "status": "reviewed"
+        }
+      },
+      "status": "reviewed",
+      "review": {
+        "flag": "clear",
+        "note": null,
+        "lastReviewedAt": null
+      },
+      "timestamps": {
+        "createdAt": null,
+        "updatedAt": null
+      },
+      "provenance": {
+        "sourceFile": "gra/graNumeri.rtf"
+      },
+      "file": "gra-numeri.json"
+    },
+    {
+      "id": "art_37ba5ecf7bc94484b5ba6d0657c2c8c9",
+      "slug": "gra-posposizioni",
+      "group": "grammatica",
+      "title": {
+        "it": {
+          "text": "Posposizioni",
+          "status": "reviewed"
+        }
+      },
+      "status": "reviewed",
+      "review": {
+        "flag": "clear",
+        "note": null,
+        "lastReviewedAt": null
+      },
+      "timestamps": {
+        "createdAt": null,
+        "updatedAt": null
+      },
+      "provenance": {
+        "sourceFile": "gra/graPosposizioni.rtf"
+      },
+      "file": "gra-posposizioni.json"
+    },
+    {
+      "id": "art_4f3c5a082297457ea90a786c922600d2",
+      "slug": "gra-verbi",
+      "group": "grammatica",
+      "title": {
+        "it": {
+          "text": "Verbi",
+          "status": "reviewed"
+        }
+      },
+      "status": "reviewed",
+      "review": {
+        "flag": "clear",
+        "note": null,
+        "lastReviewedAt": null
+      },
+      "timestamps": {
+        "createdAt": null,
+        "updatedAt": null
+      },
+      "provenance": {
+        "sourceFile": "gra/graVerbi.rtf"
+      },
+      "file": "gra-verbi.json"
+    },
+    {
+      "id": "art_387c79c4141f4733b01e3b54fdaff7a0",
+      "slug": "sto-diannedian",
+      "group": "racconti",
+      "title": {
+        "it": {
+          "text": "Diannedian",
+          "status": "reviewed"
+        }
+      },
+      "status": "reviewed",
+      "review": {
+        "flag": "clear",
+        "note": null,
+        "lastReviewedAt": null
+      },
+      "timestamps": {
+        "createdAt": null,
+        "updatedAt": null
+      },
+      "provenance": {
+        "sourceFile": "gra/stoDiannedian.rtf"
+      },
+      "file": "sto-diannedian.json"
+    },
+    {
+      "id": "art_5457fa5ccfc44e2b8c49b0ab0be073e3",
+      "slug": "sto-vlad",
+      "group": "racconti",
+      "title": {
+        "it": {
+          "text": "Vlad",
+          "status": "reviewed"
+        }
+      },
+      "status": "reviewed",
+      "review": {
+        "flag": "clear",
+        "note": null,
+        "lastReviewedAt": null
+      },
+      "timestamps": {
+        "createdAt": null,
+        "updatedAt": null
+      },
+      "provenance": {
+        "sourceFile": "gra/stoVlad.rtf"
+      },
+      "file": "sto-vlad.json"
+    }
+  ]
+}

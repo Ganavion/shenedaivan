@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "id": "art_d0be7aec742d4584b09776e83f0a0480",
+  "slug": "fra-pronom-pers",
+  "group": "approfondimenti",
+  "title": {
+    "it": {
+      "text": "Pronomi personali",
+      "status": "reviewed"
+    }
+  },
+  "body": {
+    "it": {
+      "text": "pronomi personali -\n\nanne - io - I\nsan - me\nsanne - io - I\ndan - tu - you\nevi - ella - she\nfi - lui - he\nkan - esso\nudi - noi\nves - voi\nsen - essi_loro\n\nsahan - a me\ndahan - a te_ti\neven - a lei\nvehen - a lei\nfihin  a lui\nfin - a lui_gli_ci\nkahan - ad esso\nudahan - ci_a noi\nuden - a noi\nvessen - a voi\n(senahan - ad essi, a loro)\n\nsaman - mio - my\nsane - miei - my\ndaman - tuo - your\ndane - tue_tuoi\nevan - suo - her\neve - sue_suoi - her\nvanna - suoi - her\nvanne - suo - her\nfine - sue, suoi\nfini - suo, sua\nude - nostri_nostre\nudan - nostro_nostri\nvessan - vostro_vostra\nvesse - vostri_vostre\nseman - il loro\nsene - i loro\n\nsanna - me\ndanna - ti_te\ntes - te - you\neva - lei - her\nvan - lei - her\nfa - lui - him\nuda - noi - us\nves - voi - you\nsenna - essi - them\n\nsanème - a modo mio\ndanème - a modo tuo\n(evème - a modo suo)\n(finème - a modo suo)\n(kanème - a modo suo)\nudème - a modo nostro\n(senème - a modo loro)",
+      "status": "reviewed"
+    }
+  },
+  "status": "reviewed",
+  "review": {
+    "flag": "clear",
+    "note": null,
+    "lastReviewedAt": null
+  },
+  "timestamps": {
+    "createdAt": null,
+    "updatedAt": null
+  },
+  "provenance": {
+    "sourceFile": "gra/fraPronomPers.rtf"
+  }
+}

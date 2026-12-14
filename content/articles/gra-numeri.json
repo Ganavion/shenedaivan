@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "id": "art_0d1b5719605c49d3962f263c4423e9ea",
+  "slug": "gra-numeri",
+  "group": "grammatica",
+  "title": {
+    "it": {
+      "text": "Numeri",
+      "status": "reviewed"
+    }
+  },
+  "body": {
+    "it": {
+      "text": "è sami - i numeri - numbers\n0 kuon\n1 an\n2 vin\n3 suan\n4 bain\n5 shon\n6 fon\n7 chin\n8 tauan\n9 jon\n10 kon\n11 konàn\n12 konvìn\n13 konsuàn\n14 konbàin\n15 konshòn\n16 konfòn\n17 konchìn\n18 kontàuan\n19 konjòn\n20 vinkon, vinekon\n30 suankon, suanekon\n40 bainkon, bainekon\n50 shonkon, shonekon\n60 fonkon, fonekon\n70 chinkon, chinekon\n80 tauànkon\n90 jonkon, jonekon\n100 ston, sto, eston\n101 ston an\n110 ston kon\n200 vineston\n300 suaneston\n400 baineston\n500 shoneston\n600 foneston\n700 chineston\n800 tauàneston\n900 joneston\n1000 tiza\n2000 vin tizon\n3000 suan tizon\n10.000 kon tizon\n100.000 ston tizon\n1.000.000 mari\n2.000.000 vin mari, vine mari\n1.000.000.000 veri\n2.000.000.000 vin veri\n\nTane shennon - giorni della settimana - days of the week\nda tana (settimana) shennon (giorni)\naneshènna - lunedì - Monday\nvineshènna - martedì - Tuesday\nsuaneshènna - mercoledì - Wednesday\nbaineshènna - giovedì - Thursday\nshoneshènna - venerdì - Friday\nfoneshènna - sabato - Saturday\nchineshènna - domenica - Sunday\n\nsi possono anche abbreviare in\nana, vina, suana, baina, shona, fona, china\n\nee forà - i mesi - months\n\nanfor = gennaio\nvinfor = febbraio\nsuanfor = marzo\nbainefor = aprile\nshonfor = maggio\nfonfor = giugno\nchinfor = luglio\ntauanfor = agosto\njonfor = settembre\nkonfor = ottobre\nkonànfor = novembre\nkonvìnfor = dicembre\n\nnotate che sono formati dal numerale (an, vin, suan, ecc.) più la parola \"for\" che vuol dire \"mese\"\nesiste un'altra parola che indica la durata di un mese, \"tur\"\nantur vuol dire la durata di un mese, non necessariamente gennaio, qualsiasi mese.\nvintur vuol dire la durata di due mesi, e così via.\n\ni numeri ordinali\nanti - primo\nvinti - secondo\nsuanti - terzo\nbainti - quarto\nshonti - quinto\nfonti - sesto\nchinti - settimo\ntauànti - ottavo\njonti - nono\nkonti - decimo\nkonànti - undicesimo\necc.\n\nSe aggiungiamo la parola \"shà” al numero ordinale, otteniamo il giorno del mese (fore shenna), per esempio\n11 settembre - jonfor konantishà\n(prima l'anno, poi il mese, poi il giorno)\n29 aprile - bainefor vinkon jontishà\n25 dicembre - konvìnfor vinkon shontishà\nprimo gennaio - anfor antishà",
+      "status": "reviewed"
+    }
+  },
+  "status": "reviewed",
+  "review": {
+    "flag": "clear",
+    "note": null,
+    "lastReviewedAt": null
+  },
+  "timestamps": {
+    "createdAt": null,
+    "updatedAt": null
+  },
+  "provenance": {
+    "sourceFile": "gra/graNumeri.rtf"
+  }
+}

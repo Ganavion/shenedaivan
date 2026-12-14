@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "id": "art_4f3c5a082297457ea90a786c922600d2",
+  "slug": "gra-verbi",
+  "group": "grammatica",
+  "title": {
+    "it": {
+      "text": "Verbi",
+      "status": "reviewed"
+    }
+  },
+  "body": {
+    "it": {
+      "text": "I verbi\nEsiste una sola coniugazione in -ais\nais è sempre accentato, e per questo non è necessario scrivere l’accento\nes fare - fais\n\ntempi composti\nsi coniugano tutti con l’ausiliare hais\nes\nshay - voglio\nhay shàr - ho voluto\nhèan shàr - avrei voluto\nhay vàr - sono andato\n\nla negazione si forma con èn\nes\nèn vay - non vado\n\nesiste una forma alternativa in -azan che si può usare come verbo sostantivato\nes\nsevazan a fazan - il dire e il fare\n\npassivo\nsi aggiunge -em-\nes\nshanay - amo\nshanemay - sono amato\n\ngerundio\naggiunge -ur\nes\nfaisur - facendo\nhaisur fàr - avendo fatto\n\nforma in -atan\nes\nvatan - ad andare, per andare, di andare\n\nin shenedaivan esiste una forma di participio futuro in -iusan\nes\nfiusan - colui che farà\n\nparticipio presente\n-er\n-erian\nes\ntoner - lo scrivente\ntonerian - lo scrittore\n(la forma in -er indica chi agisce in quel momento,\nquella in -erian indica qualcuno che lo fa per professione, o con grande abilità, o stabilmente)\n\ni verbi che finiscono in -rais tendono ad evitare -rer sostituendolo con la forma in -ras (senza indicazione di genere), -res (per il femminile), -ris (per il maschile)\nes\nverais - credere\nveras - chi crede\nveres - colei che crede\nveris - colui che crede\nveresian - credente (senza indicazione di genere)\nnon è comunque errore usare la forma “verer”\n\nparticipio passato\n-àr\n(ha valore attivo)\n-emàr\n(ha valore passivo)\nes\nlupàr - (che ha) ucciso\nlupemàr - (che è stato) ucciso\nsenàr - che ha visto\nsenemàr - che è stato visto\n\npresente\nes:\nvay - vado\nvàl - vai\nvu - va\nvaune - andiamo\nvèl - andate\nvey - vanno\n\npresente progressivo\nes:\nvun say - sto andando\nvun sàl - stai andando\nvun su - sta andando\nvun sàune - stiamo andando\nvun sèl - state andando\nvun sey - stanno andando\n\nimperfetto\nes:\nseva - ero\nseves - eri\nsevin - era\nsevahan - eravamo\nsevies - eravate\nsevon - erano\n\ni verbi in -vais tendono a sostituire le “v” con delle “y”\n(si possono comunque usare le forme in “v”)\nvèya - andavo\nvèyes - andavi\nvèyen - andava\nvùyan - andavamo\nvèvies - andavate\nvèyon - andavano\n\npassato remoto\nes:\nfuy - feci\nfuès - facesti\nfus - fece\nfùhus - facemmo\nfùis - faceste\nfùvon - fecero\nper i verbi in —vais:\nvuyon - andarono\n\nfuturo\nes:\nsuàr - sarò\nsèr - sarai\nsiùs - sarà\nsiàr - saremo\nsiès - sarete\nsauni (sòr) - saranno\n\ndajeran\nes:\nsèan - sarei\nsìan - saresti\nsùn - sarebbe\nsèun - saremmo\nsèin - sareste\nseren - sarebbero\nper i verbi in -rais\nvereyen - crederebbero\n\ncongiuntivo (facoltativo)\nseànna - che io sia\nsiànna - che tu sia\nsuìnna - che sia\nseùnna - che siamo\nseìnna - che siate\nseyenna - che siino\n\nimperativo\nes:\nvean sho - vado!\nvì_vihi - va! -- tomì - prendi -- ferì - porta\nvu sho - vada\nvaune sho - andiamo\nvè_vehe - andate! -- tomè - prendete -- ferè - portate\nvey sho - vadano\n\nimperativo negativo\nen vì des - non andare via\nen vè des - non andate via\nnota:\n\"en vazan des\", \"en vais des\" NON hanno valore imperativo\nè sbagliato usarli come imperativo negativo\n\ndais - dovere\nes:\nvun day - devo andare\nvun dàl - devi andare\nvun du - deve andare\nvun dàune - dobbiamo andare\nvun dèl - dovete andare\nvun dey - devono andare\n\npais - potere\nes:\nvun pay - posso andare\nvun pàl - puoi andare\nvun pu - può andare\nvun pàune - possiamo andare\nvun pèl - potete andare\nvun pey - possono andare\n\nanalogamente per altri verbi come\nshais - volere\nkais - iniziare\ntudais - sapere\nchais - stare per\njais - potere (nel senso di permesso)",
+      "status": "reviewed"
+    }
+  },
+  "status": "reviewed",
+  "review": {
+    "flag": "clear",
+    "note": null,
+    "lastReviewedAt": null
+  },
+  "timestamps": {
+    "createdAt": null,
+    "updatedAt": null
+  },
+  "provenance": {
+    "sourceFile": "gra/graVerbi.rtf"
+  }
+}

@@ -1,0 +1,5 @@
+[
+  { "id": "domain.geography", "labels": { "it": "Geografico", "en": "Geographical", "de": "Geografisch", "es": "Geográfico", "ru": "Географический", "ar": "جغرافي", "ja": "地理" } },
+  { "id": "register.vulgar", "labels": { "it": "Volgare", "en": "Vulgar", "de": "Vulgär", "es": "Vulgar", "ru": "Вульгарное", "ar": "بذيء", "ja": "俗語・卑語" } },
+  { "id": "legacy.alt", "labels": { "it": "Etichetta legacy da chiarire", "en": "Legacy label to clarify", "de": "Alte Kennzeichnung zu klären", "es": "Etiqueta antigua por aclarar", "ru": "Старая метка для проверки", "ar": "وسم قديم يحتاج إلى توضيح", "ja": "要確認の旧ラベル" } }
+]
