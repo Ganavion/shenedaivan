@@ -2,330 +2,169 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 
-type Section = "vocabulary" | "phrases" | "articles";
-type Entry = {
-  id: string;
-  sh: string;
-  it: string;
-  en: string;
-  pinji: string;
-  source: string;
-  falsevion?: string;
-  grammarTypes?: string[];
-  faukon?: number[];
-};
-type ArticleMeta = { slug: string; title: string; group: string; source: string; file: string };
-type ArticleData = { index: ArticleMeta[]; articles: Record<string, string> };
+type Section = "vocabulary" | "phrases" | "articles" | "review";
+type Localized = Record<string, { text: string | null; status: "draft" | "reviewed" | "missing" }>;
+type Sense = { id: string; categories: string[]; labels: string[]; translations: Localized; examples: unknown[]; notes: Localized; legacyNotes?: string; references: { type: "phrase"; targetId: string | null; legacyNumber?: number }[]; legacyCategoryCodes?: string[] };
+type Entry = { schemaVersion: 2; id: string; legacyId: string; lemma?: { languageId: "shenedaivan"; text: string }; variants?: { id: string; text: string; kind: string }[]; senses?: Sense[]; shenedaivan?: string; pronunciation?: string | null; translations?: Localized; status: "draft" | "reviewed"; review: { flag: "clear" | "needs_review"; note: string | null; lastReviewedAt: string | null }; timestamps: { createdAt: string | null; updatedAt: string | null }; provenance: Record<string, string> };
+type Article = Entry & { slug: string; group: string; title: Localized; body: Localized; file: string };
 type FileEntries = Record<string, Entry[]>;
+type ArticleData = { index: { schemaVersion: number; entries: Omit<Article, "body">[] }; articles: Record<string, Article> };
 type SectionData = FileEntries | ArticleData;
 
-const sectionDetails: Record<Section, { label: string; eyebrow: string; title: string; description: string }> = {
-  vocabulary: { label: "Vocabolario", eyebrow: "LESSICO", title: "Le parole", description: "Cerca una voce e aggiorna lemma, traduzioni e note." },
-  phrases: { label: "Frasi", eyebrow: "FAUKA", title: "Le espressioni", description: "Rivedi le frasi e le loro traduzioni." },
-  articles: { label: "Grammatica", eyebrow: "GRAMMATICA", title: "Regole e racconti", description: "Modifica i capitoli in Markdown e i relativi titoli." },
+const locales = ["it", "en", "de", "es", "ru", "ar", "ja"];
+const categories = ["noun", "adjective", "adverb", "verb", "pronoun", "conjunction", "preposition", "article", "proper_noun", "numeral", "interjection"];
+const labels: Record<string, string> = { noun: "Sostantivo", adjective: "Aggettivo", adverb: "Avverbio", verb: "Verbo", pronoun: "Pronome", conjunction: "Congiunzione", preposition: "Preposizione", article: "Articolo", proper_noun: "Nome proprio", numeral: "Numerale", interjection: "Interiezione" };
+const details: Record<Section, { label: string; title: string; description: string }> = {
+  vocabulary: { label: "Vocabolario", title: "Le parole", description: "Modifica le voci e le traduzioni in tutte le lingue." },
+  phrases: { label: "Frasi", title: "Le espressioni", description: "Rivedi le frasi Faukon e le loro traduzioni." },
+  articles: { label: "Grammatica", title: "Regole e testi", description: "Modifica titoli e contenuti localizzati." },
+  review: { label: "Da controllare", title: "Coda di revisione", description: "Voci segnalate per una verifica editoriale." },
 };
 
-function normalize(value: string) {
-  return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("it").trim();
-}
-
-function relevance(entry: Entry, query: string) {
-  const q = normalize(query);
-  if (!q) return 0;
-  const fields = [entry.sh, entry.falsevion ?? "", entry.it, entry.en, entry.pinji].map(normalize);
-  if (fields[0] === q) return 0;
-  if (fields[1] === q) return 1;
-  if (fields[2] === q) return 2;
-  if (fields[3] === q) return 3;
-  if (fields[0].startsWith(q)) return 4;
-  if (fields[1].startsWith(q)) return 5;
-  if (fields[2].startsWith(q) || fields[3].startsWith(q)) return 6;
-  const wordStart = fields.some((field) => field.split(/[^\p{L}\p{N}]+/u).some((word) => word.startsWith(q)));
-  if (wordStart) return 7;
-  const contains = fields.findIndex((field) => field.includes(q));
-  return contains < 0 ? 99 : 8 + contains;
-}
-
-function isFileEntries(value: SectionData | undefined): value is FileEntries {
-  return Boolean(value && !Array.isArray((value as ArticleData).index));
-}
-
-function entriesFrom(data: FileEntries | undefined): { path: string; entry: Entry }[] {
-  if (!data) return [];
-  return Object.entries(data).flatMap(([path, entries]) => entries.map((entry) => ({ path, entry })));
-}
-
-function nextId(entries: Entry[], source: string) {
-  const last = entries.filter((entry) => entry.source === source).reduce((max, entry) => {
-    const number = Number(entry.id.match(/-(\d+)$/)?.[1] ?? -1);
-    return Number.isFinite(number) ? Math.max(max, number) : max;
-  }, -1);
-  return `${source}-${String(last + 1).padStart(5, "0")}`;
-}
-
-function fileSource(path: string) {
-  return path.split("/").at(-1)?.replace(/\.json$/, "") ?? "daivanA";
-}
-
-function changedFiles(section: Section, current: SectionData, original: SectionData): { path: string; content: string }[] {
+function isArticles(value: SectionData | undefined): value is ArticleData { return Boolean(value && "index" in value); }
+function text(value: Localized | undefined, locale: string) { return value?.[locale]?.text ?? ""; }
+function stamp(entry: Entry): Entry { return { ...entry, timestamps: { ...entry.timestamps, updatedAt: new Date().toISOString() } }; }
+function changedFiles(section: Exclude<Section, "review">, current: SectionData, original: SectionData) {
   if (section !== "articles") {
-    const now = current as FileEntries;
-    const before = original as FileEntries;
-    return Object.entries(now)
-      .filter(([path, value]) => JSON.stringify(value) !== JSON.stringify(before[path]))
-      .map(([path, value]) => ({ path, content: `${JSON.stringify(value, null, 2)}\n` }));
+    const now = current as FileEntries; const before = original as FileEntries;
+    return Object.entries(now).filter(([path, value]) => JSON.stringify(value) !== JSON.stringify(before[path])).map(([path, value]) => ({ path, content: `${JSON.stringify(value, null, 2)}\n` }));
   }
-  const now = current as ArticleData;
-  const before = original as ArticleData;
-  const result = JSON.stringify(now.index) !== JSON.stringify(before.index)
-    ? [{ path: "content/articles/index.json", content: `${JSON.stringify(now.index, null, 2)}\n` }]
-    : [];
-  for (const [path, content] of Object.entries(now.articles)) {
-    if (content !== before.articles[path]) result.push({ path, content });
-  }
-  return result;
+  const now = current as ArticleData; const before = original as ArticleData; const files: { path: string; content: string }[] = [];
+  if (JSON.stringify(now.index) !== JSON.stringify(before.index)) files.push({ path: "content/articles/index.json", content: `${JSON.stringify(now.index, null, 2)}\n` });
+  for (const [file, article] of Object.entries(now.articles)) if (JSON.stringify(article) !== JSON.stringify(before.articles[file])) files.push({ path: `content/articles/${file}`, content: `${JSON.stringify(article, null, 2)}\n` });
+  return files;
 }
+function flatten(data: SectionData | undefined) { return data && !isArticles(data) ? Object.entries(data).flatMap(([path, entries]) => entries.map((entry) => ({ path, entry }))) : []; }
 
 export default function AdminWorkspace() {
   const [section, setSection] = useState<Section>("vocabulary");
-  const [drafts, setDrafts] = useState<Partial<Record<Section, SectionData>>>({});
-  const [originals, setOriginals] = useState<Partial<Record<Section, SectionData>>>({});
-  const [loading, setLoading] = useState(false);
-  const [message, setMessage] = useState("");
-  const [search, setSearch] = useState("");
-  const [selectedId, setSelectedId] = useState("");
-  const [selectedArticle, setSelectedArticle] = useState("");
-  const [notice, setNotice] = useState("");
-  const [busy, setBusy] = useState(false);
-  const [showPublish, setShowPublish] = useState(false);
-  const loaded = useRef<Record<Section, boolean>>({ vocabulary: false, phrases: false, articles: false });
+  const [drafts, setDrafts] = useState<Partial<Record<Exclude<Section, "review">, SectionData>>>({});
+  const [originals, setOriginals] = useState<Partial<Record<Exclude<Section, "review">, SectionData>>>({});
+  const [selectedId, setSelectedId] = useState(""); const [selectedArticle, setSelectedArticle] = useState("");
+  const [query, setQuery] = useState(""); const [sort, setSort] = useState("lemma"); const [locale, setLocale] = useState("it");
+  const [phraseQuery, setPhraseQuery] = useState(""); const [phraseOptions, setPhraseOptions] = useState<Entry[]>([]);
+  const [notice, setNotice] = useState(""); const [busy, setBusy] = useState(false); const [commitMessage, setCommitMessage] = useState(""); const loaded = useRef(new Set<string>());
+  const dataSection = section === "review" ? "vocabulary" : section;
 
-  async function load(target: Section, force = false) {
-    if (loaded.current[target] && !force) return;
-    setLoading(true);
-    setNotice("");
+  async function load(target: Exclude<Section, "review">, force = false) {
+    if (loaded.current.has(target) && !force) return;
+    setNotice("Caricamento…");
     try {
       const response = await fetch(`/api/content?section=${target}`, { cache: "no-store" });
       const data = await response.json() as SectionData & { error?: string };
       if (!response.ok) throw new Error(data.error ?? "Caricamento non riuscito.");
-      setDrafts((value) => ({ ...value, [target]: data }));
-      setOriginals((value) => ({ ...value, [target]: structuredClone(data) }));
-      loaded.current[target] = true;
-      if (target === "articles") {
-        const articles = data as ArticleData;
-        setSelectedArticle(articles.index[0]?.slug ?? "");
-      } else {
-        const files = data as FileEntries;
-        setSelectedId(Object.values(files)[0]?.[0]?.id ?? "");
-      }
-    } catch (error) {
-      setNotice(error instanceof Error ? error.message : "Caricamento non riuscito.");
-    } finally {
-      setLoading(false);
-    }
+      setDrafts((value) => ({ ...value, [target]: data })); setOriginals((value) => ({ ...value, [target]: structuredClone(data) })); loaded.current.add(target);
+      if (target === "articles" && isArticles(data)) setSelectedArticle(data.index.entries[0]?.slug ?? "");
+      else if (!isArticles(data)) setSelectedId(Object.values(data as FileEntries)[0]?.[0]?.id ?? "");
+      setNotice("");
+    } catch (error) { setNotice(error instanceof Error ? error.message : "Caricamento non riuscito."); }
   }
+  useEffect(() => { void load(dataSection); }, [dataSection]);
+  useEffect(() => {
+    let active = true;
+    fetch("/api/content?section=phrases", { cache: "no-store" }).then((response) => response.json()).then((value: FileEntries) => {
+      if (active) setPhraseOptions(Object.values(value).flat() as Entry[]);
+    }).catch(() => undefined);
+    return () => { active = false; };
+  }, []);
 
-  useEffect(() => { void load(section); }, [section]);
+  const current = drafts[dataSection]; const entries = useMemo(() => flatten(current), [current]);
+  const filtered = useMemo(() => entries.filter(({ entry }) => section !== "review" || entry.review.flag === "needs_review")
+    .filter(({ entry }) => { const searchable = isArticles(current) ? "" : `${entry.lemma?.text ?? entry.shenedaivan ?? ""} ${entry.legacyId} ${entry.senses?.map((sense) => [sense.translations.it?.text, sense.translations.en?.text, sense.legacyNotes].join(" ")).join(" ") ?? Object.values(entry.translations ?? {}).map((v) => v?.text).join(" ")}`; return !query || searchable.toLocaleLowerCase().includes(query.toLocaleLowerCase()); })
+    .sort((a, b) => sort === "created" ? (b.entry.timestamps.createdAt ?? "").localeCompare(a.entry.timestamps.createdAt ?? "") : sort === "updated" ? (b.entry.timestamps.updatedAt ?? "").localeCompare(a.entry.timestamps.updatedAt ?? "") : (a.entry.lemma?.text ?? a.entry.shenedaivan ?? "").localeCompare(b.entry.lemma?.text ?? b.entry.shenedaivan ?? "", "it")), [entries, section, query, sort, current]);
+  const active = entries.find((item) => item.entry.id === selectedId); const articles = isArticles(current) ? current : undefined; const article = articles?.articles[`${selectedArticle}.json`];
+  const dirty = !drafts[dataSection] || !originals[dataSection] ? [] : changedFiles(dataSection, drafts[dataSection]!, originals[dataSection]!);
 
-  const entries = useMemo(() => isFileEntries(drafts[section]) ? entriesFrom(drafts[section] as FileEntries) : [], [drafts, section]);
-  const filteredEntries = useMemo(() => {
-    const query = normalize(search);
-    return entries
-      .map((item) => ({ ...item, rank: relevance(item.entry, query) }))
-      .filter((item) => item.rank < 99)
-      .sort((a, b) => a.rank - b.rank || a.entry.sh.localeCompare(b.entry.sh, "it"))
-      .slice(0, 100);
-  }, [entries, search]);
-  const currentEntry = entries.find(({ entry }) => entry.id === selectedId);
-  const articleData = drafts.articles as ArticleData | undefined;
-  const activeArticle = articleData?.index.find((article) => article.slug === selectedArticle);
-  const dirty = drafts[section] && originals[section] ? changedFiles(section, drafts[section]!, originals[section]!) : [];
-  const totalWords = entries.length;
-
-  function updateEntry(path: string, id: string, patch: Partial<Entry>) {
-    setDrafts((value) => {
-      const files = value[section] as FileEntries;
-      return { ...value, [section]: { ...files, [path]: files[path].map((entry) => entry.id === id ? { ...entry, ...patch } : entry) } };
-    });
+  function updateEntry(path: string, entry: Entry, edit: (copy: Entry) => Entry) {
+    setDrafts((value) => { const files = value[dataSection] as FileEntries; return { ...value, [dataSection]: { ...files, [path]: files[path].map((item) => item.id === entry.id ? stamp(edit(structuredClone(item))) : item) } }; });
   }
-
+  function updateSense(path: string, entry: Entry, edit: (sense: Sense) => Sense) { updateEntry(path, entry, (copy) => ({ ...copy, senses: (copy.senses ?? []).map((sense, index) => index ? sense : edit(sense)) })); }
   function addEntry() {
-    if (!isFileEntries(drafts[section])) return;
-    const files = drafts[section] as FileEntries;
-    const first = search.trim().slice(0, 1).toLocaleUpperCase("it");
-    const targetPath = Object.keys(files).find((path) => files[path].some((entry) => entry.sh.trim().charAt(0).toLocaleUpperCase("it") === first))
-      ?? Object.keys(files).find((path) => path.endsWith("daivanA.json") || path.endsWith("faukonA.json"))
-      ?? Object.keys(files)[0];
-    if (!targetPath) return;
-    const source = fileSource(targetPath);
-    const fileEntries = Object.values(files).flat();
-    const isVocabulary = section === "vocabulary";
-    const entry: Entry = {
-      id: nextId(fileEntries, source), sh: search.trim(), it: "", en: "", pinji: "", source,
-      ...(isVocabulary ? { falsevion: "", grammarTypes: [], faukon: [] } : {}),
-    };
-    setDrafts((value) => ({ ...value, [section]: { ...files, [targetPath]: [...files[targetPath], entry] } }));
-    setSelectedId(entry.id);
-    setSearch("");
-    setNotice("Nuova scheda creata. Completa i campi e poi pubblica.");
+    const files = current as FileEntries; if (!files || isArticles(current)) return;
+    const path = section === "phrases" ? Object.keys(files)[0] : Object.keys(files).find((name) => name.includes("daivanA")) ?? Object.keys(files)[0]; if (!path) return;
+    const now = new Date().toISOString(); const id = `${section === "phrases" ? "phr" : "lex"}_${crypto.randomUUID().replaceAll("-", "")}`;
+    const entry: Entry = { schemaVersion: 2, id, legacyId: id, ...(section === "phrases" ? { shenedaivan: "" } : { lemma: { languageId: "shenedaivan", text: "" }, variants: [], senses: [{ id: `sense_${crypto.randomUUID().replaceAll("-", "")}`, categories: [], labels: [], translations: {}, examples: [], notes: {}, references: [] }] }), translations: {}, status: "draft", review: { flag: "clear", note: null, lastReviewedAt: null }, timestamps: { createdAt: now, updatedAt: now }, provenance: { sourceFile: "backoffice", sourceRecordId: id } };
+    setDrafts((value) => ({ ...value, [dataSection]: { ...files, [path]: [...files[path], entry] } })); setSelectedId(id); setNotice("Nuova voce in bozza: completa i dati e imposta lo stato su Revisionata quando pronta.");
   }
-
-  function updateArticle(field: "title" | "group" | "content", value: string) {
-    if (!articleData || !activeArticle) return;
-    if (field === "content") {
-      const path = `content/articles/${activeArticle.file}`;
-      setDrafts((current) => ({ ...current, articles: { ...articleData, articles: { ...articleData.articles, [path]: value } } }));
-      return;
-    }
-    setDrafts((current) => ({
-      ...current,
-      articles: {
-        ...articleData,
-        index: articleData.index.map((article) => article.slug === activeArticle.slug ? { ...article, [field]: value } : article),
-      },
-    }));
+  function setLocalized(target: Entry, path: string, field: "translations" | "title" | "body", language: string, value: string) {
+    if (field === "title" || field === "body") {
+      if (!articles || !article) return;
+      const updated = { ...article, [field]: { ...article[field], [language]: { text: value || null, status: value ? "reviewed" : "missing" } }, timestamps: { ...article.timestamps, updatedAt: new Date().toISOString() } };
+      const { body, ...meta } = updated;
+      const index = field === "title" ? { ...articles.index, entries: articles.index.entries.map((item) => item.id === article.id ? meta : item) } : articles.index;
+      setDrafts((state) => ({ ...state, articles: { ...articles, index, articles: { ...articles.articles, [`${selectedArticle}.json`]: updated } } }));
+    } else updateEntry(path, target, (copy) => copy.senses?.length ? ({ ...copy, senses: copy.senses.map((sense, index) => index ? sense : ({ ...sense, translations: { ...sense.translations, [language]: { text: value || null, status: value ? "reviewed" : "missing" } } })) }) : ({ ...copy, translations: { ...copy.translations, [language]: { text: value || null, status: value ? "reviewed" : "missing" } } }));
   }
-
+  function updateArticleMeta(field: "status" | "group", value: string) {
+    if (!articles || !article) return;
+    const updated = { ...article, [field]: value, timestamps: { ...article.timestamps, updatedAt: new Date().toISOString() } };
+    const { body, ...meta } = updated;
+    const index = { ...articles.index, entries: articles.index.entries.map((item) => item.id === article.id ? meta : item) };
+    setDrafts((state) => ({ ...state, articles: { ...articles, index, articles: { ...articles.articles, [`${selectedArticle}.json`]: updated } } }));
+  }
   async function publish() {
-    if (!dirty?.length) return;
-    setBusy(true);
-    setNotice("");
-    try {
-      const response = await fetch("/api/publish", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ files: dirty, message: message.trim() || `Aggiorna ${sectionDetails[section].label.toLowerCase()} dal backoffice` }),
-      });
-      const result = await response.json() as { error?: string; url?: string; sha?: string; files?: string[] };
-      if (!response.ok) throw new Error(result.error ?? "Pubblicazione non riuscita.");
-      setOriginals((value) => ({ ...value, [section]: structuredClone(drafts[section]!) }));
-      setNotice(`Commit ${result.sha?.slice(0, 7)} creato. GitHub Pages avvierà il nuovo deploy.`);
-      setMessage("");
-      setShowPublish(false);
-    } catch (error) {
-      setNotice(error instanceof Error ? error.message : "Pubblicazione non riuscita.");
-    } finally {
-      setBusy(false);
-    }
+    if (!dirty.length) return; setBusy(true); setNotice("");
+    try { const response = await fetch("/api/publish", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ files: dirty, message: commitMessage || `Aggiorna ${details[section].label.toLowerCase()} dal backoffice` }) }); const result = await response.json(); if (!response.ok) throw new Error(result.error ?? "Pubblicazione non riuscita."); setOriginals((value) => ({ ...value, [dataSection]: structuredClone(drafts[dataSection]!) })); setNotice(`Commit ${result.sha.slice(0, 7)} creato.`); setCommitMessage(""); }
+    catch (error) { setNotice(error instanceof Error ? error.message : "Pubblicazione non riuscita."); } finally { setBusy(false); }
   }
-
-  const detail = sectionDetails[section];
-
-  return (
-    <main className="admin-shell">
-      <aside className="admin-rail">
-        <a className="admin-brand" href="/" aria-label="Shenedaivan backoffice">
-          <span className="admin-mark">✳</span>
-          <span><strong>Shenedaivan</strong><small>AREA PRIVATA</small></span>
-        </a>
-        <div className="rail-label">CONTENUTI</div>
-        <nav className="admin-nav" aria-label="Sezioni del backoffice">
-          {(Object.keys(sectionDetails) as Section[]).map((key, index) => (
-            <button key={key} className={section === key ? "active" : ""} onClick={() => { setSection(key); setSearch(""); setNotice(""); }}>
-              <span className="nav-number">0{index + 1}</span>{sectionDetails[key].label}
-            </button>
-          ))}
-        </nav>
-        <div className="rail-note"><span className="status-dot" />
-          <div><strong>Versionato con Git</strong><small>Ogni pubblicazione crea un commit reversibile.</small></div>
-        </div>
-        <a className="public-link" href="https://ganavion.github.io/shenedaivan/" target="_blank" rel="noreferrer">Apri il sito pubblico <span>↗</span></a>
+  const activeSense = active?.entry.senses?.[0]; const head = active?.entry;
+  const contentPanel = section === "articles" ? (
+    <div className="article-layout">
+      <aside className="record-panel article-list">
+        {articles?.index.entries.map((item) => <button key={item.id} className={`record-row ${selectedArticle === item.slug ? "selected" : ""}`} onClick={() => setSelectedArticle(item.slug)}><strong>{text(item.title, locale) || item.slug}</strong><span>{item.status} · {item.group}</span></button>)}
       </aside>
-
-      <section className="admin-main">
-        <header className="admin-topbar">
-          <div className="crumbs"><span>Backoffice</span><i>/</i><strong>{detail.label}</strong></div>
-          <div className="top-status"><span className="status-dot" />Accesso protetto da Vercel</div>
-        </header>
-
-        <div className="admin-content">
-          <div className="page-heading">
-            <div><p className="admin-eyebrow">{detail.eyebrow} <span>·</span> EDITOR</p><h1>{detail.title}<span>.</span></h1><p>{detail.description}</p></div>
-            <div className="content-count"><strong>{section === "articles" ? articleData?.index.length ?? "—" : totalWords.toLocaleString("it-IT")}</strong><span>{section === "vocabulary" ? "voci" : section === "phrases" ? "frasi" : "capitoli"}</span></div>
-          </div>
-
-          {notice && <div className={notice.startsWith("Commit") ? "notice success" : "notice"} role="status">{notice}</div>}
-
-          {section !== "articles" ? (
-            <div className="editor-layout">
-              <aside className="record-panel">
-                <div className="record-tools">
-                  <label className="record-search"><span>⌕</span><input value={search} onChange={(event) => setSearch(event.target.value)} placeholder={section === "vocabulary" ? "Cerca una parola…" : "Cerca una frase…"} /></label>
-                  <button className="add-button" onClick={addEntry} disabled={!drafts[section]}>＋ <span>Nuovo</span></button>
-                </div>
-                <div className="record-list" aria-label="Risultati">
-                  {loading && <p className="empty-state">Caricamento dei dati…</p>}
-                  {!loading && notice.includes("collegamento GitHub") && <button className="retry-button" onClick={() => void load(section, true)}>Riprova il collegamento</button>}
-                  {!loading && !notice.includes("collegamento GitHub") && filteredEntries.map(({ path, entry }) => (
-                    <button className={`record-row ${selectedId === entry.id ? "selected" : ""}`} key={entry.id} onClick={() => setSelectedId(entry.id)}>
-                      <strong>{entry.sh || "Nuova voce senza lemma"}</strong><span>{entry.it || entry.en || "Da completare"}</span>
-                      <small>{path.split("/").at(-1)?.replace(".json", "")}</small>
-                    </button>
-                  ))}
-                  {!loading && drafts[section] && filteredEntries.length === 0 && <p className="empty-state">Nessun risultato. Prova con un’altra parola.</p>}
-                </div>
-                <div className="list-footer">{filteredEntries.length}{search ? " risultati" : " voci mostrate"}{filteredEntries.length === 100 && " · restringi la ricerca"}</div>
-              </aside>
-
-              <section className="detail-panel">
-                {loading ? <div className="editor-empty"><span>✳</span><p>Preparo il tuo spazio di lavoro…</p></div> : currentEntry ? (
-                  <>
-                    <div className="detail-heading"><div><p className="detail-kicker">{section === "vocabulary" ? "VOCE LESSICALE" : "ESPRESSIONE FAUKA"}</p><h2>{currentEntry.entry.sh || "Nuova scheda"}</h2></div><code>{currentEntry.entry.id}</code></div>
-                    <div className="form-grid">
-                      <label className="field wide"><span>{section === "vocabulary" ? "Lemma Shenedaivan" : "Frase Shenedaivan"}</span><input value={currentEntry.entry.sh} onChange={(event) => updateEntry(currentEntry.path, currentEntry.entry.id, { sh: event.target.value })} /></label>
-                      {section === "vocabulary" && <label className="field"><span>Variante</span><input value={currentEntry.entry.falsevion ?? ""} onChange={(event) => updateEntry(currentEntry.path, currentEntry.entry.id, { falsevion: event.target.value })} /></label>}
-                      <label className="field"><span>Traduzione italiana</span><input value={currentEntry.entry.it} onChange={(event) => updateEntry(currentEntry.path, currentEntry.entry.id, { it: event.target.value })} /></label>
-                      <label className="field"><span>Traduzione inglese</span><input value={currentEntry.entry.en} onChange={(event) => updateEntry(currentEntry.path, currentEntry.entry.id, { en: event.target.value })} /></label>
-                      {section === "vocabulary" && <label className="field"><span>Categoria grammaticale</span><input value={(currentEntry.entry.grammarTypes ?? []).join(", ")} onChange={(event) => updateEntry(currentEntry.path, currentEntry.entry.id, { grammarTypes: event.target.value.split(",").map((part) => part.trim()).filter(Boolean) })} placeholder="es. sos, con" /></label>}
-                      {section === "vocabulary" && <label className="field"><span>Riferimenti Faukon</span><input value={(currentEntry.entry.faukon ?? []).join(", ")} onChange={(event) => updateEntry(currentEntry.path, currentEntry.entry.id, { faukon: event.target.value.split(",").map((part) => part.trim()).filter(Boolean).map(Number).filter(Number.isInteger) })} placeholder="numeri separati da virgola" /></label>}
-                      <label className="field wide"><span>Note ed esempio</span><textarea rows={5} value={currentEntry.entry.pinji} onChange={(event) => updateEntry(currentEntry.path, currentEntry.entry.id, { pinji: event.target.value })} /></label>
-                    </div>
-                    <div className="record-meta"><span>File</span><code>{currentEntry.path}</code><span>Identificativo gestito automaticamente</span></div>
-                  </>
-                ) : <div className="editor-empty"><span>✳</span><p>{notice.includes("collegamento GitHub") ? "Collega GitHub per caricare le voci." : "Seleziona una voce o creane una nuova."}</p></div>}
-              </section>
-            </div>
-          ) : (
-            <div className="article-layout">
-              <aside className="record-panel article-list">
-                <div className="article-list-head"><strong>INDICE</strong><span>{articleData?.index.length ?? 0}</span></div>
-                {loading && <p className="empty-state">Caricamento degli articoli…</p>}
-                {articleData?.index.map((article) => <button key={article.slug} className={`record-row ${selectedArticle === article.slug ? "selected" : ""}`} onClick={() => setSelectedArticle(article.slug)}><strong>{article.title}</strong><span>{article.group}</span><small>{article.file}</small></button>)}
-              </aside>
-              <section className="detail-panel article-detail">
-                {loading ? <div className="editor-empty"><span>✳</span><p>Preparo i capitoli…</p></div> : activeArticle && articleData ? <>
-                  <div className="detail-heading"><div><p className="detail-kicker">CAPITOLO MARKDOWN</p><h2>{activeArticle.title}</h2></div><code>{activeArticle.slug}</code></div>
-                  <div className="form-grid article-meta-fields">
-                    <label className="field"><span>Titolo</span><input value={activeArticle.title} onChange={(event) => updateArticle("title", event.target.value)} /></label>
-                    <label className="field"><span>Sezione</span><select value={activeArticle.group} onChange={(event) => updateArticle("group", event.target.value)}><option value="grammatica">Grammatica</option><option value="approfondimenti">Approfondimenti</option><option value="racconti">Racconti</option></select></label>
-                  </div>
-                  <label className="field markdown-field"><span>Contenuto <small>Markdown</small></span><textarea spellCheck={false} value={articleData.articles[`content/articles/${activeArticle.file}`] ?? ""} onChange={(event) => updateArticle("content", event.target.value)} /></label>
-                  <div className="record-meta"><span>File</span><code>content/articles/{activeArticle.file}</code><span>Slug invariato per conservare i collegamenti pubblici</span></div>
-                </> : <div className="editor-empty"><span>✳</span><p>Collega GitHub per caricare i capitoli.</p></div>}
-              </section>
-            </div>
-          )}
-
-          <footer className="publish-bar">
-            <div className="publish-info"><span className={`draft-indicator ${dirty?.length ? "unsaved" : ""}`} />
-              <div><strong>{dirty?.length ? `${dirty.length} file con modifiche` : "Tutto salvato"}</strong><small>{dirty?.length ? "Le modifiche restano in bozza fino alla pubblicazione." : "Le modifiche pubblicate diventano commit Git."}</small></div>
-            </div>
-            <button className="publish-button" disabled={!dirty?.length || busy} onClick={() => setShowPublish(true)}><span>Pubblica</span><b>↗</b></button>
-          </footer>
+      {article && <section className="detail-panel article-detail">
+        <div className="detail-heading"><div><p className="detail-kicker">CAPITOLO</p><h2>{text(article.title, locale) || article.slug}</h2></div><code>{article.id}</code></div>
+        <div className="form-grid">
+          <label className="field"><span>Stato</span><select value={article.status} onChange={(event) => updateArticleMeta("status", event.target.value)}><option value="draft">Bozza</option><option value="reviewed">Revisionata</option></select></label>
+          <label className="field"><span>Gruppo</span><select value={article.group} onChange={(event) => updateArticleMeta("group", event.target.value)}><option value="grammatica">Grammatica</option><option value="approfondimenti">Approfondimenti</option><option value="racconti">Racconti</option></select></label>
         </div>
+        {locales.map((language) => <div className="form-grid" key={language}>
+          <label className="field"><span>Titolo · {language}</span><input value={text(article.title, language)} onChange={(event) => setLocalized(article, "", "title", language, event.target.value)} /></label>
+          <label className="field wide"><span>Contenuto · {language}</span><textarea rows={8} value={text(article.body, language)} onChange={(event) => setLocalized(article, "", "body", language, event.target.value)} /></label>
+        </div>)}
+      </section>}
+    </div>
+  ) : (
+    <div className="editor-layout">
+      <aside className="record-panel">
+        <div className="record-tools">
+          <label className="record-search"><span>⌕</span><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Cerca…" /></label>
+          <select value={sort} onChange={(event) => setSort(event.target.value)} aria-label="Ordina voci"><option value="lemma">Lemma</option><option value="created">Creazione</option><option value="updated">Ultima modifica</option></select>
+          {section !== "review" && <button className="add-button" onClick={addEntry}>＋ Nuovo</button>}
+        </div>
+        <div className="record-list">{filtered.map(({ path, entry }) => <button key={entry.id} className={`record-row ${selectedId === entry.id ? "selected" : ""}`} onClick={() => setSelectedId(entry.id)}><strong>{entry.lemma?.text || entry.shenedaivan || "Nuova voce"}</strong><span>{entry.senses ? text(entry.senses[0]?.translations, "it") || text(entry.senses[0]?.translations, "en") : text(entry.translations, "it") || text(entry.translations, "en")}</span><small>{entry.status}{entry.review.flag === "needs_review" ? " · DA CONTROLLARE" : ""} · {path.split("/").at(-1)}</small></button>)}</div>
+      </aside>
+      <section className="detail-panel">
+        {head ? <>
+          <div className="detail-heading"><div><p className="detail-kicker">{section === "phrases" ? "FAUKON" : "VOCE LESSICALE"}</p><h2>{head.lemma?.text || head.shenedaivan || "Nuova voce"}</h2></div><code>{head.id}</code></div>
+          <div className="form-grid">
+            <label className="field wide"><span>{section === "phrases" ? "Frase Shenedaivan" : "Lemma Shenedaivan"}</span><input value={head.lemma?.text ?? head.shenedaivan ?? ""} onChange={(event) => updateEntry(active!.path, head, (copy) => copy.lemma ? { ...copy, lemma: { ...copy.lemma, text: event.target.value } } : { ...copy, shenedaivan: event.target.value })} /></label>
+            {section === "phrases" && <label className="field"><span>Pronuncia</span><input value={head.pronunciation ?? ""} onChange={(event) => updateEntry(active!.path, head, (copy) => ({ ...copy, pronunciation: event.target.value || null }))} /></label>}
+            {locales.map((language) => <label className="field" key={language}><span>Traduzione · {language}</span><input value={section === "phrases" ? text(head.translations, language) : text(activeSense?.translations, language)} onChange={(event) => setLocalized(head, active!.path, "translations", language, event.target.value)} /></label>)}
+            {section === "vocabulary" && <div className="field wide"><span>Categoria grammaticale</span><div className="category-options">{categories.map((category) => <label key={category}><input type="checkbox" checked={activeSense?.categories.includes(category) ?? false} onChange={(event) => updateSense(active!.path, head, (sense) => ({ ...sense, categories: event.target.checked ? [...sense.categories, category] : sense.categories.filter((id) => id !== category) }))} />{labels[category]}</label>)}</div></div>}
+            {section === "vocabulary" && <label className="field wide"><span>Varianti (una per riga)</span><textarea rows={3} value={(head.variants ?? []).map((variant) => variant.text).join("\n")} onChange={(event) => updateEntry(active!.path, head, (copy) => ({ ...copy, variants: event.target.value.split("\n").map((line, index) => ({ id: copy.variants?.[index]?.id ?? `var_${crypto.randomUUID().replaceAll("-", "")}`, text: line.trim(), kind: "legacy_unclassified" })).filter((variant) => variant.text) }))} /></label>}
+            {section === "vocabulary" && <div className="field wide"><span>Riferimenti Faukon · seleziona le frasi collegate</span><input value={phraseQuery} onChange={(event) => setPhraseQuery(event.target.value)} placeholder="Filtra per Shenedaivan, italiano o ID legacy" /><select multiple size={5} value={(activeSense?.references ?? []).flatMap((reference) => reference.targetId ? [reference.targetId] : [])} onChange={(event) => { const ids = [...event.currentTarget.selectedOptions].map((option) => option.value); updateSense(active!.path, head, (sense) => ({ ...sense, references: [...sense.references.filter((reference) => !reference.targetId), ...ids.map((targetId) => ({ type: "phrase" as const, targetId }))] })); }}>{phraseOptions.filter((phrase) => `${phrase.shenedaivan ?? ""} ${phrase.legacyId} ${text(phrase.translations, "it")}`.toLocaleLowerCase().includes(phraseQuery.toLocaleLowerCase())).map((phrase) => <option value={phrase.id} key={phrase.id}>{phrase.shenedaivan} · {text(phrase.translations, "it")} · {phrase.legacyId}</option>)}</select></div>}
+            {section === "vocabulary" && <label className="field wide"><span>Note legacy</span><textarea rows={4} value={activeSense?.legacyNotes ?? ""} onChange={(event) => updateSense(active!.path, head, (sense) => ({ ...sense, legacyNotes: event.target.value }))} /></label>}
+          </div>
+          <div className="form-grid">
+            <label className="field"><span>Stato editoriale</span><select value={head.status} onChange={(event) => updateEntry(active!.path, head, (copy) => ({ ...copy, status: event.target.value as Entry["status"], review: { ...copy.review, lastReviewedAt: event.target.value === "reviewed" ? new Date().toISOString() : copy.review.lastReviewedAt } }))}><option value="draft">Bozza · non pubblicata</option><option value="reviewed">Revisionata · pubblicabile</option></select></label>
+            <label className="field"><span>Controllo qualità</span><select value={head.review.flag} onChange={(event) => updateEntry(active!.path, head, (copy) => ({ ...copy, review: { ...copy.review, flag: event.target.value as Entry["review"]["flag"] } }))}><option value="clear">Nessun controllo richiesto</option><option value="needs_review">Da controllare</option></select></label>
+            <label className="field wide"><span>Nota per il revisore</span><textarea rows={3} value={head.review.note ?? ""} onChange={(event) => updateEntry(active!.path, head, (copy) => ({ ...copy, review: { ...copy.review, note: event.target.value || null } }))} /></label>
+          </div>
+          <div className="record-meta"><span>Creato</span><code>{head.timestamps.createdAt ?? "Data storica non disponibile"}</code><span>Ultima modifica</span><code>{head.timestamps.updatedAt ?? "Data storica non disponibile"}</code><span>Legacy ID</span><code>{head.legacyId}</code></div>
+        </> : <div className="editor-empty"><span>✳</span><p>Seleziona una voce.</p></div>}
       </section>
-
-      {showPublish && dirty?.length ? <div className="modal-backdrop" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setShowPublish(false); }}>
-        <section className="publish-modal" role="dialog" aria-modal="true" aria-labelledby="publish-title">
-          <button className="modal-close" aria-label="Chiudi" onClick={() => setShowPublish(false)}>×</button>
-          <p className="admin-eyebrow">CONTROLLO MODIFICHE</p><h2 id="publish-title">Pronto per pubblicare?</h2>
-          <p className="modal-copy">Creo un commit su <code>main</code>. Il sito pubblico si aggiornerà al termine della build GitHub Pages.</p>
-          <div className="file-summary">{dirty.map((file) => <div key={file.path}><span>＋</span><code>{file.path}</code></div>)}</div>
-          <label className="field"><span>Messaggio del commit</span><input value={message} onChange={(event) => setMessage(event.target.value)} placeholder={`Aggiorna ${detail.label.toLowerCase()} dal backoffice`} maxLength={120} /></label>
-          {notice && <p className="modal-error" role="alert">{notice}</p>}
-          <div className="modal-actions"><button className="cancel-button" onClick={() => setShowPublish(false)} disabled={busy}>Annulla</button><button className="publish-button" onClick={() => void publish()} disabled={busy}>{busy ? "Pubblicazione…" : "Crea commit e pubblica"}<b>↗</b></button></div>
-        </section>
-      </div> : null}
-    </main>
+    </div>
   );
+
+  return <main className="admin-shell">
+    <aside className="admin-rail"><a className="admin-brand" href="/"><span className="admin-mark">✳</span><span><strong>Shenedaivan</strong><small>AREA PRIVATA</small></span></a><div className="rail-label">CONTENUTI</div><nav className="admin-nav" aria-label="Sezioni">{(Object.keys(details) as Section[]).map((key) => <button key={key} className={section === key ? "active" : ""} onClick={() => { setSection(key); setQuery(""); setNotice(""); }}><span className="nav-number">·</span>{details[key].label}</button>)}</nav><div className="rail-note"><span className="status-dot"/><div><strong>Versionato con Git</strong><small>Ogni pubblicazione crea un commit reversibile.</small></div></div><a className="public-link" href="https://ganavion.github.io/shenedaivan/" target="_blank" rel="noreferrer">Apri il sito pubblico ↗</a></aside>
+    <section className="admin-main"><header className="admin-topbar"><div className="crumbs"><span>Backoffice</span><i>/</i><strong>{details[section].label}</strong></div><span className="top-status">Accesso protetto da Vercel</span></header><div className="admin-content">
+      <div className="page-heading"><div><p className="admin-eyebrow">EDITOR · CONTENUTI</p><h1>{details[section].title}<span>.</span></h1><p>{details[section].description}</p></div><div className="content-count"><strong>{section === "articles" ? articles?.index.entries.length ?? "—" : section === "review" ? filtered.length : entries.length}</strong><span>{section === "articles" ? "capitoli" : section === "phrases" ? "frasi" : "voci"}</span></div></div>
+      {notice && <div className="notice" role="status">{notice}</div>}
+      {contentPanel}
+      <footer className="publish-bar"><div className="publish-info"><span className={`draft-indicator ${dirty.length ? "unsaved" : ""}`} /><div><strong>{dirty.length ? `${dirty.length} file modificati` : "Tutto salvato"}</strong><small>La pubblicazione crea un commit Git. Le voci Bozza non appaiono nel sito.</small></div></div><input aria-label="Messaggio commit" value={commitMessage} onChange={(event) => setCommitMessage(event.target.value)} placeholder="Messaggio del commit" /><button className="publish-button" disabled={!dirty.length || busy} onClick={() => void publish()}>{busy ? "Pubblico…" : "Pubblica"} ↗</button></footer>
+    </div></section>
+  </main>;
 }

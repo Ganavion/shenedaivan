@@ -95,8 +95,12 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
 .field > span small { color: #98a194; font-size: 9px; font-weight: 450; }
 .field input, .field textarea, .field select { width: 100%; min-width: 0; border: 1px solid #dce2d8; border-radius: 0; background: #fffefa; color: var(--ink); font-size: 12px; font-weight: 400; }
 .field input, .field select { height: 42px; padding: 0 12px; }
+.field select[multiple] { height: auto; min-height: 120px; padding: 6px 9px; }
 .field textarea { resize: vertical; padding: 11px 12px; line-height: 1.6; }
 .field input:focus, .field textarea:focus, .field select:focus { border-color: #809475; outline: 0; box-shadow: 0 0 0 3px rgba(102, 126, 88, .1); }
+.category-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 8px; padding: 12px; border: 1px solid #dce2d8; background: #fffefa; }
+.category-options label { display: flex; align-items: center; gap: 8px; color: var(--ink); font-size: 11px; font-weight: 450; }
+.category-options input { accent-color: var(--forest-700); }
 .field.wide { grid-column: 1 / -1; }
 .record-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 7px 10px; margin-top: 24px; padding-top: 14px; border-top: 1px solid #e9ece5; color: #a0a79d; font-size: 9px; }
 .record-meta code { color: #778273; font-size: 9px; }
