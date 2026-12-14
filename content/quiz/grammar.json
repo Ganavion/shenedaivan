@@ -1,0 +1,77 @@
+[
+  {
+    "id":"adjectives-invariable","question":{"en":"How do adjectives change for number or gender?","it":"Come cambiano gli aggettivi per numero o genere?"},
+    "options":[{"en":"They are invariable","it":"Sono invariabili"},{"en":"They take a plural ending","it":"Prendono una desinenza plurale"},{"en":"They change for gender only","it":"Cambiano solo per genere"},{"en":"They always end in -a","it":"Terminano sempre in -a"}],"correct":0,
+    "explanation":{"en":"Shenedaivan adjectives are invariable, like English adjectives.","it":"Gli aggettivi shenedaivan sono invariabili, come in inglese."}
+  },
+  {
+    "id":"adjective-position","question":{"en":"Where does an adjective generally go?","it":"Dove si colloca in genere l’aggettivo?"},
+    "options":[{"en":"Before the noun","it":"Prima del nome"},{"en":"After the noun","it":"Dopo il nome"},{"en":"At the end of the sentence","it":"Alla fine della frase"},{"en":"It can only stand alone","it":"Può stare solo da solo"}],"correct":0,
+    "explanation":{"en":"Adjectives generally precede the noun they describe.","it":"Gli aggettivi in genere precedono il nome che descrivono."}
+  },
+  {
+    "id":"noun-as-adjective","question":{"en":"How can a noun modify another noun?","it":"Come può un sostantivo modificare un altro sostantivo?"},
+    "options":[{"en":"It can come before it","it":"Può precederlo"},{"en":"It must come after it","it":"Deve seguirlo"},{"en":"It must become a verb","it":"Deve diventare un verbo"},{"en":"It needs a special article","it":"Ha bisogno di un articolo speciale"}],"correct":0,
+    "explanation":{"en":"A noun can function adjectivally when it precedes another noun.","it":"Un sostantivo può avere funzione aggettivale se precede un altro nome."}
+  },
+  {
+    "id":"noun-head","question":{"en":"In a noun + noun expression, which noun defines the object?","it":"In un’espressione sostantivo + sostantivo, quale sostantivo definisce l’oggetto?"},
+    "options":[{"en":"The last noun","it":"L’ultimo sostantivo"},{"en":"The first noun","it":"Il primo sostantivo"},{"en":"Both equally","it":"Entrambi allo stesso modo"},{"en":"The longest noun","it":"Il sostantivo più lungo"}],"correct":0,
+    "explanation":{"en":"The final noun is the head; preceding nouns act as modifiers.","it":"Il sostantivo finale è il nucleo; quelli precedenti lo modificano."}
+  },
+  {
+    "id":"lamp-oil-order","question":{"en":"In “kalma abùra” (lamp oil), what does the final word name?","it":"In “kalma abùra” (olio da lampada), che cosa indica l’ultima parola?"},
+    "options":[{"en":"Oil","it":"L’olio"},{"en":"A lamp","it":"Una lampada"},{"en":"A wick","it":"Uno stoppino"},{"en":"A flame","it":"Una fiamma"}],"correct":0,
+    "explanation":{"en":"Abùra means oil, so it is the head noun in kalma abùra.","it":"Abùra significa olio: è il nome principale in kalma abùra."}
+  },
+  {
+    "id":"consonant-plural","question":{"en":"Which plural ending can nouns ending in a consonant take?","it":"Quale desinenza plurale possono prendere i nomi che finiscono in consonante?"},
+    "options":[{"en":"-à","it":"-à"},{"en":"-en","it":"-en"},{"en":"-u","it":"-u"},{"en":"-is","it":"-is"}],"correct":0,
+    "explanation":{"en":"A noun ending in a consonant may form its plural with -à, as in vaberà.","it":"Un nome che finisce in consonante può formare il plurale con -à, come vaberà."}
+  },
+  {
+    "id":"ne-article","question":{"en":"What does the article “ne” express?","it":"Che cosa esprime l’articolo “ne”?"},
+    "options":[{"en":"An unspecified plural","it":"Un plurale indeterminato"},{"en":"A definite singular","it":"Un singolare determinato"},{"en":"Exactly three items","it":"Esattamente tre elementi"},{"en":"A question","it":"Una domanda"}],"correct":0,
+    "explanation":{"en":"Ne marks more than one item without specifying which ones or how many.","it":"Ne indica più elementi senza specificare quali o quanti."}
+  },
+  {
+    "id":"seme-meaning","question":{"en":"How does “seme” differ from “ne”?","it":"In che cosa “seme” è diverso da “ne”?"},
+    "options":[{"en":"Seme more explicitly means “some”","it":"Seme indica più esplicitamente “alcuni”"},{"en":"Seme marks a definite plural","it":"Seme indica un plurale determinato"},{"en":"Seme is a verb ending","it":"Seme è una desinenza verbale"},{"en":"There is no difference","it":"Non c’è differenza"}],"correct":0,
+    "explanation":{"en":"Ne is an unspecified plural; seme keeps the stronger meaning “some”.","it":"Ne è un plurale indeterminato; seme mantiene il senso più forte di “alcuni”."}
+  },
+  {
+    "id":"ne-plural-form","question":{"en":"Can “ne” appear with a noun’s plural form?","it":"“Ne” può comparire insieme alla forma plurale del nome?"},
+    "options":[{"en":"Yes","it":"Sì"},{"en":"No, never","it":"No, mai"},{"en":"Only with verbs","it":"Solo con i verbi"},{"en":"Only in questions","it":"Solo nelle domande"}],"correct":0,
+    "explanation":{"en":"Yes: the grammar gives ne monte danborà (“distant drums”) as an example.","it":"Sì: la grammatica dà l’esempio ne monte danborà (“tamburi lontani”)."}
+  },
+  {
+    "id":"infinitive-ais","question":{"en":"What is the regular infinitive ending?","it":"Qual è la desinenza regolare dell’infinito?"},
+    "options":[{"en":"-ais","it":"-ais"},{"en":"-ur","it":"-ur"},{"en":"-em","it":"-em"},{"en":"-à","it":"-à"}],"correct":0,
+    "explanation":{"en":"The regular infinitive ends in -ais, as in fais (“to do”).","it":"L’infinito regolare termina in -ais, come fais (“fare”)."}
+  },
+  {
+    "id":"gerund-ur","question":{"en":"Which ending forms the gerund?","it":"Quale desinenza forma il gerundio?"},
+    "options":[{"en":"-ur","it":"-ur"},{"en":"-em-","it":"-em-"},{"en":"-iusan","it":"-iusan"},{"en":"-erian","it":"-erian"}],"correct":0,
+    "explanation":{"en":"The gerund is formed with -ur, as in faisur (“doing”).","it":"Il gerundio si forma con -ur, come faisur (“facendo”)."}
+  },
+  {
+    "id":"passive-em","question":{"en":"How is the passive formed?","it":"Come si forma il passivo?"},
+    "options":[{"en":"By adding -em-","it":"Aggiungendo -em-"},{"en":"By adding -ur","it":"Aggiungendo -ur"},{"en":"By doubling the final consonant","it":"Raddoppiando la consonante finale"},{"en":"By moving the verb to the end","it":"Spostando il verbo alla fine"}],"correct":0,
+    "explanation":{"en":"The passive marker -em- is inserted into the verb, as in shanemay (“am loved”).","it":"Il marcatore passivo -em- si inserisce nel verbo, come in shanemay (“sono amato”)."}
+  },
+  {
+    "id":"adverb-even-il","question":{"en":"Which endings commonly form adverbs?","it":"Quali desinenze formano comunemente gli avverbi?"},
+    "options":[{"en":"-even and -il","it":"-even e -il"},{"en":"-ais and -ur","it":"-ais e -ur"},{"en":"-em and -à","it":"-em e -à"},{"en":"-e and -a","it":"-e e -a"}],"correct":0,
+    "explanation":{"en":"Many adverbs use -even or its shorter alternative -il.","it":"Molti avverbi usano -even o la sua forma breve -il."}
+  },
+  {
+    "id":"adverb-kame","question":{"en":"What adverb ending corresponds to an adjective in -kama?","it":"Quale desinenza avverbiale corrisponde a un aggettivo in -kama?"},
+    "options":[{"en":"-kame","it":"-kame"},{"en":"-kama","it":"-kama"},{"en":"-kameis","it":"-kameis"},{"en":"-kamil","it":"-kamil"}],"correct":0,
+    "explanation":{"en":"Adjectives in -kama form the adverb in -kame.","it":"Gli aggettivi in -kama formano l’avverbio in -kame."}
+  },
+  {
+    "id":"postposition","question":{"en":"Where does a postposition appear?","it":"Dove si trova una posposizione?"},
+    "options":[{"en":"After the phrase it relates to","it":"Dopo il sintagma a cui si riferisce"},{"en":"Before the phrase","it":"Prima del sintagma"},{"en":"Only at the start of a sentence","it":"Solo all’inizio della frase"},{"en":"Inside the verb","it":"Dentro il verbo"}],"correct":0,
+    "explanation":{"en":"A postposition is a preposition placed after its complement, as in derian val (“in the sea”).","it":"La posposizione va dopo il suo complemento, come in derian val (“nel mare”)."}
+  }
+]

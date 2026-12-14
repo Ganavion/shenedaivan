@@ -7,12 +7,19 @@ const source = path.resolve(root, "../content/vocabulary");
 const output = path.join(root, "index.html");
 const publicOutput = path.resolve(root, "../public/gioca/index.html");
 const template = await readFile(path.join(root, "src/template.html"), "utf8");
+const gameScript = await readFile(path.join(root, "src/game.js"), "utf8");
+const messages = JSON.parse(await readFile(path.join(root, "src/messages.json"), "utf8"));
+const grammarQuiz = JSON.parse(await readFile(path.resolve(root, "../content/quiz/grammar.json"), "utf8"));
 const files = (await readdir(source)).filter((name) => name.endsWith(".json")).sort();
 const contents = await Promise.all(files.map((name) => readFile(path.join(source, name), "utf8")));
 const vocabulary = contents.flatMap((content) => JSON.parse(content));
 const embedded = JSON.stringify(vocabulary).replaceAll("<", "\\u003c");
 await mkdir(root, { recursive: true });
-const page = template.replace("/* INLINE_VOCABULARY */", `window.SHENEDAIVAN_VOCABULARY = ${embedded};`);
+const gameData = `window.SHENEDAIVAN_GAME_MESSAGES = ${JSON.stringify(messages).replaceAll("<", "\\u003c")}; window.SHENEDAIVAN_GRAMMAR_QUIZ = ${JSON.stringify(grammarQuiz).replaceAll("<", "\\u003c")};`;
+const page = template
+  .replace("/* INLINE_VOCABULARY */", `window.SHENEDAIVAN_VOCABULARY = ${embedded};`)
+  .replace("/* INLINE_GAME_DATA */", gameData)
+  .replace("/* INLINE_GAME_SCRIPT */", gameScript);
 await mkdir(path.dirname(publicOutput), { recursive: true });
 await Promise.all([writeFile(output, page), writeFile(publicOutput, page)]);
 console.log(`Creati ${output} e ${publicOutput} con ${vocabulary.length.toLocaleString("it-IT")} voci.`);
