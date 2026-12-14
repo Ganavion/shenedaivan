@@ -17,6 +17,12 @@ const english = {
   search: "Search",
   searchHint: "Search in {language} and Shenedaivan.",
   featured: "A word to discover",
+  seasonalWord: "In season",
+  randomWordSource: "Random from the vocabulary",
+  drawRandomWord: "Draw another random word",
+  loadingRandomWord: "Choosing a word…",
+  randomWordError: "Unable to draw a word. Please try again.",
+  choosingSeasonalWord: "Choosing a seasonal word…",
   openEntry: "Open entry",
   startHere: "Start here",
   manyPaths: "One language, many paths.",
@@ -147,12 +153,22 @@ const translations: Record<Locale, Partial<Messages>> = {
   },
 };
 
+type FeaturedMessageKey = "seasonalWord" | "randomWordSource" | "drawRandomWord" | "loadingRandomWord" | "randomWordError" | "choosingSeasonalWord";
+const featuredTranslations: Partial<Record<Locale, Partial<Record<FeaturedMessageKey, string>>>> = {
+  it: { seasonalWord: "In tema con il periodo", randomWordSource: "Parola casuale dal vocabolario", drawRandomWord: "Un’altra parola a caso", loadingRandomWord: "Scelgo una parola…", randomWordError: "Non riesco a estrarre una parola. Riprova.", choosingSeasonalWord: "Scelgo una parola di stagione…" },
+  de: { seasonalWord: "Passend zur Jahreszeit", randomWordSource: "Zufallswort aus dem Wörterbuch", drawRandomWord: "Ein weiteres Zufallswort", loadingRandomWord: "Wort wird ausgewählt…", randomWordError: "Wort konnte nicht ausgewählt werden. Bitte erneut versuchen.", choosingSeasonalWord: "Saisonales Wort wird ausgewählt…" },
+  es: { seasonalWord: "Según la temporada", randomWordSource: "Palabra aleatoria del vocabulario", drawRandomWord: "Otra palabra al azar", loadingRandomWord: "Eligiendo una palabra…", randomWordError: "No se pudo elegir una palabra. Inténtalo de nuevo.", choosingSeasonalWord: "Eligiendo una palabra de temporada…" },
+  ru: { seasonalWord: "Слово по сезону", randomWordSource: "Случайное слово из словаря", drawRandomWord: "Ещё одно случайное слово", loadingRandomWord: "Выбираем слово…", randomWordError: "Не удалось выбрать слово. Попробуйте ещё раз.", choosingSeasonalWord: "Выбираем сезонное слово…" },
+  ar: { seasonalWord: "كلمة تناسب الموسم", randomWordSource: "كلمة عشوائية من القاموس", drawRandomWord: "كلمة عشوائية أخرى", loadingRandomWord: "جارٍ اختيار كلمة…", randomWordError: "تعذّر اختيار كلمة. حاول مرة أخرى.", choosingSeasonalWord: "جارٍ اختيار كلمة موسمية…" },
+  ja: { seasonalWord: "季節のことば", randomWordSource: "語彙からのランダムなことば", drawRandomWord: "別のことばをランダムに選ぶ", loadingRandomWord: "ことばを選んでいます…", randomWordError: "ことばを選べませんでした。もう一度お試しください。", choosingSeasonalWord: "季節のことばを選んでいます…" },
+};
+
 export function isLocale(value: string): value is Locale {
   return (locales as readonly string[]).includes(value);
 }
 
 export function translate(locale: Locale, key: MessageKey, values?: Record<string, string | number>): string {
-  let message = translations[locale][key] ?? english[key];
+  let message = featuredTranslations[locale]?.[key as FeaturedMessageKey] ?? translations[locale][key] ?? english[key];
   if (values) {
     for (const [name, value] of Object.entries(values)) message = message.replaceAll(`{${name}}`, String(value));
   }
