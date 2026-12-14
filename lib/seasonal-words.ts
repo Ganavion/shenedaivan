@@ -1,7 +1,7 @@
-import type { VocabularyEntry } from "@/lib/vocabulary";
+import { getEntryLegacyNotes, getEntryTranslation, type VocabularyEntry } from "@/lib/vocabulary";
 
 export type SeasonalPeriod = "spring" | "summer" | "autumn" | "winter" | "christmas";
-export type FeaturedWord = Pick<VocabularyEntry, "id" | "sh" | "it" | "en" | "pinji">;
+export type FeaturedWord = { id: string; sh: string; it: string; en: string; pinji: string };
 
 const seasonalIds: Record<SeasonalPeriod, string[]> = {
   spring: ["daivanF-00266", "daivanF-00267", "daivanF-00274", "daivanF-00294", "daivanF-00295", "daivanM-00280", "daivanP-00094"],
@@ -12,10 +12,10 @@ const seasonalIds: Record<SeasonalPeriod, string[]> = {
 };
 
 export function getSeasonalWordSets(vocabulary: VocabularyEntry[]): Record<SeasonalPeriod, FeaturedWord[]> {
-  const entries = new Map(vocabulary.map((entry) => [entry.id, entry]));
+  const entries = new Map(vocabulary.map((entry) => [entry.legacyId, entry]));
   return Object.fromEntries(Object.entries(seasonalIds).map(([period, ids]) => [
     period,
-    ids.map((id) => entries.get(id)).filter((entry): entry is VocabularyEntry => Boolean(entry && entry.sh && (entry.it || entry.en)))
-      .map(({ id, sh, it, en, pinji }) => ({ id, sh, it, en, pinji })),
+    ids.map((id) => entries.get(id)).filter((entry): entry is VocabularyEntry => Boolean(entry && entry.lemma.text && (getEntryTranslation(entry, "it") || getEntryTranslation(entry, "en"))))
+      .map((entry) => ({ id: entry.legacyId, sh: entry.lemma.text, it: getEntryTranslation(entry, "it"), en: getEntryTranslation(entry, "en"), pinji: getEntryLegacyNotes(entry) })),
   ])) as Record<SeasonalPeriod, FeaturedWord[]>;
 }

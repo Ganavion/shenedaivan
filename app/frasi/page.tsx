@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { PhrasesPageContent } from "@/components/PhrasesPageContent";
-import { getPhrases } from "@/lib/phrases";
+import { getPublishedPhrases } from "@/lib/phrases";
 
 export const metadata: Metadata = {
   title: "Frasi utili",
@@ -8,5 +8,5 @@ export const metadata: Metadata = {
 };
 
 export default function PhrasesPage() {
-  return <PhrasesPageContent count={getPhrases().length} />;
+  return <PhrasesPageContent count={getPublishedPhrases().length} />;
 }

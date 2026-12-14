@@ -12,7 +12,16 @@ const messages = JSON.parse(await readFile(path.join(root, "src/messages.json"),
 const grammarQuiz = JSON.parse(await readFile(path.resolve(root, "../content/quiz/grammar.json"), "utf8"));
 const files = (await readdir(source)).filter((name) => name.endsWith(".json")).sort();
 const contents = await Promise.all(files.map((name) => readFile(path.join(source, name), "utf8")));
-const vocabulary = contents.flatMap((content) => JSON.parse(content));
+const vocabulary = contents.flatMap((content) => JSON.parse(content)).filter((entry) => entry.status === "reviewed").map((entry) => ({
+  id: entry.legacyId,
+  sh: entry.lemma.text,
+  it: entry.senses.map((sense) => sense.translations?.it?.text ?? "").filter(Boolean).join("; "),
+  en: entry.senses.map((sense) => sense.translations?.en?.text ?? "").filter(Boolean).join("; "),
+  falsevion: entry.variants.map((variant) => variant.text).join(", "),
+  pinji: entry.senses.map((sense) => sense.legacyNotes ?? "").filter(Boolean).join("\n"),
+  grammarTypes: [...new Set(entry.senses.flatMap((sense) => sense.legacyCategoryCodes ?? []))],
+  faukon: entry.senses.flatMap((sense) => sense.references.map((reference) => reference.legacyNumber).filter(Number.isInteger)),
+}));
 const embedded = JSON.stringify(vocabulary).replaceAll("<", "\\u003c");
 await mkdir(root, { recursive: true });
 const gameData = `window.SHENEDAIVAN_GAME_MESSAGES = ${JSON.stringify(messages).replaceAll("<", "\\u003c")}; window.SHENEDAIVAN_GRAMMAR_QUIZ = ${JSON.stringify(grammarQuiz).replaceAll("<", "\\u003c")};`;

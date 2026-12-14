@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getArticles } from "@/lib/articles";
+import { getPublishedArticles } from "@/lib/articles";
 import { GrammarPageContent } from "@/components/GrammarPageContent";
 
 export const metadata: Metadata = {
@@ -8,5 +8,5 @@ export const metadata: Metadata = {
 };
 
 export default function GrammarPage() {
-  return <GrammarPageContent articles={getArticles()} />;
+  return <GrammarPageContent articles={getPublishedArticles()} />;
 }

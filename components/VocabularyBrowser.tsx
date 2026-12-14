@@ -1,16 +1,16 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import type { VocabularyEntry } from "@/lib/vocabulary";
+import Link from "next/link";
+import type { VocabularyEntry } from "@/lib/content-model";
 import { normalizeForSearch, vocabularyRank } from "@/lib/search-ranking";
 import { sitePath } from "@/lib/site-path";
 import { useLocale } from "@/components/LocaleProvider";
 import { vocabularyLanguage } from "@/lib/i18n";
+import { entryLegacyNotes, entryTranslation, entryVariants, categoryIds } from "@/lib/content-model";
+import categories from "@/content/taxonomies/lexical-categories.json";
 
-const typeMessages: Record<string, Parameters<ReturnType<typeof useLocale>["t"]>[0]> = {
-  agg: "typeAdjective", avv: "typeAdverb", con: "typeConjunction", nom: "typeProper",
-  pre: "typePreposition", pro: "typePronoun", sos: "typeNoun", art: "typeArticle", ver: "typeVerb",
-};
+const categoryLabels = new Map(categories.map((category) => [category.id, category.labels]));
 
 type SearchResponse = {
   total: number;
@@ -89,11 +89,13 @@ export function VocabularyBrowser({
         const normalizedQuery = normalizeForSearch(query);
         const normalizedLetter = normalizeForSearch(letter);
         const matching = chunks.flat().filter((entry) => {
-          if (normalizedLetter && !normalizeForSearch(entry.sh).startsWith(normalizedLetter)) return false;
-          if (grammarType && !entry.grammarTypes.includes(grammarType)) return false;
+          if (normalizedLetter && !normalizeForSearch(entry.lemma.text).startsWith(normalizedLetter)) return false;
+          if (grammarType && !categoryIds(entry).includes(grammarType)) return false;
           if (!normalizedQuery) return true;
-          const translation = searchIn === "it" ? entry.it : entry.en;
-          return [entry.sh, translation, entry.falsevion]
+          const translation = entryTranslation(entry, searchIn);
+          const legacyNotes = entryLegacyNotes(entry);
+          const variants = entryVariants(entry);
+          return [entry.lemma.text, translation, variants, legacyNotes]
             .some((value) => normalizeForSearch(value).includes(normalizedQuery));
         });
 
@@ -102,7 +104,7 @@ export function VocabularyBrowser({
             const scoreDifference = vocabularyRank(left, normalizedQuery, searchIn) - vocabularyRank(right, normalizedQuery, searchIn);
             if (scoreDifference !== 0) return scoreDifference;
           }
-          return left.sh.localeCompare(right.sh, "it") || left.it.localeCompare(right.it, "it");
+          return left.lemma.text.localeCompare(right.lemma.text, "it") || entryTranslation(left, "it").localeCompare(entryTranslation(right, "it"), "it");
         });
         setResponse({
           total: matching.length,
@@ -160,7 +162,7 @@ export function VocabularyBrowser({
           <span className="sr-only">{t("categoryFilter")}</span>
           <select value={grammarType} onChange={(event) => updateType(event.target.value)}>
             <option value="">{t("allCategories")}</option>
-            {grammarTypes.map((type) => <option key={type} value={type}>{typeMessages[type] ? t(typeMessages[type]) : type}</option>)}
+            {grammarTypes.map((type) => <option key={type} value={type}>{categoryLabels.get(type)?.[locale as keyof (typeof categories)[number]["labels"]] ?? type}</option>)}
           </select>
         </label>
       </div>
@@ -207,26 +209,25 @@ export function VocabularyBrowser({
               <div className="entry-heading">
                 <div>
                   <p className="entry-language">Shenedaivan</p>
-                  <h2>{entry.sh}</h2>
-                  {entry.falsevion ? <p className="entry-variant">{t("shVariant")} <span>{entry.falsevion}</span></p> : null}
+                  <h2>{entry.lemma.text}</h2>
+                  {entryVariants(entry) ? <p className="entry-variant">{t("shVariant")} <span>{entryVariants(entry)}</span></p> : null}
                 </div>
                 <div className="entry-tags">
-                  {entry.grammarTypes.map((type) => <span className="type-pill" key={type}>{typeMessages[type] ? t(typeMessages[type]) : type}</span>)}
+                  {categoryIds(entry).map((type) => <span className="type-pill" key={type}>{categoryLabels.get(type)?.[locale as keyof (typeof categories)[number]["labels"]] ?? type}</span>)}
                 </div>
               </div>
               <div className="entry-translations">
-                {searchIn === "it" && entry.it ? <p><span>IT</span>{entry.it}</p> : null}
-                {searchIn === "en" && entry.en ? <p><span>EN</span>{entry.en}</p> : null}
+                {entryTranslation(entry, searchIn) ? <p><span>{searchIn.toUpperCase()}</span>{entryTranslation(entry, searchIn)}</p> : null}
               </div>
-              {entry.pinji ? (
+              {entryLegacyNotes(entry) ? (
                 <details className="entry-examples">
                   <summary>{t("examplesNotes")} <span aria-hidden="true">＋</span></summary>
-                  <p>{entry.pinji}</p>
+                  <p>{entryLegacyNotes(entry)}</p>
                 </details>
               ) : null}
-              {entry.faukon.length ? <p className="entry-reference">{t("references")} {entry.faukon.join(", ")}</p> : null}
+              {entry.senses.some((sense) => sense.references.length) ? <p className="entry-reference">{t("references")} {entry.senses.flatMap((sense) => sense.references).map((reference, index) => reference.targetId ? <span key={reference.targetId}><Link href={`/frasi?id=${encodeURIComponent(reference.targetId)}`}>{reference.legacyNumber ?? index + 1}</Link>{index < entry.senses.flatMap((sense) => sense.references).length - 1 ? ", " : ""}</span> : <span key={`missing-${index}`}>{reference.legacyNumber ?? "?"}</span>)}</p> : null}
             </div>
-            <span className="entry-number" aria-hidden="true">{entry.id.slice(-5)}</span>
+            <span className="entry-number" aria-hidden="true">{entry.legacyId.slice(-5)}</span>
           </article>
         ))}
       </div>

@@ -1,40 +1,33 @@
-type SearchEntry = { sh: string; it: string; en: string; pinji: string };
-type VocabularySearchEntry = SearchEntry & { falsevion: string };
+import type { ContentLocale, PhraseEntry, VocabularyEntry } from "@/lib/content-model";
+import { categoryIds, entryLegacyNotes, entryTranslation, entryVariants, normalizeContentSearch } from "@/lib/content-model";
 
-export function normalizeForSearch(value: string): string {
-  return value
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLocaleLowerCase("it")
-    .trim();
+export const normalizeForSearch = normalizeContentSearch;
+
+export function vocabularyRank(entry: VocabularyEntry, query: string, locale: string) {
+  const q = normalizeForSearch(query, locale);
+  const fields = [entry.lemma.text, entryVariants(entry), entryTranslation(entry, locale), entryLegacyNotes(entry), ...categoryIds(entry)];
+  const scores = fields.map((field, index) => {
+    const value = normalizeForSearch(field, locale);
+    if (!value) return Number.POSITIVE_INFINITY;
+    if (value === q) return index === 0 ? 0 : 1 + index;
+    if (value.startsWith(q)) return 10 + index;
+    if (!q.includes(" ") && value.split(/[^\p{L}\p{N}]+/u).some((word) => word.startsWith(q))) return 30 + index;
+    if (value.includes(q)) return 50 + index;
+    return Number.POSITIVE_INFINITY;
+  });
+  return Math.min(...scores);
 }
 
-function fieldRank(value: string, query: string, weights: [number, number, number, number]): number {
-  const normalized = normalizeForSearch(value);
-  if (!normalized) return Number.POSITIVE_INFINITY;
-  if (normalized === query) return weights[0];
-  if (normalized.startsWith(query)) return weights[1];
-  if (!query.includes(" ") && normalized.split(/[^\p{L}\p{N}]+/u).some((word) => word.startsWith(query))) return weights[2];
-  if (normalized.includes(query)) return weights[3];
-  return Number.POSITIVE_INFINITY;
-}
-
-export function vocabularyRank(entry: VocabularySearchEntry, query: string, searchIn: "sh" | "it" | "en" = "sh"): number {
-  if (searchIn === "sh") {
-    return Math.min(
-      fieldRank(entry.sh, query, [0, 10, 30, 50]),
-      fieldRank(entry.falsevion, query, [1, 11, 31, 51]),
-    );
-  }
-  return Math.min(
-    fieldRank(entry.sh, query, [0, 10, 30, 50]),
-    fieldRank(searchIn === "it" ? entry.it : entry.en, query, [1, 11, 31, 51]),
-    fieldRank(entry.falsevion, query, [1, 11, 31, 51]),
-  );
-}
-
-export function phraseRank(entry: SearchEntry, query: string, searchIn: "it" | "en" = "en"): number {
-  const preferred = fieldRank(searchIn === "it" ? entry.it : entry.en, query, [1, 11, 31, 51]);
-  const shenedaivan = fieldRank(entry.sh, query, [0, 10, 30, 50]);
-  return Math.min(preferred, shenedaivan);
+export function phraseRank(entry: PhraseEntry, query: string, locale: ContentLocale = "en") {
+  const q = normalizeForSearch(query, locale);
+  const localized = entry.translations[locale]?.text ?? entry.translations.en?.text ?? entry.translations.it?.text ?? "";
+  const fields = [entry.shenedaivan, localized, entry.pronunciation ?? ""];
+  return Math.min(...fields.map((field, index) => {
+    const value = normalizeForSearch(field, locale);
+    if (!value) return Number.POSITIVE_INFINITY;
+    if (value === q) return index;
+    if (value.startsWith(q)) return 10 + index;
+    if (!q.includes(" ") && value.split(/[^\p{L}\p{N}]+/u).some((word) => word.startsWith(q))) return 30 + index;
+    return value.includes(q) ? 50 + index : Number.POSITIVE_INFINITY;
+  }));
 }

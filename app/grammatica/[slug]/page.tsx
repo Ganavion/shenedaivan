@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getArticle, getArticles } from "@/lib/articles";
+import { getArticle, getArticles, getArticleTitle } from "@/lib/articles";
 import { ArticlePageContent } from "@/components/ArticlePageContent";
 
 export function generateStaticParams() {
@@ -14,7 +14,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const article = getArticle(slug);
-  return { title: article?.title ?? "Capitolo" };
+  return { title: article ? getArticleTitle(article, "en") : "Capitolo" };
 }
 
 export default async function ArticlePage({

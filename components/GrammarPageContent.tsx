@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import type { Article, ArticleGroup } from "@/lib/articles";
+import type { ArticleEntry as Article, ArticleGroup } from "@/lib/content-model";
+import { localizedText } from "@/lib/content-model";
 import { useLocale } from "@/components/LocaleProvider";
 
 function excerpt(body: string) {
@@ -9,7 +10,7 @@ function excerpt(body: string) {
 }
 
 export function GrammarPageContent({ articles }: { articles: Article[] }) {
-  const { t } = useLocale();
+  const { locale, t } = useLocale();
   const groups: ArticleGroup[] = ["grammatica", "approfondimenti", "racconti"];
   const groupName: Record<ArticleGroup, string> = { grammatica: t("grammarRules"), approfondimenti: t("grammarTopics"), racconti: t("stories") };
   const groupDescription: Record<ArticleGroup, string> = { grammatica: t("grammarRulesDescription"), approfondimenti: t("grammarTopicsDescription"), racconti: t("storiesDescription") };
@@ -21,7 +22,7 @@ export function GrammarPageContent({ articles }: { articles: Article[] }) {
         if (!items.length) return null;
         return <section className="article-group" key={group}>
           <div className="article-group-heading"><div><p className="eyebrow">{String(items.length).padStart(2, "0")} {t("chapters")}</p><h2>{groupName[group]}</h2></div><p>{groupDescription[group]}</p></div>
-          <div className="article-grid">{items.map((article, index) => <Link className="article-card" href={`/grammatica/${article.slug}`} key={article.slug}><span className="article-card-number">{String(index + 1).padStart(2, "0")}</span><span className="article-card-title">{article.title}</span><span className="article-card-excerpt">{excerpt(article.body)}</span><span className="article-card-link">{t("readChapter")} <span aria-hidden="true">↗</span></span></Link>)}</div>
+          <div className="article-grid">{items.map((article, index) => <Link className="article-card" href={`/grammatica/${article.slug}`} key={article.slug}><span className="article-card-number">{String(index + 1).padStart(2, "0")}</span><span className="article-card-title">{localizedText(article.title, locale)}</span><span className="article-card-excerpt">{excerpt(localizedText(article.body, locale))}</span><span className="article-card-link">{t("readChapter")} <span aria-hidden="true">↗</span></span></Link>)}</div>
         </section>;
       })}
     </div>

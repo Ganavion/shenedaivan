@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useLocale } from "@/components/LocaleProvider";
 import { sitePath } from "@/lib/site-path";
-import type { VocabularyEntry } from "@/lib/vocabulary";
+import { entryLegacyNotes, entryTranslation, type VocabularyEntry } from "@/lib/content-model";
 import type { FeaturedWord, SeasonalPeriod } from "@/lib/seasonal-words";
 
 type PublicManifest = { vocabulary: string[] };
@@ -65,10 +65,10 @@ export function HomePageContent({ vocabularyCount, phraseCount, grammarCount, se
     try {
       const entries = await loadAllVocabulary();
       const key = locale === "it" ? "it" : "en";
-      const candidates = entries.filter((entry) => entry.sh.trim() && entry[key]?.trim());
+      const candidates = entries.filter((entry) => entry.lemma.text.trim() && entryTranslation(entry, key).trim());
       const selected = pick(candidates);
       if (!selected) throw new Error("empty vocabulary");
-      setFeatured(selected);
+      setFeatured({ id: selected.legacyId, sh: selected.lemma.text, it: entryTranslation(selected, "it"), en: entryTranslation(selected, "en"), pinji: entryLegacyNotes(selected) });
       setSource("random");
     } catch {
       setDrawError(true);

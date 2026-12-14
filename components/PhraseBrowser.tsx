@@ -1,11 +1,12 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import type { PhraseEntry } from "@/lib/phrases";
+import type { PhraseEntry } from "@/lib/content-model";
 import { normalizeForSearch, phraseRank } from "@/lib/search-ranking";
 import { sitePath } from "@/lib/site-path";
 import { useLocale } from "@/components/LocaleProvider";
 import { vocabularyLanguage } from "@/lib/i18n";
+import { localizedText } from "@/lib/content-model";
 
 type PhraseResponse = { total: number; page: number; pageSize: number; entries: PhraseEntry[] };
 type PublicManifest = { phrases: string[] };
@@ -40,6 +41,13 @@ export function PhraseBrowser() {
   const [response, setResponse] = useState<PhraseResponse | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
+  const [focusId, setFocusId] = useState("");
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get("id") ?? "";
+    if (id) { setFocusId(id); setQuery(id); }
+  }, []);
 
   useEffect(() => {
     let active = true;
@@ -58,12 +66,12 @@ export function PhraseBrowser() {
         if (!active) return;
         const normalizedQuery = normalizeForSearch(query);
         const matching = chunks.flat().filter((entry) =>
-          [entry.sh, searchIn === "it" ? entry.it : entry.en]
+          (focusId && (entry.id === focusId || entry.legacyId === focusId)) || [entry.shenedaivan, localizedText(entry.translations, searchIn), entry.pronunciation ?? ""]
             .some((value) => normalizeForSearch(value).includes(normalizedQuery)),
         );
         matching.sort((left, right) =>
           phraseRank(left, normalizedQuery, searchIn) - phraseRank(right, normalizedQuery, searchIn) ||
-          left.sh.localeCompare(right.sh, "it") || left.it.localeCompare(right.it, "it"),
+          left.shenedaivan.localeCompare(right.shenedaivan, "it") || localizedText(left.translations, "it").localeCompare(localizedText(right.translations, "it"), "it"),
         );
         setResponse({
           total: matching.length,
@@ -78,7 +86,7 @@ export function PhraseBrowser() {
       }
     }, 180);
     return () => { active = false; window.clearTimeout(timeout); };
-  }, [query, page, searchIn, t]);
+  }, [query, page, searchIn, t, focusId]);
 
   function changeQuery(value: string) {
     setPage(1);
@@ -110,12 +118,11 @@ export function PhraseBrowser() {
       <div className="phrase-list">
         {response?.entries.map((phrase) => (
           <article className="phrase-card" key={phrase.id}>
-            <p className="phrase-original">{phrase.sh}</p>
+            <p className="phrase-original">{phrase.shenedaivan}</p>
             <div className="entry-translations">
-              {searchIn === "it" && phrase.it ? <p><span>IT</span>{phrase.it}</p> : null}
-              {searchIn === "en" && phrase.en ? <p><span>EN</span>{phrase.en}</p> : null}
+              {localizedText(phrase.translations, searchIn) ? <p><span>{searchIn.toUpperCase()}</span>{localizedText(phrase.translations, searchIn)}</p> : null}
             </div>
-            {phrase.pinji ? <p className="phrase-note">{phrase.pinji}</p> : null}
+            {phrase.pronunciation ? <p className="phrase-note">{phrase.pronunciation}</p> : null}
           </article>
         ))}
       </div>
