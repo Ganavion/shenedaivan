@@ -69,7 +69,7 @@
   const messages = window.SHENEDAIVAN_GAME_MESSAGES || {};
   const grammarQuestions = window.SHENEDAIVAN_GRAMMAR_QUIZ || [];
   const locales = ["it", "en", "de", "es", "ru", "ar", "ja"];
-  const languageNames = { it: "Italian", en: "English", de: "German", es: "Spanish", ru: "Russian", ar: "Arabic", ja: "Japanese" };
+  const languageNames = { it: "Italiano", en: "English", de: "Deutsch", es: "Español", ru: "Русский", ar: "العربية", ja: "日本語" };
   const $ = (selector) => document.querySelector(selector);
   const $ = (selector) => [...document.querySelectorAll(selector)];
   const norm = (value) => String(value ?? "").toLocaleLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim().replace(/\s+/g, " ");
@@ -105,7 +105,7 @@
   }
 
   function vocabularyKey() { return locale === "it" ? "it" : "en"; }
-  function currentLanguageName() { return locale === "it" ? "Italian" : "English"; }
+  function currentLanguageName() { return languageNames[locale] || languageNames.en; }
   function currentBestKey() { return lesson === "grammar" ? `grammar-${mode}` : mode; }
 
   function applyLanguage() {
