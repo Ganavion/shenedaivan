@@ -26,8 +26,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Ripur en as an guifan sobankàra - Ripur non è un normale bandito - Ripur is not your regular bandit warlord",
+        "notes": {
+          "it": {
+            "text": "Ripur en as an guifan sobankàra - Ripur non è un normale bandito - Ripur is not your regular bandit warlord",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -76,8 +80,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an benki socha - un'organizzazione studentesca - a student organization",
+        "notes": {
+          "it": {
+            "text": "an benki socha - un'organizzazione studentesca - a student organization",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -126,8 +134,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sochàis",
+        "notes": {
+          "it": {
+            "text": "sochàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -176,8 +188,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i dainon as an shinpullakama sochi - il cervello è un organo misterioso - the brain is such an interesting organ",
+        "notes": {
+          "it": {
+            "text": "i dainon as an shinpullakama sochi - il cervello è un organo misterioso - the brain is such an interesting organ",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -227,8 +243,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tehen en as an sochin akàshi - questo non è un composto organico - this is not an organic compound",
+        "notes": {
+          "it": {
+            "text": "tehen en as an sochin akàshi - questo non è un composto organico - this is not an organic compound",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -278,8 +298,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i sochon neru po tenji jinda - l'organismo cresce a ritmo esponenziale - the organism is growing at a geometric rate",
+        "notes": {
+          "it": {
+            "text": "i sochon neru po tenji jinda - l'organismo cresce a ritmo esponenziale - the organism is growing at a geometric rate",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -328,8 +352,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Sodi Channi - canale della Manica - English Channel",
+        "notes": {
+          "it": {
+            "text": "Sodi Channi - canale della Manica - English Channel",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -378,8 +406,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sòdome",
+        "notes": {
+          "it": {
+            "text": "sòdome",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -434,8 +466,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sogon chagi - calcio d'angolo - corner (kick)",
+        "notes": {
+          "it": {
+            "text": "sogon chagi - calcio d'angolo - corner (kick)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -484,8 +520,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sogonàis\n sogonun dì i sindan keban i dare kepsi - devi angolare l'ago vicino alla spalla sinistra - you're going to angle the needle toward the left shoulder",
+        "notes": {
+          "it": {
+            "text": "sogonàis\n sogonun dì i sindan keban i dare kepsi - devi angolare l'ago vicino alla spalla sinistra - you're going to angle the needle toward the left shoulder",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -534,8 +574,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sògone\n sogone gondon - pietra angolare - cornerstone",
+        "notes": {
+          "it": {
+            "text": "sògone\n sogone gondon - pietra angolare - cornerstone",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -633,8 +677,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an nende soin - un panno umido - a damp cloth",
+        "notes": {
+          "it": {
+            "text": "an nende soin - un panno umido - a damp cloth",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -683,8 +731,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "gamanuàr un tovi soke vèan des - sopporterò di tutto pur di andarmene - I'll sprint if it means getting the hell out of here",
+        "notes": {
+          "it": {
+            "text": "gamanuàr un tovi soke vèan des - sopporterò di tutto pur di andarmene - I'll sprint if it means getting the hell out of here",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -733,8 +785,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en on danshì, vì sokò - non preoccuparti, vai pure - don't you worry, go ahead",
+        "notes": {
+          "it": {
+            "text": "en on danshì, vì sokò - non preoccuparti, vai pure - don't you worry, go ahead",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -804,8 +860,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sokonàis",
+        "notes": {
+          "it": {
+            "text": "sokonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -854,8 +914,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pan ten paul ventey some Johnny, ron - in questo locale vengono tanti Johnny, signore - in this business you meet lots of Johnnies, sir",
+        "notes": {
+          "it": {
+            "text": "pan ten paul ventey some Johnny, ron - in questo locale vengono tanti Johnny, signore - in this business you meet lots of Johnnies, sir",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -923,8 +987,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hay pochekàr somo aika - ho aspettato per tanto tempo - I waited so long, I waited for such a long time",
+        "notes": {
+          "it": {
+            "text": "hay pochekàr somo aika - ho aspettato per tanto tempo - I waited so long, I waited for such a long time",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1012,8 +1080,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "son.. son - sia.. sia, sia.. che - whether.. or",
+        "notes": {
+          "it": {
+            "text": "son.. son - sia.. sia, sia.. che - whether.. or",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1068,8 +1140,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an sonzhàne mondàn - un problema complesso - a complex problem",
+        "notes": {
+          "it": {
+            "text": "an sonzhàne mondàn - un problema complesso - a complex problem",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1118,8 +1194,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en kersutenaune i sonzhàni un udan auti - non sottovalutiamo la complessità del nostro compito - we do not understimate the complexity of our task",
+        "notes": {
+          "it": {
+            "text": "en kersutenaune i sonzhàni un udan auti - non sottovalutiamo la complessità del nostro compito - we do not understimate the complexity of our task",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1168,8 +1248,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "e kaivon sohon - i forum di discussione - discussion boards",
+        "notes": {
+          "it": {
+            "text": "e kaivon sohon - i forum di discussione - discussion boards",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1218,8 +1302,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sabashun shay gi saman sohòni - voglio comunicare con il mio utente - I've come to communicate with my user",
+        "notes": {
+          "it": {
+            "text": "sabashun shay gi saman sohòni - voglio comunicare con il mio utente - I've come to communicate with my user",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1274,8 +1362,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an lune sora - un cielo azzurro - a blue sky",
+        "notes": {
+          "it": {
+            "text": "an lune sora - un cielo azzurro - a blue sky",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1341,8 +1433,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sorànna",
+        "notes": {
+          "it": {
+            "text": "sorànna",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1408,8 +1504,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an sore fusti - una gonna celeste - a pale blue skirt\n shetu sore glazà - ha gli occhi celesti - she's got blue eyes",
+        "notes": {
+          "it": {
+            "text": "an sore fusti - una gonna celeste - a pale blue skirt\n shetu sore glazà - ha gli occhi celesti - she's got blue eyes",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1464,8 +1564,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suvinè, en kemmun pevahan i sore sulion - scusate, non potevamo ignorare la bellezza del cielo - sorry, couldn't keep off the beauty of the sky",
+        "notes": {
+          "it": {
+            "text": "suvinè, en kemmun pevahan i sore sulion - scusate, non potevamo ignorare la bellezza del cielo - sorry, couldn't keep off the beauty of the sky",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1514,8 +1618,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "soredèuan",
+        "notes": {
+          "it": {
+            "text": "soredèuan",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1570,8 +1678,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "val i anti pama, be soredìne kensa un i paykachan - nel primo volo, senza controllo aerodinamico del veicolo - in the first flight, no aerodynamic control of the vehicle",
+        "notes": {
+          "it": {
+            "text": "val i anti pama, be soredìne kensa un i paykachan - nel primo volo, senza controllo aerodinamico del veicolo - in the first flight, no aerodynamic control of the vehicle",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1620,8 +1732,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sorefàre",
+        "notes": {
+          "it": {
+            "text": "sorefàre",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1670,8 +1786,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sanki sorefàri - aeronautica militare - air force\n tirone sorefàri - aeronautica civile - civil aviation",
+        "notes": {
+          "it": {
+            "text": "sanki sorefàri - aeronautica militare - air force\n tirone sorefàri - aeronautica civile - civil aviation",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1720,8 +1840,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sorefàrkos, da sora (cielo) farkos (mezzo)\n sorefarkos zikon - incidente aereo - plane crash",
+        "notes": {
+          "it": {
+            "text": "sorefàrkos, da sora (cielo) farkos (mezzo)\n sorefarkos zikon - incidente aereo - plane crash",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1791,8 +1915,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sorelàin",
+        "notes": {
+          "it": {
+            "text": "sorelàin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1841,8 +1969,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sòrelin\n sevin val sorelin, ehen val derilin - era in aviazione, non in marina - he was in the Air Force, not in the Navy",
+        "notes": {
+          "it": {
+            "text": "sòrelin\n sevin val sorelin, ehen val derilin - era in aviazione, non in marina - he was in the Air Force, not in the Navy",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1891,8 +2023,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sorevàder, da sora (cielo) vader (viaggiatore)\n aereo",
+        "notes": {
+          "it": {
+            "text": "sorevàder, da sora (cielo) vader (viaggiatore)\n aereo",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1941,8 +2077,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sorevàdion, da sora (cielo) vadion (viaggio)\n aereo",
+        "notes": {
+          "it": {
+            "text": "sorevàdion, da sora (cielo) vadion (viaggio)\n aereo",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1991,8 +2131,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sòrian",
+        "notes": {
+          "it": {
+            "text": "sòrian",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2053,8 +2197,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sòro\n skidon soro - pista da sci - ski slope",
+        "notes": {
+          "it": {
+            "text": "sòro\n skidon soro - pista da sci - ski slope",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2114,8 +2262,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bakun pùn gi fi sotain - potrebbe lavorare con lui dall'esterno - he could be working with him on the outside",
+        "notes": {
+          "it": {
+            "text": "bakun pùn gi fi sotain - potrebbe lavorare con lui dall'esterno - he could be working with him on the outside",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2170,8 +2322,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sotàin dukònna vèda",
+        "notes": {
+          "it": {
+            "text": "sotàin dukònna vèda",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2226,8 +2382,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "upais pan sotanà - dividere in sillabe - to divide into syllables",
+        "notes": {
+          "it": {
+            "text": "upais pan sotanà - dividere in sillabe - to divide into syllables",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2277,8 +2437,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i sote rodin - il muro esterno - the outside wall",
+        "notes": {
+          "it": {
+            "text": "i sote rodin - il muro esterno - the outside wall",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -2328,8 +2492,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sotènna",
+        "notes": {
+          "it": {
+            "text": "sotènna",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2384,8 +2552,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sòteven",
+        "notes": {
+          "it": {
+            "text": "sòteven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -2434,8 +2606,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "spagètti\n bolonian spagetti - spaghetti alla bolognese - spaghetti bolognese",
+        "notes": {
+          "it": {
+            "text": "spagètti\n bolonian spagetti - spaghetti alla bolognese - spaghetti bolognese",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2484,8 +2660,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "assiette\n an darani albian spanti - un tipico piatto scozzese - a traditional Scottish dish\n gine spanti - piatto d'argento - silver dish\n shenne spanti - piatto del giorno - dish of the day, plat du jour",
+        "notes": {
+          "it": {
+            "text": "assiette\n an darani albian spanti - un tipico piatto scozzese - a traditional Scottish dish\n gine spanti - piatto d'argento - silver dish\n shenne spanti - piatto del giorno - dish of the day, plat du jour",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2545,8 +2725,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "spèyton\n gi bevèga speyton - con infinito rammarico - with deep regret",
+        "notes": {
+          "it": {
+            "text": "spèyton\n gi bevèga speyton - con infinito rammarico - with deep regret",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2595,8 +2779,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "spièvikan\n an spievikan va jaller - una cantante lirica - an opera singer",
+        "notes": {
+          "it": {
+            "text": "spièvikan\n an spievikan va jaller - una cantante lirica - an opera singer",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2645,8 +2833,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "spievikon",
+        "notes": {
+          "it": {
+            "text": "spievikon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2695,8 +2887,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "spillin un foàvis_foàves - corruzione di minorenne - corruption of a minor",
+        "notes": {
+          "it": {
+            "text": "spillin un foàvis_foàves - corruzione di minorenne - corruption of a minor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2745,8 +2941,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "spillinàis",
+        "notes": {
+          "it": {
+            "text": "spillinàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2795,8 +2995,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "(chi ha)",
+        "notes": {
+          "it": {
+            "text": "(chi ha)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2845,8 +3049,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "(chi è stato)",
+        "notes": {
+          "it": {
+            "text": "(chi è stato)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2895,8 +3103,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "spinaràis",
+        "notes": {
+          "it": {
+            "text": "spinaràis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2945,8 +3157,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "spòynikon",
+        "notes": {
+          "it": {
+            "text": "spòynikon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2995,8 +3211,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i shubiàn nuva su sponda-val - l'orologio è ancora in garanzia - the watch is still under guarantee",
+        "notes": {
+          "it": {
+            "text": "i shubiàn nuva su sponda-val - l'orologio è ancora in garanzia - the watch is still under guarantee",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3045,8 +3265,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "spondàis",
+        "notes": {
+          "it": {
+            "text": "spondàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3101,8 +3325,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "spònderian",
+        "notes": {
+          "it": {
+            "text": "spònderian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3151,8 +3379,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an feije spur - un villaggio africano - an african village\n forgale spur - villaggio turistico - holiday village\n sarian spur - villaggio residenziale - commuter town\n tovanni spur - villaggio globale - global village",
+        "notes": {
+          "it": {
+            "text": "an feije spur - un villaggio africano - an african village\n forgale spur - villaggio turistico - holiday village\n sarian spur - villaggio residenziale - commuter town\n tovanni spur - villaggio globale - global village",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3250,8 +3482,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "forgale spura - villaggio turistico - holiday village",
+        "notes": {
+          "it": {
+            "text": "forgale spura - villaggio turistico - holiday village",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3306,8 +3542,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "spura lauta - gente di paese - village people",
+        "notes": {
+          "it": {
+            "text": "spura lauta - gente di paese - village people",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3356,8 +3596,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tove spuran a punavar vauka as fion kemas - ogni paesano e ogni boscaiolo è suo amico - every villager and woodcutter's his friend",
+        "notes": {
+          "it": {
+            "text": "tove spuran a punavar vauka as fion kemas - ogni paesano e ogni boscaiolo è suo amico - every villager and woodcutter's his friend",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3455,8 +3699,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "di paese",
+        "notes": {
+          "it": {
+            "text": "di paese",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3658,8 +3906,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an stafìli klustur - un grappolo d'uva - a bunch of grapes",
+        "notes": {
+          "it": {
+            "text": "an stafìli klustur - un grappolo d'uva - a bunch of grapes",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3708,8 +3960,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Kanada stafilipùna - vite del Canada - Virginia creeper",
+        "notes": {
+          "it": {
+            "text": "Kanada stafilipùna - vite del Canada - Virginia creeper",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3807,8 +4063,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stakon - bicchieri - glasses\n hay frantàr an staka - ho rotto un bicchiere - I've broken a glass",
+        "notes": {
+          "it": {
+            "text": "stakon - bicchieri - glasses\n hay frantàr an staka - ho rotto un bicchiere - I've broken a glass",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3857,8 +4117,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stàin",
+        "notes": {
+          "it": {
+            "text": "stàin",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3933,8 +4197,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stakabàdi",
+        "notes": {
+          "it": {
+            "text": "stakabàdi",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3983,8 +4251,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stamatàis",
+        "notes": {
+          "it": {
+            "text": "stamatàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4054,8 +4326,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stamatàis",
+        "notes": {
+          "it": {
+            "text": "stamatàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4104,8 +4380,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stàmater",
+        "notes": {
+          "it": {
+            "text": "stàmater",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4154,8 +4434,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stàmaton\n fermata\n shinne stamaton - arresto cardiaco - cardiac arrest",
+        "notes": {
+          "it": {
+            "text": "stàmaton\n fermata\n shinne stamaton - arresto cardiaco - cardiac arrest",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4253,8 +4537,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stanavàis",
+        "notes": {
+          "it": {
+            "text": "stanavàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4303,8 +4591,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stànaviòn\n tevel stanavion - installazioni di bordo - on-board equipment",
+        "notes": {
+          "it": {
+            "text": "stànaviòn\n tevel stanavion - installazioni di bordo - on-board equipment",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4353,8 +4645,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stànaver\n tuene sarishèri a ",
+        "notes": {
+          "it": {
+            "text": "stànaver\n tuene sarishèri a",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4403,8 +4699,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stanna jara - attaccatura dei capelli - hairline",
+        "notes": {
+          "it": {
+            "text": "stanna jara - attaccatura dei capelli - hairline",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4453,8 +4753,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "essu stanni val leves - c'è un capello nella minestra - there's a hair in the soup",
+        "notes": {
+          "it": {
+            "text": "essu stanni val leves - c'è un capello nella minestra - there's a hair in the soup",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4503,8 +4807,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an stauan bakon - un lavoro fisso - a permanent job\n an stauan fizon - uno stipendio fisso - a regular income\n be stauan mura - senza fissa dimora - of no fixed address\n pere dior - telefono fisso - landline\n shetais an stauan sa gamar - avere un ragazzo fisso - to have a steady boyfriend\n stauan nedan - prezzo fisso - fixed price",
+        "notes": {
+          "it": {
+            "text": "an stauan bakon - un lavoro fisso - a permanent job\n an stauan fizon - uno stipendio fisso - a regular income\n be stauan mura - senza fissa dimora - of no fixed address\n pere dior - telefono fisso - landline\n shetais an stauan sa gamar - avere un ragazzo fisso - to have a steady boyfriend\n stauan nedan - prezzo fisso - fixed price",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4559,8 +4867,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stauanàis",
+        "notes": {
+          "it": {
+            "text": "stauanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4615,8 +4927,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stàuka\n l'animale",
+        "notes": {
+          "it": {
+            "text": "stàuka\n l'animale",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4665,8 +4981,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stàute\n staute sendaune an panji - mandiamo subito una pattuglia - we're dispatching a unit right now",
+        "notes": {
+          "it": {
+            "text": "stàute\n staute sendaune an panji - mandiamo subito una pattuglia - we're dispatching a unit right now",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4721,8 +5041,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "telezun dèun an frambodemàr staution - dovremmo scegliere un candidato quanto prima - we would want to settle a candidate soon",
+        "notes": {
+          "it": {
+            "text": "telezun dèun an frambodemàr staution - dovremmo scegliere un candidato quanto prima - we would want to settle a candidate soon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -4771,8 +5095,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stavandàis",
+        "notes": {
+          "it": {
+            "text": "stavandàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4827,8 +5155,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stàvande",
+        "notes": {
+          "it": {
+            "text": "stàvande",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4877,8 +5209,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stechànna",
+        "notes": {
+          "it": {
+            "text": "stechànna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4982,8 +5318,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stejegàis",
+        "notes": {
+          "it": {
+            "text": "stejegàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5032,8 +5372,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stèjega",
+        "notes": {
+          "it": {
+            "text": "stèjega",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5133,8 +5477,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stenfrèdeven",
+        "notes": {
+          "it": {
+            "text": "stenfrèdeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -5183,8 +5531,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fun su lanpa stenfrèdi val - sta facendo progressi in matematica - he's making progress in maths",
+        "notes": {
+          "it": {
+            "text": "fun su lanpa stenfrèdi val - sta facendo progressi in matematica - he's making progress in maths",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5244,8 +5596,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetais i stenfrèdian navèrion kuan - avere la certezza matematica che - to be absolutely certain that",
+        "notes": {
+          "it": {
+            "text": "shetais i stenfrèdian navèrion kuan - avere la certezza matematica che - to be absolutely certain that",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5294,8 +5650,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an venche fartàne stenfrèdian - è un giovane matematico geniale - he's a brilliant young mathematician",
+        "notes": {
+          "it": {
+            "text": "as an venche fartàne stenfrèdian - è un giovane matematico geniale - he's a brilliant young mathematician",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5344,8 +5704,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "val chane steròva al kin - a poca distanza da qui - not far from here",
+        "notes": {
+          "it": {
+            "text": "val chane steròva al kin - a poca distanza da qui - not far from here",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5400,8 +5764,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sterovàis\n pane sterovu? - quanto dista? how far is it?\n sterovu tuan al kin? - dista molto da qui? - is it far (away) from here?",
+        "notes": {
+          "it": {
+            "text": "sterovàis\n pane sterovu? - quanto dista? how far is it?\n sterovu tuan al kin? - dista molto da qui? - is it far (away) from here?",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5456,8 +5824,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stèroven",
+        "notes": {
+          "it": {
+            "text": "stèroven",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5512,8 +5884,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stèrover",
+        "notes": {
+          "it": {
+            "text": "stèrover",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5562,8 +5938,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stèuveban",
+        "notes": {
+          "it": {
+            "text": "stèuveban",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5618,8 +5998,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stiàrna",
+        "notes": {
+          "it": {
+            "text": "stiàrna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5668,8 +6052,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stiarnavàza, da stiarna (uccello) vaza (voce)",
+        "notes": {
+          "it": {
+            "text": "stiarnavàza, da stiarna (uccello) vaza (voce)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5718,8 +6106,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stiarnavazàis",
+        "notes": {
+          "it": {
+            "text": "stiarnavazàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5768,8 +6160,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "diminutivo di stiarna (uccello)",
+        "notes": {
+          "it": {
+            "text": "diminutivo di stiarna (uccello)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5818,8 +6214,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "diminutivo di stiarna (uccello)",
+        "notes": {
+          "it": {
+            "text": "diminutivo di stiarna (uccello)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5868,8 +6268,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Costanza ziva - lago di Costanza - Lake Constance",
+        "notes": {
+          "it": {
+            "text": "Costanza ziva - lago di Costanza - Lake Constance",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5918,8 +6322,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "u stide kineshin - a velocità costante - at a steady speed",
+        "notes": {
+          "it": {
+            "text": "u stide kineshin - a velocità costante - at a steady speed",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5968,8 +6376,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stìdeven",
+        "notes": {
+          "it": {
+            "text": "stìdeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -6018,8 +6430,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an stenfrèdian stidi i ton sutu gro - è una costante matematica che vale circa - it's a mathematical constant that is equal to",
+        "notes": {
+          "it": {
+            "text": "as an stenfrèdian stidi i ton sutu gro - è una costante matematica che vale circa - it's a mathematical constant that is equal to",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6068,8 +6484,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stiklàin",
+        "notes": {
+          "it": {
+            "text": "stiklàin",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6239,8 +6659,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stilla tain stilla - goccia a goccia - drop by drop",
+        "notes": {
+          "it": {
+            "text": "stilla tain stilla - goccia a goccia - drop by drop",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6289,8 +6713,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stillàis",
+        "notes": {
+          "it": {
+            "text": "stillàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6339,8 +6767,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stillenàis",
+        "notes": {
+          "it": {
+            "text": "stillenàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6389,8 +6821,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stìllena\n saune po stillena - siamo agli sgoccioli - we've nearly finished",
+        "notes": {
+          "it": {
+            "text": "stìllena\n saune po stillena - siamo agli sgoccioli - we've nearly finished",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6488,8 +6924,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stato in luogo",
+        "notes": {
+          "it": {
+            "text": "stato in luogo",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6654,8 +7094,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stìnepon",
+        "notes": {
+          "it": {
+            "text": "stìnepon",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6710,8 +7154,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "moto a luogo",
+        "notes": {
+          "it": {
+            "text": "moto a luogo",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6856,8 +7304,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shundòn un i stofònta - atleta del secolo - athlete of the century\n vinkon anti stofònta - 21esimo secolo - 21st century",
+        "notes": {
+          "it": {
+            "text": "shundòn un i stofònta - atleta del secolo - athlete of the century\n vinkon anti stofònta - 21esimo secolo - 21st century",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6912,8 +7364,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hu envuràr i stokon - ha mancato il bersaglio - he missed the target\n sevin i stokon un tovan sene fantama - era il bersaglio di tutti i loro scherzi - he was the butt of all their jokes\n stokon tonchi - tiro al bersaglio - target shooting\n vurais i stokon - colpire il bersaglio - to hit the target, to reach one's target",
+        "notes": {
+          "it": {
+            "text": "hu envuràr i stokon - ha mancato il bersaglio - he missed the target\n sevin i stokon un tovan sene fantama - era il bersaglio di tutti i loro scherzi - he was the butt of all their jokes\n stokon tonchi - tiro al bersaglio - target shooting\n vurais i stokon - colpire il bersaglio - to hit the target, to reach one's target",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7022,8 +7478,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vimais e kamion stolaval - cambiare le carte in tavola",
+        "notes": {
+          "it": {
+            "text": "vimais e kamion stolaval - cambiare le carte in tavola",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7072,8 +7532,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i shene kemis, po stole hati - l'amico nuovo, a capo della tavola - the new friend, at the head of the table\n stole tennis - tennis da tavolo - table tennis",
+        "notes": {
+          "it": {
+            "text": "i shene kemis, po stole hati - l'amico nuovo, a capo della tavola - the new friend, at the head of the table\n stole tennis - tennis da tavolo - table tennis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7122,8 +7586,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pugan stoli - tavoletta grafica - graphics tablet",
+        "notes": {
+          "it": {
+            "text": "pugan stoli - tavoletta grafica - graphics tablet",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7178,8 +7646,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "da stol (tavolo) mauàn (intorno)",
+        "notes": {
+          "it": {
+            "text": "da stol (tavolo) mauàn (intorno)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7228,8 +7700,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "montefè i stolon al i Manima Binta - allontanate la flotta dalla Morte Nera - move the fleet away from the Death Star",
+        "notes": {
+          "it": {
+            "text": "montefè i stolon al i Manima Binta - allontanate la flotta dalla Morte Nera - move the fleet away from the Death Star",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7278,8 +7754,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "din say kale u ston pon eston - ne sono sicuro al cento per cento - I'm hundred per cent sure",
+        "notes": {
+          "it": {
+            "text": "din say kale u ston pon eston - ne sono sicuro al cento per cento - I'm hundred per cent sure",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "num"
@@ -7377,8 +7857,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "101 stonanàtti",
+        "notes": {
+          "it": {
+            "text": "101 stonanàtti",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7433,8 +7917,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stonàvis",
+        "notes": {
+          "it": {
+            "text": "stonàvis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7483,8 +7971,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "104",
+        "notes": {
+          "it": {
+            "text": "104",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7533,8 +8025,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "107",
+        "notes": {
+          "it": {
+            "text": "107",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7632,8 +8128,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stondàis",
+        "notes": {
+          "it": {
+            "text": "stondàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7731,8 +8231,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stòndole",
+        "notes": {
+          "it": {
+            "text": "stòndole",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7830,8 +8334,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stòneven",
+        "notes": {
+          "it": {
+            "text": "stòneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -7880,8 +8388,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "106",
+        "notes": {
+          "it": {
+            "text": "106",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7930,8 +8442,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "109",
+        "notes": {
+          "it": {
+            "text": "109",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7980,8 +8496,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "111",
+        "notes": {
+          "it": {
+            "text": "111",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8030,8 +8550,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "114",
+        "notes": {
+          "it": {
+            "text": "114",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8080,8 +8604,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "110",
+        "notes": {
+          "it": {
+            "text": "110",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8130,8 +8658,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "117",
+        "notes": {
+          "it": {
+            "text": "117",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8235,8 +8767,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "119",
+        "notes": {
+          "it": {
+            "text": "119",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8285,8 +8821,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "113",
+        "notes": {
+          "it": {
+            "text": "113",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8335,8 +8875,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "115",
+        "notes": {
+          "it": {
+            "text": "115",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8385,8 +8929,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "118",
+        "notes": {
+          "it": {
+            "text": "118",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8441,8 +8989,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "112",
+        "notes": {
+          "it": {
+            "text": "112",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8491,8 +9043,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fraz",
+        "notes": {
+          "it": {
+            "text": "fraz",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8596,8 +9152,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "105",
+        "notes": {
+          "it": {
+            "text": "105",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8646,8 +9206,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "108",
+        "notes": {
+          "it": {
+            "text": "108",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8696,8 +9260,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ord",
+        "notes": {
+          "it": {
+            "text": "ord",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8746,8 +9314,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "102",
+        "notes": {
+          "it": {
+            "text": "102",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8851,8 +9423,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "su an storni men jallevahan timeventaisur perenna - è uno stornello che usavamo cantare tornando a casa - that's a little song we used to sing back home",
+        "notes": {
+          "it": {
+            "text": "su an storni men jallevahan timeventaisur perenna - è uno stornello che usavamo cantare tornando a casa - that's a little song we used to sing back home",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8901,8 +9477,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vais stovan - andare ramingo - to go wandering, wander",
+        "notes": {
+          "it": {
+            "text": "vais stovan - andare ramingo - to go wandering, wander",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8951,8 +9531,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sunpu ven stovan as un udan vil - forse quel vagadondo è della nostra famiglia - this tramp just may be part of my family",
+        "notes": {
+          "it": {
+            "text": "sunpu ven stovan as un udan vil - forse quel vagadondo è della nostra famiglia - this tramp just may be part of my family",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9001,8 +9585,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tain en stovun dùn tra so rufaisur kin shadanemàr - poi non dovrebbe andare a zonzo fuori lasciandomi bloccato qui - then he shouldn't go gallivanting off leaving me stuck here",
+        "notes": {
+          "it": {
+            "text": "tain en stovun dùn tra so rufaisur kin shadanemàr - poi non dovrebbe andare a zonzo fuori lasciandomi bloccato qui - then he shouldn't go gallivanting off leaving me stuck here",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9051,8 +9639,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stovais val e don - vagabondare per le strade - to roam_wander (about) the streets",
+        "notes": {
+          "it": {
+            "text": "stovais val e don - vagabondare per le strade - to roam_wander (about) the streets",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9101,8 +9693,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kereshì heta shetu koreserà pon stoval - cerca chi ha precedenti per vagabondaggio - look for people who have records for vagrancy",
+        "notes": {
+          "it": {
+            "text": "kereshì heta shetu koreserà pon stoval - cerca chi ha precedenti per vagabondaggio - look for people who have records for vagrancy",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9151,8 +9747,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en shetu aika vatan stoven - non ha tempo per andarsene a zonzo - she has no time for gadding about",
+        "notes": {
+          "it": {
+            "text": "en shetu aika vatan stoven - non ha tempo per andarsene a zonzo - she has no time for gadding about",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -9201,8 +9801,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kerèskon gi stra - commercio con l'estero - foreign trade\n stra vimina - scambi con l'estero - foreign trade",
+        "notes": {
+          "it": {
+            "text": "kerèskon gi stra - commercio con l'estero - foreign trade\n stra vimina - scambi con l'estero - foreign trade",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9251,8 +9855,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vais strenna - andare all'estero - to go abroad",
+        "notes": {
+          "it": {
+            "text": "vais strenna - andare all'estero - to go abroad",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9301,8 +9909,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "streton tayonà - notizie dall'estero - foreign news",
+        "notes": {
+          "it": {
+            "text": "streton tayonà - notizie dall'estero - foreign news",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9351,8 +9963,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ankais streven - vivere all'estero",
+        "notes": {
+          "it": {
+            "text": "ankais streven - vivere all'estero",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -9401,8 +10017,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "strovi boshi - cappello di paglia - straw hat",
+        "notes": {
+          "it": {
+            "text": "strovi boshi - cappello di paglia - straw hat",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9451,8 +10071,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vauka, chovì shar e strujan - tira su gli sterpi - man, get on this stump",
+        "notes": {
+          "it": {
+            "text": "vauka, chovì shar e strujan - tira su gli sterpi - man, get on this stump",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9501,8 +10125,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stubàis\n so hàl tuan stubàr - mi hai molto deluso - you've really disappointed me",
+        "notes": {
+          "it": {
+            "text": "stubàis\n so hàl tuan stubàr - mi hai molto deluso - you've really disappointed me",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9551,8 +10179,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "say stubemàr al i topiàn men hay tomàr - sono deluso dal voto che ho preso - I'm disappointed with the mark I got",
+        "notes": {
+          "it": {
+            "text": "say stubemàr al i topiàn men hay tomàr - sono deluso dal voto che ho preso - I'm disappointed with the mark I got",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9601,8 +10233,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "eme stubi! - che delusione! - what a disappointment!",
+        "notes": {
+          "it": {
+            "text": "eme stubi! - che delusione! - what a disappointment!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9651,8 +10287,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sechi studatan - impianto di raffreddamento - cooling system",
+        "notes": {
+          "it": {
+            "text": "sechi studatan - impianto di raffreddamento - cooling system",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9924,8 +10564,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stùdion",
+        "notes": {
+          "it": {
+            "text": "stùdion",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10144,8 +10788,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "studonkàma",
+        "notes": {
+          "it": {
+            "text": "studonkàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10451,8 +11099,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stùkerian\n sute stukerian - artista di valore - artist of considerable merit",
+        "notes": {
+          "it": {
+            "text": "stùkerian\n sute stukerian - artista di valore - artist of considerable merit",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10599,8 +11251,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stin gemun pay an stuki stiklò fan? - dove posso trovare un negozio di vetri artistici? - where can I find fancy glassware?",
+        "notes": {
+          "it": {
+            "text": "stin gemun pay an stuki stiklò fan? - dove posso trovare un negozio di vetri artistici? - where can I find fancy glassware?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"

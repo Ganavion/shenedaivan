@@ -1,5 +1,4 @@
-export const contentLocales = ["it", "en", "de", "es", "ru", "ar", "ja"] as const;
-export type ContentLocale = (typeof contentLocales)[number];
+export type ContentLocale = string;
 export type TranslationStatus = "draft" | "reviewed" | "missing";
 export type LocalizedValue = { text: string | null; status: TranslationStatus };
 export type LocalizedText = Partial<Record<ContentLocale, LocalizedValue>>;
@@ -27,7 +26,6 @@ export type LexicalSense = {
   translations: LocalizedText;
   examples: LexicalExample[];
   notes: LocalizedText;
-  legacyNotes?: string;
   references: LexicalReference[];
   legacyCategoryCodes?: string[];
 };
@@ -91,8 +89,24 @@ export function senseTranslation(entry: VocabularyEntry, locale: string): string
   return "";
 }
 
-export function legacyNotes(entry: VocabularyEntry): string {
-  return entry.senses.map((sense) => sense.legacyNotes?.trim()).filter(Boolean).join("\n\n");
+export function senseNote(sense: LexicalSense, locale: string): string {
+  return localizedText(sense.notes, locale, ["en"]);
+}
+
+export function entryNotes(entry: VocabularyEntry, locale: string): string {
+  return entry.senses.map((sense) => senseNote(sense, locale)).filter(Boolean).join("\n\n");
+}
+
+export function entryNoteMap(entry: VocabularyEntry): LocalizedText {
+  const result: LocalizedText = {};
+  for (const sense of entry.senses) {
+    for (const [language, note] of Object.entries(sense.notes)) {
+      if (!note?.text?.trim()) continue;
+      const previous = result[language];
+      result[language] = { text: [previous?.text, note.text.trim()].filter(Boolean).join("\n\n"), status: note.status };
+    }
+  }
+  return result;
 }
 
 export function categoryIds(entry: VocabularyEntry): string[] {
@@ -105,10 +119,6 @@ export function entryTranslation(entry: VocabularyEntry, locale: string): string
 
 export function entryVariants(entry: VocabularyEntry): string {
   return entry.variants.map((variant) => variant.text).filter(Boolean).join(", ");
-}
-
-export function entryLegacyNotes(entry: VocabularyEntry): string {
-  return legacyNotes(entry);
 }
 
 export function normalizeContentSearch(value: string, locale = "it"): string {

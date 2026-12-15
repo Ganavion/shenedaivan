@@ -26,8 +26,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "droshàis\n as an bindur, en droshu - è un virus, non discrimina - it's a virus, it doesn't discriminate",
+        "notes": {
+          "it": {
+            "text": "droshàis\n as an bindur, en droshu - è un virus, non discrimina - it's a virus, it doesn't discriminate",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -76,8 +80,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tomo duan - facile facile - easy-peasy",
+        "notes": {
+          "it": {
+            "text": "tomo duan - facile facile - easy-peasy",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -152,8 +160,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "valduòn tanuzey gi duana dion muvi - inoltre apprendono con facilità altre lingue - pupils also find it easy to learn other languages",
+        "notes": {
+          "it": {
+            "text": "valduòn tanuzey gi duana dion muvi - inoltre apprendono con facilità altre lingue - pupils also find it easy to learn other languages",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -202,8 +214,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duanàis",
+        "notes": {
+          "it": {
+            "text": "duanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -252,8 +268,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "su mel duan sevatan kuan fatan - è più facile a dirsi che a farsi - it's easier said than done",
+        "notes": {
+          "it": {
+            "text": "su mel duan sevatan kuan fatan - è più facile a dirsi che a farsi - it's easier said than done",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -302,8 +322,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duane senùnpor\n da duane (facile) e senùnpor (visibile)",
+        "notes": {
+          "it": {
+            "text": "duane senùnpor\n da duane (facile) e senùnpor (visibile)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -352,8 +376,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duane senùnpora",
+        "notes": {
+          "it": {
+            "text": "duane senùnpora",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -402,8 +430,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duane senùnpore",
+        "notes": {
+          "it": {
+            "text": "duane senùnpore",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -452,8 +484,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en tudey kuan lon fun pay duaneven - non sanno che posso farlo facilmente - nobody knows how easily I can do this",
+        "notes": {
+          "it": {
+            "text": "en tudey kuan lon fun pay duaneven - non sanno che posso farlo facilmente - nobody knows how easily I can do this",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -508,8 +544,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duàra\n duara fan - negozio di dischi - record store\n plotin duara - compact disc - compact disc",
+        "notes": {
+          "it": {
+            "text": "duàra\n duara fan - negozio di dischi - record store\n plotin duara - compact disc - compact disc",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -564,8 +604,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tonay duà grenta val - ti scrivo di fretta - I write in haste",
+        "notes": {
+          "it": {
+            "text": "tonay duà grenta val - ti scrivo di fretta - I write in haste",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -645,8 +689,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome maschile - male name",
+        "notes": {
+          "it": {
+            "text": "nome maschile - male name",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -695,8 +743,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "da dugan (arco) e linda (scienza)",
+        "notes": {
+          "it": {
+            "text": "da dugan (arco) e linda (scienza)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -745,8 +797,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dugalìnde",
+        "notes": {
+          "it": {
+            "text": "dugalìnde",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -795,8 +851,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dugalìnder",
+        "notes": {
+          "it": {
+            "text": "dugalìnder",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -845,8 +905,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "architettura",
+        "notes": {
+          "it": {
+            "text": "architettura",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -895,8 +959,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duganàis",
+        "notes": {
+          "it": {
+            "text": "duganàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -945,8 +1013,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duhha liansi - esercizi di respirazione - breathing exercises",
+        "notes": {
+          "it": {
+            "text": "duhha liansi - esercizi di respirazione - breathing exercises",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -995,8 +1067,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duhhàis",
+        "notes": {
+          "it": {
+            "text": "duhhàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1045,8 +1121,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bakais be duhhan - lavorare senza respiro - give me a break",
+        "notes": {
+          "it": {
+            "text": "bakais be duhhan - lavorare senza respiro - give me a break",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1101,8 +1181,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vun daune pan i duka chenbàn - dobbiamo andare al castello del duca - I need to get to the Duke's castle",
+        "notes": {
+          "it": {
+            "text": "vun daune pan i duka chenbàn - dobbiamo andare al castello del duca - I need to get to the Duke's castle",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1151,8 +1235,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "venche un dukkan - giovane di bottega - apprentice",
+        "notes": {
+          "it": {
+            "text": "venche un dukkan - giovane di bottega - apprentice",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1202,8 +1290,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i dukon umma un i stechi - la tasca interna della giacca - the inside pocket of the jacket",
+        "notes": {
+          "it": {
+            "text": "i dukon umma un i stechi - la tasca interna della giacca - the inside pocket of the jacket",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -1253,8 +1345,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dukonàis",
+        "notes": {
+          "it": {
+            "text": "dukonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1304,8 +1400,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "man lon sùn, jo hùn dukonemàr - se lo fosse, sarebbe già stato internato - if he was, he'd have been interned by now",
+        "notes": {
+          "it": {
+            "text": "man lon sùn, jo hùn dukonemàr - se lo fosse, sarebbe già stato internato - if he was, he'd have been interned by now",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -1355,8 +1455,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dukòneven",
+        "notes": {
+          "it": {
+            "text": "dukòneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -1405,8 +1509,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dukònna",
+        "notes": {
+          "it": {
+            "text": "dukònna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1455,8 +1563,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dùkonor",
+        "notes": {
+          "it": {
+            "text": "dùkonor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1505,8 +1617,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dukònton sotenna veda - parata dall’interno all’esterno - from inside to outside block",
+        "notes": {
+          "it": {
+            "text": "dukònton sotenna veda - parata dall’interno all’esterno - from inside to outside block",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1555,8 +1671,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "essu mane duma val daman dalion - c'è troppa fierezza nella tua umiltà - there is too much pride in your humilty",
+        "notes": {
+          "it": {
+            "text": "essu mane duma val daman dalion - c'è troppa fierezza nella tua umiltà - there is too much pride in your humilty",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1605,8 +1725,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "say tuan dume un ven janpiàn - sono molto fiero di quella foto - but I'm awfully proud of that picture",
+        "notes": {
+          "it": {
+            "text": "say tuan dume un ven janpiàn - sono molto fiero di quella foto - but I'm awfully proud of that picture",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1666,8 +1790,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sanki duna - governo militare - military government",
+        "notes": {
+          "it": {
+            "text": "sanki duna - governo militare - military government",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1727,8 +1855,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dunàis",
+        "notes": {
+          "it": {
+            "text": "dunàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1778,8 +1910,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sunpu pey suà sevais duz hu fashàr dune sevahan des - forse possono dirmi cos'è successo mentre eravamo via - maybe they can tell me things that happened while we were away",
+        "notes": {
+          "it": {
+            "text": "sunpu pey suà sevais duz hu fashàr dune sevahan des - forse possono dirmi cos'è successo mentre eravamo via - maybe they can tell me things that happened while we were away",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1835,8 +1971,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "va duner neshan tudu stin as - la governante non sa nemmeno dove sia - the housekeeper doesn't even know where she is",
+        "notes": {
+          "it": {
+            "text": "va duner neshan tudu stin as - la governante non sa nemmeno dove sia - the housekeeper doesn't even know where she is",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1885,8 +2025,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dùnerian",
+        "notes": {
+          "it": {
+            "text": "dùnerian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1935,8 +2079,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetu an duni bakon - ha un lavoro governativo - he's got a goverment job",
+        "notes": {
+          "it": {
+            "text": "shetu an duni bakon - ha un lavoro governativo - he's got a goverment job",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1985,8 +2133,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dunian tuki - moneta corrente - currency",
+        "notes": {
+          "it": {
+            "text": "dunian tuki - moneta corrente - currency",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2035,8 +2187,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dùnion",
+        "notes": {
+          "it": {
+            "text": "dùnion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -2085,8 +2241,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i gar un Dunushatàr - la città di Dunushatàr - the city of Dunushatàr",
+        "notes": {
+          "it": {
+            "text": "i gar un Dunushatàr - la città di Dunushatàr - the city of Dunushatàr",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "alt"
@@ -2135,8 +2295,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duòn",
+        "notes": {
+          "it": {
+            "text": "duòn",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2196,8 +2360,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duonankàis",
+        "notes": {
+          "it": {
+            "text": "duonankàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2246,8 +2414,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ene un sen hu duonankàr duon e suankon avis - nessuno di loro è sopravissuto oltre i 30 anni - none of them ever made it past 30",
+        "notes": {
+          "it": {
+            "text": "ene un sen hu duonankàr duon e suankon avis - nessuno di loro è sopravissuto oltre i 30 anni - none of them ever made it past 30",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2296,8 +2468,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duondèri, da duon (oltre) e deri (marino)",
+        "notes": {
+          "it": {
+            "text": "duondèri, da duon (oltre) e deri (marino)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2346,8 +2522,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duondèrian, da duon (oltre) e derian (mare)\n duonderian she kunia - paesi d'oltremare - overseas countries",
+        "notes": {
+          "it": {
+            "text": "duondèrian, da duon (oltre) e derian (mare)\n duonderian she kunia - paesi d'oltremare - overseas countries",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2396,8 +2576,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duòne",
+        "notes": {
+          "it": {
+            "text": "duòne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2446,8 +2630,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duòne\n maranaune val pochèka un vessan duone tayon - restiamo in attesa di Vostre ulteriori notizie - we look forward to hearing (further) from you",
+        "notes": {
+          "it": {
+            "text": "duòne\n maranaune val pochèka un vessan duone tayon - restiamo in attesa di Vostre ulteriori notizie - we look forward to hearing (further) from you",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2496,8 +2684,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duòneven",
+        "notes": {
+          "it": {
+            "text": "duòneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -2546,8 +2738,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hu sàr duonplèyan tizefais semma uppan - è sttao straordinario ascoltare alcuni interventi - it is eztraordinary to have listened to some of the contributions",
+        "notes": {
+          "it": {
+            "text": "hu sàr duonplèyan tizefais semma uppan - è sttao straordinario ascoltare alcuni interventi - it is eztraordinary to have listened to some of the contributions",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2602,8 +2798,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duonsendàis, da duon (oltre) e sendais (mandare)",
+        "notes": {
+          "it": {
+            "text": "duonsendàis, da duon (oltre) e sendais (mandare)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2652,8 +2852,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duonvàis, da duon (oltre) e vais (andare)\n kinsimon duònvatan - divieto di transito - no throughfare",
+        "notes": {
+          "it": {
+            "text": "duonvàis, da duon (oltre) e vais (andare)\n kinsimon duònvatan - divieto di transito - no throughfare",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2702,8 +2906,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duonvatàis, da duon (oltre) e vatais (passare)\n duonvatuvon i tulon - oltrepassarono il confine - they crossed the border",
+        "notes": {
+          "it": {
+            "text": "duonvatàis, da duon (oltre) e vatais (passare)\n duonvatuvon i tulon - oltrepassarono il confine - they crossed the border",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2752,8 +2960,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duònviòn, kinsimon duònvatan - divieto di transito - no throughfare\n duonvion chudanemàr - transito interrotto - road closed\n duonvion allomas - stazione di transito - transit station",
+        "notes": {
+          "it": {
+            "text": "duònviòn, kinsimon duònvatan - divieto di transito - no throughfare\n duonvion chudanemàr - transito interrotto - road closed\n duonvion allomas - stazione di transito - transit station",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2802,8 +3014,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duonvuzàis\n da duon (oltre) e vuzais (mettere)",
+        "notes": {
+          "it": {
+            "text": "duonvuzàis\n da duon (oltre) e vuzais (mettere)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2852,8 +3068,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "falun saune un duonvùza - stiamo parlando di traslazione - we are talking about translation",
+        "notes": {
+          "it": {
+            "text": "falun saune un duonvùza - stiamo parlando di traslazione - we are talking about translation",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2902,8 +3122,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ene duonvùze minshan - nessuna prova di traslazione - no evidence of translation",
+        "notes": {
+          "it": {
+            "text": "ene duonvùze minshan - nessuna prova di traslazione - no evidence of translation",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2952,8 +3176,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mayàka dupin - spaccio di droga - drug dealing",
+        "notes": {
+          "it": {
+            "text": "mayàka dupin - spaccio di droga - drug dealing",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3002,8 +3230,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dupinàis",
+        "notes": {
+          "it": {
+            "text": "dupinàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3052,8 +3284,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dùpiner",
+        "notes": {
+          "it": {
+            "text": "dùpiner",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3102,8 +3338,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "harvais-harventais pan i duppan - entrare nel branco - to go with the crowd",
+        "notes": {
+          "it": {
+            "text": "harvais-harventais pan i duppan - entrare nel branco - to go with the crowd",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3152,8 +3392,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dùrakan",
+        "notes": {
+          "it": {
+            "text": "dùrakan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3202,8 +3446,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "assu an duran umma-val - c'è un buco nella tasca - there's a hole in the pocket\n kare duran - buco nero - black hole",
+        "notes": {
+          "it": {
+            "text": "assu an duran umma-val - c'è un buco nella tasca - there's a hole in the pocket\n kare duran - buco nero - black hole",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3252,8 +3500,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duranàis",
+        "notes": {
+          "it": {
+            "text": "duranàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3302,8 +3554,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "maltais duràka - dirte scemenze - to talk nonsense_rubbish",
+        "notes": {
+          "it": {
+            "text": "maltais duràka - dirte scemenze - to talk nonsense_rubbish",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3352,8 +3608,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dushènka kunia - stato cuscinetto - buffer state",
+        "notes": {
+          "it": {
+            "text": "dushènka kunia - stato cuscinetto - buffer state",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3402,8 +3662,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "doval duvan - entro domani - by tomorrow\n duvan bekan - domattina - tomorrow morning\n duvan puzan - domani sera - tomorrow evening\n duvan taineban - domani pomeriggio - tomorrow afternoon",
+        "notes": {
+          "it": {
+            "text": "doval duvan - entro domani - by tomorrow\n duvan bekan - domattina - tomorrow morning\n duvan puzan - domani sera - tomorrow evening\n duvan taineban - domani pomeriggio - tomorrow afternoon",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3528,8 +3792,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pochekiàr duvan bekan falatan gi sen - aspetteremo domanttina per parlare con loro - we'll wait to talk with them until tomorrow morning",
+        "notes": {
+          "it": {
+            "text": "pochekiàr duvan bekan falatan gi sen - aspetteremo domanttina per parlare con loro - we'll wait to talk with them until tomorrow morning",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3584,8 +3852,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tovi denchemiùs val e duvane kina - verrà tutto spiegato nei giornali di domani - it'll all be explained in tomorrow's papers",
+        "notes": {
+          "it": {
+            "text": "tovi denchemiùs val e duvane kina - verrà tutto spiegato nei giornali di domani - it'll all be explained in tomorrow's papers",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3634,8 +3906,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sumeva avùn sebitais, no duve",
+        "notes": {
+          "it": {
+            "text": "sumeva avùn sebitais, no duve",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3690,8 +3966,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "da duve (ex) e pùya (moglie)",
+        "notes": {
+          "it": {
+            "text": "da duve (ex) e pùya (moglie)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3740,8 +4020,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i duvi anti daijin - l'ex Primo Ministro - the former Prime Minister\n saman duvi - il mio ex - my ex",
+        "notes": {
+          "it": {
+            "text": "i duvi anti daijin - l'ex Primo Ministro - the former Prime Minister\n saman duvi - il mio ex - my ex",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3790,8 +4074,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "cher duz - qualche cosa - something",
+        "notes": {
+          "it": {
+            "text": "cher duz - qualche cosa - something",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4172,8 +4460,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duzàis",
+        "notes": {
+          "it": {
+            "text": "duzàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4228,8 +4520,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "assu cheri dion duzi kaivonatan - c'è qualche altra cosa da discutere - there's something else to discuss",
+        "notes": {
+          "it": {
+            "text": "assu cheri dion duzi kaivonatan - c'è qualche altra cosa da discutere - there's something else to discuss",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4309,8 +4605,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dùzion\n gaykan duzion - incidente diplomatico - diplomatic incident\n tebayanun day an chera duzion - devo sbrigare una certa faccenda - there is a certain matter I must attend to",
+        "notes": {
+          "it": {
+            "text": "dùzion\n gaykan duzion - incidente diplomatico - diplomatic incident\n tebayanun day an chera duzion - devo sbrigare una certa faccenda - there is a certain matter I must attend to",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4371,8 +4671,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dùzion",
+        "notes": {
+          "it": {
+            "text": "dùzion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4427,8 +4731,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dùzion",
+        "notes": {
+          "it": {
+            "text": "dùzion",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4483,8 +4791,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duzionvàuka, da duzion (faccenda) e vauka (persona)",
+        "notes": {
+          "it": {
+            "text": "duzionvàuka, da duzion (faccenda) e vauka (persona)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4539,8 +4851,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dùzur",
+        "notes": {
+          "it": {
+            "text": "dùzur",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4595,8 +4911,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "e avimàtur un e kemi - i compleanni degli amici - the birthdays of one's friends",
+        "notes": {
+          "it": {
+            "text": "e avimàtur un e kemi - i compleanni degli amici - the birthdays of one's friends",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "art"
@@ -4700,8 +5020,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "eburàis",
+        "notes": {
+          "it": {
+            "text": "eburàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4750,8 +5074,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "èburi",
+        "notes": {
+          "it": {
+            "text": "èburi",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4806,8 +5134,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "èburon",
+        "notes": {
+          "it": {
+            "text": "èburon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4856,8 +5188,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "efalànta",
+        "notes": {
+          "it": {
+            "text": "efalànta",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4906,8 +5242,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "efalànte",
+        "notes": {
+          "it": {
+            "text": "efalànte",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4956,8 +5296,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "effàis",
+        "notes": {
+          "it": {
+            "text": "effàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5006,8 +5350,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fais an effon - fare uno sforzo - to make an effort",
+        "notes": {
+          "it": {
+            "text": "fais an effon - fare uno sforzo - to make an effort",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5056,8 +5404,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "èforian\n eforian fonta - anno fiscale - tax year\n eforian ishan - medico fiscale - Social Security doctor\n eforian korishi - scontrino fiscale - (shop) receipt\n eforian mervèni - ricevuta fiscale - official receipt\n eforian tobon - evasione fiscale - tax evasion",
+        "notes": {
+          "it": {
+            "text": "èforian\n eforian fonta - anno fiscale - tax year\n eforian ishan - medico fiscale - Social Security doctor\n eforian korishi - scontrino fiscale - (shop) receipt\n eforian mervèni - ricevuta fiscale - official receipt\n eforian tobon - evasione fiscale - tax evasion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5106,8 +5458,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "èforion",
+        "notes": {
+          "it": {
+            "text": "èforion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5156,8 +5512,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "menais egor - perdere vigore - to lose strength_impetus",
+        "notes": {
+          "it": {
+            "text": "menais egor - perdere vigore - to lose strength_impetus",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5206,8 +5566,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an egre shall gina - una vigorosa stretta di mano - a firm handshake",
+        "notes": {
+          "it": {
+            "text": "an egre shall gina - una vigorosa stretta di mano - a firm handshake",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5257,8 +5621,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fare una piccola pausa dopo ehen\n al fi, an ehen en lon pochekeva - da lui un no non me l'aspettavo - I didn't expect him to say no\n lon delàl? Ehen, lon en delay - ti piace? No - do you like it? No, I don't",
+        "notes": {
+          "it": {
+            "text": "fare una piccola pausa dopo ehen\n al fi, an ehen en lon pochekeva - da lui un no non me l'aspettavo - I didn't expect him to say no\n lon delàl? Ehen, lon en delay - ti piace? No - do you like it? No, I don't",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5329,8 +5697,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pushe eki - stazione radio - radio station",
+        "notes": {
+          "it": {
+            "text": "pushe eki - stazione radio - radio station",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5379,8 +5751,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ekken gi mona zarvàr - udienza a porte chiuse - hearing in camera\n ekken teren - sala delle udienze - courtroom\n gevais ekken u - dare udienza a - to grant an audience to",
+        "notes": {
+          "it": {
+            "text": "ekken gi mona zarvàr - udienza a porte chiuse - hearing in camera\n ekken teren - sala delle udienze - courtroom\n gevais ekken u - dare udienza a - to grant an audience to",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5429,8 +5805,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dion ekon lupion - altri dieci omicidi - ten more murders",
+        "notes": {
+          "it": {
+            "text": "dion ekon lupion - altri dieci omicidi - ten more murders",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "num"
@@ -5479,8 +5859,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "eksedàis",
+        "notes": {
+          "it": {
+            "text": "eksedàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5529,8 +5913,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "èksitian",
+        "notes": {
+          "it": {
+            "text": "èksitian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5579,8 +5967,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kusaniàr an eksùva - raduneremo un'armata - we'll raise an army",
+        "notes": {
+          "it": {
+            "text": "kusaniàr an eksùva - raduneremo un'armata - we'll raise an army",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5629,8 +6021,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "eksuvàis",
+        "notes": {
+          "it": {
+            "text": "eksuvàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5679,8 +6075,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "èksuvan",
+        "notes": {
+          "it": {
+            "text": "èksuvan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5729,8 +6129,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "eksuvàr - armato - armed\n eksuvemàr - che è stato armato - armed\n tantor eksuvàr - armato di coltello - armed with a knife",
+        "notes": {
+          "it": {
+            "text": "eksuvàr - armato - armed\n eksuvemàr - che è stato armato - armed\n tantor eksuvàr - armato di coltello - armed with a knife",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5779,8 +6183,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "paur eksùvi - arma da fuoco - gun\n vanji eksùvi - armi giocattolo - dummy weapons",
+        "notes": {
+          "it": {
+            "text": "paur eksùvi - arma da fuoco - gun\n vanji eksùvi - armi giocattolo - dummy weapons",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5829,8 +6237,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ferì ten lauta pan eksuvifan - porta questa gente all'armeria - run these people up to the Armory",
+        "notes": {
+          "it": {
+            "text": "ferì ten lauta pan eksuvifan - porta questa gente all'armeria - run these people up to the Armory",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5879,8 +6291,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "eksùvion",
+        "notes": {
+          "it": {
+            "text": "eksùvion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5929,8 +6345,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hay bizàr doksatan i elfan - ho provato a salvare l'elfo - I tried to save the elf",
+        "notes": {
+          "it": {
+            "text": "hay bizàr doksatan i elfan - ho provato a salvare l'elfo - I tried to save the elf",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5979,8 +6399,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "èlfena",
+        "notes": {
+          "it": {
+            "text": "èlfena",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6035,8 +6459,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "èlfene",
+        "notes": {
+          "it": {
+            "text": "èlfene",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6085,8 +6513,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "èlfeni",
+        "notes": {
+          "it": {
+            "text": "èlfeni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6135,8 +6567,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as i mel sulon sheri un i ellan - è il posto più bello dell'isola - it's the prettiest place on the island",
+        "notes": {
+          "it": {
+            "text": "as i mel sulon sheri un i ellan - è il posto più bello dell'isola - it's the prettiest place on the island",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6185,8 +6621,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "èllanvar, da ellan (isola) e var (indica pluralità)",
+        "notes": {
+          "it": {
+            "text": "èllanvar, da ellan (isola) e var (indica pluralità)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6235,8 +6675,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "èllaton",
+        "notes": {
+          "it": {
+            "text": "èllaton",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -6287,8 +6731,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fais an zumin ellen chere - fare_muovere un’accusa a qn - to make an accusation against sb",
+        "notes": {
+          "it": {
+            "text": "fais an zumin ellen chere - fare_muovere un’accusa a qn - to make an accusation against sb",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6365,8 +6813,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duvan bekan zigemiùs an ellèna - domani mattina verrà svolto un controllo - we'll have a field crew check it out in the morning",
+        "notes": {
+          "it": {
+            "text": "duvan bekan zigemiùs an ellèna - domani mattina verrà svolto un controllo - we'll have a field crew check it out in the morning",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6415,8 +6867,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ellenàis",
+        "notes": {
+          "it": {
+            "text": "ellenàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6476,8 +6932,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ellenakkàis, da ellen (contro) e akkais (agire)",
+        "notes": {
+          "it": {
+            "text": "ellenakkàis, da ellen (contro) e akkais (agire)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6526,8 +6986,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "da ellen (contro), akkais (agire) e àma (suffisso che indica propensione)",
+        "notes": {
+          "it": {
+            "text": "da ellen (contro), akkais (agire) e àma (suffisso che indica propensione)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6576,8 +7040,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ellenakkùza",
+        "notes": {
+          "it": {
+            "text": "ellenakkùza",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6627,8 +7095,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ellenàkker",
+        "notes": {
+          "it": {
+            "text": "ellenàkker",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -6678,8 +7150,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ellendòngi, da ellen (contro) e dongi (mossa)",
+        "notes": {
+          "it": {
+            "text": "ellendòngi, da ellen (contro) e dongi (mossa)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6728,8 +7204,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "su aute kanari kepais an yukon ellène gushi - è però necessario mantenere un sistema di controllo efficace - however, it should be ensured that an effective control system is maintained",
+        "notes": {
+          "it": {
+            "text": "su aute kanari kepais an yukon ellène gushi - è però necessario mantenere un sistema di controllo efficace - however, it should be ensured that an effective control system is maintained",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6778,8 +7258,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ellènerian",
+        "notes": {
+          "it": {
+            "text": "ellènerian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6828,8 +7312,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ellenfàis, da ellen (contro) e fais (fare)",
+        "notes": {
+          "it": {
+            "text": "ellenfàis, da ellen (contro) e fais (fare)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6878,8 +7366,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "su val it ellenfion tesa - è nella direzione opposta - it's in the opposite direction",
+        "notes": {
+          "it": {
+            "text": "su val it ellenfion tesa - è nella direzione opposta - it's in the opposite direction",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6928,8 +7420,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ellensàis, da ellen (contro) e sais (essere)",
+        "notes": {
+          "it": {
+            "text": "ellensàis, da ellen (contro) e sais (essere)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6978,8 +7474,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "èllenser",
+        "notes": {
+          "it": {
+            "text": "èllenser",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7028,8 +7528,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ellensevàis, da ellen (contro) e sevais (dire)",
+        "notes": {
+          "it": {
+            "text": "ellensevàis, da ellen (contro) e sevais (dire)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7078,8 +7582,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shomà, dan en sàl toven ellensèvan - grazie, Lei non è del tutto antipatico - thanks, you're not entirely unlikable",
+        "notes": {
+          "it": {
+            "text": "shomà, dan en sàl toven ellensèvan - grazie, Lei non è del tutto antipatico - thanks, you're not entirely unlikable",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7128,8 +7636,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dan sàl ellensève a duvan avuàr alikemìan - voi siete antipatico e domani vi faccio impiccare - you are obnoxious, and tomorrow I will have you hanged",
+        "notes": {
+          "it": {
+            "text": "dan sàl ellensève a duvan avuàr alikemìan - voi siete antipatico e domani vi faccio impiccare - you are obnoxious, and tomorrow I will have you hanged",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7179,8 +7691,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "lon gemay matteven ellensèvi a zetteven vibàr - lo trovo estremamente contradittorio e assolutamente sbagliato - I find that so contradictory and so utterly wrong",
+        "notes": {
+          "it": {
+            "text": "lon gemay matteven ellensèvi a zetteven vibàr - lo trovo estremamente contradittorio e assolutamente sbagliato - I find that so contradictory and so utterly wrong",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -7230,8 +7746,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ellensèvion",
+        "notes": {
+          "it": {
+            "text": "ellensèvion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7280,8 +7800,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ellensèvur",
+        "notes": {
+          "it": {
+            "text": "ellensèvur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7330,8 +7854,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "èllensiòn",
+        "notes": {
+          "it": {
+            "text": "èllensiòn",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7380,8 +7908,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ellentàipe",
+        "notes": {
+          "it": {
+            "text": "ellentàipe",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7430,8 +7962,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ellentanachemàr",
+        "notes": {
+          "it": {
+            "text": "ellentanachemàr",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7480,8 +8016,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an velemion ellènva - un contrasto di opinioni - a difference of opinion",
+        "notes": {
+          "it": {
+            "text": "an velemion ellènva - un contrasto di opinioni - a difference of opinion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7530,8 +8070,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ellenvàis",
+        "notes": {
+          "it": {
+            "text": "ellenvàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7580,8 +8124,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "èllenur",
+        "notes": {
+          "it": {
+            "text": "èllenur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7631,8 +8179,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ellenùre\n a mo, tomaune sen ya ellenùre - e adesso, prendiamoli in contropiede - now, let's throw them off guard",
+        "notes": {
+          "it": {
+            "text": "ellenùre\n a mo, tomaune sen ya ellenùre - e adesso, prendiamoli in contropiede - now, let's throw them off guard",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg",
@@ -7682,8 +8234,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "at on fuvashun paune u an ellin flita - e possiamo adattarci ad un ambiente ostile - and we can adapt to a hostile environment",
+        "notes": {
+          "it": {
+            "text": "at on fuvashun paune u an ellin flita - e possiamo adattarci ad un ambiente ostile - and we can adapt to a hostile environment",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7732,8 +8288,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "assu tuan ellon val i vifan - c'è molta ostilità nell'equipaggio - there's a lot of hostility among the crew",
+        "notes": {
+          "it": {
+            "text": "assu tuan ellon val i vifan - c'è molta ostilità nell'equipaggio - there's a lot of hostility among the crew",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7782,8 +8342,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "elufàis",
+        "notes": {
+          "it": {
+            "text": "elufàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7832,8 +8396,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "èlufon",
+        "notes": {
+          "it": {
+            "text": "èlufon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7882,8 +8450,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "elukàis",
+        "notes": {
+          "it": {
+            "text": "elukàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7932,8 +8504,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "èlukon",
+        "notes": {
+          "it": {
+            "text": "èlukon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7982,8 +8558,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "elutàis\n i gos su kuan evi hu jo elutàr - il guaio è che è già partita - the trouble is that she has already left",
+        "notes": {
+          "it": {
+            "text": "elutàis\n i gos su kuan evi hu jo elutàr - il guaio è che è già partita - the trouble is that she has already left",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8058,8 +8638,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "elutàrion",
+        "notes": {
+          "it": {
+            "text": "elutàrion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8262,8 +8846,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "emensàis",
+        "notes": {
+          "it": {
+            "text": "emensàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8312,8 +8900,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "èmense",
+        "notes": {
+          "it": {
+            "text": "èmense",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8362,8 +8954,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "èmensi",
+        "notes": {
+          "it": {
+            "text": "èmensi",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8510,8 +9106,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "emeritàin",
+        "notes": {
+          "it": {
+            "text": "emeritàin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8560,8 +9160,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "emeritàis",
+        "notes": {
+          "it": {
+            "text": "emeritàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8708,8 +9312,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "emeritùnpor",
+        "notes": {
+          "it": {
+            "text": "emeritùnpor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8758,8 +9366,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i fan sevin kama un emi - il negozio era pieno di clienti - the shop was full of customers",
+        "notes": {
+          "it": {
+            "text": "i fan sevin kama un emi - il negozio era pieno di clienti - the shop was full of customers",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8814,8 +9426,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "èmikon",
+        "notes": {
+          "it": {
+            "text": "èmikon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8864,8 +9480,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "emikonvàza, da emikon (asino) e vaza (voce)",
+        "notes": {
+          "it": {
+            "text": "emikonvàza, da emikon (asino) e vaza (voce)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8914,8 +9534,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "emikonvazàis",
+        "notes": {
+          "it": {
+            "text": "emikonvazàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8964,8 +9588,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chunte dishi kozatan it emivar - brutto modo di trattare la clientela - a hell of a way to treat a customer",
+        "notes": {
+          "it": {
+            "text": "chunte dishi kozatan it emivar - brutto modo di trattare la clientela - a hell of a way to treat a customer",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9014,8 +9642,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dioneven, ene jendeven su moner u emivàre sikinayma - del resto, nessuno è davvero a favore del capitalismo clientelare - after all, no one is actually in favor of crony capitalism",
+        "notes": {
+          "it": {
+            "text": "dioneven, ene jendeven su moner u emivàre sikinayma - del resto, nessuno è davvero a favore del capitalismo clientelare - after all, no one is actually in favor of crony capitalism",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9064,8 +9696,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "emmàis\n verì san, melvauti din emmais supun kuan jame - credimi, meglio starci sopra che dentro - trust me, it's better to be on one than in one",
+        "notes": {
+          "it": {
+            "text": "emmàis\n verì san, melvauti din emmais supun kuan jame - credimi, meglio starci sopra che dentro - trust me, it's better to be on one than in one",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9114,8 +9750,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "e me se\n entauanimannika suppa - acido desossiribonucleico - DeoxyriboNucleic Acid",
+        "notes": {
+          "it": {
+            "text": "e me se\n entauanimannika suppa - acido desossiribonucleico - DeoxyriboNucleic Acid",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9164,8 +9804,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "varon en? perché no? - why not?\n ventàl okon en? - vieni o no? - are you coming or not?",
+        "notes": {
+          "it": {
+            "text": "varon en? perché no? - why not?\n ventàl okon en? - vieni o no? - are you coming or not?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -9214,8 +9858,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "enàis\n da en (no)\n hey enàr i vadion - hanno annullato il viaggio - they cancelled the trip",
+        "notes": {
+          "it": {
+            "text": "enàis\n da en (no)\n hey enàr i vadion - hanno annullato il viaggio - they cancelled the trip",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9264,8 +9912,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "enadavàis",
+        "notes": {
+          "it": {
+            "text": "enadavàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9314,8 +9966,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "enadàvia\n gevais it enadàvia u chere - dare l'assoluzione a qn - to give sb absolution\n skunais it enadàvia u chere - concedere l'assoluzione a qn - to acquit sb",
+        "notes": {
+          "it": {
+            "text": "enadàvia\n gevais it enadàvia u chere - dare l'assoluzione a qn - to give sb absolution\n skunais it enadàvia u chere - concedere l'assoluzione a qn - to acquit sb",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9364,8 +10020,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hu enadavemàr al i lupion zumin - è stato assolto dall'accusa di omicidio - he was acquitted of murder",
+        "notes": {
+          "it": {
+            "text": "hu enadavemàr al i lupion zumin - è stato assolto dall'accusa di omicidio - he was acquitted of murder",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9414,8 +10074,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "enaditùnpor",
+        "notes": {
+          "it": {
+            "text": "enaditùnpor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9464,8 +10128,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kin enal che ledemais - qui non si viene picchiati per nessun motivo - you don't get hit for no reason here",
+        "notes": {
+          "it": {
+            "text": "kin enal che ledemais - qui non si viene picchiati per nessun motivo - you don't get hit for no reason here",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9514,8 +10182,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "enàne_nane hay fa_lon senàr - non l'ho mai visto - I've never seen him_it",
+        "notes": {
+          "it": {
+            "text": "enàne_nane hay fa_lon senàr - non l'ho mai visto - I've never seen him_it",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9564,8 +10236,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "enbakàis\n kais enbakatan - entrare in sciopero - to go_(come out) on strike",
+        "notes": {
+          "it": {
+            "text": "enbakàis\n kais enbakatan - entrare in sciopero - to go_(come out) on strike",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9614,8 +10290,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "enbàkon\n dian enbakon - sciopero bianco - slowdown_work-to-rule\n enbakon gi chudan - sciopero a singhiozzo - on-off strike\n fun sey goda enbakon - stanno facendo lo sciopero della fame - they are on hunger strike\n sais val enbakon - (essere in)_fare sciopero - to be on strike\n yabane enbakon - sciopero selvaggio - wildcat strike",
+        "notes": {
+          "it": {
+            "text": "enbàkon\n dian enbakon - sciopero bianco - slowdown_work-to-rule\n enbakon gi chudan - sciopero a singhiozzo - on-off strike\n fun sey goda enbakon - stanno facendo lo sciopero della fame - they are on hunger strike\n sais val enbakon - (essere in)_fare sciopero - to be on strike\n yabane enbakon - sciopero selvaggio - wildcat strike",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9670,8 +10350,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetaune an enbante dishi telezatan - abbiamo un modo imparziale per scegliere - we have a fair way of doing it",
+        "notes": {
+          "it": {
+            "text": "shetaune an enbante dishi telezatan - abbiamo un modo imparziale per scegliere - we have a fair way of doing it",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9720,8 +10404,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "enbàntion\n shomay i Thinga pon kaman enbantion - ringrazio il tribunale per la sua imparzialità - I'd like to thank the court for its fairness",
+        "notes": {
+          "it": {
+            "text": "enbàntion\n shomay i Thinga pon kaman enbantion - ringrazio il tribunale per la sua imparzialità - I'd like to thank the court for its fairness",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9770,8 +10458,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "enbònas\n enbones - nubile - single\n enbonis - celibe - single",
+        "notes": {
+          "it": {
+            "text": "enbònas\n enbones - nubile - single\n enbonis - celibe - single",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9820,8 +10512,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "enchapenùnpor",
+        "notes": {
+          "it": {
+            "text": "enchapenùnpor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9870,8 +10566,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "encherevàis",
+        "notes": {
+          "it": {
+            "text": "encherevàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9926,8 +10626,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "enchorokàis",
+        "notes": {
+          "it": {
+            "text": "enchorokàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9976,8 +10680,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "enchòrokan\n as sanpen enchorokan - è sempre scontento - he's always unhappy",
+        "notes": {
+          "it": {
+            "text": "enchòrokan\n as sanpen enchorokan - è sempre scontento - he's always unhappy",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10026,8 +10734,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "enchòrokon\n lon taley 'it enchorokon studion' - lo chiamano 'l'inverno dello scontento' - the 'Winter of Discontent', they're calling it",
+        "notes": {
+          "it": {
+            "text": "enchòrokon\n lon taley 'it enchorokon studion' - lo chiamano 'l'inverno dello scontento' - the 'Winter of Discontent', they're calling it",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10076,8 +10788,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an fizion endostovàr - un compenso inadeguato - an unfair payment",
+        "notes": {
+          "it": {
+            "text": "an fizion endostovàr - un compenso inadeguato - an unfair payment",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10126,8 +10842,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "no en sheteva juvi un daman tovinne endostòvia - ma non avevo idea della sua totale inadeguatezza - but I had no idea of your utter unsuitability",
+        "notes": {
+          "it": {
+            "text": "no en sheteva juvi un daman tovinne endostòvia - ma non avevo idea della sua totale inadeguatezza - but I had no idea of your utter unsuitability",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10177,8 +10897,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ene vauka as enmanimunpor - nessun uomo è immortale - no man is immortal",
+        "notes": {
+          "it": {
+            "text": "ene vauka as enmanimunpor - nessun uomo è immortale - no man is immortal",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10269,8 +10993,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "enème",
+        "notes": {
+          "it": {
+            "text": "enème",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -10319,8 +11047,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "eneradùnpor\n an eneradunpor keri - un errore irrimediabile - a mistake which cannot be rectified\nn en as eneradunpor! - non è irrimediabile! - we can do something about it\n verendemàr val eneradunpor dishi - danneggiato in modo irreparabile - irreparably-irremediably damaged",
+        "notes": {
+          "it": {
+            "text": "eneradùnpor\n an eneradunpor keri - un errore irrimediabile - a mistake which cannot be rectified\nn en as eneradunpor! - non è irrimediabile! - we can do something about it\n verendemàr val eneradunpor dishi - danneggiato in modo irreparabile - irreparably-irremediably damaged",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10370,8 +11102,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "enespluder chandonà - fari anabbaglianti - dipped headlights",
+        "notes": {
+          "it": {
+            "text": "enespluder chandonà - fari anabbaglianti - dipped headlights",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -10421,8 +11157,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dan hàl feràr i enestèra pan i kipsi - tu hai portato l'impurità nel mondo - you brought impurity into our world",
+        "notes": {
+          "it": {
+            "text": "dan hàl feràr i enestèra pan i kipsi - tu hai portato l'impurità nel mondo - you brought impurity into our world",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10471,8 +11211,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "al tenshenna pan tain, sengonemàl enestère - da oggi in poi, siete dichiarato impuro - from this day forward, you are deemed unclean",
+        "notes": {
+          "it": {
+            "text": "al tenshenna pan tain, sengonemàl enestère - da oggi in poi, siete dichiarato impuro - from this day forward, you are deemed unclean",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10521,8 +11265,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an puvine kodomon enestùvon - un povero bambino indifeso - a poor defenceless child",
+        "notes": {
+          "it": {
+            "text": "an puvine kodomon enestùvon - un povero bambino indifeso - a poor defenceless child",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10571,8 +11319,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "val ven vendeglon i tukon as eneuprèyan - in quel ristorante il servizio è indecente - the service is disgraceful at that restaurant\n ven mishe fusti as eneuprèyan - quella minigonna è indecente - that mini skirt is indecent",
+        "notes": {
+          "it": {
+            "text": "val ven vendeglon i tukon as eneuprèyan - in quel ristorante il servizio è indecente - the service is disgraceful at that restaurant\n ven mishe fusti as eneuprèyan - quella minigonna è indecente - that mini skirt is indecent",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10725,8 +11477,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "èneven",
+        "notes": {
+          "it": {
+            "text": "èneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -10775,8 +11531,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "èneven",
+        "notes": {
+          "it": {
+            "text": "èneven",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10831,8 +11591,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "enfàler",
+        "notes": {
+          "it": {
+            "text": "enfàler",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"

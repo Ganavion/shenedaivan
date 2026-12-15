@@ -18,7 +18,7 @@ const vocabulary = contents.flatMap((content) => JSON.parse(content)).filter((en
   it: entry.senses.map((sense) => sense.translations?.it?.text ?? "").filter(Boolean).join("; "),
   en: entry.senses.map((sense) => sense.translations?.en?.text ?? "").filter(Boolean).join("; "),
   falsevion: entry.variants.map((variant) => variant.text).join(", "),
-  pinji: entry.senses.map((sense) => sense.legacyNotes ?? "").filter(Boolean).join("\n"),
+  pinji: entry.senses.map((sense) => sense.notes?.it?.text ?? "").filter(Boolean).join("\n"),
   grammarTypes: [...new Set(entry.senses.flatMap((sense) => sense.legacyCategoryCodes ?? []))],
   faukon: entry.senses.flatMap((sense) => sense.references.map((reference) => reference.legacyNumber).filter(Number.isInteger)),
 }));

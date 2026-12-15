@@ -26,8 +26,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": " - ",
+        "notes": {
+          "it": {
+            "text": "-",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -77,8 +81,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an vaikin kabuton - un elmo vichingo - a viking helmet",
+        "notes": {
+          "it": {
+            "text": "an vaikin kabuton - un elmo vichingo - a viking helmet",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -177,8 +185,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vain jamubian - lista dei vini - wine list",
+        "notes": {
+          "it": {
+            "text": "vain jamubian - lista dei vini - wine list",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -374,8 +386,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vais bauta val - andare in barca - to go sailing\n vais daimanna - andare in chiesa - go to church\n vais enpanneven - andare a vuoto - to come to nothing (fail)\n vais tra shoron - andare fuori tema - to go off the subject\n vazan blan - andare in bianco - to fail (to score)",
+        "notes": {
+          "it": {
+            "text": "vais bauta val - andare in barca - to go sailing\n vais daimanna - andare in chiesa - go to church\n vais enpanneven - andare a vuoto - to come to nothing (fail)\n vais tra shoron - andare fuori tema - to go off the subject\n vazan blan - andare in bianco - to fail (to score)",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -740,8 +756,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jense vaishàn - camicia di seta - silk shirt",
+        "notes": {
+          "it": {
+            "text": "jense vaishàn - camicia di seta - silk shirt",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -790,8 +810,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vaishànna",
+        "notes": {
+          "it": {
+            "text": "vaishànna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -840,8 +864,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàishanfan",
+        "notes": {
+          "it": {
+            "text": "vàishanfan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -939,8 +967,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vakàis",
+        "notes": {
+          "it": {
+            "text": "vakàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -989,8 +1021,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàkala\n eton nodòre vakala - per delega notarile - through a solicitor\n eton vakala - per delega - by proxy",
+        "notes": {
+          "it": {
+            "text": "vàkala\n eton nodòre vakala - per delega notarile - through a solicitor\n eton vakala - per delega - by proxy",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1039,8 +1075,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vakalàis\n vakalemàr tanacher - consigliere delegato - managing director",
+        "notes": {
+          "it": {
+            "text": "vakalàis\n vakalemàr tanacher - consigliere delegato - managing director",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1089,8 +1129,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàkalon",
+        "notes": {
+          "it": {
+            "text": "vàkalon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1139,8 +1183,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en vereva kuan hìan sàr teme vakan - non credevo che saresti stato così scostante - I didn't see you being so standoffish",
+        "notes": {
+          "it": {
+            "text": "en vereva kuan hìan sàr teme vakan - non credevo che saresti stato così scostante - I didn't see you being so standoffish",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1189,8 +1237,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vanjais shubi val - giocare in attacco - to play an attacking game",
+        "notes": {
+          "it": {
+            "text": "vanjais shubi val - giocare in attacco - to play an attacking game",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1515,8 +1567,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "akkais gi vala - agire d'autorità - to act with authority",
+        "notes": {
+          "it": {
+            "text": "akkais gi vala - agire d'autorità - to act with authority",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1565,8 +1621,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "valàis",
+        "notes": {
+          "it": {
+            "text": "valàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1615,8 +1675,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "valakàma",
+        "notes": {
+          "it": {
+            "text": "valakàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1665,8 +1729,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "valduòn vichun dezay - inoltre desidero rispondere - I would also like to respond",
+        "notes": {
+          "it": {
+            "text": "valduòn vichun dezay - inoltre desidero rispondere - I would also like to respond",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -1715,8 +1783,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hu maltàr kuan hùn dioràr. Tan, vale - ha detto che avrebbe telefonato. Sì infatti - she said she'd phone. Yes, well",
+        "notes": {
+          "it": {
+            "text": "hu maltàr kuan hùn dioràr. Tan, vale - ha detto che avrebbe telefonato. Sì infatti - she said she'd phone. Yes, well",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "con"
@@ -1765,8 +1837,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hu sevàr kuan as an valer vauka - ha detto che era un uomo autorevole - she did say he was influential",
+        "notes": {
+          "it": {
+            "text": "hu sevàr kuan as an valer vauka - ha detto che era un uomo autorevole - she did say he was influential",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1815,8 +1891,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàlerian",
+        "notes": {
+          "it": {
+            "text": "vàlerian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1865,8 +1945,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shesti valla - impresa pubblica - state-owned enterprise\n vile valla - impresa familiare - family firm",
+        "notes": {
+          "it": {
+            "text": "shesti valla - impresa pubblica - state-owned enterprise\n vile valla - impresa familiare - family firm",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1915,8 +1999,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shin valler - piccolo imprenditore - small businessman",
+        "notes": {
+          "it": {
+            "text": "shin valler - piccolo imprenditore - small businessman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1965,8 +2053,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàlleran",
+        "notes": {
+          "it": {
+            "text": "vàlleran",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2015,8 +2107,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàlleri",
+        "notes": {
+          "it": {
+            "text": "vàlleri",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2065,8 +2161,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàllerian",
+        "notes": {
+          "it": {
+            "text": "vàllerian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2115,8 +2215,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "valmànna",
+        "notes": {
+          "it": {
+            "text": "valmànna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2165,8 +2269,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "valmannàis",
+        "notes": {
+          "it": {
+            "text": "valmannàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2215,8 +2323,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "valmànni",
+        "notes": {
+          "it": {
+            "text": "valmànni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2265,8 +2377,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vessan vallon harvòr pan i kintor - le vostra gesta entreranno nella storia - your exploits will go down in History",
+        "notes": {
+          "it": {
+            "text": "vessan vallon harvòr pan i kintor - le vostra gesta entreranno nella storia - your exploits will go down in History",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2315,8 +2431,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "unvegì fin fatan valonà - smettila di fargli dispetti - stop teasing him",
+        "notes": {
+          "it": {
+            "text": "unvegì fin fatan valonà - smettila di fargli dispetti - stop teasing him",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2371,8 +2491,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "valonàis",
+        "notes": {
+          "it": {
+            "text": "valonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2421,8 +2545,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàloni",
+        "notes": {
+          "it": {
+            "text": "vàloni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2471,8 +2599,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "valonkàma",
+        "notes": {
+          "it": {
+            "text": "valonkàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2521,8 +2653,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "valonkàme",
+        "notes": {
+          "it": {
+            "text": "valonkàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -2572,8 +2708,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "valpionàika, da val (in) pion (stesso) aika (tempo)",
+        "notes": {
+          "it": {
+            "text": "valpionàika, da val (in) pion (stesso) aika (tempo)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -2623,8 +2763,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "valpionàikeven",
+        "notes": {
+          "it": {
+            "text": "valpionàikeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -2673,8 +2817,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "valsònna",
+        "notes": {
+          "it": {
+            "text": "valsònna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2723,8 +2871,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "valsonnàis",
+        "notes": {
+          "it": {
+            "text": "valsonnàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2773,8 +2925,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "valtàis",
+        "notes": {
+          "it": {
+            "text": "valtàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2823,8 +2979,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "(ospitato)",
+        "notes": {
+          "it": {
+            "text": "(ospitato)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2873,8 +3033,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "(colui che ospita)",
+        "notes": {
+          "it": {
+            "text": "(colui che ospita)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2923,8 +3087,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàlteshan",
+        "notes": {
+          "it": {
+            "text": "vàlteshan",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2979,8 +3147,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàlteshon\n hay gemàr valteshon an peran-val - ho trovato ospitalità in un casale - I am lodging in a farmhouse",
+        "notes": {
+          "it": {
+            "text": "vàlteshon\n hay gemàr valteshon an peran-val - ho trovato ospitalità in un casale - I am lodging in a farmhouse",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3029,8 +3201,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetùn mel valùza man ventùn al an ishan - avrebbe più autorevolezza se venisse da un medico - it would have more authority coming from a doctor",
+        "notes": {
+          "it": {
+            "text": "shetùn mel valùza man ventùn al an ishan - avrebbe più autorevolezza se venisse da un medico - it would have more authority coming from a doctor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3079,8 +3255,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "valuzàis",
+        "notes": {
+          "it": {
+            "text": "valuzàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3129,8 +3309,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "valuzakàma, da valuza (autorevolezza) kama (pieno di)",
+        "notes": {
+          "it": {
+            "text": "valuzakàma, da valuza (autorevolezza) kama (pieno di)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3179,8 +3363,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "valuzakàme",
+        "notes": {
+          "it": {
+            "text": "valuzakàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -3229,8 +3417,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "valùzi maurevatan - autorizzazione a procedere - authorization to proceed",
+        "notes": {
+          "it": {
+            "text": "valùzi maurevatan - autorizzazione a procedere - authorization to proceed",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3279,8 +3471,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hay ventàr gi van - sono venuto con lei - I came with her",
+        "notes": {
+          "it": {
+            "text": "hay ventàr gi van - sono venuto con lei - I came with her",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3340,8 +3536,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "atramènton vancha shupper - stampante a getto d'inchiostro - ink jet printer",
+        "notes": {
+          "it": {
+            "text": "atramènton vancha shupper - stampante a getto d'inchiostro - ink jet printer",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3390,8 +3590,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vanchàis",
+        "notes": {
+          "it": {
+            "text": "vanchàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3451,8 +3655,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vanchàis",
+        "notes": {
+          "it": {
+            "text": "vanchàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3501,8 +3709,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chere shennuzun su i nozokòmion (fuanami) vanchan - qualcuno sta aggiornando il sito web dell'ospedale - someone at the hospital is updating the website",
+        "notes": {
+          "it": {
+            "text": "chere shennuzun su i nozokòmion (fuanami) vanchan - qualcuno sta aggiornando il sito web dell'ospedale - someone at the hospital is updating the website",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3557,8 +3769,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duara vanchi - lancio del disco - the discus\n javelin vanchi - lancio del giavellotto - the javelin\n nezi vanchi - lancio del peso - the shot put",
+        "notes": {
+          "it": {
+            "text": "duara vanchi - lancio del disco - the discus\n javelin vanchi - lancio del giavellotto - the javelin\n nezi vanchi - lancio del peso - the shot put",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3607,8 +3823,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vanchifàis",
+        "notes": {
+          "it": {
+            "text": "vanchifàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3657,8 +3877,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "elutais gi keze vanchor - partire lancia in resta - to set off ready for battle",
+        "notes": {
+          "it": {
+            "text": "elutais gi keze vanchor - partire lancia in resta - to set off ready for battle",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3707,8 +3931,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vandrèza",
+        "notes": {
+          "it": {
+            "text": "vandrèza",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3757,8 +3985,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vandrezàis",
+        "notes": {
+          "it": {
+            "text": "vandrezàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3807,8 +4039,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vandrezàr",
+        "notes": {
+          "it": {
+            "text": "vandrezàr",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3857,8 +4093,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "evan stanna su vane - ha i capelli chiari - she's got fair hair",
+        "notes": {
+          "it": {
+            "text": "evan stanna su vane - ha i capelli chiari - she's got fair hair",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3918,8 +4158,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "lon ertu vanème - lo capisce a modo suo - she understands it in her own way",
+        "notes": {
+          "it": {
+            "text": "lon ertu vanème - lo capisce a modo suo - she understands it in her own way",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3968,8 +4212,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàneven",
+        "notes": {
+          "it": {
+            "text": "vàneven",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4029,8 +4277,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sunpu on biandun dìan gi melsunde vani - forse dovresti esprimerti con maggiore chiarezza - maybe you should be a little more clear",
+        "notes": {
+          "it": {
+            "text": "sunpu on biandun dìan gi melsunde vani - forse dovresti esprimerti con maggiore chiarezza - maybe you should be a little more clear",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4079,8 +4331,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "di circolazione",
+        "notes": {
+          "it": {
+            "text": "di circolazione",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4135,8 +4391,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vànion\n ton as i ronda un i pil_vanion - qual è l’argomento del film_libro? - what is the film_book about?\n ven vanion fu deifan - quel libro fa schifo - that book is awful",
+        "notes": {
+          "it": {
+            "text": "vànion\n ton as i ronda un i pil_vanion - qual è l’argomento del film_libro? - what is the film_book about?\n ven vanion fu deifan - quel libro fa schifo - that book is awful",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4201,8 +4461,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vanion nusumer - topo di biblioteca - bookworm",
+        "notes": {
+          "it": {
+            "text": "vanion nusumer - topo di biblioteca - bookworm",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4251,8 +4515,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vanionbùtor, da vanion (libro) butor (mobile)",
+        "notes": {
+          "it": {
+            "text": "vanionbùtor, da vanion (libro) butor (mobile)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4301,8 +4569,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vànionfan, da vanion (libro) fan (negozio)",
+        "notes": {
+          "it": {
+            "text": "vànionfan, da vanion (libro) fan (negozio)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4351,8 +4623,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vànionvar, da vanion (libro) var",
+        "notes": {
+          "it": {
+            "text": "vànionvar, da vanion (libro) var",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4401,8 +4677,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuzon vanja - gioco del pallone - football",
+        "notes": {
+          "it": {
+            "text": "tuzon vanja - gioco del pallone - football",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4467,8 +4747,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vanjàis\n vanjais an kami - giocare una carta - to play a card\n vanjais i saigon kami - giocare l'ultima carta - to play one's last card\n vanjais shubi val - giocare in attacco - to play an attacking game",
+        "notes": {
+          "it": {
+            "text": "vanjàis\n vanjais an kami - giocare una carta - to play a card\n vanjais i saigon kami - giocare l'ultima carta - to play one's last card\n vanjais shubi val - giocare in attacco - to play an attacking game",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4533,8 +4817,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vanjànber",
+        "notes": {
+          "it": {
+            "text": "vanjànber",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4583,8 +4871,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vanjàrion",
+        "notes": {
+          "it": {
+            "text": "vanjàrion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4633,8 +4925,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vànjatan shèrivion, da vanjais (giocare) sherivion (postazione)",
+        "notes": {
+          "it": {
+            "text": "vànjatan shèrivion, da vanjais (giocare) sherivion (postazione)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4683,8 +4979,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vanjefàis\n en che dùn vanjefais un e dion - non si dovrebbe prendersi gioco degli altri - one should not make fun of others",
+        "notes": {
+          "it": {
+            "text": "vanjefàis\n en che dùn vanjefais un e dion - non si dovrebbe prendersi gioco degli altri - one should not make fun of others",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4733,8 +5033,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shamatain vanjer - giocatore di scacchi - a chess player",
+        "notes": {
+          "it": {
+            "text": "shamatain vanjer - giocatore di scacchi - a chess player",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4783,8 +5087,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vànjerian",
+        "notes": {
+          "it": {
+            "text": "vànjerian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4833,8 +5141,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shibin vanji - soldatino - toy solodier\n vanji eksùvi - armi giocattolo - dummy weapons\n vanji fan - negozio di giocattoli - toy store",
+        "notes": {
+          "it": {
+            "text": "shibin vanji - soldatino - toy solodier\n vanji eksùvi - armi giocattolo - dummy weapons\n vanji fan - negozio di giocattoli - toy store",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4883,8 +5195,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vànji fan",
+        "notes": {
+          "it": {
+            "text": "vànji fan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4933,8 +5249,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vànjifer",
+        "notes": {
+          "it": {
+            "text": "vànjifer",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4983,8 +5303,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ven en as an lodi vanka - quella non è una statua di ghiaccio - that's not an ice sculpture",
+        "notes": {
+          "it": {
+            "text": "ven en as an lodi vanka - quella non è una statua di ghiaccio - that's not an ice sculpture",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5033,8 +5357,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vankàis",
+        "notes": {
+          "it": {
+            "text": "vankàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5083,8 +5411,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ten daran shetu an jendeven vanke shenti - questo tipo ha un fisico davvero statuario - man, this guy's built like a statue",
+        "notes": {
+          "it": {
+            "text": "ten daran shetu an jendeven vanke shenti - questo tipo ha un fisico davvero statuario - man, this guy's built like a statue",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5133,8 +5465,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ehen, i tutan vankon men senun shay sàl dan kuan fin vankàl i shuna! - no, l'unico sbattimento che voglio vedere sei tu che gli sbatti la faccia! - no, the only banging I want to see is you banging his face!",
+        "notes": {
+          "it": {
+            "text": "ehen, i tutan vankon men senun shay sàl dan kuan fin vankàl i shuna! - no, l'unico sbattimento che voglio vedere sei tu che gli sbatti la faccia! - no, the only banging I want to see is you banging his face!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5183,8 +5519,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "di lei",
+        "notes": {
+          "it": {
+            "text": "di lei",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "pro"
@@ -5233,8 +5573,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "di lei",
+        "notes": {
+          "it": {
+            "text": "di lei",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "pro"
@@ -5283,8 +5627,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sumun vidu kuan dan sàl an vanni jentan - sembra pensare che tu sia un super detective - he seems to think that you're some sort of super detective",
+        "notes": {
+          "it": {
+            "text": "sumun vidu kuan dan sàl an vanni jentan - sembra pensare che tu sia un super detective - he seems to think that you're some sort of super detective",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5333,8 +5681,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duvan duà feray i anti vanor - domani ti porto il primo volume - I'll bring you the first volume tomorrow",
+        "notes": {
+          "it": {
+            "text": "duvan duà feray i anti vanor - domani ti porto il primo volume - I'll bring you the first volume tomorrow",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5389,8 +5741,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sevin vanta kuan fashùn - era destino che accadesse - it was fated_destined to happen",
+        "notes": {
+          "it": {
+            "text": "sevin vanta kuan fashùn - era destino che accadesse - it was fated_destined to happen",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5450,8 +5806,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fini vanta su karevemàr - la sua sorte è segnata - his fate is sealed",
+        "notes": {
+          "it": {
+            "text": "fini vanta su karevemàr - la sua sorte è segnata - his fate is sealed",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5500,8 +5860,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vantàis\n sevin vantemàr manimatan venche - era destinato a morire giovane - he was destioned_fated to die young",
+        "notes": {
+          "it": {
+            "text": "vantàis\n sevin vantemàr manimatan venche - era destinato a morire giovane - he was destioned_fated to die young",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5550,8 +5914,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ten as i vante vaza - questa è la voce del destino - this is the voice of doom",
+        "notes": {
+          "it": {
+            "text": "ten as i vante vaza - questa è la voce del destino - this is the voice of doom",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5600,8 +5968,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vante keri - errore fatale - fatal error\n vante seta - donna fatale - femme fatale",
+        "notes": {
+          "it": {
+            "text": "vante keri - errore fatale - fatal error\n vante seta - donna fatale - femme fatale",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5650,8 +6022,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vànteven",
+        "notes": {
+          "it": {
+            "text": "vànteven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -5700,8 +6076,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hey sheguràr po vanti - sono giunti a destinazione - they reached their destination",
+        "notes": {
+          "it": {
+            "text": "hey sheguràr po vanti - sono giunti a destinazione - they reached their destination",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5756,8 +6136,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàntion",
+        "notes": {
+          "it": {
+            "text": "vàntion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5806,8 +6190,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i vantoran jingemiùs pon montefaksi - il destinatario ne è avvisato mediante telefax - the adressee shall be so informed by telefax",
+        "notes": {
+          "it": {
+            "text": "i vantoran jingemiùs pon montefaksi - il destinatario ne è avvisato mediante telefax - the adressee shall be so informed by telefax",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5856,8 +6244,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tonchais vantur - tirare a sorte - to draw straws_lots\n vantur vinais - estrarre a sorte - to draw lots",
+        "notes": {
+          "it": {
+            "text": "tonchais vantur - tirare a sorte - to draw straws_lots\n vantur vinais - estrarre a sorte - to draw lots",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5906,8 +6298,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an manima okon anka vapròsan - è una questione di vita o di morte - it's a question_matter of life and death",
+        "notes": {
+          "it": {
+            "text": "as an manima okon anka vapròsan - è una questione di vita o di morte - it's a question_matter of life and death",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5956,8 +6352,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vapròsanval\n i vauka vapròsan-val - la persona in questione - the person involved",
+        "notes": {
+          "it": {
+            "text": "vapròsanval\n i vauka vapròsan-val - la persona in questione - the person involved",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -6006,8 +6406,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vapsàis",
+        "notes": {
+          "it": {
+            "text": "vapsàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6056,8 +6460,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "madine viza vapsàr - acqua minerale gassata - saprkling mineral water",
+        "notes": {
+          "it": {
+            "text": "madine viza vapsàr - acqua minerale gassata - saprkling mineral water",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6106,8 +6514,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hàl tomaràr i vapsi? - hai spento il gas? - have you turned off the gas?",
+        "notes": {
+          "it": {
+            "text": "hàl tomaràr i vapsi? - hai spento il gas? - have you turned off the gas?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6156,8 +6568,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vapsin akasher - componente gassoso - gas component",
+        "notes": {
+          "it": {
+            "text": "vapsin akasher - componente gassoso - gas component",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6206,8 +6622,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vapsivìza, da vapsi (gas) viza (acqua)",
+        "notes": {
+          "it": {
+            "text": "vapsivìza, da vapsi (gas) viza (acqua)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6306,8 +6726,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i zapa su vara - il fazzoletto è sporco - the handkerchief is dirty",
+        "notes": {
+          "it": {
+            "text": "i zapa su vara - il fazzoletto è sporco - the handkerchief is dirty",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -6357,8 +6781,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "varàis",
+        "notes": {
+          "it": {
+            "text": "varàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6407,8 +6835,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "varakàma",
+        "notes": {
+          "it": {
+            "text": "varakàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6457,8 +6889,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "varakàme",
+        "notes": {
+          "it": {
+            "text": "varakàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -6507,8 +6943,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "varakàmi",
+        "notes": {
+          "it": {
+            "text": "varakàmi",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6667,8 +7107,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "varfanàis\n varfanais sora-val - svetatre nel cielo - to stand out against the sky",
+        "notes": {
+          "it": {
+            "text": "varfanàis\n varfanais sora-val - svetatre nel cielo - to stand out against the sky",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6717,8 +7161,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàrion",
+        "notes": {
+          "it": {
+            "text": "vàrion",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6778,8 +7226,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bizais i varna tavandi-val - cercare la salvezza nella fuga - to seek safety in flight",
+        "notes": {
+          "it": {
+            "text": "bizais i varna tavandi-val - cercare la salvezza nella fuga - to seek safety in flight",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6828,8 +7280,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "varnàis",
+        "notes": {
+          "it": {
+            "text": "varnàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6884,8 +7340,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i Varner - il Salvatore - the Saviour",
+        "notes": {
+          "it": {
+            "text": "i Varner - il Salvatore - the Saviour",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6935,8 +7395,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "say varni! - sono salvo! - I'm safe!",
+        "notes": {
+          "it": {
+            "text": "say varni! - sono salvo! - I'm safe!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -7100,8 +7564,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "varshàvasar, da Varshàva (Varsavia) sar (abitante)",
+        "notes": {
+          "it": {
+            "text": "varshàvasar, da Varshàva (Varsavia) sar (abitante)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7150,8 +7618,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hàl gusanàr i varshàve koban? - ha contattato la polizia di Varsavia? - were you able to reach the Warsaw police?",
+        "notes": {
+          "it": {
+            "text": "hàl gusanàr i varshàve koban? - ha contattato la polizia di Varsavia? - were you able to reach the Warsaw police?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7200,8 +7672,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vartoglàva",
+        "notes": {
+          "it": {
+            "text": "vartoglàva",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7250,8 +7726,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "viza varùza - rottura delle acque - breaking of the waters",
+        "notes": {
+          "it": {
+            "text": "viza varùza - rottura delle acque - breaking of the waters",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7300,8 +7780,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "varuzàis",
+        "notes": {
+          "it": {
+            "text": "varuzàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7350,8 +7834,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "che si è rotto",
+        "notes": {
+          "it": {
+            "text": "che si è rotto",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7400,8 +7888,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "che è stato rotto da qualcuno",
+        "notes": {
+          "it": {
+            "text": "che è stato rotto da qualcuno",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7456,8 +7948,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an tobatan vaska - una corda per saltare - a skipping rope",
+        "notes": {
+          "it": {
+            "text": "an tobatan vaska - una corda per saltare - a skipping rope",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7506,8 +8002,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome maschile",
+        "notes": {
+          "it": {
+            "text": "nome maschile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -7556,8 +8056,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vastàis",
+        "notes": {
+          "it": {
+            "text": "vastàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7606,8 +8110,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i daijin hu shegàr gi i koban vaston - il ministro è arrivato con la scorta della polizia - the minister arrived with a police escort",
+        "notes": {
+          "it": {
+            "text": "i daijin hu shegàr gi i koban vaston - il ministro è arrivato con la scorta della polizia - the minister arrived with a police escort",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7662,8 +8170,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetais an vashan gyomor - avere uno stomaco di ferro - to have a cast-iron stomach",
+        "notes": {
+          "it": {
+            "text": "shetais an vashan gyomor - avere uno stomaco di ferro - to have a cast-iron stomach",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7712,8 +8224,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "da vashan (ferro) allomas (stazione)\n treni",
+        "notes": {
+          "it": {
+            "text": "da vashan (ferro) allomas (stazione)\n treni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7762,8 +8278,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàshandon\n vashandon ami - rete ferroviaria - railway network",
+        "notes": {
+          "it": {
+            "text": "vàshandon\n vashandon ami - rete ferroviaria - railway network",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7812,8 +8332,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vashandòne faràikon - orario ferroviario - railway timetable\n vashandòne zikon - incidente ferroviario - train crash",
+        "notes": {
+          "it": {
+            "text": "vashandòne faràikon - orario ferroviario - railway timetable\n vashandòne zikon - incidente ferroviario - train crash",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7873,8 +8397,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vashàne shavan - volonjtà ferrea - iron will",
+        "notes": {
+          "it": {
+            "text": "vashàne shavan - volonjtà ferrea - iron will",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7923,8 +8451,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàshanfan",
+        "notes": {
+          "it": {
+            "text": "vàshanfan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7973,8 +8505,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vashanfàrkos, da vashan (ferro) farkos (mezzo)\n vibazan vashanfarkos - sbagliare treno - to take the wrong train",
+        "notes": {
+          "it": {
+            "text": "vashanfàrkos, da vashan (ferro) farkos (mezzo)\n vibazan vashanfarkos - sbagliare treno - to take the wrong train",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8054,8 +8590,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vashànna",
+        "notes": {
+          "it": {
+            "text": "vashànna",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8110,8 +8650,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vatàin",
+        "notes": {
+          "it": {
+            "text": "vatàin",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8166,8 +8710,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vatàis",
+        "notes": {
+          "it": {
+            "text": "vatàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8242,8 +8790,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i fonta vatàr - l'anno passato - last year",
+        "notes": {
+          "it": {
+            "text": "i fonta vatàr - l'anno passato - last year",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8298,8 +8850,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vatàra",
+        "notes": {
+          "it": {
+            "text": "vatàra",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8348,8 +8904,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vataràis",
+        "notes": {
+          "it": {
+            "text": "vataràis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8398,8 +8958,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vatàri",
+        "notes": {
+          "it": {
+            "text": "vatàri",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "pre"
@@ -8448,8 +9012,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vatàron\n atalàne vatàron - la traversata dell'Atlantico - the crossing of the Atlantic",
+        "notes": {
+          "it": {
+            "text": "vatàron\n atalàne vatàron - la traversata dell'Atlantico - the crossing of the Atlantic",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8504,8 +9072,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vataronàis\n plave vataronais an tel - traversare un fiume a nuoto - to swim accross a river",
+        "notes": {
+          "it": {
+            "text": "vataronàis\n plave vataronais an tel - traversare un fiume a nuoto - to swim accross a river",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8554,8 +9126,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "e fara vatenevon sereven - le ore trascorrevano lente - the hours dragged by",
+        "notes": {
+          "it": {
+            "text": "e fara vatenevon sereven - le ore trascorrevano lente - the hours dragged by",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8625,8 +9201,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "gi kenne vati - a passi leggeri - with a light step",
+        "notes": {
+          "it": {
+            "text": "gi kenne vati - a passi leggeri - with a light step",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8681,8 +9261,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suà gevun pàl an vaton? - puoi darmi un passaggio? - can you give me a lift?",
+        "notes": {
+          "it": {
+            "text": "suà gevun pàl an vaton? - puoi darmi un passaggio? - can you give me a lift?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8731,8 +9315,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàtone",
+        "notes": {
+          "it": {
+            "text": "vàtone",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8781,8 +9369,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vatonflàjita",
+        "notes": {
+          "it": {
+            "text": "vatonflàjita",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8831,8 +9423,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vatonflajitàyma",
+        "notes": {
+          "it": {
+            "text": "vatonflajitàyma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8881,8 +9477,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vatonflajitàyman\n hay gevàr an vaton u an vatonflajitayman - ho dato un passaggio ad un autostoppista - I gave a hitchhiker a lift",
+        "notes": {
+          "it": {
+            "text": "vatonflajitàyman\n hay gevàr an vaton u an vatonflajitayman - ho dato un passaggio ad un autostoppista - I gave a hitchhiker a lift",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8937,8 +9537,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vatonflajitàis, da vaton (passaggio) flajitais (richiedere)",
+        "notes": {
+          "it": {
+            "text": "vatonflajitàis, da vaton (passaggio) flajitais (richiedere)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8987,8 +9591,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pere vatùron - padrona di casa - mistress of the house",
+        "notes": {
+          "it": {
+            "text": "pere vatùron - padrona di casa - mistress of the house",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9043,8 +9651,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàuka\n sa vauka - uomo - man\n se vaukon - uomini - men\n dian vauka - bianco (persona) - white man_woman",
+        "notes": {
+          "it": {
+            "text": "vàuka\n sa vauka - uomo - man\n se vaukon - uomini - men\n dian vauka - bianco (persona) - white man_woman",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9164,8 +9776,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "su po i vaukàllomas - è alla stazione dei pullman - he's at the bus station",
+        "notes": {
+          "it": {
+            "text": "su po i vaukàllomas - è alla stazione dei pullman - he's at the bus station",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9220,8 +9836,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vaukataberàyma",
+        "notes": {
+          "it": {
+            "text": "vaukataberàyma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9270,8 +9890,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vaukatàber, da vauka (persona) taber (mangiatore)",
+        "notes": {
+          "it": {
+            "text": "vaukatàber, da vauka (persona) taber (mangiatore)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9320,8 +9944,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vaukatàsker, da vauka (persona) tasker (aiutatore)",
+        "notes": {
+          "it": {
+            "text": "vaukatàsker, da vauka (persona) tasker (aiutatore)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9370,8 +9998,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàukavar, vauka (persona) var",
+        "notes": {
+          "it": {
+            "text": "vàukavar, vauka (persona) var",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9420,8 +10052,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vaukàyma",
+        "notes": {
+          "it": {
+            "text": "vaukàyma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9470,8 +10106,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vaukàyman",
+        "notes": {
+          "it": {
+            "text": "vaukàyman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9520,8 +10160,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vaukàyme\n vaukayme peyàn - educazione umanistica - classical education",
+        "notes": {
+          "it": {
+            "text": "vaukàyme\n vaukayme peyàn - educazione umanistica - classical education",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9570,8 +10214,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàuke",
+        "notes": {
+          "it": {
+            "text": "vàuke",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9620,8 +10268,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàuke\n i vauke taipa - la natura umana - human nature",
+        "notes": {
+          "it": {
+            "text": "vàuke\n i vauke taipa - la natura umana - human nature",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9670,8 +10322,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàuke",
+        "notes": {
+          "it": {
+            "text": "vàuke",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9720,8 +10376,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vaukefàrkos, da vauke (di persone) farkos (mezzo)\n vaukefarkos sada - fermata dell'autobus - bus stop",
+        "notes": {
+          "it": {
+            "text": "vaukefàrkos, da vauke (di persone) farkos (mezzo)\n vaukefarkos sada - fermata dell'autobus - bus stop",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9776,8 +10436,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vaukefàrkos, da vauke (di persone) farkos (mezzo)",
+        "notes": {
+          "it": {
+            "text": "vaukefàrkos, da vauke (di persone) farkos (mezzo)",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9832,8 +10496,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàuki",
+        "notes": {
+          "it": {
+            "text": "vàuki",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9882,8 +10550,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàukon",
+        "notes": {
+          "it": {
+            "text": "vàukon",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9958,8 +10630,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàukur",
+        "notes": {
+          "it": {
+            "text": "vàukur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10008,8 +10684,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "piccolo",
+        "notes": {
+          "it": {
+            "text": "piccolo",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10058,8 +10738,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàuta",
+        "notes": {
+          "it": {
+            "text": "vàuta",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10114,8 +10798,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàutakon",
+        "notes": {
+          "it": {
+            "text": "vàutakon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10164,8 +10852,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàute\n i Vaute Pimon - il Buon Pastore - the Good Shepherd\n vaute mur - buontempo - fine weather\n sulon mur - bel tempo - fine weather",
+        "notes": {
+          "it": {
+            "text": "vàute\n i Vaute Pimon - il Buon Pastore - the Good Shepherd\n vaute mur - buontempo - fine weather\n sulon mur - bel tempo - fine weather",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10290,8 +10982,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i bloni muvion en duà vautefu - il linguaggio vològare non ti si addice - vulgar language doesn't suit you",
+        "notes": {
+          "it": {
+            "text": "i bloni muvion en duà vautefu - il linguaggio vològare non ti si addice - vulgar language doesn't suit you",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10340,8 +11036,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàutemon\n vautemon manna - centro benessere - wellness centre",
+        "notes": {
+          "it": {
+            "text": "vàutemon\n vautemon manna - centro benessere - wellness centre",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10390,8 +11090,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàutes",
+        "notes": {
+          "it": {
+            "text": "vàutes",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10440,8 +11144,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vautesevàis da vaute (bene) sevais (dire)",
+        "notes": {
+          "it": {
+            "text": "vautesevàis da vaute (bene) sevais (dire)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10490,8 +11198,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "do vauteshay - ti voglio bene - I love you",
+        "notes": {
+          "it": {
+            "text": "do vauteshay - ti voglio bene - I love you",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10540,8 +11252,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an melivan vauteshegàr, shin delfi - è un gentile benvenuto, sorellina - that's a fine welcome, little sister",
+        "notes": {
+          "it": {
+            "text": "as an melivan vauteshegàr, shin delfi - è un gentile benvenuto, sorellina - that's a fine welcome, little sister",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10601,8 +11317,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vautesèvur",
+        "notes": {
+          "it": {
+            "text": "vautesèvur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10651,8 +11371,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vautevàis\n en vautevu - non mi garba - I don't like it",
+        "notes": {
+          "it": {
+            "text": "vautevàis\n en vautevu - non mi garba - I don't like it",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10701,8 +11425,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàuteven",
+        "notes": {
+          "it": {
+            "text": "vàuteven",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10767,8 +11495,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàuti",
+        "notes": {
+          "it": {
+            "text": "vàuti",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10829,8 +11561,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vautifàis",
+        "notes": {
+          "it": {
+            "text": "vautifàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10879,8 +11615,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàutifan",
+        "notes": {
+          "it": {
+            "text": "vàutifan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10929,8 +11669,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàutifer",
+        "notes": {
+          "it": {
+            "text": "vàutifer",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10979,8 +11723,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "olan maltaune kuan shetay an vautifèrian - diciamo solo che ho un benefattore - let's just say I've got a benefactor",
+        "notes": {
+          "it": {
+            "text": "olan maltaune kuan shetay an vautifèrian - diciamo solo che ho un benefattore - let's just say I've got a benefactor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -11029,8 +11777,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i vonpèni vautifon - il beneficio del dubbio - the benefit of the doubt",
+        "notes": {
+          "it": {
+            "text": "i vonpèni vautifon - il beneficio del dubbio - the benefit of the doubt",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -11079,8 +11831,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàutine",
+        "notes": {
+          "it": {
+            "text": "vàutine",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -11129,8 +11885,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vautìneven",
+        "notes": {
+          "it": {
+            "text": "vautìneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"

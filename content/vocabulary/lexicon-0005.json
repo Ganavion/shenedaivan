@@ -26,8 +26,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bize mavàshi - giro di prova - dummy run",
+        "notes": {
+          "it": {
+            "text": "bize mavàshi - giro di prova - dummy run",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -76,8 +80,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sulon proshatin, no su chari bizon - bel tentativo ma è a prova di fata - nice try, but it's fairy-proof",
+        "notes": {
+          "it": {
+            "text": "sulon proshatin, no su chari bizon - bel tentativo ma è a prova di fata - nice try, but it's fairy-proof",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -126,8 +134,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "blachenàis",
+        "notes": {
+          "it": {
+            "text": "blachenàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -182,8 +194,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ven tansur hu sàr i fonte blachèna - quell'attore è stato la rivelazione dell'anno - that actor was the discovery of the year",
+        "notes": {
+          "it": {
+            "text": "ven tansur hu sàr i fonte blachèna - quell'attore è stato la rivelazione dell'anno - that actor was the discovery of the year",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -232,8 +248,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an blan pitagon - un assegno in bianco - a blank cheque\n rufazan blan - lasciare in bianco - lo leave blank\n vazan blan - andare in bianco - to fail",
+        "notes": {
+          "it": {
+            "text": "an blan pitagon - un assegno in bianco - a blank cheque\n rufazan blan - lasciare in bianco - lo leave blank\n vazan blan - andare in bianco - to fail",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -386,8 +406,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "blenàis",
+        "notes": {
+          "it": {
+            "text": "blenàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -436,8 +460,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "blenakamàis",
+        "notes": {
+          "it": {
+            "text": "blenakamàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -486,8 +514,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "blistàis",
+        "notes": {
+          "it": {
+            "text": "blistàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -536,8 +568,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an blister vauka - è una persona brillante - he has a sparkling wit",
+        "notes": {
+          "it": {
+            "text": "as an blister vauka - è una persona brillante - he has a sparkling wit",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -586,8 +622,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "blìsterian",
+        "notes": {
+          "it": {
+            "text": "blìsterian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -636,8 +676,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i blon su e jama lautan - il volgo sono le masse della società - Hoi polloi are the masses of society",
+        "notes": {
+          "it": {
+            "text": "i blon su e jama lautan - il volgo sono le masse della società - Hoi polloi are the masses of society",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -686,8 +730,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en shanay e blona - non amo le volgarità - I don't appreciate the vulgarity",
+        "notes": {
+          "it": {
+            "text": "en shanay e blona - non amo le volgarità - I don't appreciate the vulgarity",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -736,8 +784,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "blonàis",
+        "notes": {
+          "it": {
+            "text": "blonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -786,8 +838,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en ventàl sepe davizatan e blone delon - non venite spesso a godervi i piaceri del volgo - don't often see you enjoying the pleasures of the vulgar crowd",
+        "notes": {
+          "it": {
+            "text": "en ventàl sepe davizatan e blone delon - non venite spesso a godervi i piaceri del volgo - don't often see you enjoying the pleasures of the vulgar crowd",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -836,8 +892,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an jendeven bloni duz - è una cosa veramente volgare - that's really dirty",
+        "notes": {
+          "it": {
+            "text": "as an jendeven bloni duz - è una cosa veramente volgare - that's really dirty",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -892,8 +952,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en valuzemàr blonur - divulgazione non autorizzata - unauthorised disclosure",
+        "notes": {
+          "it": {
+            "text": "en valuzemàr blonur - divulgazione non autorizzata - unauthorised disclosure",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -942,8 +1006,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bastone, alto quanto la persona, usato nelle Arti Marziali",
+        "notes": {
+          "it": {
+            "text": "bastone, alto quanto la persona, usato nelle Arti Marziali",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1041,8 +1109,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "it aule bodan - l'asse terrestre -the earth's axis",
+        "notes": {
+          "it": {
+            "text": "it aule bodan - l'asse terrestre -the earth's axis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1091,8 +1163,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bòdane",
+        "notes": {
+          "it": {
+            "text": "bòdane",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1141,8 +1217,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bodàina",
+        "notes": {
+          "it": {
+            "text": "bodàina",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1191,8 +1271,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bodàine",
+        "notes": {
+          "it": {
+            "text": "bodàine",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1241,8 +1325,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "spada di legno, usata per allenamento nelle Arti Marziali",
+        "notes": {
+          "it": {
+            "text": "spada di legno, usata per allenamento nelle Arti Marziali",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1291,8 +1379,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nefer, ",
+        "notes": {
+          "it": {
+            "text": "nefer,",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1341,8 +1433,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bokonèsor, da boko (cisti) nesor (infiammazione)",
+        "notes": {
+          "it": {
+            "text": "bokonèsor, da boko (cisti) nesor (infiammazione)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1391,8 +1487,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "val sane bol - dalle mie parti - where I come from",
+        "notes": {
+          "it": {
+            "text": "val sane bol - dalle mie parti - where I come from",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1452,8 +1552,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bòlonian\n bolonian spagetti - spaghetti alla bolognese - spaghetti bolognese",
+        "notes": {
+          "it": {
+            "text": "bòlonian\n bolonian spagetti - spaghetti alla bolognese - spaghetti bolognese",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1502,8 +1606,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bomokàis\n avus bomokùn pan i nedokon - si lasciò crollare sul letto - he collapsed onto the bed\n i mosti hu bomokàr - il ponte è crollato - the bridge collapsed\n tain vin shennon un shitumon hu bomokàr - dopo due giorni di interrogatorio è crollato - he broke down after 2 days of interrogation",
+        "notes": {
+          "it": {
+            "text": "bomokàis\n avus bomokùn pan i nedokon - si lasciò crollare sul letto - he collapsed onto the bed\n i mosti hu bomokàr - il ponte è crollato - the bridge collapsed\n tain vin shennon un shitumon hu bomokàr - dopo due giorni di interrogatorio è crollato - he broke down after 2 days of interrogation",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1552,8 +1660,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bòmokon",
+        "notes": {
+          "it": {
+            "text": "bòmokon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1602,8 +1714,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bondelfi - cognata - sister in-law\n dan sàl tovi men an shore bon dezun pu - sei tutto ciò che un futuro suocero potrebbe desiderare - you're everything a future in-law could ask for",
+        "notes": {
+          "it": {
+            "text": "bondelfi - cognata - sister in-law\n dan sàl tovi men an shore bon dezun pu - sei tutto ciò che un futuro suocero potrebbe desiderare - you're everything a future in-law could ask for",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1652,8 +1768,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tain shon fonta un bona - dopo cinque anni di matrimonio - after five years of marriage",
+        "notes": {
+          "it": {
+            "text": "tain shon fonta un bona - dopo cinque anni di matrimonio - after five years of marriage",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1702,8 +1822,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "takaran bonda - buono del Tesoro - Treasury Bond",
+        "notes": {
+          "it": {
+            "text": "takaran bonda - buono del Tesoro - Treasury Bond",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1752,8 +1876,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bondèlfi",
+        "notes": {
+          "it": {
+            "text": "bondèlfi",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1802,8 +1930,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetay an boneruva talemàr Skatuan - ho un cognato di nome Skatuan - I have a brother in-law named Skatuan",
+        "notes": {
+          "it": {
+            "text": "shetay an boneruva talemàr Skatuan - ho un cognato di nome Skatuan - I have a brother in-law named Skatuan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1852,8 +1984,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tizefì, duà venun day an bone duzion - ascolta, devo chiederti una questione matrimoniale - listen, I need to ask you a marriage question",
+        "notes": {
+          "it": {
+            "text": "tizefì, duà venun day an bone duzion - ascolta, devo chiederti una questione matrimoniale - listen, I need to ask you a marriage question",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1902,8 +2038,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bonedànka",
+        "notes": {
+          "it": {
+            "text": "bonedànka",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1952,8 +2092,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bonedèlfi",
+        "notes": {
+          "it": {
+            "text": "bonedèlfi",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2002,8 +2146,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jerì chani keman bonemà - ti comporti un po' da suocera - you're a bit like a mother-in-law",
+        "notes": {
+          "it": {
+            "text": "jerì chani keman bonemà - ti comporti un po' da suocera - you're a bit like a mother-in-law",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2052,8 +2200,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bonerùva",
+        "notes": {
+          "it": {
+            "text": "bonerùva",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2102,8 +2254,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bongàis",
+        "notes": {
+          "it": {
+            "text": "bongàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2152,8 +2308,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "su nuva chani bongàr - è ancora un po' frastornato - he's still a bit woozy",
+        "notes": {
+          "it": {
+            "text": "su nuva chani bongàr - è ancora un po' frastornato - he's still a bit woozy",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2202,8 +2362,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tan, anne say i boni - sì, io sono il coniuge - yes, I am the husband",
+        "notes": {
+          "it": {
+            "text": "tan, anne say i boni - sì, io sono il coniuge - yes, I am the husband",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2252,8 +2416,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bònion",
+        "notes": {
+          "it": {
+            "text": "bònion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2302,8 +2470,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bònkion",
+        "notes": {
+          "it": {
+            "text": "bònkion",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2358,8 +2530,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bonklàn",
+        "notes": {
+          "it": {
+            "text": "bonklàn",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2408,8 +2584,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kereshun say gusanatan daman bonpà - sto cercando di contattare Suo suocero - I'm trying to reach your father-in-law",
+        "notes": {
+          "it": {
+            "text": "kereshun say gusanatan daman bonpà - sto cercando di contattare Suo suocero - I'm trying to reach your father-in-law",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2458,8 +2638,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bonsavàuka",
+        "notes": {
+          "it": {
+            "text": "bonsavàuka",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2514,8 +2698,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bonsetàis",
+        "notes": {
+          "it": {
+            "text": "bonsetàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2564,8 +2752,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "no ven su bonsetàr! At eshan shetu suan klenar - ma quello è ammogliato! E ha anche tre figli - he's married, with three kids!",
+        "notes": {
+          "it": {
+            "text": "no ven su bonsetàr! At eshan shetu suan klenar - ma quello è ammogliato! E ha anche tre figli - he's married, with three kids!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2614,8 +2806,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en fuanvuzì fuan bonsèta a bonsìdi - tra moglie e marito non mettere il dito - never interfere between husband and wife",
+        "notes": {
+          "it": {
+            "text": "en fuanvuzì fuan bonsèta a bonsìdi - tra moglie e marito non mettere il dito - never interfere between husband and wife",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2664,8 +2860,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i bonsìde mashevion tadàshil kavazu gi udan vauka - la descrizione del marito corrisponde esasttamente col nostro uomo - her description of her husband matches our man exactly",
+        "notes": {
+          "it": {
+            "text": "i bonsìde mashevion tadàshil kavazu gi udan vauka - la descrizione del marito corrisponde esasttamente col nostro uomo - her description of her husband matches our man exactly",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2720,8 +2920,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "saman delfi bonsìdi - il marito di mia sorella - my sister's husband",
+        "notes": {
+          "it": {
+            "text": "saman delfi bonsìdi - il marito di mia sorella - my sister's husband",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2776,8 +2980,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bonvàuka",
+        "notes": {
+          "it": {
+            "text": "bonvàuka",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2826,8 +3034,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bonvaukàis\n diona bonvaukuvon val fonfor - si sono sposati a giugno - they got married in June",
+        "notes": {
+          "it": {
+            "text": "bonvaukàis\n diona bonvaukuvon val fonfor - si sono sposati a giugno - they got married in June",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2876,8 +3088,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fi hùn bonvaukàr dan i pion - ti avrebbe sposata lo stesso - he would have married you just the same\n tenbekan seva bonvaukàr a mo en - stamattina ero sposato e ora no - this morning I was married, now I'm not",
+        "notes": {
+          "it": {
+            "text": "fi hùn bonvaukàr dan i pion - ti avrebbe sposata lo stesso - he would have married you just the same\n tenbekan seva bonvaukàr a mo en - stamattina ero sposato e ora no - this morning I was married, now I'm not",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2926,8 +3142,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bonvàuke",
+        "notes": {
+          "it": {
+            "text": "bonvàuke",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2976,8 +3196,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an chaui pahanemàr keman bora - un vento noto come bora - a wind widely known as the Bora\n bora, keman lon talèl kin - bora, come la chiamate qui - bora, you call it here",
+        "notes": {
+          "it": {
+            "text": "an chaui pahanemàr keman bora - un vento noto come bora - a wind widely known as the Bora\n bora, keman lon talèl kin - bora, come la chiamate qui - bora, you call it here",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3026,8 +3250,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bòranpan",
+        "notes": {
+          "it": {
+            "text": "bòranpan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3076,8 +3304,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bòranpon\n en sevì boranpon! - non dire balordaggini! - don't talk nonsense!",
+        "notes": {
+          "it": {
+            "text": "bòranpon\n en sevì boranpon! - non dire balordaggini! - don't talk nonsense!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3175,8 +3407,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an borgamàkon un janta - un cartone di latte - a carton of milk",
+        "notes": {
+          "it": {
+            "text": "an borgamàkon un janta - un cartone di latte - a carton of milk",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3225,8 +3461,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an borgàmi hakon - una scatola di cartone - a cardboard box",
+        "notes": {
+          "it": {
+            "text": "an borgàmi hakon - una scatola di cartone - a cardboard box",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3275,8 +3515,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "boruchàis",
+        "notes": {
+          "it": {
+            "text": "boruchàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3325,8 +3569,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "borùchi",
+        "notes": {
+          "it": {
+            "text": "borùchi",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3381,8 +3629,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "strovi boshi - cappello di paglia - straw hat",
+        "notes": {
+          "it": {
+            "text": "strovi boshi - cappello di paglia - straw hat",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3431,8 +3683,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bòvuguan\n she voska bovuguan - museo delle cere - waxworks",
+        "notes": {
+          "it": {
+            "text": "bòvuguan\n she voska bovuguan - museo delle cere - waxworks",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3481,8 +3737,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Bràil",
+        "notes": {
+          "it": {
+            "text": "Bràil",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3531,8 +3791,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "brikon jengivion - fabbrica di mattoni - brickyard",
+        "notes": {
+          "it": {
+            "text": "brikon jengivion - fabbrica di mattoni - brickyard",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3581,8 +3845,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "teme en shegun dekay pan i dare bronka - così non riesco ad arrivare al bronco sinistro - I can't seem to get down the left bronchus",
+        "notes": {
+          "it": {
+            "text": "teme en shegun dekay pan i dare bronka - così non riesco ad arrivare al bronco sinistro - I can't seem to get down the left bronchus",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3631,8 +3899,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "brònkachur",
+        "notes": {
+          "it": {
+            "text": "brònkachur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3681,8 +3953,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bizè i broshi - provate la brioche - try the croissant",
+        "notes": {
+          "it": {
+            "text": "bizè i broshi - provate la brioche - try the croissant",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3731,8 +4007,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dahan fizuàr i buche bakon - ti pagherò il lavoro supplementare - I'm paying you for this extra work, too",
+        "notes": {
+          "it": {
+            "text": "dahan fizuàr i buche bakon - ti pagherò il lavoro supplementare - I'm paying you for this extra work, too",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3781,8 +4061,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "neshan assu i buchon - non c'è neanche il supplemento - I'm letting you off the supplement",
+        "notes": {
+          "it": {
+            "text": "neshan assu i buchon - non c'è neanche il supplemento - I'm letting you off the supplement",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3831,8 +4115,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jendon-val budun dìan mela a studon tove vinkon perchan - in realtà dovresti alternare caldo e freddo ogni venti minuti - actually you should alternate cold and hot every 20 minutes",
+        "notes": {
+          "it": {
+            "text": "jendon-val budun dìan mela a studon tove vinkon perchan - in realtà dovresti alternare caldo e freddo ogni venti minuti - actually you should alternate cold and hot every 20 minutes",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3887,8 +4175,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fòan elukaune sho uban u Buddha - almeno offriamo incenso a Buddha - let's at least offer incense to Buddha",
+        "notes": {
+          "it": {
+            "text": "fòan elukaune sho uban u Buddha - almeno offriamo incenso a Buddha - let's at least offer incense to Buddha",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3937,8 +4229,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Buddhàyma",
+        "notes": {
+          "it": {
+            "text": "Buddhàyma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3987,8 +4283,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Buddhàyman",
+        "notes": {
+          "it": {
+            "text": "Buddhàyman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4037,8 +4337,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "val bude shennon - a giorni alterni - every other day, on alternate days",
+        "notes": {
+          "it": {
+            "text": "val bude shennon - a giorni alterni - every other day, on alternate days",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4087,8 +4391,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bùdeven",
+        "notes": {
+          "it": {
+            "text": "bùdeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4137,8 +4445,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en shetaune budin - non abbiamo alternative - we have no alternative\n val budin - in alternativa - as an alternative",
+        "notes": {
+          "it": {
+            "text": "en shetaune budin - non abbiamo alternative - we have no alternative\n val budin - in alternativa - as an alternative",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4187,8 +4499,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sunpu duà elukun pay an budine kobakon - forse posso offrirle un pacchetto alternativo - maybe I can offer you an alternative package",
+        "notes": {
+          "it": {
+            "text": "sunpu duà elukun pay an budine kobakon - forse posso offrirle un pacchetto alternativo - maybe I can offer you an alternative package",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4243,8 +4559,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "po tove kopia budur, hay venàr elutauan shavanna - ad ogni alternanza di truppe, ho chiesto di partire volontario - every rotation, I volunteer",
+        "notes": {
+          "it": {
+            "text": "po tove kopia budur, hay venàr elutauan shavanna - ad ogni alternanza di truppe, ho chiesto di partire volontario - every rotation, I volunteer",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4299,8 +4619,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tanuzatan chani armèzha, buja, bujur - per imparare un po' di economia, ragioneria, contabilità - to learn banking, bookkeeping, a little accounting",
+        "notes": {
+          "it": {
+            "text": "tanuzatan chani armèzha, buja, bujur - per imparare un po' di economia, ragioneria, contabilità - to learn banking, bookkeeping, a little accounting",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4349,8 +4673,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bujàis",
+        "notes": {
+          "it": {
+            "text": "bujàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4399,8 +4727,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuan delay daman buje kechan - mi piace molto il suo corso di ragioneria - I really love your accounting class",
+        "notes": {
+          "it": {
+            "text": "tuan delay daman buje kechan - mi piace molto il suo corso di ragioneria - I really love your accounting class",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4450,8 +4782,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "no say i melvaute buji un saman tijaran - ma sono il miglior contabile della nostra ditta - but I am the best accountant in the firm",
+        "notes": {
+          "it": {
+            "text": "no say i melvaute buji un saman tijaran - ma sono il miglior contabile della nostra ditta - but I am the best accountant in the firm",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -4501,8 +4837,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "naman venun duàr denchi u bujur - allora dovrò chiedere spiegazioni alla contabilità - guess I'll have to ask accounting about that",
+        "notes": {
+          "it": {
+            "text": "naman venun duàr denchi u bujur - allora dovrò chiedere spiegazioni alla contabilità - guess I'll have to ask accounting about that",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4551,8 +4891,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an koton un klefìdion, son chaiki, son shente, a un buke kashubon - una storia di malattia, sia mentale che fisica, e di inesorabile avidità - one of illness both mental and physical and unrelenting greed",
+        "notes": {
+          "it": {
+            "text": "an koton un klefìdion, son chaiki, son shente, a un buke kashubon - una storia di malattia, sia mentale che fisica, e di inesorabile avidità - one of illness both mental and physical and unrelenting greed",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4601,8 +4945,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bùkeven",
+        "notes": {
+          "it": {
+            "text": "bùkeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -4651,8 +4999,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "naman fin geviàr an shene buki - allora gli daremo un rene nuovo - well, we'll get him a new kidney",
+        "notes": {
+          "it": {
+            "text": "naman fin geviàr an shene buki - allora gli daremo un rene nuovo - well, we'll get him a new kidney",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4701,8 +5053,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bùkichur",
+        "notes": {
+          "it": {
+            "text": "bùkichur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4751,8 +5107,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an bukon - è un'emergenza - it's an emergency\n bukon guani - stato di emergenza - state of emergency\n monda-val un bukon, talì ten sami - in caso di emergenza, chiama questo numero - in case of emergency, call this number\n sepe timemaltay, i bukon hu shehàr shene bukonà - ribadisco spesso, l'emergenza ha creato nuove emergenze - I cannot dsay too often that the crisis has brought about new crises",
+        "notes": {
+          "it": {
+            "text": "as an bukon - è un'emergenza - it's an emergency\n bukon guani - stato di emergenza - state of emergency\n monda-val un bukon, talì ten sami - in caso di emergenza, chiama questo numero - in case of emergency, call this number\n sepe timemaltay, i bukon hu shehàr shene bukonà - ribadisco spesso, l'emergenza ha creato nuove emergenze - I cannot dsay too often that the crisis has brought about new crises",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4807,8 +5167,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "corpo",
+        "notes": {
+          "it": {
+            "text": "corpo",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4857,8 +5221,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sanpen bul - sempre peggio - each time is worse\n sumay kuan i bul hu vatàr - penso che il peggio sia passato - I think we're through the worst of it",
+        "notes": {
+          "it": {
+            "text": "sanpen bul - sempre peggio - each time is worse\n sumay kuan i bul hu vatàr - penso che il peggio sia passato - I think we're through the worst of it",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4907,8 +5275,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i bulan fuan e vin - il peggiore dei due - the worse of the two\n i tenka bulan - il peggiore della classe - the worst in the class",
+        "notes": {
+          "it": {
+            "text": "i bulan fuan e vin - il peggiore dei due - the worse of the two\n i tenka bulan - il peggiore della classe - the worst in the class",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4957,8 +5329,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bulanàis",
+        "notes": {
+          "it": {
+            "text": "bulanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5007,8 +5383,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bùlion",
+        "notes": {
+          "it": {
+            "text": "bùlion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5058,8 +5438,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bùllushan",
+        "notes": {
+          "it": {
+            "text": "bùllushan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -5109,8 +5493,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bullushànil",
+        "notes": {
+          "it": {
+            "text": "bullushànil",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -5159,8 +5547,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i bume Aulan - la Terra piatta - the Flat Earth\n bume ravan - piatto piano - dinner plate",
+        "notes": {
+          "it": {
+            "text": "i bume Aulan - la Terra piatta - the Flat Earth\n bume ravan - piatto piano - dinner plate",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5209,8 +5601,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bumènte",
+        "notes": {
+          "it": {
+            "text": "bumènte",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5259,8 +5655,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bumèntor",
+        "notes": {
+          "it": {
+            "text": "bumèntor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5309,8 +5709,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kaimon bumi - reparto acquisti - purchasing office\n maresion bumi - reparto maternità - maternity ward\n sa vauka bumi - reparto uomo - men’s department\n shanbulla bumi - reparti d’assalto - assault troops\n shubi bumi - reparto d’attacco (sport) - attack",
+        "notes": {
+          "it": {
+            "text": "kaimon bumi - reparto acquisti - purchasing office\n maresion bumi - reparto maternità - maternity ward\n sa vauka bumi - reparto uomo - men’s department\n shanbulla bumi - reparti d’assalto - assault troops\n shubi bumi - reparto d’attacco (sport) - attack",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5359,8 +5763,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an pune bumon - un ramo di un albero - a tree branch",
+        "notes": {
+          "it": {
+            "text": "an pune bumon - un ramo di un albero - a tree branch",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5415,8 +5823,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "strada",
+        "notes": {
+          "it": {
+            "text": "strada",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5471,8 +5883,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sul buncha - crimini di guerra - war crimes",
+        "notes": {
+          "it": {
+            "text": "sul buncha - crimini di guerra - war crimes",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5527,8 +5943,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bunchàis",
+        "notes": {
+          "it": {
+            "text": "bunchàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5583,8 +6003,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sule bunchan - criminale di guerra - war criminal",
+        "notes": {
+          "it": {
+            "text": "sule bunchan - criminale di guerra - war criminal",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5639,8 +6063,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an bunche vil - una famiglia criminale - a crime family",
+        "notes": {
+          "it": {
+            "text": "an bunche vil - una famiglia criminale - a crime family",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5689,8 +6117,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vun daune pan i bunche tabur - dobbiamo andare sulla scena del crimine - we need to get into the scene of the crime",
+        "notes": {
+          "it": {
+            "text": "vun daune pan i bunche tabur - dobbiamo andare sulla scena del crimine - we need to get into the scene of the crime",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5739,8 +6171,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bùncheven\n buncheven en skinni - criminalmente non responsabile - criminally not responsible",
+        "notes": {
+          "it": {
+            "text": "bùncheven\n buncheven en skinni - criminalmente non responsabile - criminally not responsible",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -5789,8 +6225,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i sochàr bunchor - la criminalità organizzata - organized crime",
+        "notes": {
+          "it": {
+            "text": "i sochàr bunchor - la criminalità organizzata - organized crime",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5839,8 +6279,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bùnchoran",
+        "notes": {
+          "it": {
+            "text": "bùnchoran",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5889,8 +6333,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "saliton ker forode bunda - trasporto sotto suggello doganale - transport under customs seal",
+        "notes": {
+          "it": {
+            "text": "saliton ker forode bunda - trasporto sotto suggello doganale - transport under customs seal",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5939,8 +6387,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bundàis",
+        "notes": {
+          "it": {
+            "text": "bundàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5989,8 +6441,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "lon fì, a shetèr an bune sul - fallo e avrai una guerra civile - do, and you'll get a civil war",
+        "notes": {
+          "it": {
+            "text": "lon fì, a shetèr an bune sul - fallo e avrai una guerra civile - do, and you'll get a civil war",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6039,8 +6495,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "buneràis",
+        "notes": {
+          "it": {
+            "text": "buneràis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6090,8 +6550,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "che si è",
+        "notes": {
+          "it": {
+            "text": "che si è",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -6141,8 +6605,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "che è stato",
+        "notes": {
+          "it": {
+            "text": "che è stato",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6191,8 +6659,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bùneril",
+        "notes": {
+          "it": {
+            "text": "bùneril",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6241,8 +6713,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bùnerion",
+        "notes": {
+          "it": {
+            "text": "bùnerion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6291,8 +6767,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tudeva doksatan vessi buni - pensavo di salvare la vostra civiltà - I thought that I was saving your civilisation",
+        "notes": {
+          "it": {
+            "text": "tudeva doksatan vessi buni - pensavo di salvare la vostra civiltà - I thought that I was saving your civilisation",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6341,8 +6821,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an kueza un pubian bunka - una domanda di cultura generale - a general knowledge question\n an vauka un niski bunka - una persona di scarsa cultura - a person without much education\n i nume bunka - la cultura occidentale - western culture\n lautan bunka - cultura di massa - mass culture\n shetais chera bunka - avere una certa cultura - to be educated",
+        "notes": {
+          "it": {
+            "text": "an kueza un pubian bunka - una domanda di cultura generale - a general knowledge question\n an vauka un niski bunka - una persona di scarsa cultura - a person without much education\n i nume bunka - la cultura occidentale - western culture\n lautan bunka - cultura di massa - mass culture\n shetais chera bunka - avere una certa cultura - to be educated",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6391,8 +6875,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an bunkan i ton reku i zakonna - è un uomo di cultura che conosce la legge - he's an educated man who knows about the law\n it ishan as an bunkan - il dottore è un uomo di cultura - the doctor is a man of culture",
+        "notes": {
+          "it": {
+            "text": "as an bunkan i ton reku i zakonna - è un uomo di cultura che conosce la legge - he's an educated man who knows about the law\n it ishan as an bunkan - il dottore è un uomo di cultura - the doctor is a man of culture",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6441,8 +6929,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bunke she vimina - scambi culturali - cultural exchanges",
+        "notes": {
+          "it": {
+            "text": "bunke she vimina - scambi culturali - cultural exchanges",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6491,8 +6983,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bùnkeven",
+        "notes": {
+          "it": {
+            "text": "bùnkeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -6541,8 +7037,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bunshàis",
+        "notes": {
+          "it": {
+            "text": "bunshàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6592,8 +7092,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pilevun say an bunshi pon i BBC - sto girando un documentario per la BBC - I'm making a documentary for the BBC",
+        "notes": {
+          "it": {
+            "text": "pilevun say an bunshi pon i BBC - sto girando un documentario per la BBC - I'm making a documentary for the BBC",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -6643,8 +7147,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nodòre bunshor - atto notarile - legal document",
+        "notes": {
+          "it": {
+            "text": "nodòre bunshor - atto notarile - legal document",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6719,8 +7227,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bùnshoran",
+        "notes": {
+          "it": {
+            "text": "bùnshoran",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6780,8 +7292,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "gevais pion bunta pon cheri - dare il proprio contributo per qc - to make one's contribution to sth",
+        "notes": {
+          "it": {
+            "text": "gevais pion bunta pon cheri - dare il proprio contributo per qc - to make one's contribution to sth",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6830,8 +7346,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "buntàis",
+        "notes": {
+          "it": {
+            "text": "buntàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6880,8 +7400,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an bunte mellon - un aumento del contributo - an increase in the contribution",
+        "notes": {
+          "it": {
+            "text": "an bunte mellon - un aumento del contributo - an increase in the contribution",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6930,8 +7454,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bùransar",
+        "notes": {
+          "it": {
+            "text": "bùransar",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6980,8 +7508,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Buràne Tanachivion - Consiglio d'Europa - European Council",
+        "notes": {
+          "it": {
+            "text": "Buràne Tanachivion - Consiglio d'Europa - European Council",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7030,8 +7562,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i Buràni Annon, l'Unione Europea - the European Union",
+        "notes": {
+          "it": {
+            "text": "i Buràni Annon, l'Unione Europea - the European Union",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7080,8 +7616,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bùrion",
+        "notes": {
+          "it": {
+            "text": "bùrion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7130,8 +7670,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "burionvùler, da burion (tromba) vuler (suonatore)",
+        "notes": {
+          "it": {
+            "text": "burionvùler, da burion (tromba) vuler (suonatore)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7180,8 +7724,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sumeva sin sàl an nusumer okon an burmas - pensavo che fossi un ladro o un brigante - thought you were a robber or a brigand",
+        "notes": {
+          "it": {
+            "text": "sumeva sin sàl an nusumer okon an burmas - pensavo che fossi un ladro o un brigante - thought you were a robber or a brigand",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7230,8 +7778,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hu frustàr an seleri buron - ha affettato un gambo di sedano - she sliced a celery stalk",
+        "notes": {
+          "it": {
+            "text": "hu frustàr an seleri buron - ha affettato un gambo di sedano - she sliced a celery stalk",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7280,8 +7832,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "assu, pon demi, i aika busàra - c'è il criterio temporale, per esempio - there is, for example, the time criterion",
+        "notes": {
+          "it": {
+            "text": "assu, pon demi, i aika busàra - c'è il criterio temporale, per esempio - there is, for example, the time criterion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7330,8 +7886,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bushàis",
+        "notes": {
+          "it": {
+            "text": "bushàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7380,8 +7940,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sais bushe - essere iun preda a - to be prey to\n sevin bushe i tessa - era in preda all'ira - he was beside himself with rage\n sevin bushe i tomo kova - era in preda al panico - he was in a panic, he was panicking",
+        "notes": {
+          "it": {
+            "text": "sais bushe - essere iun preda a - to be prey to\n sevin bushe i tessa - era in preda all'ira - he was beside himself with rage\n sevin bushe i tomo kova - era in preda al panico - he was in a panic, he was panicking",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -7430,8 +7994,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bushenàis\n chaune grabatan a bushenatan an kunia - stiamo per saccheggiare e depredare un Paese - we're about to loot and pillage a country",
+        "notes": {
+          "it": {
+            "text": "bushenàis\n chaune grabatan a bushenatan an kunia - stiamo per saccheggiare e depredare un Paese - we're about to loot and pillage a country",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7480,8 +8048,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bushènna",
+        "notes": {
+          "it": {
+            "text": "bushènna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7530,8 +8102,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bushènni\n farikèr al tessa keman an bushenni sabàka - schiatterai come un cane rabbioso - you'll explode, just like a dog with rabies",
+        "notes": {
+          "it": {
+            "text": "bushènni\n farikèr al tessa keman an bushenni sabàka - schiatterai come un cane rabbioso - you'll explode, just like a dog with rabies",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7631,8 +8207,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bùsherian",
+        "notes": {
+          "it": {
+            "text": "bùsherian",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7687,8 +8267,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en shaune fin gevais semme duan bushi - non vogliamo dargli nessuna preda facile - we don't want to give him any easy prey",
+        "notes": {
+          "it": {
+            "text": "en shaune fin gevais semme duan bushi - non vogliamo dargli nessuna preda facile - we don't want to give him any easy prey",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7737,8 +8321,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bushokàis",
+        "notes": {
+          "it": {
+            "text": "bushokàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7787,8 +8375,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bùshokan",
+        "notes": {
+          "it": {
+            "text": "bùshokan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7837,8 +8429,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bushòker",
+        "notes": {
+          "it": {
+            "text": "bushòker",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7887,8 +8483,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "buskunais",
+        "notes": {
+          "it": {
+            "text": "buskunais",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7937,8 +8537,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an buskùni shubi - un attacco di tosse - a coughing fit",
+        "notes": {
+          "it": {
+            "text": "an buskùni shubi - un attacco di tosse - a coughing fit",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7993,8 +8597,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "olan kaivonaune po vanja bussur - discutiamo solo della fisica del gioco - we just discuss the physics of the game",
+        "notes": {
+          "it": {
+            "text": "olan kaivonaune po vanja bussur - discutiamo solo della fisica del gioco - we just discuss the physics of the game",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8043,8 +8651,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bùssuran\n mannon bussuran - fisico nucleare - nuclear physicist",
+        "notes": {
+          "it": {
+            "text": "bùssuran\n mannon bussuran - fisico nucleare - nuclear physicist",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8093,8 +8705,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bùssure",
+        "notes": {
+          "it": {
+            "text": "bùssure",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8143,8 +8759,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "butes/butis - stupida/stupido - fool/fool",
+        "notes": {
+          "it": {
+            "text": "butes/butis - stupida/stupido - fool/fool",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8199,8 +8819,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an bute fantama - è uno scherzo stupido - it's a sick joke",
+        "notes": {
+          "it": {
+            "text": "as an bute fantama - è uno scherzo stupido - it's a sick joke",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8359,8 +8983,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "butorà - mobilia - furniture",
+        "notes": {
+          "it": {
+            "text": "butorà - mobilia - furniture",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8409,8 +9037,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bùtorfan",
+        "notes": {
+          "it": {
+            "text": "bùtorfan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8459,8 +9091,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "su patunna un i pion butos - è vittima della sua stessa stupidità - he's victim of his own stupidity",
+        "notes": {
+          "it": {
+            "text": "su patunna un i pion butos - è vittima della sua stessa stupidità - he's victim of his own stupidity",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8515,8 +9151,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bùyon",
+        "notes": {
+          "it": {
+            "text": "bùyon",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8571,8 +9211,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "buyonkàma",
+        "notes": {
+          "it": {
+            "text": "buyonkàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8621,8 +9265,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "buyòne",
+        "notes": {
+          "it": {
+            "text": "buyòne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8671,8 +9319,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "buyòni",
+        "notes": {
+          "it": {
+            "text": "buyòni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8721,8 +9373,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i stanna sarashàne keman i buza - la chioma bionda come il grano - the hair as yellow as corn",
+        "notes": {
+          "it": {
+            "text": "i stanna sarashàne keman i buza - la chioma bionda come il grano - the hair as yellow as corn",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8771,8 +9427,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en tabay buza - non mangio frumento - I don't eat wheat",
+        "notes": {
+          "it": {
+            "text": "en tabay buza - non mangio frumento - I don't eat wheat",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8821,8 +9481,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "buzubàis",
+        "notes": {
+          "it": {
+            "text": "buzubàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8871,8 +9535,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bùzuban",
+        "notes": {
+          "it": {
+            "text": "bùzuban",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8921,8 +9589,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bùan",
+        "notes": {
+          "it": {
+            "text": "bùan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -8977,8 +9649,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "na daman cha - ecco il tuo tè - here's your tea",
+        "notes": {
+          "it": {
+            "text": "na daman cha - ecco il tuo tè - here's your tea",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9044,8 +9720,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kole chagi - calcio d'inizio - kick-off\n sogon chagi - calcio d'angolo - corner (kick)\n tese chagi - calcio di prima - direct free kick\n tupi chagi - calcio di punizione - free kick",
+        "notes": {
+          "it": {
+            "text": "kole chagi - calcio d'inizio - kick-off\n sogon chagi - calcio d'angolo - corner (kick)\n tese chagi - calcio di prima - direct free kick\n tupi chagi - calcio di punizione - free kick",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9111,8 +9791,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàika\n e klefìdi po chaika - i malati di mente - mentally ill people",
+        "notes": {
+          "it": {
+            "text": "chàika\n e klefìdi po chaika - i malati di mente - mentally ill people",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9178,8 +9862,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàike",
+        "notes": {
+          "it": {
+            "text": "chàike",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9234,8 +9922,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàikeven",
+        "notes": {
+          "it": {
+            "text": "chàikeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -9290,8 +9982,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàiki",
+        "notes": {
+          "it": {
+            "text": "chàiki",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9346,8 +10042,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàikishan",
+        "notes": {
+          "it": {
+            "text": "chàikishan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9396,8 +10096,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàikishe",
+        "notes": {
+          "it": {
+            "text": "chàikishe",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9452,8 +10156,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàikishon",
+        "notes": {
+          "it": {
+            "text": "chàikishon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9508,8 +10216,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàikon",
+        "notes": {
+          "it": {
+            "text": "chàikon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9564,8 +10276,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàin",
+        "notes": {
+          "it": {
+            "text": "chàin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9620,8 +10336,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàin",
+        "notes": {
+          "it": {
+            "text": "chàin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9676,8 +10396,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàina\n chaina mikon - campione di misura - standard measure",
+        "notes": {
+          "it": {
+            "text": "chàina\n chaina mikon - campione di misura - standard measure",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9732,8 +10456,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chainàis",
+        "notes": {
+          "it": {
+            "text": "chainàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9788,8 +10516,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàine",
+        "notes": {
+          "it": {
+            "text": "chàine",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9844,8 +10576,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàini",
+        "notes": {
+          "it": {
+            "text": "chàini",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9900,8 +10636,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàis\n fun chais - stare per fare qc - to be about to do sth",
+        "notes": {
+          "it": {
+            "text": "chàis\n fun chais - stare per fare qc - to be about to do sth",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9972,8 +10712,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chaksàis\n i tesuàn chaksemus al an jendoneven fashàr fari - il regista ha preso spunto da un fatto realmente accaduto - the director took his inspiration from a real life story\n tomazan chakson al cheri - prendere spunto da qc - to take inspiration from sth",
+        "notes": {
+          "it": {
+            "text": "chaksàis\n i tesuàn chaksemus al an jendoneven fashàr fari - il regista ha preso spunto da un fatto realmente accaduto - the director took his inspiration from a real life story\n tomazan chakson al cheri - prendere spunto da qc - to take inspiration from sth",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10028,8 +10772,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nonsàl an chakser - hai bisogno di un ispiratore - you need a muse",
+        "notes": {
+          "it": {
+            "text": "nonsàl an chakser - hai bisogno di un ispiratore - you need a muse",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10133,8 +10881,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "e peristazi flajitey daman flaine challon - le circostanze richiedono il Suo continuo coinvolgimento - circumstances require your continued involvement",
+        "notes": {
+          "it": {
+            "text": "e peristazi flajitey daman flaine challon - le circostanze richiedono il Suo continuo coinvolgimento - circumstances require your continued involvement",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10189,8 +10941,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "challonàis",
+        "notes": {
+          "it": {
+            "text": "challonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10245,8 +11001,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en sun dì chame, pa - non devi essere sarcastico, papà - you don't have to be sarcastic, daddy",
+        "notes": {
+          "it": {
+            "text": "en sun dì chame, pa - non devi essere sarcastico, papà - you don't have to be sarcastic, daddy",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10301,8 +11061,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en nonsu ten chami - non c'è bisogno di questo sarcasmo - there's no need for sarcasm",
+        "notes": {
+          "it": {
+            "text": "en nonsu ten chami - non c'è bisogno di questo sarcasmo - there's no need for sarcasm",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10357,8 +11121,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ondakon fun pay chan val teyàni - tuttavia posso fare poco in proposito - however, there's little I can do about that",
+        "notes": {
+          "it": {
+            "text": "ondakon fun pay chan val teyàni - tuttavia posso fare poco in proposito - however, there's little I can do about that",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",

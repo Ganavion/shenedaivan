@@ -32,8 +32,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kerchenkàme",
+        "notes": {
+          "it": {
+            "text": "kerchenkàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -88,8 +92,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kerchenkàmi",
+        "notes": {
+          "it": {
+            "text": "kerchenkàmi",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -144,8 +152,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an kerchèna pon i flita - una minaccia per l'ambiente - a threat to the environment",
+        "notes": {
+          "it": {
+            "text": "an kerchèna pon i flita - una minaccia per l'ambiente - a threat to the environment",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -194,8 +206,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i kere vor - il piano di sotto - the floor below",
+        "notes": {
+          "it": {
+            "text": "i kere vor - il piano di sotto - the floor below",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -244,8 +260,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duà gevay saman lanka keregìton - ti do la mia sottoveste rosa - I'll give you my pink slip",
+        "notes": {
+          "it": {
+            "text": "duà gevay saman lanka keregìton - ti do la mia sottoveste rosa - I'll give you my pink slip",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -300,8 +320,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "keremàchige",
+        "notes": {
+          "it": {
+            "text": "keremàchige",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -350,8 +374,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "keremàchigil",
+        "notes": {
+          "it": {
+            "text": "keremàchigil",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -406,8 +434,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kèrepan\n kerepan munimenta - biciclette (riparazione) - bicycle (repairs)",
+        "notes": {
+          "it": {
+            "text": "kèrepan\n kerepan munimenta - biciclette (riparazione) - bicycle (repairs)",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -467,8 +499,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kerepàyma",
+        "notes": {
+          "it": {
+            "text": "kerepàyma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -517,8 +553,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kerepàyman",
+        "notes": {
+          "it": {
+            "text": "kerepàyman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -567,8 +607,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kerepàndon",
+        "notes": {
+          "it": {
+            "text": "kerepàndon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -617,8 +661,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kereshàis\n essu an chera Ganavion i ton kereshu dan - c’è un certo Ganavion che ti cerca - someone called Ganavion is looking for you\n kereshais perevion - cercare alloggio - to look for somewhere to live\n kereshay on veronatan saikoneven - cerco di impegnarmi al massimo - I try to do my best\n dan kereshàl e gos - vai a caccia di guai - you go looking for trouble\n kereshì satan gaykan - cerca di essere diplomatico - try to be diplomatic",
+        "notes": {
+          "it": {
+            "text": "kereshàis\n essu an chera Ganavion i ton kereshu dan - c’è un certo Ganavion che ti cerca - someone called Ganavion is looking for you\n kereshais perevion - cercare alloggio - to look for somewhere to live\n kereshay on veronatan saikoneven - cerco di impegnarmi al massimo - I try to do my best\n dan kereshàl e gos - vai a caccia di guai - you go looking for trouble\n kereshì satan gaykan - cerca di essere diplomatico - try to be diplomatic",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -693,8 +741,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kèreshan",
+        "notes": {
+          "it": {
+            "text": "kèreshan",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -749,8 +801,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "da ker (sotto) shar (sopra)",
+        "notes": {
+          "it": {
+            "text": "da ker (sotto) shar (sopra)",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -811,8 +867,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kereskàis",
+        "notes": {
+          "it": {
+            "text": "kereskàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -867,8 +927,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kèreskan",
+        "notes": {
+          "it": {
+            "text": "kèreskan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -917,8 +981,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kereskànna",
+        "notes": {
+          "it": {
+            "text": "kereskànna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -967,8 +1035,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kereskàyman",
+        "notes": {
+          "it": {
+            "text": "kereskàyman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1017,8 +1089,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kèreske\n kereske karin - addetto commerciale - commercial attaché",
+        "notes": {
+          "it": {
+            "text": "kèreske\n kereske karin - addetto commerciale - commercial attaché",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1067,8 +1143,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kereski derifarkos - nave mercantile - merchant ship",
+        "notes": {
+          "it": {
+            "text": "kereski derifarkos - nave mercantile - merchant ship",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1117,8 +1197,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kèreskon\n lauti kereskon - libero scambio - free trade\n tele kereskon - commercio fluviale - river trade",
+        "notes": {
+          "it": {
+            "text": "kèreskon\n lauti kereskon - libero scambio - free trade\n tele kereskon - commercio fluviale - river trade",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1167,8 +1251,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kerèskone",
+        "notes": {
+          "it": {
+            "text": "kerèskone",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1223,8 +1311,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kerevàis",
+        "notes": {
+          "it": {
+            "text": "kerevàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1273,8 +1365,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kèrevan",
+        "notes": {
+          "it": {
+            "text": "kèrevan",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1335,8 +1431,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kereventàis",
+        "notes": {
+          "it": {
+            "text": "kereventàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1391,8 +1491,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kerevuzàis",
+        "notes": {
+          "it": {
+            "text": "kerevuzàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1441,8 +1545,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as sute kerèska - è mercanzia di valore - it’s valuable mercandise",
+        "notes": {
+          "it": {
+            "text": "as sute kerèska - è mercanzia di valore - it’s valuable mercandise",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1491,8 +1599,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i kergènshe amivion as i pion",
+        "notes": {
+          "it": {
+            "text": "i kergènshe amivion as i pion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1541,8 +1653,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "name keri - errore giudiziario - miscarriage of justice\n pole keri - errore di calcolo - miscalculation",
+        "notes": {
+          "it": {
+            "text": "name keri - errore giudiziario - miscarriage of justice\n pole keri - errore di calcolo - miscalculation",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1597,8 +1713,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hu sàr an keri - è stato uno sbaglio - it was a mistake",
+        "notes": {
+          "it": {
+            "text": "hu sàr an keri - è stato uno sbaglio - it was a mistake",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1653,8 +1773,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kèrian",
+        "notes": {
+          "it": {
+            "text": "kèrian",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1709,8 +1833,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kèrion",
+        "notes": {
+          "it": {
+            "text": "kèrion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1765,8 +1893,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kerivàis",
+        "notes": {
+          "it": {
+            "text": "kerivàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1821,8 +1953,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i stanna keron - la caduta dei capelli - hair loss\n lauti keron - caduta libera - free fall",
+        "notes": {
+          "it": {
+            "text": "i stanna keron - la caduta dei capelli - hair loss\n lauti keron - caduta libera - free fall",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1877,8 +2013,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "keros anbatan - merce in conto vendita - sale goods\n i suta un i keros - il valore della merce - the value of the goods\n on porchunpor keros - merce deperibile - perishable goods",
+        "notes": {
+          "it": {
+            "text": "keros anbatan - merce in conto vendita - sale goods\n i suta un i keros - il valore della merce - the value of the goods\n on porchunpor keros - merce deperibile - perishable goods",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1927,8 +2067,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kereventì al tian - giù di lì - get down from there",
+        "notes": {
+          "it": {
+            "text": "kereventì al tian - giù di lì - get down from there",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1983,8 +2127,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kerre shenna - giorno di mercato - market day",
+        "notes": {
+          "it": {
+            "text": "kerre shenna - giorno di mercato - market day",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2033,8 +2181,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bakon kerri - mercato del lavoro - labour_job market\n dukon kerri - mercato interno - domestic market\n kare kerri - mercato nero - black market\n kerri chozaymon - sondaggio di mercato - market sounding\n kerri pur - città mercato - shopping centre_mall\n lauti kerri - mercato libero - free market\n nore kerri - mercato nazionale - domestic market\n sakàna kerri - mercato del pesce - fish market\n stra kerri - mercato estero - foreign market\n vay pan kerri - vado al mercato - I'm going to the market\n vima kerri - mercato dei cambi - exchange market",
+        "notes": {
+          "it": {
+            "text": "bakon kerri - mercato del lavoro - labour_job market\n dukon kerri - mercato interno - domestic market\n kare kerri - mercato nero - black market\n kerri chozaymon - sondaggio di mercato - market sounding\n kerri pur - città mercato - shopping centre_mall\n lauti kerri - mercato libero - free market\n nore kerri - mercato nazionale - domestic market\n sakàna kerri - mercato del pesce - fish market\n stra kerri - mercato estero - foreign market\n vay pan kerri - vado al mercato - I'm going to the market\n vima kerri - mercato dei cambi - exchange market",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2089,8 +2241,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kersèbitan",
+        "notes": {
+          "it": {
+            "text": "kersèbitan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2139,8 +2295,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kersùtena",
+        "notes": {
+          "it": {
+            "text": "kersùtena",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2189,8 +2349,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kersutenàis",
+        "notes": {
+          "it": {
+            "text": "kersutenàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2239,8 +2403,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "eshan daman pepar sevin an sunde kerunvìzan - anche tuo nonno è stato un grande subacqueo - your grandpa was also a great diver",
+        "notes": {
+          "it": {
+            "text": "eshan daman pepar sevin an sunde kerunvìzan - anche tuo nonno è stato un grande subacqueo - your grandpa was also a great diver",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2289,8 +2457,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kerunvìze gita - muta subacquea - wetsuit\n kerunvìze tankenna - esplorazione subacquea - underwater exploration",
+        "notes": {
+          "it": {
+            "text": "kerunvìze gita - muta subacquea - wetsuit\n kerunvìze tankenna - esplorazione subacquea - underwater exploration",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2339,8 +2511,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kerutùl pimanà - peperoni sottaceto - pickled peppers",
+        "notes": {
+          "it": {
+            "text": "kerutùl pimanà - peperoni sottaceto - pickled peppers",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2395,8 +2571,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "keruzàis",
+        "notes": {
+          "it": {
+            "text": "keruzàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2445,8 +2625,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "(kervàze) razgò, shan - (sottovoce) addio, amore - (whispering) goodbye, love",
+        "notes": {
+          "it": {
+            "text": "(kervàze) razgò, shan - (sottovoce) addio, amore - (whispering) goodbye, love",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2495,8 +2679,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kervìza",
+        "notes": {
+          "it": {
+            "text": "kervìza",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2594,8 +2782,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en dezmentegì i dianùza kesa - non dimenticarti il cesto della biancheria - don't forget the hamper on your way out",
+        "notes": {
+          "it": {
+            "text": "en dezmentegì i dianùza kesa - non dimenticarti il cesto della biancheria - don't forget the hamper on your way out",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2644,8 +2836,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kesàis",
+        "notes": {
+          "it": {
+            "text": "kesàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2694,8 +2890,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i keshin fanvu eshan dion she ronda - la risoluzione tocca anche altri argomenti - we have addressed a number of other issues in our motion as well",
+        "notes": {
+          "it": {
+            "text": "i keshin fanvu eshan dion she ronda - la risoluzione tocca anche altri argomenti - we have addressed a number of other issues in our motion as well",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2744,8 +2944,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "keshinàis",
+        "notes": {
+          "it": {
+            "text": "keshinàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2800,8 +3004,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kestafàin",
+        "notes": {
+          "it": {
+            "text": "kestafàin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2856,8 +3064,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kestafàis\n kestafais i vizèlion - risvegliare l'appetito - to whet one's appetite",
+        "notes": {
+          "it": {
+            "text": "kestafàis\n kestafais i vizèlion - risvegliare l'appetito - to whet one's appetite",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2918,8 +3130,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kestàis",
+        "notes": {
+          "it": {
+            "text": "kestàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2969,8 +3185,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kestan sàl? - sei sveglio? - are you awake?",
+        "notes": {
+          "it": {
+            "text": "kestan sàl? - sei sveglio? - are you awake?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -3020,8 +3240,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kèstial",
+        "notes": {
+          "it": {
+            "text": "kèstial",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3070,8 +3294,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an keston un afonà - un cestino di mirtilli - a punnet of blueberries\n kami keston - cestino per la carta - dustbin\n keston bakatan - cestino da lavoro - work basket\n avàrion keston - cestino dei rifiuti - litter bin\n vadion keston - cestino da viaggio - packed lunch\n vimini keston - cestino di vimini - wicker basket",
+        "notes": {
+          "it": {
+            "text": "an keston un afonà - un cestino di mirtilli - a punnet of blueberries\n kami keston - cestino per la carta - dustbin\n keston bakatan - cestino da lavoro - work basket\n avàrion keston - cestino dei rifiuti - litter bin\n vadion keston - cestino da viaggio - packed lunch\n vimini keston - cestino di vimini - wicker basket",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3120,8 +3348,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "timeventay duvan bekan gi somo keta - torno domani mattina con tanto legno - I'll be back in the morning with a lot more wood",
+        "notes": {
+          "it": {
+            "text": "timeventay duvan bekan gi somo keta - torno domani mattina con tanto legno - I'll be back in the morning with a lot more wood",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3170,8 +3402,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kètafiòn",
+        "notes": {
+          "it": {
+            "text": "kètafiòn",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3226,8 +3462,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ketàis",
+        "notes": {
+          "it": {
+            "text": "ketàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3282,8 +3522,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kètajan",
+        "notes": {
+          "it": {
+            "text": "kètajan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3332,8 +3576,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an kete stol - un tavolo di legno - a wooden table",
+        "notes": {
+          "it": {
+            "text": "an kete stol - un tavolo di legno - a wooden table",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3382,8 +3630,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i keter hu kipàr vauka - il fanciullo s'è atto uomo - the child has become a man",
+        "notes": {
+          "it": {
+            "text": "i keter hu kipàr vauka - il fanciullo s'è atto uomo - the child has become a man",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3432,8 +3684,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "età",
+        "notes": {
+          "it": {
+            "text": "età",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3482,8 +3738,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hu vatenàr fion keton en monte al kin - ha trascorso la sua fanciullezza non lontano da qui - he spent his boyhood not far from here",
+        "notes": {
+          "it": {
+            "text": "hu vatenàr fion keton en monte al kin - ha trascorso la sua fanciullezza non lontano da qui - he spent his boyhood not far from here",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3532,8 +3792,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ketton do manima - duello all'ultimo sangue - duel to the death",
+        "notes": {
+          "it": {
+            "text": "ketton do manima - duello all'ultimo sangue - duel to the death",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3582,8 +3846,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tain i zikon en teukus tanna un keuza - dopo l’incidente non mostrò nessun segno di pentimento - after the crash, he showed absolutely no contrition",
+        "notes": {
+          "it": {
+            "text": "tain i zikon en teukus tanna un keuza - dopo l’incidente non mostrò nessun segno di pentimento - after the crash, he showed absolutely no contrition",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3632,8 +3900,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "keuzàis\n man rufentàl san on keuzèr tovi i anka - se mi pianti in asso te ne pentirai per tutta la vita - if you ball on me, you will live to regret it",
+        "notes": {
+          "it": {
+            "text": "keuzàis\n man rufentàl san on keuzèr tovi i anka - se mi pianti in asso te ne pentirai per tutta la vita - if you ball on me, you will live to regret it",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3682,8 +3954,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "siùs dozan en say jendeven keuzàr - sarà perché non sono realmente pentito - but that's probably because I'm not sorry",
+        "notes": {
+          "it": {
+            "text": "siùs dozan en say jendeven keuzàr - sarà perché non sono realmente pentito - but that's probably because I'm not sorry",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3738,8 +4014,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kevàis",
+        "notes": {
+          "it": {
+            "text": "kevàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3788,8 +4068,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i siàlon siùs mane kevàshi pon sene palùza - il sentiero sarà troppo ripido per i loro cavalli - the paths will be too step for their horses",
+        "notes": {
+          "it": {
+            "text": "i siàlon siùs mane kevàshi pon sene palùza - il sentiero sarà troppo ripido per i loro cavalli - the paths will be too step for their horses",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3838,8 +4122,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "keveràis",
+        "notes": {
+          "it": {
+            "text": "keveràis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3888,8 +4176,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ten seli fa suà gevenèr pon i kevèra - stasera me lo consegnerai per la consacrazione - tonight you'll deliver him to me for the consecration",
+        "notes": {
+          "it": {
+            "text": "ten seli fa suà gevenèr pon i kevèra - stasera me lo consegnerai per la consacrazione - tonight you'll deliver him to me for the consecration",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3938,8 +4230,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an kevèri! - è un oggetto sacro! - it's a holy thing!",
+        "notes": {
+          "it": {
+            "text": "as an kevèri! - è un oggetto sacro! - it's a holy thing!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3988,8 +4284,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an chen gatuman keza - una coscia d’agnello - a leg of lamb\n an kuri keza - una coscia di pollo - a chicken leg",
+        "notes": {
+          "it": {
+            "text": "an chen gatuman keza - una coscia d’agnello - a leg of lamb\n an kuri keza - una coscia di pollo - a chicken leg",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4044,8 +4344,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kezànta\n an kezanta fara - un'ora di cammino - an hour's walk",
+        "notes": {
+          "it": {
+            "text": "kezànta\n an kezanta fara - un'ora di cammino - an hour's walk",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4100,8 +4404,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kezantàis",
+        "notes": {
+          "it": {
+            "text": "kezantàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4161,8 +4469,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kezànter\n olan vereva kuan en sàl an sunde kezanter - credevo solo che non fossi un gran camminatore - I just assumed you weren't a walker",
+        "notes": {
+          "it": {
+            "text": "kezànter\n olan vereva kuan en sàl an sunde kezanter - credevo solo che non fossi un gran camminatore - I just assumed you weren't a walker",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4211,8 +4523,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "su keze i (shenne) taban? è pronto il pranzo? - is lunch ready?",
+        "notes": {
+          "it": {
+            "text": "su keze i (shenne) taban? è pronto il pranzo? - is lunch ready?",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4272,8 +4588,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nefer, saune keze! - ok, siamo pronti! - okay, we're ready!",
+        "notes": {
+          "it": {
+            "text": "nefer, saune keze! - ok, siamo pronti! - okay, we're ready!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4322,8 +4642,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kezi, vèl_vàl! - pronti, via! - ready, steady, go!",
+        "notes": {
+          "it": {
+            "text": "kezi, vèl_vàl! - pronti, via! - ready, steady, go!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "esc"
@@ -4372,8 +4696,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kezìnna\n chaika kezinna - prontezza di mente - readiness of mind\n flevitur kezinna - prontezza di riflessi - quick reflexes\n tuli kezinna - prontezza di spirito - readiness of wit",
+        "notes": {
+          "it": {
+            "text": "kezìnna\n chaika kezinna - prontezza di mente - readiness of mind\n flevitur kezinna - prontezza di riflessi - quick reflexes\n tuli kezinna - prontezza di spirito - readiness of wit",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4422,8 +4750,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en su mel tuan jandin shar e kezon - non è più molto saldo sulle gambe - he’s not very steady on his feet any more",
+        "notes": {
+          "it": {
+            "text": "en su mel tuan jandin shar e kezon - non è più molto saldo sulle gambe - he’s not very steady on his feet any more",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4478,8 +4810,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kèzoni",
+        "notes": {
+          "it": {
+            "text": "kèzoni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4528,8 +4864,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kezònna\n e korinne kezonna - zampe anteriori - forelegs",
+        "notes": {
+          "it": {
+            "text": "kezònna\n e korinne kezonna - zampe anteriori - forelegs",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4578,8 +4918,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ventì, khudò! - vieni, all'attacco! - come on, to the attack!",
+        "notes": {
+          "it": {
+            "text": "ventì, khudò! - vieni, all'attacco! - come on, to the attack!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4628,8 +4972,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kiàlla",
+        "notes": {
+          "it": {
+            "text": "kiàlla",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4678,8 +5026,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kiallàis",
+        "notes": {
+          "it": {
+            "text": "kiallàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4728,8 +5080,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kiallavàis",
+        "notes": {
+          "it": {
+            "text": "kiallavàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4778,8 +5134,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kiàllavur\n fais kiallavur - fare strepito - to cause an uproar",
+        "notes": {
+          "it": {
+            "text": "kiàllavur\n fais kiallavur - fare strepito - to cause an uproar",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4828,8 +5188,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kiàn",
+        "notes": {
+          "it": {
+            "text": "kiàn",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4878,8 +5242,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kiàne\n kiane tuli - spirito di iniziativa - spirit of initiative, drive",
+        "notes": {
+          "it": {
+            "text": "kiàne\n kiane tuli - spirito di iniziativa - spirit of initiative, drive",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4928,8 +5296,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kiba kezanta - il cammino della speranza - path of hope",
+        "notes": {
+          "it": {
+            "text": "kiba kezanta - il cammino della speranza - path of hope",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4995,8 +5367,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kibàis",
+        "notes": {
+          "it": {
+            "text": "kibàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5062,8 +5438,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kibakàma",
+        "notes": {
+          "it": {
+            "text": "kibakàma",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5124,8 +5504,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kibakàme",
+        "notes": {
+          "it": {
+            "text": "kibakàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -5180,8 +5564,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kibashàis",
+        "notes": {
+          "it": {
+            "text": "kibashàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5236,8 +5624,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "su tuane kibashàr - è molto distratto - he's very absent-minded",
+        "notes": {
+          "it": {
+            "text": "su tuane kibashàr - è molto distratto - he's very absent-minded",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5292,8 +5684,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìbashe\n daman bonsìdi su venche, bute a kibashe",
+        "notes": {
+          "it": {
+            "text": "kìbashe\n daman bonsìdi su venche, bute a kibashe",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5342,8 +5738,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hu do kibashemàr lon surpanun patan - ti ha distratto per poterlo cancellare - she distracted you so she could cross it out",
+        "notes": {
+          "it": {
+            "text": "hu do kibashemàr lon surpanun patan - ti ha distratto per poterlo cancellare - she distracted you so she could cross it out",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5392,8 +5792,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìbashi",
+        "notes": {
+          "it": {
+            "text": "kìbashi",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5448,8 +5852,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìbashil",
+        "notes": {
+          "it": {
+            "text": "kìbashil",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -5498,8 +5906,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dozan en sàl i tutan kiber kuan jendeven vimun pu - perché non sei l'unica a sperare che possa veramente cambiare - because you're not the only one hoping that he might actually change",
+        "notes": {
+          "it": {
+            "text": "dozan en sàl i tutan kiber kuan jendeven vimun pu - perché non sei l'unica a sperare che possa veramente cambiare - because you're not the only one hoping that he might actually change",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5548,8 +5960,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìberian",
+        "notes": {
+          "it": {
+            "text": "kìberian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5598,8 +6014,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kibesàis",
+        "notes": {
+          "it": {
+            "text": "kibesàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5654,8 +6074,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kibesànpur",
+        "notes": {
+          "it": {
+            "text": "kibesànpur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5704,8 +6128,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "va daiman va ton su gi fi vidu an kibi - la ragazza che è con lui sembra una prostituta - that girl with him looks like a whore, too",
+        "notes": {
+          "it": {
+            "text": "va daiman va ton su gi fi vidu an kibi - la ragazza che è con lui sembra una prostituta - that girl with him looks like a whore, too",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5754,8 +6182,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dozan en timesenun sheva mel ven kibiklan - perché non volevo più rivedere quel figlio di puttana - 'cause I didn't want to ever see that son of a bitch again",
+        "notes": {
+          "it": {
+            "text": "dozan en timesenun sheva mel ven kibiklan - perché non volevo più rivedere quel figlio di puttana - 'cause I didn't want to ever see that son of a bitch again",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5804,8 +6236,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìbion",
+        "notes": {
+          "it": {
+            "text": "kìbion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5854,8 +6290,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kibishàis",
+        "notes": {
+          "it": {
+            "text": "kibishàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5904,8 +6344,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìbishan\n i hati as kibishan, no enbante - il capo è severo, ma imparziale - the boss is tough, but fair",
+        "notes": {
+          "it": {
+            "text": "kìbishan\n i hati as kibishan, no enbante - il capo è severo, ma imparziale - the boss is tough, but fair",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5954,8 +6398,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìbishe",
+        "notes": {
+          "it": {
+            "text": "kìbishe",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6004,8 +6452,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìbishi\n maitone kibishi - rigidità cadaverica - rigor mortis",
+        "notes": {
+          "it": {
+            "text": "kìbishi\n maitone kibishi - rigidità cadaverica - rigor mortis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6054,8 +6506,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìbishon",
+        "notes": {
+          "it": {
+            "text": "kìbishon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6110,8 +6566,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kibivàis",
+        "notes": {
+          "it": {
+            "text": "kibivàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6160,8 +6620,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tudaune pane on mochàl u daman kicha - sappiamo quanto tieni al tuo piccolo - we know how much you care about your baby",
+        "notes": {
+          "it": {
+            "text": "tudaune pane on mochàl u daman kicha - sappiamo quanto tieni al tuo piccolo - we know how much you care about your baby",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6210,8 +6674,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kichafàis",
+        "notes": {
+          "it": {
+            "text": "kichafàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6260,8 +6728,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kichàrion",
+        "notes": {
+          "it": {
+            "text": "kichàrion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6310,8 +6782,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kichavàis",
+        "notes": {
+          "it": {
+            "text": "kichavàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6360,8 +6836,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ku tovi al an kiche keri - iniza tutto da un piccolo errore - it all starts out of a little mistake",
+        "notes": {
+          "it": {
+            "text": "ku tovi al an kiche keri - iniza tutto da un piccolo errore - it all starts out of a little mistake",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6410,8 +6890,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìcheven",
+        "notes": {
+          "it": {
+            "text": "kìcheven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -6460,8 +6944,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jendaval, sevin maji kichin - in verità, era piuttosto piccino - in fact, it was pretty small",
+        "notes": {
+          "it": {
+            "text": "jendaval, sevin maji kichin - in verità, era piuttosto piccino - in fact, it was pretty small",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6510,8 +6998,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetay e kichon hoper she feni - ho i piccoli che raccolgono fiori",
+        "notes": {
+          "it": {
+            "text": "shetay e kichon hoper she feni - ho i piccoli che raccolgono fiori",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6560,8 +7052,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìchuan",
+        "notes": {
+          "it": {
+            "text": "kìchuan",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6616,8 +7112,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tudaune stin siùs val kaman ushile kidon - sappiamo dove sarà nella sua orbita solare - we know where it will be in its solar orbit",
+        "notes": {
+          "it": {
+            "text": "tudaune stin siùs val kaman ushile kidon - sappiamo dove sarà nella sua orbita solare - we know where it will be in its solar orbit",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6672,8 +7172,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kidonàis\n tukey jonkon operchan kidonatan mauàn Aulan - servono 90 minuti pèer orbitare iontorno alla Terra - it takes 90 minutes to orbit the Earth",
+        "notes": {
+          "it": {
+            "text": "kidonàis\n tukey jonkon operchan kidonatan mauàn Aulan - servono 90 minuti pèer orbitare iontorno alla Terra - it takes 90 minutes to orbit the Earth",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6722,8 +7226,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìduan",
+        "notes": {
+          "it": {
+            "text": "kìduan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6772,8 +7280,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chapun piàr an kiji okon vin- potremo prendere un fagiano o due - we might get a pheasant or two",
+        "notes": {
+          "it": {
+            "text": "chapun piàr an kiji okon vin- potremo prendere un fagiano o due - we might get a pheasant or two",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6822,8 +7334,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jandanil tekenì an kijon - semplicemente disegna un serpente - just draw a snake",
+        "notes": {
+          "it": {
+            "text": "jandanil tekenì an kijon - semplicemente disegna un serpente - just draw a snake",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6872,8 +7388,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chani vidàl an everni kima - sembri un po' una scimmia ubriaca - you sound a little like a drunken monkey ",
+        "notes": {
+          "it": {
+            "text": "chani vidàl an everni kima - sembri un po' una scimmia ubriaca - you sound a little like a drunken monkey",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6928,8 +7448,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kimàis",
+        "notes": {
+          "it": {
+            "text": "kimàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7010,8 +7534,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kimavàis",
+        "notes": {
+          "it": {
+            "text": "kimavàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7066,8 +7594,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kimavàza",
+        "notes": {
+          "it": {
+            "text": "kimavàza",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7122,8 +7654,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kimavazàis",
+        "notes": {
+          "it": {
+            "text": "kimavazàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7172,8 +7708,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "she kobàni stamatey kime sakubon - poliziotti fermano intrigo poliziesco - cops stop monkey business",
+        "notes": {
+          "it": {
+            "text": "she kobàni stamatey kime sakubon - poliziotti fermano intrigo poliziesco - cops stop monkey business",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7228,8 +7768,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìmenil",
+        "notes": {
+          "it": {
+            "text": "kìmenil",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -7278,8 +7822,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kimèna val pinshina - testo a fronte - parallel text",
+        "notes": {
+          "it": {
+            "text": "kimèna val pinshina - testo a fronte - parallel text",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7328,8 +7876,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kimène denchi un i ali fadian - spiegazione testuale del codice del motivo - textual explanation of the reason code",
+        "notes": {
+          "it": {
+            "text": "kimène denchi un i ali fadian - spiegazione testuale del codice del motivo - textual explanation of the reason code",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7384,8 +7936,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kimippàis",
+        "notes": {
+          "it": {
+            "text": "kimippàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7434,8 +7990,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "say umarvenàr kuan dan so hàl senàr be gita kimon - sono mortificata che mi hai vista senza vestiti indosso - I am mortified that you saw me with no clothes on\n ven ya as i vaishàn men shetevin kimon kuane evi ben lupus - quella lì è la camicia che aveva indosso quando lei l'ha ammazzato - that there is the shirt he was wearing when she killed him",
+        "notes": {
+          "it": {
+            "text": "say umarvenàr kuan dan so hàl senàr be gita kimon - sono mortificata che mi hai vista senza vestiti indosso - I am mortified that you saw me with no clothes on\n ven ya as i vaishàn men shetevin kimon kuane evi ben lupus - quella lì è la camicia che aveva indosso quando lei l'ha ammazzato - that there is the shirt he was wearing when she killed him",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7490,8 +8050,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pa gujadevin kuan i falagan as udan, kin haune ankàr eton kol - papà insisteva che la terra è nostra, ci abbiamo vissuto fin dall'inizio - father insisted that the land is ours, we've lived here since the beginning",
+        "notes": {
+          "it": {
+            "text": "pa gujadevin kuan i falagan as udan, kin haune ankàr eton kol - papà insisteva che la terra è nostra, ci abbiamo vissuto fin dall'inizio - father insisted that the land is ours, we've lived here since the beginning",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7561,8 +8125,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shay kereshan pankonà kin, kin a kin - voglio squadre di ricerca qui, qui e qui - I want search teams here, here and here",
+        "notes": {
+          "it": {
+            "text": "shay kereshan pankonà kin, kin a kin - voglio squadre di ricerca qui, qui e qui - I want search teams here, here and here",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7717,8 +8285,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "su tuan sinfener al kin shar - è molto eccitante da quassù - it’s very exciting from up here",
+        "notes": {
+          "it": {
+            "text": "su tuan sinfener al kin shar - è molto eccitante da quassù - it’s very exciting from up here",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7767,8 +8339,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kami keston - cestino per la carta - dustbin\n kina kami - carta da giornale - newsprint",
+        "notes": {
+          "it": {
+            "text": "kami keston - cestino per la carta - dustbin\n kina kami - carta da giornale - newsprint",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7823,8 +8399,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kinàis",
+        "notes": {
+          "it": {
+            "text": "kinàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7873,8 +8453,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìnayan",
+        "notes": {
+          "it": {
+            "text": "kìnayan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7923,8 +8507,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "giventì pan i kinànber kor kuan zarviùs - accompagnami dal giornalaio prima che chiuda - take me to the newsagent before it closes",
+        "notes": {
+          "it": {
+            "text": "giventì pan i kinànber kor kuan zarviùs - accompagnami dal giornalaio prima che chiuda - take me to the newsagent before it closes",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7979,8 +8567,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i vante kinàya - l'ironia della sorte - the irony of fate\n on kuezay man as an kinàya - mi domando se sia un'ironia - I wonder if it's supposed to be ironic",
+        "notes": {
+          "it": {
+            "text": "i vante kinàya - l'ironia della sorte - the irony of fate\n on kuezay man as an kinàya - mi domando se sia un'ironia - I wonder if it's supposed to be ironic",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8029,8 +8621,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "eme kinchi daiman! - che tesoro di ragazza! - what a nice girl!\n sàl an kinchi! - sei un tesoro! - how nice of you!\n shomà, kinchi - grazie tesoro! - thank you darling!",
+        "notes": {
+          "it": {
+            "text": "eme kinchi daiman! - che tesoro di ragazza! - what a nice girl!\n sàl an kinchi! - sei un tesoro! - how nice of you!\n shomà, kinchi - grazie tesoro! - thank you darling!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8079,8 +8675,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kine sekimay dozan seri kezantan day - guido veloce perché devo camminare piano - I drive fast because I have to walk slow",
+        "notes": {
+          "it": {
+            "text": "kine sekimay dozan seri kezantan day - guido veloce perché devo camminare piano - I drive fast because I have to walk slow",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8145,8 +8745,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetèr an sunde shor cho kiner - avrai un grande futuro come giornalista - you will have a great future as a journalist",
+        "notes": {
+          "it": {
+            "text": "shetèr an sunde shor cho kiner - avrai un grande futuro come giornalista - you will have a great future as a journalist",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8195,8 +8799,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kineràyma",
+        "notes": {
+          "it": {
+            "text": "kineràyma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8245,8 +8853,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìneshin\n u stide kineshin - a velocità costante - at a steady speed",
+        "notes": {
+          "it": {
+            "text": "kìneshin\n u stide kineshin - a velocità costante - at a steady speed",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8301,8 +8913,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìneven",
+        "notes": {
+          "it": {
+            "text": "kìneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -8351,8 +8967,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kinevimàis",
+        "notes": {
+          "it": {
+            "text": "kinevimàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8401,8 +9021,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kinevìmer",
+        "notes": {
+          "it": {
+            "text": "kinevìmer",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8451,8 +9075,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kinevìmeshin",
+        "notes": {
+          "it": {
+            "text": "kinevìmeshin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8501,8 +9129,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìnishan",
+        "notes": {
+          "it": {
+            "text": "kìnishan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8551,8 +9183,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìnishor",
+        "notes": {
+          "it": {
+            "text": "kìnishor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8601,8 +9237,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ven jelentùn kuan dannun dèun u udan sanki kinna - ciò significherebbe che dovremmo rinunciare alla nostra neutralità militare - this would mean that we could have to give up our military neutrality",
+        "notes": {
+          "it": {
+            "text": "ven jelentùn kuan dannun dèun u udan sanki kinna - ciò significherebbe che dovremmo rinunciare alla nostra neutralità militare - this would mean that we could have to give up our military neutrality",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8651,8 +9291,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "gemey genur fodur val an kinne kunia - troveranno entrambi asilo in un Paese neutrale - they both get asylum in a neutral country",
+        "notes": {
+          "it": {
+            "text": "gemey genur fodur val an kinne kunia - troveranno entrambi asilo in un Paese neutrale - they both get asylum in a neutral country",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8702,8 +9346,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "on trigì fa pevetauan val an kinni morìna - assicurati di incontrarlo in un territorio neutro - make sure you meet him on neutral ground",
+        "notes": {
+          "it": {
+            "text": "on trigì fa pevetauan val an kinni morìna - assicurati di incontrarlo in un territorio neutro - make sure you meet him on neutral ground",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -8753,8 +9401,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kinniplàus",
+        "notes": {
+          "it": {
+            "text": "kinniplàus",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8803,8 +9455,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "man falaune un an ole kinnos, i panion un lautàr genta su shin - se aprliamo di un solo neutrone, la quantità di energia liberata è piccola - as long as we are only talking about one neutron, the amount of energy released, small",
+        "notes": {
+          "it": {
+            "text": "man falaune un an ole kinnos, i panion un lautàr genta su shin - se aprliamo di un solo neutrone, la quantità di energia liberata è piccola - as long as we are only talking about one neutron, the amount of energy released, small",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8853,8 +9509,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suà makì an sulon kinpa - permettimi una bella sghignazzata - forgive me a cruel chuckle",
+        "notes": {
+          "it": {
+            "text": "suà makì an sulon kinpa - permettimi una bella sghignazzata - forgive me a cruel chuckle",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8903,8 +9563,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kinpàis",
+        "notes": {
+          "it": {
+            "text": "kinpàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8953,8 +9617,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kinsàis",
+        "notes": {
+          "it": {
+            "text": "kinsàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9003,8 +9671,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jerun sàl cho kinsàr - ti stai comportando da maleducato - you're being rude",
+        "notes": {
+          "it": {
+            "text": "jerun sàl cho kinsàr - ti stai comportando da maleducato - you're being rude",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9053,8 +9725,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kinsemàr\n dan sàl jendeven kinsemàr - lei è davvero maleducato - that is extremely rude",
+        "notes": {
+          "it": {
+            "text": "kinsemàr\n dan sàl jendeven kinsemàr - lei è davvero maleducato - that is extremely rude",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9103,8 +9779,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kinshèri",
+        "notes": {
+          "it": {
+            "text": "kinshèri",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9153,8 +9833,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kinsimàis",
+        "notes": {
+          "it": {
+            "text": "kinsimàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9219,8 +9903,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìnsimon\n kinsimon aditauan - divieto di accesso - no entry\n kinsimon polovanatan - divieto di caccia - no hunting\n kinsimon kamilatan - divieto di parcheggio - no parking\n kinsimon megallatan - divieto di sosta - no waiting\n kinsimon duònvatan - divieto di transito - no throughfare\n cartello di divieto - ban sign",
+        "notes": {
+          "it": {
+            "text": "kìnsimon\n kinsimon aditauan - divieto di accesso - no entry\n kinsimon polovanatan - divieto di caccia - no hunting\n kinsimon kamilatan - divieto di parcheggio - no parking\n kinsimon megallatan - divieto di sosta - no waiting\n kinsimon duònvatan - divieto di transito - no throughfare\n cartello di divieto - ban sign",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9275,8 +9963,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tena shiton zapey un i verin un i kintor, ventì - queste pietre trasudano del sangue della storia, vieni - you can smell the blood of history in these stones, come",
+        "notes": {
+          "it": {
+            "text": "tena shiton zapey un i verin un i kintor, ventì - queste pietre trasudano del sangue della storia, vieni - you can smell the blood of history in these stones, come",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9342,8 +10034,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìntore\n an kintore persan - un personaggio storico - a historical figure\n hu sàr an kintore aksi - è stato un momento storico - it was a historic moment\n kintore manna - centro storico - old town",
+        "notes": {
+          "it": {
+            "text": "kìntore\n an kintore persan - un personaggio storico - a historical figure\n hu sàr an kintore aksi - è stato un momento storico - it was a historic moment\n kintore manna - centro storico - old town",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9392,8 +10088,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìntorian",
+        "notes": {
+          "it": {
+            "text": "kìntorian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9442,8 +10142,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kiòn",
+        "notes": {
+          "it": {
+            "text": "kiòn",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9498,8 +10202,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kionchàin\n da kion (temperatura) chain (misuratore)",
+        "notes": {
+          "it": {
+            "text": "kionchàin\n da kion (temperatura) chain (misuratore)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9548,8 +10256,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kiòne\n kione genta - energia termica - heat energy\n kione kisor - abbassamento di temperatura - drop in temperature",
+        "notes": {
+          "it": {
+            "text": "kiòne\n kione genta - energia termica - heat energy\n kione kisor - abbassamento di temperatura - drop in temperature",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9598,8 +10310,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kiòve\n kiove faràn - denaro liquido - cash\n kiove vapsi - gas liquido - liquid gas",
+        "notes": {
+          "it": {
+            "text": "kiòve\n kiove faràn - denaro liquido - cash\n kiove vapsi - gas liquido - liquid gas",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9648,8 +10364,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kiòve",
+        "notes": {
+          "it": {
+            "text": "kiòve",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9698,8 +10418,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "taskun sheva duà kipatan an tèon - volevo aiutarti a diventare un eroe - I wanted to help you become a hero",
+        "notes": {
+          "it": {
+            "text": "taskun sheva duà kipatan an tèon - volevo aiutarti a diventare un eroe - I wanted to help you become a hero",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9754,8 +10478,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kippàis",
+        "notes": {
+          "it": {
+            "text": "kippàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9804,8 +10532,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kippàrion",
+        "notes": {
+          "it": {
+            "text": "kippàrion",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9860,8 +10592,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìppon\n befize kippon - biglietto gratis - free ticket\n shetevin an fansianàr kamin val umma - aveva un biglietto profumato in tasca - he had a scented card in his pocket\n zamavun dìan jo daman kippon - dovresti già prenotare il tuo biglietto - you need to go ahead and book your ticket",
+        "notes": {
+          "it": {
+            "text": "kìppon\n befize kippon - biglietto gratis - free ticket\n shetevin an fansianàr kamin val umma - aveva un biglietto profumato in tasca - he had a scented card in his pocket\n zamavun dìan jo daman kippon - dovresti già prenotare il tuo biglietto - you need to go ahead and book your ticket",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9957,8 +10693,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kipsàis",
+        "notes": {
+          "it": {
+            "text": "kipsàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10013,8 +10753,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kipsàr",
+        "notes": {
+          "it": {
+            "text": "kipsàr",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10069,8 +10813,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as i kipse vega - questa è la fine del mondo - it's the end of days\n i kipse veji hu ferasil vuràr udan armèzha - la crisi mondiale ha duramente colpito la nostra economia - the global crisis had a strong impact on our economy",
+        "notes": {
+          "it": {
+            "text": "as i kipse vega - questa è la fine del mondo - it's the end of days\n i kipse veji hu ferasil vuràr udan armèzha - la crisi mondiale ha duramente colpito la nostra economia - the global crisis had a strong impact on our economy",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10141,8 +10889,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìpse vèga\n hean vàr gi dan pan kipse vega - sarei venuto con te in capo al mondo - I Will be with you till the end of the world",
+        "notes": {
+          "it": {
+            "text": "kìpse vèga\n hean vàr gi dan pan kipse vega - sarei venuto con te in capo al mondo - I Will be with you till the end of the world",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10203,8 +10955,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i taipe kipsi - il mondo della natura - the world of nature",
+        "notes": {
+          "it": {
+            "text": "i taipe kipsi - il mondo della natura - the world of nature",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10294,8 +11050,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "val i jimidan aksi un daman kipson - nel preciso momento della tua nascita - at the exact moment of your birth",
+        "notes": {
+          "it": {
+            "text": "val i jimidan aksi un daman kipson - nel preciso momento della tua nascita - at the exact moment of your birth",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10344,8 +11104,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìpsone\n kipsone sheri - luogo di nascita - place of birth",
+        "notes": {
+          "it": {
+            "text": "kìpsone\n kipsone sheri - luogo di nascita - place of birth",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10394,8 +11158,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìpsonur",
+        "notes": {
+          "it": {
+            "text": "kìpsonur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10444,8 +11212,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "neshan say sujabemàr po kipsor - non sono nemmeno informato sulla mondanità - I don't even have my finger on the social pulse",
+        "notes": {
+          "it": {
+            "text": "neshan say sujabemàr po kipsor - non sono nemmeno informato sulla mondanità - I don't even have my finger on the social pulse",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10494,8 +11266,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìpsorin",
+        "notes": {
+          "it": {
+            "text": "kìpsorin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10544,8 +11320,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kìrandol",
+        "notes": {
+          "it": {
+            "text": "kìrandol",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10594,8 +11374,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kiràndolian",
+        "notes": {
+          "it": {
+            "text": "kiràndolian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10644,8 +11428,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i anti kirkon shar daman suba - la priam tacca sulla tua elsa - the first notch on your hilt",
+        "notes": {
+          "it": {
+            "text": "i anti kirkon shar daman suba - la priam tacca sulla tua elsa - the first notch on your hilt",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10694,8 +11482,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "po tainishe allomas uda pocheku an kirman - alla prossima stazione ci aspetta un battaglione - a battalion is waiting for us at the next station",
+        "notes": {
+          "it": {
+            "text": "po tainishe allomas uda pocheku an kirman - alla prossima stazione ci aspetta un battaglione - a battalion is waiting for us at the next station",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10744,8 +11536,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "videves chani nuzàr aide ten kiron - sembravi un po' scocciato durante questa gita - you seemed a little bummed out on this trip",
+        "notes": {
+          "it": {
+            "text": "videves chani nuzàr aide ten kiron - sembravi un po' scocciato durante questa gita - you seemed a little bummed out on this trip",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"

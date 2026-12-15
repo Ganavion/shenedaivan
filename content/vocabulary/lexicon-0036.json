@@ -26,8 +26,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ràdovan",
+        "notes": {
+          "it": {
+            "text": "ràdovan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -76,8 +80,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "radovàis\n radovais un chorekan - esultare di gioia - to be full of joy\n radovais pon i kati - esultare per la vittoria - to rejoice at one’s victory",
+        "notes": {
+          "it": {
+            "text": "radovàis\n radovais un chorekan - esultare di gioia - to be full of joy\n radovais pon i kati - esultare per la vittoria - to rejoice at one’s victory",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -126,8 +134,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ràin\n an puna rain - una fila di alberi - a line of trees\n rain val - in fila - in a row\n on vuzè rain val pon vin - mettetevi in fila per due - line up in twos\n tomoginais_frantais e rain - serrare_rompere le file - to close_break ranks\n val tunur rain - in fila indiana - in single file",
+        "notes": {
+          "it": {
+            "text": "ràin\n an puna rain - una fila di alberi - a line of trees\n rain val - in fila - in a row\n on vuzè rain val pon vin - mettetevi in fila per due - line up in twos\n tomoginais_frantais e rain - serrare_rompere le file - to close_break ranks\n val tunur rain - in fila indiana - in single file",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -192,8 +204,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rainàis",
+        "notes": {
+          "it": {
+            "text": "rainàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -242,8 +258,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rainevàis",
+        "notes": {
+          "it": {
+            "text": "rainevàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -292,8 +312,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an klefìdi al rakon - un malato di cancro - a cancer patient",
+        "notes": {
+          "it": {
+            "text": "an klefìdi al rakon - un malato di cancro - a cancer patient",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -342,8 +366,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome maschile",
+        "notes": {
+          "it": {
+            "text": "nome maschile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -392,8 +420,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ràndosan",
+        "notes": {
+          "it": {
+            "text": "ràndosan",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -448,8 +480,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome femminile",
+        "notes": {
+          "it": {
+            "text": "nome femminile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -498,8 +534,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ràpina",
+        "notes": {
+          "it": {
+            "text": "ràpina",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -548,8 +588,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ràpinal",
+        "notes": {
+          "it": {
+            "text": "ràpinal",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -598,8 +642,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rapinàis",
+        "notes": {
+          "it": {
+            "text": "rapinàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -648,8 +696,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rapinàis",
+        "notes": {
+          "it": {
+            "text": "rapinàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -698,8 +750,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ràpine",
+        "notes": {
+          "it": {
+            "text": "ràpine",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -748,8 +804,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ràpine",
+        "notes": {
+          "it": {
+            "text": "ràpine",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -798,8 +858,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rappin karonival - confezione sottovuoto - vacuum pack",
+        "notes": {
+          "it": {
+            "text": "rappin karonival - confezione sottovuoto - vacuum pack",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -848,8 +912,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i rashamada su tuan melvauti un i saula, dozan - l'ascia è molto meglio della spada, perché - the axe is much better than the sword because",
+        "notes": {
+          "it": {
+            "text": "i rashamada su tuan melvauti un i saula, dozan - l'ascia è molto meglio della spada, perché - the axe is much better than the sword because",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -898,8 +966,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tomì ten rashamada a vurì i puna - prendi questa accetta e colpisci l'albero - you take this hatchet and hit into the tree",
+        "notes": {
+          "it": {
+            "text": "tomì ten rashamada a vurì i puna - prendi questa accetta e colpisci l'albero - you take this hatchet and hit into the tree",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -948,8 +1020,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rashamadàis\n ascia",
+        "notes": {
+          "it": {
+            "text": "rashamadàis\n ascia",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -998,8 +1074,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en panbanàl i raude al i dore? - non distingui il rosso dal verde? - can't you tell red from green?",
+        "notes": {
+          "it": {
+            "text": "en panbanàl i raude al i dore? - non distingui il rosso dal verde? - can't you tell red from green?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1048,8 +1128,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "teme, enpochekil, avì kipèan raude - così inaspettatamente, mi fai arrossire - it's so unexpected, you're making me blush",
+        "notes": {
+          "it": {
+            "text": "teme, enpochekil, avì kipèan raude - così inaspettatamente, mi fai arrossire - it's so unexpected, you're making me blush",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1098,8 +1182,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ràude\n raude zuri - abete rosso - spruce",
+        "notes": {
+          "it": {
+            "text": "ràude\n raude zuri - abete rosso - spruce",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1169,8 +1257,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ràude sakàna",
+        "notes": {
+          "it": {
+            "text": "ràude sakàna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1219,8 +1311,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i folian un i raudemùna - il nido del pettirosso - the robin's nest",
+        "notes": {
+          "it": {
+            "text": "i folian un i raudemùna - il nido del pettirosso - the robin's nest",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1269,8 +1365,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duz maltàl po raudeskùra? - cosa dici dei pellerossa? - what about native American?",
+        "notes": {
+          "it": {
+            "text": "duz maltàl po raudeskùra? - cosa dici dei pellerossa? - what about native American?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1319,8 +1419,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "raudevàis",
+        "notes": {
+          "it": {
+            "text": "raudevàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1369,8 +1473,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "raudefàis",
+        "notes": {
+          "it": {
+            "text": "raudefàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1419,8 +1527,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ràudial",
+        "notes": {
+          "it": {
+            "text": "ràudial",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1469,8 +1581,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ràudon",
+        "notes": {
+          "it": {
+            "text": "ràudon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1519,8 +1635,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mirì kin, as an shene rauta - guarda qui, è un nuovo metallo - take a look at that, it's a new kind of metal",
+        "notes": {
+          "it": {
+            "text": "mirì kin, as an shene rauta - guarda qui, è un nuovo metallo - take a look at that, it's a new kind of metal",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1569,8 +1689,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sekimevin an vite sinde kurùma rautàr - guidava una'auto sportiva grigia metallizzata",
+        "notes": {
+          "it": {
+            "text": "sekimevin an vite sinde kurùma rautàr - guidava una'auto sportiva grigia metallizzata",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1619,8 +1743,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an raute danpan eton saman bunche  tabur - un frammento metallico dalla mia scena del crimine - metal fragment from my crime scene",
+        "notes": {
+          "it": {
+            "text": "an raute danpan eton saman bunche  tabur - un frammento metallico dalla mia scena del crimine - metal fragment from my crime scene",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1669,8 +1797,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "a kuane i sora ravun ku, as keman an temur po mona - e quando il cielo inizia a ruggire, è come un leone alla porta - and when the sky begins to roar, it's like a lion at the door",
+        "notes": {
+          "it": {
+            "text": "a kuane i sora ravun ku, as keman an temur po mona - e quando il cielo inizia a ruggire, è come un leone alla porta - and when the sky begins to roar, it's like a lion at the door",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1719,8 +1851,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bume ravan - piatto piano - dinner plate\n nure ravan - piatto fondo - soup plate",
+        "notes": {
+          "it": {
+            "text": "bume ravan - piatto piano - dinner plate\n nure ravan - piatto fondo - soup plate",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1769,8 +1905,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "val tove monda, videvin mel an ravan kuan an vauki vaza - in ogni caso sembrava più un ruggito che una voce umana - either way, it's more of a growl than a human voice",
+        "notes": {
+          "it": {
+            "text": "val tove monda, videvin mel an ravan kuan an vauki vaza - in ogni caso sembrava più un ruggito che una voce umana - either way, it's more of a growl than a human voice",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1819,8 +1959,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en sumun pàl kuan ten rayna semi suvariùs shar i Gondor nesur - non puoi pensare che questo ramingo si siederà mai sul trono di Gondor - you cannot think that this Ranger will ever sit upon the throne of Gondor",
+        "notes": {
+          "it": {
+            "text": "en sumun pàl kuan ten rayna semi suvariùs shar i Gondor nesur - non puoi pensare che questo ramingo si siederà mai sul trono di Gondor - you cannot think that this Ranger will ever sit upon the throne of Gondor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1869,8 +2013,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "plufus pion ruva verin a i Nebar fa chervemaltus, fa dessendus al pion per a fa hadavus tavànder ankatan a rayne - versò il sangue del proprio fratello e il Signore lo maledisse, lo cacciò dalla sua casa e lo condannò a vivere errante e ramingo - he spilled the blood of his brother and the Lord cursed him and expelled him from his house and condemned him to live as a fugitive and a vagabond",
+        "notes": {
+          "it": {
+            "text": "plufus pion ruva verin a i Nebar fa chervemaltus, fa dessendus al pion per a fa hadavus tavànder ankatan a rayne - versò il sangue del proprio fratello e il Signore lo maledisse, lo cacciò dalla sua casa e lo condannò a vivere errante e ramingo - he spilled the blood of his brother and the Lord cursed him and expelled him from his house and condemned him to live as a fugitive and a vagabond",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1919,8 +2067,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "e Razenna talevon sen pion Rasenna - gli etruschi chiamavano se stessi Rasenna - the Etruscans called themselves Rasenna",
+        "notes": {
+          "it": {
+            "text": "e Razenna talevon sen pion Rasenna - gli etruschi chiamavano se stessi Rasenna - the Etruscans called themselves Rasenna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1969,8 +2121,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "eshan man mochais ven razenne aska supun i shin stol as an pelnomanna - anche se tenere quel vaso etrusco sul tavolino è un sacrilegio - although it's a sacrilege having that Etruscan vase on the table",
+        "notes": {
+          "it": {
+            "text": "eshan man mochais ven razenne aska supun i shin stol as an pelnomanna - anche se tenere quel vaso etrusco sul tavolino è un sacrilegio - although it's a sacrilege having that Etruscan vase on the table",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2020,8 +2176,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ten per as an razenni juban, a su vuchi pon an venche gena - questa casa è un gioiello toscano, ed è perfetta per una giovane coppia - this house is a Tuscan jewel, and it's perfect for a young couple",
+        "notes": {
+          "it": {
+            "text": "ten per as an razenni juban, a su vuchi pon an venche gena - questa casa è un gioiello toscano, ed è perfetta per una giovane coppia - this house is a Tuscan jewel, and it's perfect for a young couple",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -2071,8 +2231,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sumay u Razennur, al i ton etonventay - penso alla Toscana, dalla quale provengo - I am thinking of Tuscany, where I come from",
+        "notes": {
+          "it": {
+            "text": "sumay u Razennur, al i ton etonventay - penso alla Toscana, dalla quale provengo - I am thinking of Tuscany, where I come from",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "geo"
@@ -2121,8 +2285,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tutivay kuan tehen as an razgò - immagino che questo sia un addio - well, I guess this is a goodbye",
+        "notes": {
+          "it": {
+            "text": "tutivay kuan tehen as an razgò - immagino che questo sia un addio - well, I guess this is a goodbye",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2177,8 +2345,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en sey vaukon e ton razhemey duaneven - non sono uomini che si lasciano impressionare facilmente - they're not men you can impress easily",
+        "notes": {
+          "it": {
+            "text": "en sey vaukon e ton razhemey duaneven - non sono uomini che si lasciano impressionare facilmente - they're not men you can impress easily",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2227,8 +2399,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "gevu i razhan satan riner - dà l'impressione di essere violento - he gives the impression of being a violent person",
+        "notes": {
+          "it": {
+            "text": "gevu i razhan satan riner - dà l'impressione di essere violento - he gives the impression of being a violent person",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2277,8 +2453,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "lon sevun day, su tuan razhe - devo dirlo, è molto impressionante - have to say, it's very impressive",
+        "notes": {
+          "it": {
+            "text": "lon sevun day, su tuan razhe - devo dirlo, è molto impressionante - have to say, it's very impressive",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2327,8 +2507,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "senebay ves tovan gi rechin a kema - vi saluto tutti con affetto e amicizia - my best wishes to all of you in love and friendship",
+        "notes": {
+          "it": {
+            "text": "senebay ves tovan gi rechin a kema - vi saluto tutti con affetto e amicizia - my best wishes to all of you in love and friendship",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2383,8 +2567,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "su zor en rechinais u valtemàr - è difficile non affezionarsi agli ospiti - hard not to get attached to the guests",
+        "notes": {
+          "it": {
+            "text": "su zor en rechinais u valtemàr - è difficile non affezionarsi agli ospiti - hard not to get attached to the guests",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2433,8 +2621,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "privikan amion - cliente affezionato - regular customer",
+        "notes": {
+          "it": {
+            "text": "privikan amion - cliente affezionato - regular customer",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2483,8 +2675,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rechinkàma",
+        "notes": {
+          "it": {
+            "text": "rechinkàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2533,8 +2729,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rechinkàme",
+        "notes": {
+          "it": {
+            "text": "rechinkàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -2583,8 +2783,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rechinkàmi",
+        "notes": {
+          "it": {
+            "text": "rechinkàmi",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2633,8 +2837,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "no shetaune suan patunna val i pion rejo - ora abbiamo tre vittime nello stesso quartiere - now we got three vics in the same neighborhood\n an sarian rejo - un quartiere residenziale - a residential area",
+        "notes": {
+          "it": {
+            "text": "no shetaune suan patunna val i pion rejo - ora abbiamo tre vittime nello stesso quartiere - now we got three vics in the same neighborhood\n an sarian rejo - un quartiere residenziale - a residential area",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2683,8 +2891,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rekàis",
+        "notes": {
+          "it": {
+            "text": "rekàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2804,8 +3016,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duane senunpore, hu dimàr monda rekan - ovviamente, ha dimostrato conoscenza del caso - obviously, he has shown an understanding of the case",
+        "notes": {
+          "it": {
+            "text": "duane senunpore, hu dimàr monda rekan - ovviamente, ha dimostrato conoscenza del caso - obviously, he has shown an understanding of the case",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2860,8 +3076,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "remònta\n remonta karin - l'addetto alla manutenzione - the maintenance man",
+        "notes": {
+          "it": {
+            "text": "remònta\n remonta karin - l'addetto alla manutenzione - the maintenance man",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2910,8 +3130,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "remontàis",
+        "notes": {
+          "it": {
+            "text": "remontàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2960,8 +3184,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kali rena - margine di sicurezza - safety margin\n mokon_faida rena - margine di guadagno_profitto - profit margin\n pahan u rena - nota a margine - notes int he margin\n rena supun nedan - margine sul prezzo - mark-up\n u rena un - al margine di - on the edge of\n viba rena -  margine di errore - margin of error",
+        "notes": {
+          "it": {
+            "text": "kali rena - margine di sicurezza - safety margin\n mokon_faida rena - margine di guadagno_profitto - profit margin\n pahan u rena - nota a margine - notes int he margin\n rena supun nedan - margine sul prezzo - mark-up\n u rena un - al margine di - on the edge of\n viba rena -  margine di errore - margin of error",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3010,8 +3238,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "renàis",
+        "notes": {
+          "it": {
+            "text": "renàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3060,8 +3292,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sun dàl matteven rendo shar i remonta - devi essere estremamente vigile sulla manutenzione - you have to be extremely vigilant about maintenance",
+        "notes": {
+          "it": {
+            "text": "sun dàl matteven rendo shar i remonta - devi essere estremamente vigile sulla manutenzione - you have to be extremely vigilant about maintenance",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3110,8 +3346,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "auzon rendor - vigile di quartiere - local police officer\n gare rendor - vigile urbano - (traffic) policeman\n gare rendorà - vigili urbani - municipal police\n talais e versane rendor - chiamare i vigili del fuoco - to call the fire brigade\n versane rendor - vigile del fuoco - fireman, firefighter",
+        "notes": {
+          "it": {
+            "text": "auzon rendor - vigile di quartiere - local police officer\n gare rendor - vigile urbano - (traffic) policeman\n gare rendorà - vigili urbani - municipal police\n talais e versane rendor - chiamare i vigili del fuoco - to call the fire brigade\n versane rendor - vigile del fuoco - fireman, firefighter",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3160,8 +3400,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rèndora\n nonsafu mellais i rendora - occorre aumentare la vigilanza - we need to be more vigilant\n sele rendora - vigilanza notturna - night-watchman service\n talais i rendora - chiamate la vigilanza - call security",
+        "notes": {
+          "it": {
+            "text": "rèndora\n nonsafu mellais i rendora - occorre aumentare la vigilanza - we need to be more vigilant\n sele rendora - vigilanza notturna - night-watchman service\n talais i rendora - chiamate la vigilanza - call security",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3210,8 +3454,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flaune rendoratan, a dozaune kuan shegu chere - continuiamo a vigilare e preghiamo che arrivi qualcuno - we keep watching, and we pray that someone comes",
+        "notes": {
+          "it": {
+            "text": "flaune rendoratan, a dozaune kuan shegu chere - continuiamo a vigilare e preghiamo che arrivi qualcuno - we keep watching, and we pray that someone comes",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3260,8 +3508,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i daksana, pon pion, su rene - la differenza, di per sè, è marginale - the difference is, in itself, marginal",
+        "notes": {
+          "it": {
+            "text": "i daksana, pon pion, su rene - la differenza, di per sè, è marginale - the difference is, in itself, marginal",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3310,8 +3562,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chaza rener - allevatore di ostriche - oyster farmer",
+        "notes": {
+          "it": {
+            "text": "chaza rener - allevatore di ostriche - oyster farmer",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3360,8 +3616,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sinepon i glazona un tabin a reneràn lama su tuan uran - pertanto la sorveglianza di mangimi ed animali d'allevamento è molto importante - monitoring of feed and breeding animals is therefore very important",
+        "notes": {
+          "it": {
+            "text": "sinepon i glazona un tabin a reneràn lama su tuan uran - pertanto la sorveglianza di mangimi ed animali d'allevamento è molto importante - monitoring of feed and breeding animals is therefore very important",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3410,8 +3670,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rènerian",
+        "notes": {
+          "it": {
+            "text": "rènerian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3460,8 +3724,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pezon reni - allievo ufficiale (cadetto) - cadet\n spesso l'allievo supera il maestro - how often it is that apprentice surpasses master",
+        "notes": {
+          "it": {
+            "text": "pezon reni - allievo ufficiale (cadetto) - cadet\n spesso l'allievo supera il maestro - how often it is that apprentice surpasses master",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3516,8 +3784,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "repentais an matur - improvvisare una festa - to hold an impromptu party",
+        "notes": {
+          "it": {
+            "text": "repentais an matur - improvvisare una festa - to hold an impromptu party",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3572,8 +3844,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suvinì man shegay teme repente - scusa se arrivo così all'improvviso - I'm sorry for stopping by so suddenly",
+        "notes": {
+          "it": {
+            "text": "suvinì man shegay teme repente - scusa se arrivo così all'improvviso - I'm sorry for stopping by so suddenly",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3628,8 +3904,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "repèntil senuvon viza val planne kazètur - improvvisamente videro dell'acqua in pieno deserto - suddenly they saw water in the middle of the desert",
+        "notes": {
+          "it": {
+            "text": "repèntil senuvon viza val planne kazètur - improvvisamente videro dell'acqua in pieno deserto - suddenly they saw water in the middle of the desert",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -3678,8 +3958,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "repènti\n repenti kepion - capacità d'improvvisazione - ability to improvise\n repenti tuli - spirito d'improvvisazione - spirit of invention",
+        "notes": {
+          "it": {
+            "text": "repènti\n repenti kepion - capacità d'improvvisazione - ability to improvise\n repenti tuli - spirito d'improvvisazione - spirit of invention",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3728,8 +4012,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "revènna\n pon revenna - per invidia - out of envy",
+        "notes": {
+          "it": {
+            "text": "revènna\n pon revenna - per invidia - out of envy",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3784,8 +4072,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "revennàis",
+        "notes": {
+          "it": {
+            "text": "revennàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3834,8 +4126,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "revènne",
+        "notes": {
+          "it": {
+            "text": "revènne",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3890,8 +4186,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "revennakàma\n su revennakama dozan anne lon shetay an a fi en - è invidioso perché io ce l'ho e lui no - he's jealous because I've got one and he hasn't",
+        "notes": {
+          "it": {
+            "text": "revennakàma\n su revennakama dozan anne lon shetay an a fi en - è invidioso perché io ce l'ho e lui no - he's jealous because I've got one and he hasn't",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3940,8 +4240,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "revennakàme",
+        "notes": {
+          "it": {
+            "text": "revennakàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -3990,8 +4294,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetu an reverènshe kovètan pon pion pa - ha un timore reverenziale di suo padre - he stands in awe of his father",
+        "notes": {
+          "it": {
+            "text": "shetu an reverènshe kovètan pon pion pa - ha un timore reverenziale di suo padre - he stands in awe of his father",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4040,8 +4348,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "(auto)\n shetay an ensharime rezon - ho una gomma a terra - I have a flat tyre",
+        "notes": {
+          "it": {
+            "text": "(auto)\n shetay an ensharime rezon - ho una gomma a terra - I have a flat tyre",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4096,8 +4408,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "lize ryator - reattore ionico - ion reactor",
+        "notes": {
+          "it": {
+            "text": "lize ryator - reattore ionico - ion reactor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4146,8 +4462,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetàl tuan dafanna pon daman ril - hai molta espereinza per la tua età - well, you've accomplished quite a bit for someone your age",
+        "notes": {
+          "it": {
+            "text": "shetàl tuan dafanna pon daman ril - hai molta espereinza per la tua età - well, you've accomplished quite a bit for someone your age",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4207,8 +4527,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rilàis",
+        "notes": {
+          "it": {
+            "text": "rilàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4258,8 +4582,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sumu tudatan duz an jende riman shibin fiùs - pensa di sapere cosa farà un vero soldato romano - he believes he knows what a proper Roman soldier will do",
+        "notes": {
+          "it": {
+            "text": "sumu tudatan duz an jende riman shibin fiùs - pensa di sapere cosa farà un vero soldato romano - he believes he knows what a proper Roman soldier will do",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4320,8 +4648,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rime allomas - stazione spaziale - space station",
+        "notes": {
+          "it": {
+            "text": "rime allomas - stazione spaziale - space station",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4376,8 +4708,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rimefàrka",
+        "notes": {
+          "it": {
+            "text": "rimefàrka",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4432,8 +4768,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rimefàrkos, da rime (spaziale) farkos (mezzo di trasporto)",
+        "notes": {
+          "it": {
+            "text": "rimefàrkos, da rime (spaziale) farkos (mezzo di trasporto)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4482,8 +4822,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rimevàder, da rime (spaziale) vader(viaggiatore)",
+        "notes": {
+          "it": {
+            "text": "rimevàder, da rime (spaziale) vader(viaggiatore)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4532,8 +4876,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rimevàdion, da rime (spaziale) vadion(viaggio)",
+        "notes": {
+          "it": {
+            "text": "rimevàdion, da rime (spaziale) vadion(viaggio)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4582,8 +4930,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en tudaune ten banti un i rimi - non conosciamno questa parte dello spazio - we're not familiar with this part of space",
+        "notes": {
+          "it": {
+            "text": "en tudaune ten banti un i rimi - non conosciamno questa parte dello spazio - we're not familiar with this part of space",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4632,8 +4984,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ferun pay eva pan doksan be rina - posso portarla in salvo senza violenza - I think I can bring her out without any violence",
+        "notes": {
+          "it": {
+            "text": "ferun pay eva pan doksan be rina - posso portarla in salvo senza violenza - I think I can bring her out without any violence",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4688,8 +5044,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rinàis",
+        "notes": {
+          "it": {
+            "text": "rinàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4738,8 +5098,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "no pon cher ali, evi rine shubemu - ma per qualche motivo, viene attaccatta violentemente - but for some reason is attacked violently",
+        "notes": {
+          "it": {
+            "text": "no pon cher ali, evi rine shubemu - ma per qualche motivo, viene attaccatta violentemente - but for some reason is attacked violently",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -4788,8 +5152,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ven men fèl su grozil riner - quello che fate è terribilmente violento - what you're doing is terribly violent ",
+        "notes": {
+          "it": {
+            "text": "ven men fèl su grozil riner - quello che fate è terribilmente violento - what you're doing is terribly violent",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4838,8 +5206,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rìnerian\n rinerian silon - forza bruta - brute strength",
+        "notes": {
+          "it": {
+            "text": "rìnerian\n rinerian silon - forza bruta - brute strength",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4888,8 +5260,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome maschile",
+        "notes": {
+          "it": {
+            "text": "nome maschile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -4938,8 +5314,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Rìpura, nome femminile",
+        "notes": {
+          "it": {
+            "text": "Rìpura, nome femminile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -4988,8 +5368,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vuzì dane shall shar saman riston - metti le tue mani sul mio seno - touch my breast with your hand",
+        "notes": {
+          "it": {
+            "text": "vuzì dane shall shar saman riston - metti le tue mani sul mio seno - touch my breast with your hand",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5038,8 +5422,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "say tuan enzanne, ro - sono molto spiacente, signore e signora - I'm very sorry, sir, madam",
+        "notes": {
+          "it": {
+            "text": "say tuan enzanne, ro - sono molto spiacente, signore e signora - I'm very sorry, sir, madam",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5088,8 +5476,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hay sàr val nochi po roba - sono stato in campagna alla fattoria - I've been in the country, over at the ranch",
+        "notes": {
+          "it": {
+            "text": "hay sàr val nochi po roba - sono stato in campagna alla fattoria - I've been in the country, over at the ranch",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5138,8 +5530,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i robi ventiùs tomatan ves mel uan - il fattore verrà a prendervi più tardi - the farmer will be coming for you later",
+        "notes": {
+          "it": {
+            "text": "i robi ventiùs tomatan ves mel uan - il fattore verrà a prendervi più tardi - the farmer will be coming for you later",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5188,8 +5584,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fuan e per rodi - tra le pareti domestiche - at home, within one's own four walls",
+        "notes": {
+          "it": {
+            "text": "fuan e per rodi - tra le pareti domestiche - at home, within one's own four walls",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5238,8 +5638,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ròdia",
+        "notes": {
+          "it": {
+            "text": "ròdia",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5288,8 +5692,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "koli rodin - muro maestro - main wall",
+        "notes": {
+          "it": {
+            "text": "koli rodin - muro maestro - main wall",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5338,8 +5746,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ròdina\n aide i rodina - durante il parto - during labour\n ashìve rodina - parto podalico - breech delivery\n hu sàr an zor rodina - è stato un parto difficile - it was a difficult birth\n jashàr rodina - parto pilotato - induced labour\n manimais pon i rodina - morire di parto - to die in childbirth\n rodina gi sekon - parto cesareo - Caesarean (section)\n skoràni rodina - parto prematuro - premature birth\n taipi rodina - parto naturale - natural childbirth",
+        "notes": {
+          "it": {
+            "text": "ròdina\n aide i rodina - durante il parto - during labour\n ashìve rodina - parto podalico - breech delivery\n hu sàr an zor rodina - è stato un parto difficile - it was a difficult birth\n jashàr rodina - parto pilotato - induced labour\n manimais pon i rodina - morire di parto - to die in childbirth\n rodina gi sekon - parto cesareo - Caesarean (section)\n skoràni rodina - parto prematuro - premature birth\n taipi rodina - parto naturale - natural childbirth",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5399,8 +5811,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rodinàis",
+        "notes": {
+          "it": {
+            "text": "rodinàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5455,8 +5871,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rodinàrion",
+        "notes": {
+          "it": {
+            "text": "rodinàrion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5505,8 +5925,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ròdine\n rodine kurushi - dolori del parto - labour pains",
+        "notes": {
+          "it": {
+            "text": "ròdine\n rodine kurushi - dolori del parto - labour pains",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5555,8 +5979,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an jende neba - è una vera signora - she's a real lady",
+        "notes": {
+          "it": {
+            "text": "as an jende neba - è una vera signora - she's a real lady",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5605,8 +6033,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome maschile",
+        "notes": {
+          "it": {
+            "text": "nome maschile",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5661,8 +6093,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rokon binta - rock star - rock star",
+        "notes": {
+          "it": {
+            "text": "rokon binta - rock star - rock star",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5711,8 +6147,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vidavais ellen rokonta - rilasciare dietro cauzione - to release on bail",
+        "notes": {
+          "it": {
+            "text": "vidavais ellen rokonta - rilasciare dietro cauzione - to release on bail",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5767,8 +6207,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mervenèr an sulon tupi, rol - riceverai una bella punizione, signorino - you are so getting a time-out here, mister",
+        "notes": {
+          "it": {
+            "text": "mervenèr an sulon tupi, rol - riceverai una bella punizione, signorino - you are so getting a time-out here, mister",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5817,8 +6261,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i Bani Roma - il Medio Oriente - the Middle East",
+        "notes": {
+          "it": {
+            "text": "i Bani Roma - il Medio Oriente - the Middle East",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5867,8 +6315,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i ushil supunu po roma - il sole sorge ad est - the sun rises in the east",
+        "notes": {
+          "it": {
+            "text": "i ushil supunu po roma - il sole sorge ad est - the sun rises in the east",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5917,8 +6369,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "romàin",
+        "notes": {
+          "it": {
+            "text": "romàin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5967,8 +6423,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i rome Buràn - l'Europa orientale - eastern Europe",
+        "notes": {
+          "it": {
+            "text": "i rome Buràn - l'Europa orientale - eastern Europe",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6017,8 +6477,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "romènna",
+        "notes": {
+          "it": {
+            "text": "romènna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6067,8 +6531,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rometèpe",
+        "notes": {
+          "it": {
+            "text": "rometèpe",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6117,8 +6585,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rometèpisar",
+        "notes": {
+          "it": {
+            "text": "rometèpisar",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6167,8 +6639,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ròmeven",
+        "notes": {
+          "it": {
+            "text": "ròmeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -6217,8 +6693,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ròmion\n romion sunna - senso dell'orientamento - sense of direction\n hay menàr i romion - ho perso l'orientamento - I've lost my bearings",
+        "notes": {
+          "it": {
+            "text": "ròmion\n romion sunna - senso dell'orientamento - sense of direction\n hay menàr i romion - ho perso l'orientamento - I've lost my bearings",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6267,8 +6747,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chera ron Killiman - un certo signor Killiman - a (certain) Mr Killiman",
+        "notes": {
+          "it": {
+            "text": "chera ron Killiman - un certo signor Killiman - a (certain) Mr Killiman",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6323,8 +6807,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en vimuàr juvi, ron Holmes - non cambierò idea, signor Holmes - I will not be swayed, Mr. Holmes",
+        "notes": {
+          "it": {
+            "text": "en vimuàr juvi, ron Holmes - non cambierò idea, signor Holmes - I will not be swayed, Mr. Holmes",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6373,8 +6861,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vay pan fion fan a ronbay tovi - vado al negozio e gli spacco tutto - well, I'll go to his shop and take it down",
+        "notes": {
+          "it": {
+            "text": "vay pan fion fan a ronbay tovi - vado al negozio e gli spacco tutto - well, I'll go to his shop and take it down",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6423,8 +6915,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ronbàis",
+        "notes": {
+          "it": {
+            "text": "ronbàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6473,8 +6969,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fais an ronbor - fare una spaccata - to do the splits",
+        "notes": {
+          "it": {
+            "text": "fais an ronbor - fare una spaccata - to do the splits",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6523,8 +7023,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "senaune ya duz fun tudàl, ronbur - vediamo cosa sai fare, spaccone - let's see what you got, tough guy",
+        "notes": {
+          "it": {
+            "text": "senaune ya duz fun tudàl, ronbur - vediamo cosa sai fare, spaccone - let's see what you got, tough guy",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6573,8 +7077,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ayamarais an ronda - confutare un argomento - to refute an argument\n ferais an ronda - addurre un argomento - to put forward an argument\n mangèzi ronda - argomento di conversazione - topic of conversation\n senàr kuan haune harvàr pan i ronda - visto che siamo entrati in argomento - since we’re on the subject\n timeventais supun i ronda - tornare sull’argomento - to bring the matter up again\n ton as i ronda un i pil_vanion - qual è l’argomento del film_libro? - what is the film_book about?",
+        "notes": {
+          "it": {
+            "text": "ayamarais an ronda - confutare un argomento - to refute an argument\n ferais an ronda - addurre un argomento - to put forward an argument\n mangèzi ronda - argomento di conversazione - topic of conversation\n senàr kuan haune harvàr pan i ronda - visto che siamo entrati in argomento - since we’re on the subject\n timeventais supun i ronda - tornare sull’argomento - to bring the matter up again\n ton as i ronda un i pil_vanion - qual è l’argomento del film_libro? - what is the film_book about?",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6629,8 +7137,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rondàis",
+        "notes": {
+          "it": {
+            "text": "rondàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6679,8 +7191,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an enobichan rondon, no kanshan - è un'argomentazione insolita, ma interessante - it's a novel argument, but an interesting one",
+        "notes": {
+          "it": {
+            "text": "as an enobichan rondon, no kanshan - è un'argomentazione insolita, ma interessante - it's a novel argument, but an interesting one",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6729,8 +7245,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "avì sèan tuan vane, roni - fammi essere molton chiaro, signorina - let me be very clear, young lady",
+        "notes": {
+          "it": {
+            "text": "avì sèan tuan vane, roni - fammi essere molton chiaro, signorina - let me be very clear, young lady",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6785,8 +7305,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fun shèan an kueza u roni Killiman - vorrei fare una domanda a miss Killiman - I'd like to ask Miss Killiman a question",
+        "notes": {
+          "it": {
+            "text": "fun shèan an kueza u roni Killiman - vorrei fare una domanda a miss Killiman - I'd like to ask Miss Killiman a question",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6835,8 +7359,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "(e signore)",
+        "notes": {
+          "it": {
+            "text": "(e signore)",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6891,8 +7419,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shèan dan supun i roshàna gi san - ti vorrei sulla balconata con me - I'd like you on the balcony with me",
+        "notes": {
+          "it": {
+            "text": "shèan dan supun i roshàna gi san - ti vorrei sulla balconata con me - I'd like you on the balcony with me",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6941,8 +7473,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ventì supun i roshàni man kaivonun shàl - vieni sul balcone se vuoi discutere - come out on the balcony if you want to talk about it",
+        "notes": {
+          "it": {
+            "text": "ventì supun i roshàni man kaivonun shàl - vieni sul balcone se vuoi discutere - come out on the balcony if you want to talk about it",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6991,8 +7527,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "say chorokon kuan vaune pan rozhinka - sono contento che andiamo al circo - I'm glad we're going to the circus",
+        "notes": {
+          "it": {
+            "text": "say chorokon kuan vaune pan rozhinka - sono contento che andiamo al circo - I'm glad we're going to the circus",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7041,8 +7581,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i rozhinke anka duà vautefu - la vita del circo ti si addice - circus life must be agreeing with you",
+        "notes": {
+          "it": {
+            "text": "i rozhinke anka duà vautefu - la vita del circo ti si addice - circus life must be agreeing with you",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7091,8 +7635,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rozhinki fanna - scuola circense - circus school",
+        "notes": {
+          "it": {
+            "text": "rozhinki fanna - scuola circense - circus school",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7141,8 +7689,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tall a sarishèri un i rozhinkon - nome e indirizzo dell'operatore circense - name and address of circus operator",
+        "notes": {
+          "it": {
+            "text": "tall a sarishèri un i rozhinkon - nome e indirizzo dell'operatore circense - name and address of circus operator",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7191,8 +7743,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "on hay kestàr gi rùa a chorekan val i shinna - mi sono svegliata con serenità e gioia nel cuore - I awoke with peace of mind and joy in my heart",
+        "notes": {
+          "it": {
+            "text": "on hay kestàr gi rùa a chorekan val i shinna - mi sono svegliata con serenità e gioia nel cuore - I awoke with peace of mind and joy in my heart",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7241,8 +7797,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "evi on zubevin e rùan en kiallatan - lei si mordeva le labbra per non urlare - she was biting her lip to stop for screaming",
+        "notes": {
+          "it": {
+            "text": "evi on zubevin e rùan en kiallatan - lei si mordeva le labbra per non urlare - she was biting her lip to stop for screaming",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7340,8 +7900,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i mur flu satan mele a rùe - il tempo continua ad essere caldo e sereno - the weather continue to be warm and clear",
+        "notes": {
+          "it": {
+            "text": "i mur flu satan mele a rùe - il tempo continua ad essere caldo e sereno - the weather continue to be warm and clear",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7390,8 +7954,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shomà, tovan manimun shey rùeven val i almosan - grazie, tutti vogliono morire serenamente nel sonno - thank you, everybody wants to die peacefully in their sleep",
+        "notes": {
+          "it": {
+            "text": "shomà, tovan manimun shey rùeven val i almosan - grazie, tutti vogliono morire serenamente nel sonno - thank you, everybody wants to die peacefully in their sleep",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -7440,8 +8008,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rubès - pantera (f) - panther\n rubìs - pantera (m) - panther",
+        "notes": {
+          "it": {
+            "text": "rubès - pantera (f) - panther\n rubìs - pantera (m) - panther",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7496,8 +8068,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "essu an rubàska gi daman tall - c'è un camice con il tuo nome - there's a lab coat with your name",
+        "notes": {
+          "it": {
+            "text": "essu an rubàska gi daman tall - c'è un camice con il tuo nome - there's a lab coat with your name",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7546,8 +8122,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome femminile",
+        "notes": {
+          "it": {
+            "text": "nome femminile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -7596,8 +8176,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome maschile",
+        "notes": {
+          "it": {
+            "text": "nome maschile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -7652,8 +8236,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rufàis\n funshus be rufazan zujin - è sparito senza lasciare tracce - he vanished without trace\n hu rufàr an karon fuan udi - ha lasciato un vuoto fra di noi - she has left a real gap\n rufazan blan - lasciare in bianco - lo leave blank",
+        "notes": {
+          "it": {
+            "text": "rufàis\n funshus be rufazan zujin - è sparito senza lasciare tracce - he vanished without trace\n hu rufàr an karon fuan udi - ha lasciato un vuoto fra di noi - she has left a real gap\n rufazan blan - lasciare in bianco - lo leave blank",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7743,8 +8331,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en rufellun pay i luri neshan an vintion - non posso mollare il guinzaglio neanche un secondo - it's true that I seriously can't let go the leash even for a minute",
+        "notes": {
+          "it": {
+            "text": "en rufellun pay i luri neshan an vintion - non posso mollare il guinzaglio neanche un secondo - it's true that I seriously can't let go the leash even for a minute",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7799,8 +8391,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rufenàis\n lasciare",
+        "notes": {
+          "it": {
+            "text": "rufenàis\n lasciare",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7861,8 +8457,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rufentàis\n man rufentàl san on keuzèr tovi i anka - se mi pianti in asso te ne pentirai per tutta la vita - if you ball on me, you will live to regret it",
+        "notes": {
+          "it": {
+            "text": "rufentàis\n man rufentàl san on keuzèr tovi i anka - se mi pianti in asso te ne pentirai per tutta la vita - if you ball on me, you will live to regret it",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7911,8 +8511,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shuna_shune ruya - crema per il viso - face cream\n ushìle ruya - crema solare - sun cream",
+        "notes": {
+          "it": {
+            "text": "shuna_shune ruya - crema per il viso - face cream\n ushìle ruya - crema solare - sun cream",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7972,8 +8576,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fu rumma - fa volume - it takes a lot of space, it is very bulky",
+        "notes": {
+          "it": {
+            "text": "fu rumma - fa volume - it takes a lot of space, it is very bulky",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8034,8 +8642,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rummakàma",
+        "notes": {
+          "it": {
+            "text": "rummakàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8084,8 +8696,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i anbi rummon - il volume delle vendite - sales volume",
+        "notes": {
+          "it": {
+            "text": "i anbi rummon - il volume delle vendite - sales volume",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8134,8 +8750,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i koban hu pelgrifàr an bantikon runa - la polizia ha scoperto un'impronta parziale - the police recovered a partial fingerprint",
+        "notes": {
+          "it": {
+            "text": "i koban hu pelgrifàr an bantikon runa - la polizia ha scoperto un'impronta parziale - the police recovered a partial fingerprint",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8184,8 +8804,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "noman hekon gi e runa - magia sacra con le rune - it’s a Druid rune spell",
+        "notes": {
+          "it": {
+            "text": "noman hekon gi e runa - magia sacra con le rune - it’s a Druid rune spell",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8240,8 +8864,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "runàis",
+        "notes": {
+          "it": {
+            "text": "runàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8290,8 +8918,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tonemàr val i rune zimubian - scritto nell’alfabeto runico - written in rune",
+        "notes": {
+          "it": {
+            "text": "tonemàr val i rune zimubian - scritto nell’alfabeto runico - written in rune",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8340,8 +8972,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tare ruska - vecchia volpe - cunning_wily old fox",
+        "notes": {
+          "it": {
+            "text": "tare ruska - vecchia volpe - cunning_wily old fox",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8390,8 +9026,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vurais pan i ruta - colpire alla radice - to strike at the root",
+        "notes": {
+          "it": {
+            "text": "vurais pan i ruta - colpire alla radice - to strike at the root",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8440,8 +9080,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rutàyman",
+        "notes": {
+          "it": {
+            "text": "rutàyman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8490,8 +9134,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en che kipu rute vayama shedaisur an vanion - non si diventa femministe radicali leggendo un libro - well, you can't become a radical femminist by reading a book",
+        "notes": {
+          "it": {
+            "text": "en che kipu rute vayama shedaisur an vanion - non si diventa femministe radicali leggendo un libro - well, you can't become a radical femminist by reading a book",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8540,8 +9188,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fion per peshevin val i Tamagawa Tel ruykon - la sua casa era situata nell'estuario del fiume Tamagawa - his house was located by the estuary of the Tamagawa river",
+        "notes": {
+          "it": {
+            "text": "fion per peshevin val i Tamagawa Tel ruykon - la sua casa era situata nell'estuario del fiume Tamagawa - his house was located by the estuary of the Tamagawa river",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8590,8 +9242,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tehen as saman ruva - questo è mio fratello - this is my brother",
+        "notes": {
+          "it": {
+            "text": "tehen as saman ruva - questo è mio fratello - this is my brother",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8646,8 +9302,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetay an ruvan at an bandelfi - ho un fratellastro e una sorellastra - I’ve got a stepbrother and a half sister",
+        "notes": {
+          "it": {
+            "text": "shetay an ruvan at an bandelfi - ho un fratellastro e una sorellastra - I’ve got a stepbrother and a half sister",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8696,8 +9356,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ruvanàis",
+        "notes": {
+          "it": {
+            "text": "ruvanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8746,8 +9410,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Gallia, kunia un laution, kajàni, ruvanayma - Francia, paese di libertà, uguaglanza, fraternità - France, the land of liberty, equaklity and fraternity",
+        "notes": {
+          "it": {
+            "text": "Gallia, kunia un laution, kajàni, ruvanayma - Francia, paese di libertà, uguaglanza, fraternità - France, the land of liberty, equaklity and fraternity",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8802,8 +9470,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rùvane\n ruvane shan - amore fraterno - brotherly love",
+        "notes": {
+          "it": {
+            "text": "rùvane\n ruvane shan - amore fraterno - brotherly love",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8852,8 +9524,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ruvàneven",
+        "notes": {
+          "it": {
+            "text": "ruvàneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -8902,8 +9578,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "daman ruve dazanka - il tuo dovere di fratello - your brotherly duty",
+        "notes": {
+          "it": {
+            "text": "daman ruve dazanka - il tuo dovere di fratello - your brotherly duty",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8952,8 +9632,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "do miru keman an ruvètan - ti vede come un fratellino - she sees you as a baby brother",
+        "notes": {
+          "it": {
+            "text": "do miru keman an ruvètan - ti vede come un fratellino - she sees you as a baby brother",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9002,8 +9686,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kristàna ruvisà_ruvion",
+        "notes": {
+          "it": {
+            "text": "kristàna ruvisà_ruvion",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9058,8 +9746,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetu ruvion ten kunia val - ha dei fratelli e sorelle, in questo Paese -  he has siblings in this country",
+        "notes": {
+          "it": {
+            "text": "shetu ruvion ten kunia val - ha dei fratelli e sorelle, in questo Paese -  he has siblings in this country",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9114,8 +9806,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "usato anche come semplice indicatore di sesso maschile, senza significato di articolo",
+        "notes": {
+          "it": {
+            "text": "usato anche come semplice indicatore di sesso maschile, senza significato di articolo",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9170,8 +9866,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sa inka pelion - carne di bue - beef",
+        "notes": {
+          "it": {
+            "text": "sa inka pelion - carne di bue - beef",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9220,8 +9920,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an sa inka lunfagor - uno spezzatino di manzo - a beef stew",
+        "notes": {
+          "it": {
+            "text": "an sa inka lunfagor - uno spezzatino di manzo - a beef stew",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9319,8 +10023,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kater sa palùza - cavallo vincente - winning horse",
+        "notes": {
+          "it": {
+            "text": "kater sa palùza - cavallo vincente - winning horse",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9369,8 +10077,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "daman sa tanjèmi ventun su do tomatan - tuo cugino sta venendo a prenderti - yopur cousin is coming to pick you up",
+        "notes": {
+          "it": {
+            "text": "daman sa tanjèmi ventun su do tomatan - tuo cugino sta venendo a prenderti - yopur cousin is coming to pick you up",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9419,8 +10131,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "maschio",
+        "notes": {
+          "it": {
+            "text": "maschio",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9469,8 +10185,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sa vauka bakan - scarpe da uomo - men's shoes",
+        "notes": {
+          "it": {
+            "text": "sa vauka bakan - scarpe da uomo - men's shoes",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9519,8 +10239,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "say nuva shanekama pon saman sa veshunna - sono ancora innamorata del mio fidanzato - I'm still in love with my fiance",
+        "notes": {
+          "it": {
+            "text": "say nuva shanekama pon saman sa veshunna - sono ancora innamorata del mio fidanzato - I'm still in love with my fiance",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9569,8 +10293,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "takàn moda saba - sartoria d'alta moda - haute couture",
+        "notes": {
+          "it": {
+            "text": "takàn moda saba - sartoria d'alta moda - haute couture",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9619,8 +10347,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàbadian",
+        "notes": {
+          "it": {
+            "text": "sàbadian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9669,8 +10401,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sabakàis",
+        "notes": {
+          "it": {
+            "text": "sabakàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9725,8 +10461,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sabakavazàis",
+        "notes": {
+          "it": {
+            "text": "sabakavazàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9775,8 +10515,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sabakavàza",
+        "notes": {
+          "it": {
+            "text": "sabakavàza",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9825,8 +10569,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sabakàr kemuras - fumatore accanito - chain smoker",
+        "notes": {
+          "it": {
+            "text": "sabakàr kemuras - fumatore accanito - chain smoker",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9875,8 +10623,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sabakàrion\n vaute kerò! - cuccia! - down!",
+        "notes": {
+          "it": {
+            "text": "sabakàrion\n vaute kerò! - cuccia! - down!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9925,8 +10677,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàbakon\n chiri sabakon - accanimento terapeutico - therapeutic futility",
+        "notes": {
+          "it": {
+            "text": "sàbakon\n chiri sabakon - accanimento terapeutico - therapeutic futility",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9975,8 +10731,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "va sabàka - cagna - bitch\n sabàka teucha - mostra canina - dog show",
+        "notes": {
+          "it": {
+            "text": "va sabàka - cagna - bitch\n sabàka teucha - mostra canina - dog show",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10025,8 +10785,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en tomiàr an sabàkichan - non prenderemo un cagnolino - we're not getting a puppy",
+        "notes": {
+          "it": {
+            "text": "en tomiàr an sabàkichan - non prenderemo un cagnolino - we're not getting a puppy",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10075,8 +10839,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shutine sabàna - lenzuolo funebre - shroud",
+        "notes": {
+          "it": {
+            "text": "shutine sabàna - lenzuolo funebre - shroud",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10136,8 +10904,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàbasha",
+        "notes": {
+          "it": {
+            "text": "sàbasha",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10186,8 +10958,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sabashàis",
+        "notes": {
+          "it": {
+            "text": "sabashàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10236,8 +11012,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàbashan",
+        "notes": {
+          "it": {
+            "text": "sàbashan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10286,8 +11066,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàbo",
+        "notes": {
+          "it": {
+            "text": "sàbo",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10336,8 +11120,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàbofan",
+        "notes": {
+          "it": {
+            "text": "sàbofan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10386,8 +11174,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tabu duz gemu val i sacha .- mangia quel che trova nella giungla - he eats whatever he finds in the jungle",
+        "notes": {
+          "it": {
+            "text": "tabu duz gemu val i sacha .- mangia quel che trova nella giungla - he eats whatever he finds in the jungle",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"

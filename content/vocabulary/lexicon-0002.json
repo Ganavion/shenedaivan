@@ -26,8 +26,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àmiviòn",
+        "notes": {
+          "it": {
+            "text": "àmiviòn",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -82,8 +86,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as amon pon janpiàn - è appassioanto di fotografia - he's passionate about photography",
+        "notes": {
+          "it": {
+            "text": "as amon pon janpiàn - è appassioanto di fotografia - he's passionate about photography",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -138,8 +146,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "veray dan so sumenun pàl an amon - credo tu possa considerarmi una fan - I guess you could call me a fan",
+        "notes": {
+          "it": {
+            "text": "veray dan so sumenun pàl an amon - credo tu possa considerarmi una fan - I guess you could call me a fan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -194,8 +206,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àmone",
+        "notes": {
+          "it": {
+            "text": "àmone",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -244,8 +260,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àmonil",
+        "notes": {
+          "it": {
+            "text": "àmonil",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -300,8 +320,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "uno a uno - an po_tain an - one by one",
+        "notes": {
+          "it": {
+            "text": "uno a uno - an po_tain an - one by one",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -356,8 +380,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tainishe ana - lunedì prossimo - next Monday",
+        "notes": {
+          "it": {
+            "text": "tainishe ana - lunedì prossimo - next Monday",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -406,8 +434,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ànake\n anake tagur - coltura batterica -  bacterial culture",
+        "notes": {
+          "it": {
+            "text": "ànake\n anake tagur - coltura batterica -  bacterial culture",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -456,8 +488,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ànaki",
+        "notes": {
+          "it": {
+            "text": "ànaki",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -506,8 +542,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anbàis\n anbatan shanpin - merce in conto vendita - sale or return goods\n keros anbatan - merce in conto vendita - sale goods",
+        "notes": {
+          "it": {
+            "text": "anbàis\n anbatan shanpin - merce in conto vendita - sale or return goods\n keros anbatan - merce in conto vendita - sale goods",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -562,8 +602,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hay anbàr semma shunion - ho venduto alcuni ritratti - I sell a few portraits now and again",
+        "notes": {
+          "it": {
+            "text": "hay anbàr semma shunion - ho venduto alcuni ritratti - I sell a few portraits now and again",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -612,8 +656,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vegeven, tovi hiùs anbemàr - alla fine, tutto verrà venduto - eventually, everything here will be sold off",
+        "notes": {
+          "it": {
+            "text": "vegeven, tovi hiùs anbemàr - alla fine, tutto verrà venduto - eventually, everything here will be sold off",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -662,8 +710,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "liudon anber - venditore ambulante - hawker_pedlar\n madonil anber - venditore all'ingrosso - wholesaler\n peron anber - venditore al dettaglio - retailer",
+        "notes": {
+          "it": {
+            "text": "liudon anber - venditore ambulante - hawker_pedlar\n madonil anber - venditore all'ingrosso - wholesaler\n peron anber - venditore al dettaglio - retailer",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -712,8 +764,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ànberian",
+        "notes": {
+          "it": {
+            "text": "ànberian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -762,8 +818,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anbi supun mikon - vendita su campione - sale on sample\n i anbi rummon - il volume delle vendite - sales volume",
+        "notes": {
+          "it": {
+            "text": "anbi supun mikon - vendita su campione - sale on sample\n i anbi rummon - il volume delle vendite - sales volume",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -812,8 +872,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ànbian\n anbian pezi - ufficio vendite - sales department",
+        "notes": {
+          "it": {
+            "text": "ànbian\n anbian pezi - ufficio vendite - sales department",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -862,8 +926,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anbùnpor",
+        "notes": {
+          "it": {
+            "text": "anbùnpor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -918,8 +986,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i adeveni un it ancha - la trasformazione dell'idrogeno - the transformation of hydrogen",
+        "notes": {
+          "it": {
+            "text": "i adeveni un it ancha - la trasformazione dell'idrogeno - the transformation of hydrogen",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -974,8 +1046,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anchàis",
+        "notes": {
+          "it": {
+            "text": "anchàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1030,8 +1106,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anche mindon - torre idrica - hydro tower",
+        "notes": {
+          "it": {
+            "text": "anche mindon - torre idrica - hydro tower",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1080,8 +1160,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anche konchinur - cloruro di idrogeno - hydrogen chloride\n vize anche konchinur - acido cloridrico - hydrochloric acid",
+        "notes": {
+          "it": {
+            "text": "anche konchinur - cloruro di idrogeno - hydrogen chloride\n vize anche konchinur - acido cloridrico - hydrochloric acid",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1136,8 +1220,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anchefònur, da anche (idro) fonur (carburo)",
+        "notes": {
+          "it": {
+            "text": "anchefònur, da anche (idro) fonur (carburo)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1186,8 +1274,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anchefonurkònga, da anche (idro) fonur (carburo) konga (miscela)",
+        "notes": {
+          "it": {
+            "text": "anchefonurkònga, da anche (idro) fonur (carburo) konga (miscela)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1242,8 +1334,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "eshan aizonu: barika abura anchemàr a jantesaton - contiene anche: olio di ricino idrogenato e lattosio - it also contains: hydrogenated castor oil and lactose",
+        "notes": {
+          "it": {
+            "text": "eshan aizonu: barika abura anchemàr a jantesaton - contiene anche: olio di ricino idrogenato e lattosio - it also contains: hydrogenated castor oil and lactose",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1298,8 +1394,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "paragi chudemàr al ancho okon fermenta - prodotto ottenuto mediante idrogenazione o fermentazione - product obtained from sucrose after enzymatic conversion and hydrogenation",
+        "notes": {
+          "it": {
+            "text": "paragi chudemàr al ancho okon fermenta - prodotto ottenuto mediante idrogenazione o fermentazione - product obtained from sucrose after enzymatic conversion and hydrogenation",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1348,8 +1448,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "andàis",
+        "notes": {
+          "it": {
+            "text": "andàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1398,8 +1502,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "assu satin flamayna lupatan an andamunda - c'è abbastanza caffeina per uccidere un elefante - there's enough caffeine in this to kill an elephant",
+        "notes": {
+          "it": {
+            "text": "assu satin flamayna lupatan an andamunda - c'è abbastanza caffeina per uccidere un elefante - there's enough caffeine in this to kill an elephant",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1454,8 +1562,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "andamundavàza, da andamunda (elefante) vaza (voce)",
+        "notes": {
+          "it": {
+            "text": "andamundavàza, da andamunda (elefante) vaza (voce)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1504,8 +1616,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "andamundavazàis, da andamunda (elefante) vaza (voce)",
+        "notes": {
+          "it": {
+            "text": "andamundavazàis, da andamunda (elefante) vaza (voce)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1554,8 +1670,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "essevin an sulon andrùma\n c'era una bella atmosfera - there was a nice atmosphere",
+        "notes": {
+          "it": {
+            "text": "essevin an sulon andrùma\n c'era una bella atmosfera - there was a nice atmosphere",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1604,8 +1724,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fensha un andrùme vuran - rischio di contaminazione atmosferica - risk of polluting the atmosphere",
+        "notes": {
+          "it": {
+            "text": "fensha un andrùme vuran - rischio di contaminazione atmosferica - risk of polluting the atmosphere",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1654,8 +1778,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anduanàis\n foron anduanàr - tasso agevolato - special rate",
+        "notes": {
+          "it": {
+            "text": "anduanàis\n foron anduanàr - tasso agevolato - special rate",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1704,8 +1832,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anduàneven",
+        "notes": {
+          "it": {
+            "text": "anduàneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -1754,8 +1886,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anduàna fizatan - agevolazione di pagamento - payment on easy  terms\n eforian anduàna - agevolazioni fiscali - tax relief\n pekùna anduàna - agevolazioni creditizie - credit facilities\n skunais anduàna - concedere agevolazioni - to give special terms",
+        "notes": {
+          "it": {
+            "text": "anduàna fizatan - agevolazione di pagamento - payment on easy  terms\n eforian anduàna - agevolazioni fiscali - tax relief\n pekùna anduàna - agevolazioni creditizie - credit facilities\n skunais anduàna - concedere agevolazioni - to give special terms",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1804,8 +1940,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "avus fion auti sùn mel anduàne - gli ha reso più agevole il compito - it made things easier for him",
+        "notes": {
+          "it": {
+            "text": "avus fion auti sùn mel anduàne - gli ha reso più agevole il compito - it made things easier for him",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1854,8 +1994,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ane-fonivizurà - monosaccaridi - monosaccharides\n telezaisur ane, i file dila fohemu, no eshan fechevu i litishàne tanni -  scegliendo mono si riduce la dimensione del file ma si elimina anche il segnale stereo - choosing mono reduces file size, but also kills the stereo signal",
+        "notes": {
+          "it": {
+            "text": "ane-fonivizurà - monosaccaridi - monosaccharides\n telezaisur ane, i file dila fohemu, no eshan fechevu i litishàne tanni -  scegliendo mono si riduce la dimensione del file ma si elimina anche il segnale stereo - choosing mono reduces file size, but also kills the stereo signal",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1904,8 +2048,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àne tauànka, da ane (mono) tauanka (ossido)",
+        "notes": {
+          "it": {
+            "text": "àne tauànka, da ane (mono) tauanka (ossido)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1960,8 +2108,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "da an (uno) for (mese)",
+        "notes": {
+          "it": {
+            "text": "da an (uno) for (mese)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2010,8 +2162,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aneshènna, da an (uno) shenna (giorno)",
+        "notes": {
+          "it": {
+            "text": "aneshènna, da an (uno) shenna (giorno)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2060,8 +2216,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "a stamatuàr ves, aneven - e vi arresterò ad uno ad uno - and I will arrest every last one of you",
+        "notes": {
+          "it": {
+            "text": "a stamatuàr ves, aneven - e vi arresterò ad uno ad uno - and I will arrest every last one of you",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2122,8 +2282,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "da an (uno) for (mese)",
+        "notes": {
+          "it": {
+            "text": "da an (uno) for (mese)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2172,8 +2336,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ànfore",
+        "notes": {
+          "it": {
+            "text": "ànfore",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2228,8 +2396,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "it angel pankon - la squadra inglese - the English team\n vazan des en senemàr - andarsene_filarsela all'inglese - to take the French leave",
+        "notes": {
+          "it": {
+            "text": "it angel pankon - la squadra inglese - the English team\n vazan des en senemàr - andarsene_filarsela all'inglese - to take the French leave",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2278,8 +2450,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ten fion Anglekan su kristàne at angelsàkson - questa sua Inghilterra è cristiana e anglosassone - this England of his is Christian and Anglo-Saxon",
+        "notes": {
+          "it": {
+            "text": "ten fion Anglekan su kristàne at angelsàkson - questa sua Inghilterra è cristiana e anglosassone - this England of his is Christian and Anglo-Saxon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2328,8 +2504,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ànginor",
+        "notes": {
+          "it": {
+            "text": "ànginor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2378,8 +2558,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "et angla - gli Inglesi - the English, English people",
+        "notes": {
+          "it": {
+            "text": "et angla - gli Inglesi - the English, English people",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2428,8 +2612,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an darani angle shoràn (pub) —  un tipico pub inglese - a traditional English pub",
+        "notes": {
+          "it": {
+            "text": "an darani angle shoràn (pub) —  un tipico pub inglese - a traditional English pub",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2478,8 +2666,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duà gevun pèan anglemùve luvishan - potrei darti lezioni d'inglese - I could give you English lessons",
+        "notes": {
+          "it": {
+            "text": "duà gevun pèan anglemùve luvishan - potrei darti lezioni d'inglese - I could give you English lessons",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2528,8 +2720,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "lingua",
+        "notes": {
+          "it": {
+            "text": "lingua",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2584,8 +2780,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "lingua",
+        "notes": {
+          "it": {
+            "text": "lingua",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2634,8 +2834,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "angol lonjon - singolo avvolgimento - single coil",
+        "notes": {
+          "it": {
+            "text": "angol lonjon - singolo avvolgimento - single coil",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2684,8 +2888,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "persona",
+        "notes": {
+          "it": {
+            "text": "persona",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2734,8 +2942,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pan i angor pezi fara fon - nell'ufficio del comandante alle sei - be in the chief's office at six p.m.",
+        "notes": {
+          "it": {
+            "text": "pan i angor pezi fara fon - nell'ufficio del comandante alle sei - be in the chief's office at six p.m.",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2790,8 +3002,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "din suà givàl ani? - me ne dai uno? - will you give me one (of them)?",
+        "notes": {
+          "it": {
+            "text": "din suà givàl ani? - me ne dai uno? - will you give me one (of them)?",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2881,8 +3097,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ànion\n dan en shetàl i cherpene anion, tudì - tu non hai il monopolio della sofferenza, sai - you don't have a monopoly on suffering, you know",
+        "notes": {
+          "it": {
+            "text": "ànion\n dan en shetàl i cherpene anion, tudì - tu non hai il monopolio della sofferenza, sai - you don't have a monopoly on suffering, you know",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2931,8 +3151,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vinte san, nonsafey rute kareval ellenvatan i tuzeràne aniòna al e mel divi jama - a mio parere, occorrono decisioni radicali per contrastare la monopolizzazione del calcio da parte delle società più ricche - in my opinion, radical decisions are required to counteract the monopolisation of football by wealthy corporations",
+        "notes": {
+          "it": {
+            "text": "vinte san, nonsafey rute kareval ellenvatan i tuzeràne aniòna al e mel divi jama - a mio parere, occorrono decisioni radicali per contrastare la monopolizzazione del calcio da parte delle società più ricche - in my opinion, radical decisions are required to counteract the monopolisation of football by wealthy corporations",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2981,8 +3205,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anionàis",
+        "notes": {
+          "it": {
+            "text": "anionàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3031,8 +3259,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "persavatan tove chusson, tove anioner tamerion - per identificare ogni tentacolo, ogni compagnia monopolista - to identify each tentacle, each monopolist troupe",
+        "notes": {
+          "it": {
+            "text": "persavatan tove chusson, tove anioner tamerion - per identificare ogni tentacolo, ogni compagnia monopolista - to identify each tentacle, each monopolist troupe",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3087,8 +3319,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fin vichus gi tuan anja - gli rispose con molta tranquillità - she replied to him very calmly",
+        "notes": {
+          "it": {
+            "text": "fin vichus gi tuan anja - gli rispose con molta tranquillità - she replied to him very calmly",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3143,8 +3379,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anjàis",
+        "notes": {
+          "it": {
+            "text": "anjàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3205,8 +3445,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anjàis",
+        "notes": {
+          "it": {
+            "text": "anjàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3261,8 +3505,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anje - sangue freddo - sang-froid\n mais anje - avere sangue freddo - to stay calm",
+        "notes": {
+          "it": {
+            "text": "anje - sangue freddo - sang-froid\n mais anje - avere sangue freddo - to stay calm",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3323,8 +3571,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i derian as anje - il mare è tranquillo - the sea is calm",
+        "notes": {
+          "it": {
+            "text": "i derian as anje - il mare è tranquillo - the sea is calm",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3395,8 +3647,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anjebàis",
+        "notes": {
+          "it": {
+            "text": "anjebàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3451,8 +3707,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ànjebur",
+        "notes": {
+          "it": {
+            "text": "ànjebur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3507,8 +3767,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anjefàis",
+        "notes": {
+          "it": {
+            "text": "anjefàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3563,8 +3827,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ànjegon",
+        "notes": {
+          "it": {
+            "text": "ànjegon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3619,8 +3887,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anjegonàis",
+        "notes": {
+          "it": {
+            "text": "anjegonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3675,8 +3947,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dugan anjegòna - saldatrice ad arco - arc welder",
+        "notes": {
+          "it": {
+            "text": "dugan anjegòna - saldatrice ad arco - arc welder",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3731,8 +4007,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nonsay i anjegòner - mi serve il saldatore - I need to borrow the soldering iron",
+        "notes": {
+          "it": {
+            "text": "nonsay i anjegòner - mi serve il saldatore - I need to borrow the soldering iron",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3787,8 +4067,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mo, aute, fin geviàr an anjer - ora però gli daremo un calmante - now, however, we will give him a sedative",
+        "notes": {
+          "it": {
+            "text": "mo, aute, fin geviàr an anjer - ora però gli daremo un calmante - now, however, we will give him a sedative",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3843,8 +4127,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i saigon gol duà hay gevàr an satin sile anjer - l'ultima volta ti ho dato un tranquillante abbastanza forte - last time I gave you a fairly strong tranquilliser",
+        "notes": {
+          "it": {
+            "text": "i saigon gol duà hay gevàr an satin sile anjer - l'ultima volta ti ho dato un tranquillante abbastanza forte - last time I gave you a fairly strong tranquilliser",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3899,8 +4187,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anjevàis",
+        "notes": {
+          "it": {
+            "text": "anjevàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3955,8 +4247,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ànjeven",
+        "notes": {
+          "it": {
+            "text": "ànjeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -4011,8 +4307,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an anji shenna val i fan - è un giorno di calma nel negozio - it's a quiet day in the shop\n on tomì i kanari aika - fai con calma - take your time",
+        "notes": {
+          "it": {
+            "text": "as an anji shenna val i fan - è un giorno di calma nel negozio - it's a quiet day in the shop\n on tomì i kanari aika - fai con calma - take your time",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4067,8 +4367,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i anjon Don, vinti banti - il placido Don, seconda parte - Quiet flows the Don, Part Two",
+        "notes": {
+          "it": {
+            "text": "i anjon Don, vinti banti - il placido Don, seconda parte - Quiet flows the Don, Part Two",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4123,8 +4427,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anjòneven",
+        "notes": {
+          "it": {
+            "text": "anjòneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -4173,8 +4481,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ves vin on gevun dèin an anjur pon chani - voi due dovreste darvi una calmata per un po' - you both should take it down a notch for a while",
+        "notes": {
+          "it": {
+            "text": "ves vin on gevun dèin an anjur pon chani - voi due dovreste darvi una calmata per un po' - you both should take it down a notch for a while",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4223,8 +4535,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "menais i anka - perdere la vita - to lose one's life",
+        "notes": {
+          "it": {
+            "text": "menais i anka - perdere la vita - to lose one's life",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4319,8 +4635,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ankàis\n shetais i juba ankatan - avere il sufficiente per vivere - to have enough to live on",
+        "notes": {
+          "it": {
+            "text": "ankàis\n shetais i juba ankatan - avere il sufficiente per vivere - to have enough to live on",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4435,8 +4755,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an ankalinda seberian - è un professore di biologia - he's a professor of biology",
+        "notes": {
+          "it": {
+            "text": "as an ankalinda seberian - è un professore di biologia - he's a professor of biology",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4485,8 +4809,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ankalinde sul - guerra biologica - biological warfare",
+        "notes": {
+          "it": {
+            "text": "ankalinde sul - guerra biologica - biological warfare",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4535,8 +4863,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "senè, saman paris su deri ankalinder - vedete, mio padre è biologo marino - see, my dad's a marine biologist",
+        "notes": {
+          "it": {
+            "text": "senè, saman paris su deri ankalinder - vedete, mio padre è biologo marino - see, my dad's a marine biologist",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4585,8 +4917,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "no aizonu ankamìna E, an pione peltauanker - ma contiene vitamina E, un potente antiossidante - but it contains vitamin E, a powerful antioxidant",
+        "notes": {
+          "it": {
+            "text": "no aizonu ankamìna E, an pione peltauanker - ma contiene vitamina E, un potente antiossidante - but it contains vitamin E, a powerful antioxidant",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4635,8 +4971,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "she anke manna - centri vitali - vital organs",
+        "notes": {
+          "it": {
+            "text": "she anke manna - centri vitali - vital organs",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4691,8 +5031,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ànkeklon, da anke (di vita) klon (racconto)",
+        "notes": {
+          "it": {
+            "text": "ànkeklon, da anke (di vita) klon (racconto)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4741,8 +5085,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "et anker - i viventi - the living",
+        "notes": {
+          "it": {
+            "text": "et anker - i viventi - the living",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4797,8 +5145,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i sakana sevin nuva ankon - il pesce era ancora vivo - the fish was still alive",
+        "notes": {
+          "it": {
+            "text": "i sakana sevin nuva ankon - il pesce era ancora vivo - the fish was still alive",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4847,8 +5199,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ankùnna",
+        "notes": {
+          "it": {
+            "text": "ankùnna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4897,8 +5253,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ankunnàis",
+        "notes": {
+          "it": {
+            "text": "ankunnàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4947,8 +5307,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ankùnni",
+        "notes": {
+          "it": {
+            "text": "ankùnni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4997,8 +5361,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ankùnpor",
+        "notes": {
+          "it": {
+            "text": "ankùnpor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5047,8 +5415,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ankùnpora",
+        "notes": {
+          "it": {
+            "text": "ankùnpora",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5097,8 +5469,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ankùn i laber! - viva il re! - long live the king!",
+        "notes": {
+          "it": {
+            "text": "ankùn i laber! - viva il re! - long live the king!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "esc"
@@ -5147,8 +5523,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ankùn e frentanà! - viva gli sposi! - to the bride and groom!",
+        "notes": {
+          "it": {
+            "text": "ankùn e frentanà! - viva gli sposi! - to the bride and groom!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "esc"
@@ -5203,8 +5583,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "annàis",
+        "notes": {
+          "it": {
+            "text": "annàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5253,8 +5637,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "annarkùne",
+        "notes": {
+          "it": {
+            "text": "annarkùne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5303,8 +5691,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "annarkùne",
+        "notes": {
+          "it": {
+            "text": "annarkùne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5353,8 +5745,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "annarkùnia",
+        "notes": {
+          "it": {
+            "text": "annarkùnia",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5409,8 +5805,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "annarkùnian",
+        "notes": {
+          "it": {
+            "text": "annarkùnian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5459,8 +5859,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anne say - io sono - I am\n anne funsày - io sto facendo - I am doing\n anne seva - io ero - I was\n anne suy - io fui - I was\n anne suàr - io sarò - I'll be\n anne sèan - io sarei - I would be\n anne seànna - (che) io sia - (that) I am",
+        "notes": {
+          "it": {
+            "text": "anne say - io sono - I am\n anne funsày - io sto facendo - I am doing\n anne seva - io ero - I was\n anne suy - io fui - I was\n anne suàr - io sarò - I'll be\n anne sèan - io sarei - I would be\n anne seànna - (che) io sia - (that) I am",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5525,8 +5929,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an vati maur keban i buràni anni - un passo avanti verso l'uinone europea - a step towards European unity",
+        "notes": {
+          "it": {
+            "text": "an vati maur keban i buràni anni - un passo avanti verso l'uinone europea - a step towards European unity",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5575,8 +5983,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "annifàis",
+        "notes": {
+          "it": {
+            "text": "annifàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5625,8 +6037,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ànnifon",
+        "notes": {
+          "it": {
+            "text": "ànnifon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5675,8 +6091,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "it annon fu i silon - l'unione fa la forza - strength through unity",
+        "notes": {
+          "it": {
+            "text": "it annon fu i silon - l'unione fa la forza - strength through unity",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5725,8 +6145,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chendòri pahan - nota musicale - musical note",
+        "notes": {
+          "it": {
+            "text": "chendòri pahan - nota musicale - musical note",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5775,8 +6199,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "gi saman sunde anshin - con mio grande sollievo - to my great relief",
+        "notes": {
+          "it": {
+            "text": "gi saman sunde anshin - con mio grande sollievo - to my great relief",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5825,8 +6253,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ànshine",
+        "notes": {
+          "it": {
+            "text": "ànshine",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5881,8 +6313,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome maschile - male name",
+        "notes": {
+          "it": {
+            "text": "nome maschile - male name",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5937,8 +6373,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àntaral",
+        "notes": {
+          "it": {
+            "text": "àntaral",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -5987,8 +6427,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "antauàyma",
+        "notes": {
+          "it": {
+            "text": "antauàyma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6037,8 +6481,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "antauàyman",
+        "notes": {
+          "it": {
+            "text": "antauàyman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6087,8 +6535,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hàl vuzàr i kurùma pan i antauàizon? - hai messo la macchina in garage? - have you put the car in the garage?",
+        "notes": {
+          "it": {
+            "text": "hàl vuzàr i kurùma pan i antauàizon? - hai messo la macchina in garage? - have you put the car in the garage?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6137,8 +6589,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hay rufàr i antàua u i kamilerian - ho lasciato l'auto al parcheggiatore - I left my car with the valet",
+        "notes": {
+          "it": {
+            "text": "hay rufàr i antàua u i kamilerian - ho lasciato l'auto al parcheggiatore - I left my car with the valet",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6187,8 +6643,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hey teikemàr al an everni antàuer - sono stati travolti da un automobilista ubriaco - they were hit by a drunk driver",
+        "notes": {
+          "it": {
+            "text": "hey teikemàr al an everni antàuer - sono stati travolti da un automobilista ubriaco - they were hit by a drunk driver",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6237,8 +6697,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome femminile - female name",
+        "notes": {
+          "it": {
+            "text": "nome femminile - female name",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -6287,8 +6751,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "akuàne antenna - antenna satellitare - satellite aerial",
+        "notes": {
+          "it": {
+            "text": "akuàne antenna - antenna satellitare - satellite aerial",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6337,8 +6805,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ànthamìl, nome femminile - female name",
+        "notes": {
+          "it": {
+            "text": "ànthamìl, nome femminile - female name",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -6387,8 +6859,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome femminile - female name",
+        "notes": {
+          "it": {
+            "text": "nome femminile - female name",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -6437,8 +6913,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome maschile - male name",
+        "notes": {
+          "it": {
+            "text": "nome maschile - male name",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -6488,8 +6968,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "al i anti doin i saigon fol - dalla prima all'ultima pagina - from beginning to end",
+        "notes": {
+          "it": {
+            "text": "al i anti doin i saigon fol - dalla prima all'ultima pagina - from beginning to end",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6575,8 +7059,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ànti dàijin\n i anti daijin pocheku an shennùza -  il primo ministro attende un aggiornamento - the prime minister’s waiting for an update",
+        "notes": {
+          "it": {
+            "text": "ànti dàijin\n i anti daijin pocheku an shennùza -  il primo ministro attende un aggiornamento - the prime minister’s waiting for an update",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6625,8 +7113,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nonsay an anti pomoshe (antàua) - ho bisogno di un'autoambulanza - I need an ambulance",
+        "notes": {
+          "it": {
+            "text": "nonsay an anti pomoshe (antàua) - ho bisogno di un'autoambulanza - I need an ambulance",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6686,8 +7178,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "keman vidu, i anti pomoshe hu shetàr she mondàn - a quanto pare, l'autoambulanza ha avuto problemi - apparently, the ambulance had problems",
+        "notes": {
+          "it": {
+            "text": "keman vidu, i anti pomoshe hu shetàr she mondàn - a quanto pare, l'autoambulanza ha avuto problemi - apparently, the ambulance had problems",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6736,8 +7232,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vauteshegàr pan anti tazi - benvenuto in serie A - welcome to the big leagues",
+        "notes": {
+          "it": {
+            "text": "vauteshegàr pan anti tazi - benvenuto in serie A - welcome to the big leagues",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6792,8 +7292,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "antinòma",
+        "notes": {
+          "it": {
+            "text": "antinòma",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6848,8 +7352,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "antisèni",
+        "notes": {
+          "it": {
+            "text": "antisèni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6898,8 +7406,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i bainekser sanpen shubu val antishà - lo squartatore attacca sempre il primo del mese - Ripper's pattern is to attack the first of the month",
+        "notes": {
+          "it": {
+            "text": "i bainekser sanpen shubu val antishà - lo squartatore attacca sempre il primo del mese - Ripper's pattern is to attack the first of the month",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6948,8 +7460,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "antishènna",
+        "notes": {
+          "it": {
+            "text": "antishènna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6998,8 +7514,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "antitàban",
+        "notes": {
+          "it": {
+            "text": "antitàban",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7054,8 +7574,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pochekun paune, antur vatu skor - possiamo aspettare, un mese passa presto - we can wait, a month will be over in no time",
+        "notes": {
+          "it": {
+            "text": "pochekun paune, antur vatu skor - possiamo aspettare, un mese passa presto - we can wait, a month will be over in no time",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7110,8 +7634,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an anture chauka - un bambino di un mese - a one-month-old baby",
+        "notes": {
+          "it": {
+            "text": "an anture chauka - un bambino di un mese - a one-month-old baby",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7160,8 +7688,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anurdùna",
+        "notes": {
+          "it": {
+            "text": "anurdùna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7210,8 +7742,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ànviguan\n bemùtan anviguan - participio presente - present participle",
+        "notes": {
+          "it": {
+            "text": "ànviguan\n bemùtan anviguan - participio presente - present participle",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7260,8 +7796,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vulain, e shokon mutey apasmàra - comunque, i sintomi indicano epilessia - by the way, the symptoms are of epilepsy",
+        "notes": {
+          "it": {
+            "text": "vulain, e shokon mutey apasmàra - comunque, i sintomi indicano epilessia - by the way, the symptoms are of epilepsy",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7310,8 +7850,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "apasmàre veji - crisi epilettica - epileptic fit",
+        "notes": {
+          "it": {
+            "text": "apasmàre veji - crisi epilettica - epileptic fit",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7360,8 +7904,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "apentàis",
+        "notes": {
+          "it": {
+            "text": "apentàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7451,8 +7999,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "apènteven",
+        "notes": {
+          "it": {
+            "text": "apènteven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -7501,8 +8053,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "apènta faràikon - orario di apertura - opening times",
+        "notes": {
+          "it": {
+            "text": "apènta faràikon - orario di apertura - opening times",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7551,8 +8107,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hàl rufàr i mona apente - hai lasciato la porta aperta - you've left the door open",
+        "notes": {
+          "it": {
+            "text": "hàl rufàr i mona apente - hai lasciato la porta aperta - you've left the door open",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7607,8 +8167,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aplonàis",
+        "notes": {
+          "it": {
+            "text": "aplonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7657,8 +8221,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i derian aplòna - la distesa del mare - the expanse of the sea",
+        "notes": {
+          "it": {
+            "text": "i derian aplòna - la distesa del mare - the expanse of the sea",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7707,8 +8275,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sevin aplòne shar i nedokon - era distesa sul letto - she was lying on the bed",
+        "notes": {
+          "it": {
+            "text": "sevin aplòne shar i nedokon - era distesa sul letto - she was lying on the bed",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7757,8 +8329,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àpodian",
+        "notes": {
+          "it": {
+            "text": "àpodian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7807,8 +8383,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àpodion",
+        "notes": {
+          "it": {
+            "text": "àpodion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7857,8 +8437,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "apollonàrion",
+        "notes": {
+          "it": {
+            "text": "apollonàrion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7907,8 +8491,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an apollòne as an kristàna arion tanomatan, al latain orare, tanomais - un oratorio è una stanza cristiana per pregare, dal latino orare, pregare - An oratory is a Christian room for prayer, from the Latin orare, to pray",
+        "notes": {
+          "it": {
+            "text": "an apollòne as an kristàna arion tanomatan, al latain orare, tanomais - un oratorio è una stanza cristiana per pregare, dal latino orare, pregare - An oratory is a Christian room for prayer, from the Latin orare, to pray",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7957,8 +8545,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mo vataune sho u tainishe apollòni - ora passiamo al prossimo oratore - now let us move on to the next speaker",
+        "notes": {
+          "it": {
+            "text": "mo vataune sho u tainishe apollòni - ora passiamo al prossimo oratore - now let us move on to the next speaker",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8007,8 +8599,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en shetay i mahari un apollònia - non possiedo il dono dell’oratoria - I have no gift for oratory",
+        "notes": {
+          "it": {
+            "text": "en shetay i mahari un apollònia - non possiedo il dono dell’oratoria - I have no gift for oratory",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8057,8 +8653,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shutine apollònion - orazione funebre - funeral oration",
+        "notes": {
+          "it": {
+            "text": "shutine apollònion - orazione funebre - funeral oration",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8108,8 +8708,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mevin apon i panjar - stava presso la finestra - she was standing near the window",
+        "notes": {
+          "it": {
+            "text": "mevin apon i panjar - stava presso la finestra - she was standing near the window",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "pre",
@@ -8159,8 +8763,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àprinvel",
+        "notes": {
+          "it": {
+            "text": "àprinvel",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8209,8 +8817,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aprinvèle facha - rendita patrimoniale - income from property\n aprinvèle foranna - imposta patrimoniale - property tax\n aprinvèle giston - stato patrimoniale - balance sheet",
+        "notes": {
+          "it": {
+            "text": "aprinvèle facha - rendita patrimoniale - income from property\n aprinvèle foranna - imposta patrimoniale - property tax\n aprinvèle giston - stato patrimoniale - balance sheet",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8265,8 +8877,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àrabian",
+        "notes": {
+          "it": {
+            "text": "àrabian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8315,8 +8931,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aramàis",
+        "notes": {
+          "it": {
+            "text": "aramàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8365,8 +8985,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "arasàis",
+        "notes": {
+          "it": {
+            "text": "arasàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8415,8 +9039,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "banne akkùza aràmi - piano d'azione intermedio - mid-term action plan\n senta aràmi - piano di battaglia - battle plan",
+        "notes": {
+          "it": {
+            "text": "banne akkùza aràmi - piano d'azione intermedio - mid-term action plan\n senta aràmi - piano di battaglia - battle plan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8465,8 +9093,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "morìna aràson - contesa territoriale - land dispute",
+        "notes": {
+          "it": {
+            "text": "morìna aràson - contesa territoriale - land dispute",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8515,8 +9147,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shura ",
+        "notes": {
+          "it": {
+            "text": "shura",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8565,8 +9201,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "archàis",
+        "notes": {
+          "it": {
+            "text": "archàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8626,8 +9266,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fion tutan kanshin as it archi un i metelon - il suo unico interesse è il raggiungimento della pace - his only interest is in achieving peace",
+        "notes": {
+          "it": {
+            "text": "fion tutan kanshin as it archi un i metelon - il suo unico interesse è il raggiungimento della pace - his only interest is in achieving peace",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8676,8 +9320,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "su kanari bakais ferasan tuan aika archivatan miki - è necessario lavorare sodo molto tempo per acquisire destrezza - hard work over time to accomplish skill",
+        "notes": {
+          "it": {
+            "text": "su kanari bakais ferasan tuan aika archivatan miki - è necessario lavorare sodo molto tempo per acquisire destrezza - hard work over time to accomplish skill",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8726,8 +9374,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "gro e dila un an ardi - circa le dimensioni di un acino - it's about the size of a grape",
+        "notes": {
+          "it": {
+            "text": "gro e dila un an ardi - circa le dimensioni di un acino - it's about the size of a grape",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8776,8 +9428,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ariànna\n arianna daijin - Ministro delle finanze - Minister of Finance\n takàn arianna - alta finanza - high finance",
+        "notes": {
+          "it": {
+            "text": "ariànna\n arianna daijin - Ministro delle finanze - Minister of Finance\n takàn arianna - alta finanza - high finance",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8826,8 +9482,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ariannàis",
+        "notes": {
+          "it": {
+            "text": "ariannàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8876,8 +9536,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ariànnas\n fion paris as an ariannas val i City - suo padre è un finanziere nella City - his father's a financier in the City",
+        "notes": {
+          "it": {
+            "text": "ariànnas\n fion paris as an ariannas val i City - suo padre è un finanziere nella City - his father's a financier in the City",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8932,8 +9596,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ariànne",
+        "notes": {
+          "it": {
+            "text": "ariànne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8982,8 +9650,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ariànni",
+        "notes": {
+          "it": {
+            "text": "ariànni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9032,8 +9704,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "panvuzais e arin - piantare le tende - to pitch one’s tent (to settle down)\n su fara jamatan e arin - è ora di levare le tende - it’s time to hit the trail (pack up and go)\n tauàni arin - tenda ad ossigeno - oxigen tent",
+        "notes": {
+          "it": {
+            "text": "panvuzais e arin - piantare le tende - to pitch one’s tent (to settle down)\n su fara jamatan e arin - è ora di levare le tende - it’s time to hit the trail (pack up and go)\n tauàni arin - tenda ad ossigeno - oxigen tent",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9082,8 +9758,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àrion",
+        "notes": {
+          "it": {
+            "text": "àrion",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9173,8 +9853,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àrion",
+        "notes": {
+          "it": {
+            "text": "àrion",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9234,8 +9918,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àrion",
+        "notes": {
+          "it": {
+            "text": "àrion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9284,8 +9972,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "arionètan\n diòre arionètan - cabina telefonica - phone box\n vibore arionètan - cabina elettorale - polling box",
+        "notes": {
+          "it": {
+            "text": "arionètan\n diòre arionètan - cabina telefonica - phone box\n vibore arionètan - cabina elettorale - polling box",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9334,8 +10026,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Noah arka - arca di Noè - Noah's Ark",
+        "notes": {
+          "it": {
+            "text": "Noah arka - arca di Noè - Noah's Ark",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9390,8 +10086,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "armezhàis",
+        "notes": {
+          "it": {
+            "text": "armezhàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9440,8 +10140,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àrmezhan",
+        "notes": {
+          "it": {
+            "text": "àrmezhan",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9501,8 +10205,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "armèzheven",
+        "notes": {
+          "it": {
+            "text": "armèzheven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -9551,8 +10259,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "armèzha",
+        "notes": {
+          "it": {
+            "text": "armèzha",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9601,8 +10313,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "armèzhe nera - crescita dell'economia - economic growth",
+        "notes": {
+          "it": {
+            "text": "armèzhe nera - crescita dell'economia - economic growth",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9651,8 +10367,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "armezhor",
+        "notes": {
+          "it": {
+            "text": "armezhor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9701,8 +10421,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "raude she arna - ombre rosse - red shadows (stagecoach)",
+        "notes": {
+          "it": {
+            "text": "raude she arna - ombre rosse - red shadows (stagecoach)",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9763,8 +10487,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "arnakàma, da arna (ombra) kama (pieno di)",
+        "notes": {
+          "it": {
+            "text": "arnakàma, da arna (ombra) kama (pieno di)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9819,8 +10547,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àrukan",
+        "notes": {
+          "it": {
+            "text": "àrukan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9869,8 +10601,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "su duan sevatan - è difficile a dirsi - (it's) hard to tell",
+        "notes": {
+          "it": {
+            "text": "su duan sevatan - è difficile a dirsi - (it's) hard to tell",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10120,8 +10856,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hàl tabàr an pelvaute asàri? - hai mangiato una vongola cattiva? - did you get a bad scallop?",
+        "notes": {
+          "it": {
+            "text": "hàl tabàr an pelvaute asàri? - hai mangiato una vongola cattiva? - did you get a bad scallop?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10170,8 +10910,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fin mochun dàl e ashan dune sekay - devi tenergli i piedi mentre taglio - you get to hold his feet while I cut",
+        "notes": {
+          "it": {
+            "text": "fin mochun dàl e ashan dune sekay - devi tenergli i piedi mentre taglio - you get to hold his feet while I cut",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10220,8 +10964,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ashatavazàis, da ashàta (anatra) vaza (voce)",
+        "notes": {
+          "it": {
+            "text": "ashatavazàis, da ashàta (anatra) vaza (voce)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10270,8 +11018,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flani ashàta - anatra all'arancia - duck with orange sauce",
+        "notes": {
+          "it": {
+            "text": "flani ashàta - anatra all'arancia - duck with orange sauce",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10320,8 +11072,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "melvauti rufais sen kin at ashe flainvais - meglio lasciarli qui e proseguire a piedi - then we'd best leave them here and carry on, on foot",
+        "notes": {
+          "it": {
+            "text": "melvauti rufais sen kin at ashe flainvais - meglio lasciarli qui e proseguire a piedi - then we'd best leave them here and carry on, on foot",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10376,8 +11132,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àsheven",
+        "notes": {
+          "it": {
+            "text": "àsheven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -10426,8 +11186,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ashi nali - unghia del piede - toenail\n vais gi e tauankonvìne ashi - andare con i piedi di piombo - to tread carefully",
+        "notes": {
+          "it": {
+            "text": "ashi nali - unghia del piede - toenail\n vais gi e tauankonvìne ashi - andare con i piedi di piombo - to tread carefully",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10492,8 +11256,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àshifion",
+        "notes": {
+          "it": {
+            "text": "àshifion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10542,8 +11310,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ashikùbi, da ashi (piede) kubi (collo)",
+        "notes": {
+          "it": {
+            "text": "ashikùbi, da ashi (piede) kubi (collo)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10592,8 +11364,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ashiràis",
+        "notes": {
+          "it": {
+            "text": "ashiràis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10648,8 +11424,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ashìresian",
+        "notes": {
+          "it": {
+            "text": "ashìresian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10698,8 +11478,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ashitakàis",
+        "notes": {
+          "it": {
+            "text": "ashitakàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10759,8 +11543,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ashivàis",
+        "notes": {
+          "it": {
+            "text": "ashivàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10809,8 +11597,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ashiventàis",
+        "notes": {
+          "it": {
+            "text": "ashiventàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10859,8 +11651,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ani kerus al an ashìba at on frantus i kubi - uno cadde da un'impalcatura e si ruppe il collo - another fell from a scaffold and broke his neck",
+        "notes": {
+          "it": {
+            "text": "ani kerus al an ashìba at on frantus i kubi - uno cadde da un'impalcatura e si ruppe il collo - another fell from a scaffold and broke his neck",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10926,8 +11722,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kì it ashìra - inizia la corsa - start the race",
+        "notes": {
+          "it": {
+            "text": "kì it ashìra - inizia la corsa - start the race",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",

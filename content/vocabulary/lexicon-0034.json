@@ -26,8 +26,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "on tanjivì pan daman pesèji - sdraiati sul dorso - lie on your back",
+        "notes": {
+          "it": {
+            "text": "on tanjivì pan daman pesèji - sdraiati sul dorso - lie on your back",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -76,8 +80,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "gevais pon pesha - dare in locazione - to rent out, let\n pesha oplata - canone di locazione - rent\n pesha shahàda - contratto di locazione - lease",
+        "notes": {
+          "it": {
+            "text": "gevais pon pesha - dare in locazione - to rent out, let\n pesha oplata - canone di locazione - rent\n pesha shahàda - contratto di locazione - lease",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -126,8 +134,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peshàis",
+        "notes": {
+          "it": {
+            "text": "peshàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -176,8 +188,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i seje peshi - la situazione politica - the political situation",
+        "notes": {
+          "it": {
+            "text": "i seje peshi - la situazione politica - the political situation",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -226,8 +242,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ikrà a pesko - caviale e champagne - caviar and champagne",
+        "notes": {
+          "it": {
+            "text": "ikrà a pesko - caviale e champagne - caviar and champagne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -276,8 +296,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pèvakur",
+        "notes": {
+          "it": {
+            "text": "pèvakur",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -348,8 +372,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pevetàis",
+        "notes": {
+          "it": {
+            "text": "pevetàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -419,8 +447,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pèvetion",
+        "notes": {
+          "it": {
+            "text": "pèvetion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -469,8 +501,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "e kunia val pevon don - i paesi in via di sviluppo - the developing countries",
+        "notes": {
+          "it": {
+            "text": "e kunia val pevon don - i paesi in via di sviluppo - the developing countries",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -519,8 +555,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pevonàis",
+        "notes": {
+          "it": {
+            "text": "pevonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -569,8 +609,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pèychan\n perevion peychan - housing benefit - indennità di vitto e alloggio",
+        "notes": {
+          "it": {
+            "text": "pèychan\n perevion peychan - housing benefit - indennità di vitto e alloggio",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -619,8 +663,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pezenàis",
+        "notes": {
+          "it": {
+            "text": "pezenàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -669,8 +717,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "su val peze seniva val Itàlia - è in visita ufficiale in Italia - he's on an official visit to Italy",
+        "notes": {
+          "it": {
+            "text": "su val peze seniva val Itàlia - è in visita ufficiale in Italia - he's on an official visit to Italy",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -719,8 +771,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pèzeven\n en tudeva kuan duà lon dùn chukemais pezeven - non sapevo che ti dovesse essere notificato ufficialmente - I wasn't aware that you were owed official notification",
+        "notes": {
+          "it": {
+            "text": "pèzeven\n en tudeva kuan duà lon dùn chukemais pezeven - non sapevo che ti dovesse essere notificato ufficialmente - I wasn't aware that you were owed official notification",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -775,8 +831,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anbian pezi - ufficio vendite - sales department\n fasonatan pezi - ufficio spedizioni - post room\n jubu on maltevais u shindaner pezi - basta rivolgersi all’ufficio competente - you just have to contact the relevant department\n persone pezi - ufficio del personale - personnel department\n pezi faràikon - orario d'ufficio - office hours\n pezi setubion - attrezzature per uffici - office equipment\n prashi pezi - ufficio di collocamento - employment office\n tokishon pezi - ufficio brevetti - patent office\n ushinemàr achi pezi - ufficio oggetti smarriti - lost property office (lost and found)\n vestian pezi - ufficio informazioni - information desk\n yubin pezi - ufficio postale - post office\n zakònter pezi - studio legale - lawyer's office",
+        "notes": {
+          "it": {
+            "text": "anbian pezi - ufficio vendite - sales department\n fasonatan pezi - ufficio spedizioni - post room\n jubu on maltevais u shindaner pezi - basta rivolgersi all’ufficio competente - you just have to contact the relevant department\n persone pezi - ufficio del personale - personnel department\n pezi faràikon - orario d'ufficio - office hours\n pezi setubion - attrezzature per uffici - office equipment\n prashi pezi - ufficio di collocamento - employment office\n tokishon pezi - ufficio brevetti - patent office\n ushinemàr achi pezi - ufficio oggetti smarriti - lost property office (lost and found)\n vestian pezi - ufficio informazioni - information desk\n yubin pezi - ufficio postale - post office\n zakònter pezi - studio legale - lawyer's office",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -852,8 +912,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sanki pezon -ufficiale militare - army officer",
+        "notes": {
+          "it": {
+            "text": "sanki pezon -ufficiale militare - army officer",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -908,8 +972,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "piàda",
+        "notes": {
+          "it": {
+            "text": "piàda",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -958,8 +1026,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fuìbane piandàn - fatto di cronaca - news item",
+        "notes": {
+          "it": {
+            "text": "fuìbane piandàn - fatto di cronaca - news item",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1019,8 +1091,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "piànfa",
+        "notes": {
+          "it": {
+            "text": "piànfa",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1069,8 +1145,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "piànfais",
+        "notes": {
+          "it": {
+            "text": "piànfais",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1119,8 +1199,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "piànfer",
+        "notes": {
+          "it": {
+            "text": "piànfer",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1169,8 +1253,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "piànfi",
+        "notes": {
+          "it": {
+            "text": "piànfi",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1219,8 +1307,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pichàis\n pichì an doyòna - applica una similitudine - apply a similitude",
+        "notes": {
+          "it": {
+            "text": "pichàis\n pichì an doyòna - applica una similitudine - apply a similitude",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1269,8 +1361,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "olan sumay kuan Shenedaivan su an baikan pichi. Tovi kin - penso solo che Shenedaivan sia una app favolosa. Tutto qui - I just think that Shenedaivan is a fabulousw app. That's all",
+        "notes": {
+          "it": {
+            "text": "olan sumay kuan Shenedaivan su an baikan pichi. Tovi kin - penso solo che Shenedaivan sia una app favolosa. Tutto qui - I just think that Shenedaivan is a fabulousw app. That's all",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1319,8 +1415,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sun daune ",
+        "notes": {
+          "it": {
+            "text": "sun daune",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1369,8 +1469,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pifènna",
+        "notes": {
+          "it": {
+            "text": "pifènna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1419,8 +1523,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fais pigo - fare a mazzate - to do the clubbing",
+        "notes": {
+          "it": {
+            "text": "fais pigo - fare a mazzate - to do the clubbing",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1469,8 +1577,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pijàis",
+        "notes": {
+          "it": {
+            "text": "pijàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1519,8 +1631,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "gi saman sunde pijon - con mio garnde rincrescimento - much to my regret",
+        "notes": {
+          "it": {
+            "text": "gi saman sunde pijon - con mio garnde rincrescimento - much to my regret",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1569,8 +1685,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an tenke pil - un film classico - a classic film\n i pil chu hazhmatan - il film sta per iniziare - the film is about to start\n ton as i ronda un i pil_vanion - qual è l’argomento del film_libro? - what is the film_book about?\n ven pil as an gupidùz - qel film è una fesseria - that film is rubbish",
+        "notes": {
+          "it": {
+            "text": "an tenke pil - un film classico - a classic film\n i pil chu hazhmatan - il film sta per iniziare - the film is about to start\n ton as i ronda un i pil_vanion - qual è l’argomento del film_libro? - what is the film_book about?\n ven pil as an gupidùz - qel film è una fesseria - that film is rubbish",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1625,8 +1745,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pilàis",
+        "notes": {
+          "it": {
+            "text": "pilàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1675,8 +1799,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pilàrion da pil (film) arion (sala)\n enfaler pileràn - cinema muto - silent films",
+        "notes": {
+          "it": {
+            "text": "pilàrion da pil (film) arion (sala)\n enfaler pileràn - cinema muto - silent films",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1731,8 +1859,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pilàrion da pil (film) arion (sala)",
+        "notes": {
+          "it": {
+            "text": "pilàrion da pil (film) arion (sala)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1781,8 +1913,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i pile tesuàn - il regista del film - the director of the movie",
+        "notes": {
+          "it": {
+            "text": "i pile tesuàn - il regista del film - the director of the movie",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1831,8 +1967,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mondo",
+        "notes": {
+          "it": {
+            "text": "mondo",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1887,8 +2027,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pilevun say an bunshi pon i BBC - sto girando un documentario per la BBC - I'm making a documentary for the BBC",
+        "notes": {
+          "it": {
+            "text": "pilevun say an bunshi pon i BBC - sto girando un documentario per la BBC - I'm making a documentary for the BBC",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1937,8 +2081,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pìleven",
+        "notes": {
+          "it": {
+            "text": "pìleven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -1987,8 +2135,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pilgèpur, da pil (film) gepur (macchina)",
+        "notes": {
+          "it": {
+            "text": "pilgèpur, da pil (film) gepur (macchina)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2037,8 +2189,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pili tesuàn - regista cinematografico - film director",
+        "notes": {
+          "it": {
+            "text": "pili tesuàn - regista cinematografico - film director",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2087,8 +2243,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "diafan pilli - pellicola trasparente - cling film, plastic wrap",
+        "notes": {
+          "it": {
+            "text": "diafan pilli - pellicola trasparente - cling film, plastic wrap",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2137,8 +2297,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en verun pay u ven pilon - non posso credere a quel filmato - I can't believe that video\n pilon fan - negozio di video - video store",
+        "notes": {
+          "it": {
+            "text": "en verun pay u ven pilon - non posso credere a quel filmato - I can't believe that video\n pilon fan - negozio di video - video store",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2187,8 +2351,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i kare pilin - la freccia nera - the black arrow",
+        "notes": {
+          "it": {
+            "text": "i kare pilin - la freccia nera - the black arrow",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2237,8 +2405,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pìlinur\n fais an pilinur - lanciare una frecciata - to make a cutting remark",
+        "notes": {
+          "it": {
+            "text": "pìlinur\n fais an pilinur - lanciare una frecciata - to make a cutting remark",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2287,8 +2459,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kerutùl pimanà - peperoni sottaceto - pickled peppers",
+        "notes": {
+          "it": {
+            "text": "kerutùl pimanà - peperoni sottaceto - pickled peppers",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2337,8 +2513,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i Vaute Pimon - il Buon Pastore - the Good Shepherd\n ",
+        "notes": {
+          "it": {
+            "text": "i Vaute Pimon - il Buon Pastore - the Good Shepherd",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2387,8 +2567,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pimona ura val i reneràn gushi - l'importanza della pastorizia nel sistemna dell'allevamento - the importance of grazing in the rearing method",
+        "notes": {
+          "it": {
+            "text": "pimona ura val i reneràn gushi - l'importanza della pastorizia nel sistemna dell'allevamento - the importance of grazing in the rearing method",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2437,8 +2621,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pimonsabàka, da pimon (pastore) sabàka (cane)",
+        "notes": {
+          "it": {
+            "text": "pimonsabàka, da pimon (pastore) sabàka (cane)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2487,8 +2675,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i anti pin as i mel jelenti - il primo byte è il più significativo - the first byte is the most significant",
+        "notes": {
+          "it": {
+            "text": "i anti pin as i mel jelenti - il primo byte è il più significativo - the first byte is the most significant",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2543,8 +2735,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en hay dekàr shedatan i pinàka - non sono riouscito a leggere la targa - I couldn't read the number plate",
+        "notes": {
+          "it": {
+            "text": "en hay dekàr shedatan i pinàka - non sono riouscito a leggere la targa - I couldn't read the number plate",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2593,8 +2789,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pinakàis",
+        "notes": {
+          "it": {
+            "text": "pinakàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2643,8 +2843,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an kurùma pinakemàr BO - una macchina targata BO - a car with a Bologna numberplate",
+        "notes": {
+          "it": {
+            "text": "an kurùma pinakemàr BO - una macchina targata BO - a car with a Bologna numberplate",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2699,8 +2903,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "man shàl duà gevay an pincha - se vuoi ti do un pizzicotto - I could pinch you if you like",
+        "notes": {
+          "it": {
+            "text": "man shàl duà gevay an pincha - se vuoi ti do un pizzicotto - I could pinch you if you like",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2749,8 +2957,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "delay i pinche barva - mi piace il colore della bottiglia - I love the color of the bottle",
+        "notes": {
+          "it": {
+            "text": "delay i pinche barva - mi piace il colore della bottiglia - I love the color of the bottle",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2799,8 +3011,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vegì fenatan ellen san ven pevakur pinchi - smettila di puntare contro di me quella bottiglia di birra - stop pointing at me with your beer bottle",
+        "notes": {
+          "it": {
+            "text": "vegì fenatan ellen san ven pevakur pinchi - smettila di puntare contro di me quella bottiglia di birra - stop pointing at me with your beer bottle",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2855,8 +3071,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pìnchifan",
+        "notes": {
+          "it": {
+            "text": "pìnchifan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2905,8 +3125,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pinchiapènter, da pinchi (bottiglia) apentais (aprire)",
+        "notes": {
+          "it": {
+            "text": "pinchiapènter, da pinchi (bottiglia) apentais (aprire)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2955,8 +3179,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pìneshan",
+        "notes": {
+          "it": {
+            "text": "pìneshan",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3011,8 +3239,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ankevahan shar i pineshàne mianji tuan prinne un ves - vivevamo sulla superficie del pianeta molto prima di voi - we lived on the surface of the planet long before you did",
+        "notes": {
+          "it": {
+            "text": "ankevahan shar i pineshàne mianji tuan prinne un ves - vivevamo sulla superficie del pianeta molto prima di voi - we lived on the surface of the planet long before you did",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3061,8 +3293,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "e Jedi hey dachàr an stolon ushi i pineshàne jungan - i Jedi hanno posizionato una flotta dietro l'anello planetario",
+        "notes": {
+          "it": {
+            "text": "e Jedi hey dachàr an stolon ushi i pineshàne jungan - i Jedi hanno posizionato una flotta dietro l'anello planetario",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3111,8 +3347,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "man fun shàl an shin pinga - se vuole fare una piccola scommessa - if you’d like to make a small wager",
+        "notes": {
+          "it": {
+            "text": "man fun shàl an shin pinga - se vuole fare una piccola scommessa - if you’d like to make a small wager",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3161,8 +3401,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pingàis",
+        "notes": {
+          "it": {
+            "text": "pingàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3227,8 +3471,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pingarion",
+        "notes": {
+          "it": {
+            "text": "pingarion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3277,8 +3525,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an sanpene pinger, kuan menu - è uno scommettitore cronico, che perde - he’s a chronic gambler, who loses",
+        "notes": {
+          "it": {
+            "text": "as an sanpene pinger, kuan menu - è uno scommettitore cronico, che perde - he’s a chronic gambler, who loses",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3327,8 +3579,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pìngerian\n sàl an pingerian, ron Bond? - è uno scommettitore, sig. Bond? - are you a gambling man, mr. Bond?",
+        "notes": {
+          "it": {
+            "text": "pìngerian\n sàl an pingerian, ron Bond? - è uno scommettitore, sig. Bond? - are you a gambling man, mr. Bond?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3377,8 +3633,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i stanna kara keman i pingo - i capelli neri come l’ebano - hair as black as ebony",
+        "notes": {
+          "it": {
+            "text": "i stanna kara keman i pingo - i capelli neri come l’ebano - hair as black as ebony",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3427,8 +3687,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pìngona",
+        "notes": {
+          "it": {
+            "text": "pìngona",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3477,8 +3741,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i vanion kopedon su chani pingon - la trama del libro è un po’ banale - the plot of the book is rather banal",
+        "notes": {
+          "it": {
+            "text": "i vanion kopedon su chani pingon - la trama del libro è un po’ banale - the plot of the book is rather banal",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3527,8 +3795,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ten pinja as un sefon puzan - questo post è di ieri sera - this post is from last night",
+        "notes": {
+          "it": {
+            "text": "ten pinja as un sefon puzan - questo post è di ieri sera - this post is from last night",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3583,8 +3855,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pinjàis\n pinjais enfuzavaneven - commentare inopportunamente - to make an ill-timed remark",
+        "notes": {
+          "it": {
+            "text": "pinjàis\n pinjais enfuzavaneven - commentare inopportunamente - to make an ill-timed remark",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3688,8 +3964,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pìnkuan",
+        "notes": {
+          "it": {
+            "text": "pìnkuan",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3744,8 +4024,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "verin_pinkuàna kotan - legame di sangue_parentela - blood_family tie",
+        "notes": {
+          "it": {
+            "text": "verin_pinkuàna kotan - legame di sangue_parentela - blood_family tie",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3794,8 +4078,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pinkuanàis",
+        "notes": {
+          "it": {
+            "text": "pinkuanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3844,8 +4132,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pìnshina\n kimèna val pinshina - testo a fronte - parallel text",
+        "notes": {
+          "it": {
+            "text": "pìnshina\n kimèna val pinshina - testo a fronte - parallel text",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3894,8 +4186,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pinshinàyma",
+        "notes": {
+          "it": {
+            "text": "pinshinàyma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3944,8 +4240,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pìnshine",
+        "notes": {
+          "it": {
+            "text": "pìnshine",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3994,8 +4294,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pìnshingon",
+        "notes": {
+          "it": {
+            "text": "pìnshingon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4044,8 +4348,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pìnvia",
+        "notes": {
+          "it": {
+            "text": "pìnvia",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4094,8 +4402,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pinvian",
+        "notes": {
+          "it": {
+            "text": "pinvian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4144,8 +4456,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pinviàneven",
+        "notes": {
+          "it": {
+            "text": "pinviàneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -4194,8 +4510,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "piòn\n shetu an reverènshe kovètan pon pion pa - ha un timore reverenziale di suo padre - he stands in awe of his father",
+        "notes": {
+          "it": {
+            "text": "piòn\n shetu an reverènshe kovètan pon pion pa - ha un timore reverenziale di suo padre - he stands in awe of his father",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4285,8 +4605,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "piòn\n fais i karon mauàn pion - fare il vuoto intorno a sé - to alienate o.s. from everybody",
+        "notes": {
+          "it": {
+            "text": "piòn\n fais i karon mauàn pion - fare il vuoto intorno a sé - to alienate o.s. from everybody",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4366,8 +4690,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "piòna",
+        "notes": {
+          "it": {
+            "text": "piòna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4416,8 +4744,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pionàyma\n equilibrismo - tightrope walking",
+        "notes": {
+          "it": {
+            "text": "pionàyma\n equilibrismo - tightrope walking",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4466,8 +4798,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pionàyman\n equilibrista - tightrope walker",
+        "notes": {
+          "it": {
+            "text": "pionàyman\n equilibrista - tightrope walker",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4516,8 +4852,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pionàis",
+        "notes": {
+          "it": {
+            "text": "pionàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4566,8 +4906,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pionàika",
+        "notes": {
+          "it": {
+            "text": "pionàika",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4616,8 +4960,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "da pion (stesso) anka (vita) klon (racconto)",
+        "notes": {
+          "it": {
+            "text": "da pion (stesso) anka (vita) klon (racconto)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4666,8 +5014,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "piòne",
+        "notes": {
+          "it": {
+            "text": "piòne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4765,8 +5117,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "piònfa",
+        "notes": {
+          "it": {
+            "text": "piònfa",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4815,8 +5171,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pionfàis",
+        "notes": {
+          "it": {
+            "text": "pionfàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4865,8 +5225,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pionfe flenter - correttore automatico - autocorrect",
+        "notes": {
+          "it": {
+            "text": "pionfe flenter - correttore automatico - autocorrect",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4915,8 +5279,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pionferàis",
+        "notes": {
+          "it": {
+            "text": "pionferàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4971,8 +5339,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "piònferon",
+        "notes": {
+          "it": {
+            "text": "piònferon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5021,8 +5393,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "piònfon",
+        "notes": {
+          "it": {
+            "text": "piònfon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5071,8 +5447,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "piòni",
+        "notes": {
+          "it": {
+            "text": "piòni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5121,8 +5501,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pionkenàyma",
+        "notes": {
+          "it": {
+            "text": "pionkenàyma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5171,8 +5555,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pionkenàyman",
+        "notes": {
+          "it": {
+            "text": "pionkenàyman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5319,8 +5707,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "piònna",
+        "notes": {
+          "it": {
+            "text": "piònna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5369,8 +5761,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "piònne, del sogg",
+        "notes": {
+          "it": {
+            "text": "piònne, del sogg",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5419,8 +5815,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pionsèver, da pion (sé stesso) sevais (dire)",
+        "notes": {
+          "it": {
+            "text": "pionsèver, da pion (sé stesso) sevais (dire)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5469,8 +5869,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetais cheri shar i piontùda - avere qualcosa sulla coscienza - to have sth on one's conscience",
+        "notes": {
+          "it": {
+            "text": "shetais cheri shar i piontùda - avere qualcosa sulla coscienza - to have sth on one's conscience",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5519,8 +5923,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vu tovi nefer, sadì piontùder - va tutto bene, resta cosciente - it's okay, stay awake",
+        "notes": {
+          "it": {
+            "text": "vu tovi nefer, sadì piontùder - va tutto bene, resta cosciente - it's okay, stay awake",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5569,8 +5977,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pipàis\n vucha pipemàr - frutta candita - candied fruit",
+        "notes": {
+          "it": {
+            "text": "pipàis\n vucha pipemàr - frutta candita - candied fruit",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5619,8 +6031,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rufaune yà i piplon teme keman su - lasciamo l'arredamento così com'è - let's just leave the furniture the way it is",
+        "notes": {
+          "it": {
+            "text": "rufaune yà i piplon teme keman su - lasciamo l'arredamento così com'è - let's just leave the furniture the way it is",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5669,8 +6085,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "piplonàis",
+        "notes": {
+          "it": {
+            "text": "piplonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5768,8 +6188,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pìplonfan",
+        "notes": {
+          "it": {
+            "text": "pìplonfan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5818,8 +6242,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i kaiva unima - il succo del discorso - the essence of the speech\n tomàton piri - succo di pomodoro - tomato juice\n voche piri - succo di frutta - fruit juice",
+        "notes": {
+          "it": {
+            "text": "i kaiva unima - il succo del discorso - the essence of the speech\n tomàton piri - succo di pomodoro - tomato juice\n voche piri - succo di frutta - fruit juice",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5868,8 +6296,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pìrian\n (munizioni)",
+        "notes": {
+          "it": {
+            "text": "pìrian\n (munizioni)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5924,8 +6356,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pirikàma",
+        "notes": {
+          "it": {
+            "text": "pirikàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5974,8 +6410,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sais an vaute taber - essere una buona forchetta - to be a big eater",
+        "notes": {
+          "it": {
+            "text": "sais an vaute taber - essere una buona forchetta - to be a big eater",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6079,8 +6519,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pìrvone\n pirvone shestìvia - pubblicazione periodica - periodical",
+        "notes": {
+          "it": {
+            "text": "pìrvone\n pirvone shestìvia - pubblicazione periodica - periodical",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6129,8 +6573,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pisanàis",
+        "notes": {
+          "it": {
+            "text": "pisanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6277,8 +6725,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pitagàis",
+        "notes": {
+          "it": {
+            "text": "pitagàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6327,8 +6779,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pìtagan\n scuola",
+        "notes": {
+          "it": {
+            "text": "pìtagan\n scuola",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6377,8 +6833,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pìtagon\n banca\n an blan pitagon - un assegno in bianco - a blank cheque\n pelvaute pitagon - assegno a vuoto - dud cheque (bad check)",
+        "notes": {
+          "it": {
+            "text": "pìtagon\n banca\n an blan pitagon - un assegno in bianco - a blank cheque\n pelvaute pitagon - assegno a vuoto - dud cheque (bad check)",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6433,8 +6893,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pìtia",
+        "notes": {
+          "it": {
+            "text": "pìtia",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6483,8 +6947,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pìtirion",
+        "notes": {
+          "it": {
+            "text": "pìtirion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6686,8 +7154,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pìttamin\n pol",
+        "notes": {
+          "it": {
+            "text": "pìttamin\n pol",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6736,8 +7208,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pittaminàis\n pol",
+        "notes": {
+          "it": {
+            "text": "pittaminàis\n pol",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6786,8 +7262,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an duara plafe a diafan - è un disco rotondo e trasparente - it's a clear, round disc",
+        "notes": {
+          "it": {
+            "text": "as an duara plafe a diafan - è un disco rotondo e trasparente - it's a clear, round disc",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6836,8 +7316,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "plafumàis",
+        "notes": {
+          "it": {
+            "text": "plafumàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6886,8 +7370,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "plàfumer",
+        "notes": {
+          "it": {
+            "text": "plàfumer",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6936,8 +7424,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "plàfumon",
+        "notes": {
+          "it": {
+            "text": "plàfumon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6986,8 +7478,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an plaka ellen i duna - una manifestazione contro il governo - a demonstration against the government\n vite plaka - manifestazione sportiva - sporting event",
+        "notes": {
+          "it": {
+            "text": "an plaka ellen i duna - una manifestazione contro il governo - a demonstration against the government\n vite plaka - manifestazione sportiva - sporting event",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7036,8 +7532,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "plakàis",
+        "notes": {
+          "it": {
+            "text": "plakàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7086,8 +7586,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shestivie plakon - manifesto pubblicitario - advertising poster",
+        "notes": {
+          "it": {
+            "text": "shestivie plakon - manifesto pubblicitario - advertising poster",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7136,8 +7640,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "plàkonfan",
+        "notes": {
+          "it": {
+            "text": "plàkonfan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7186,8 +7694,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "plannàis",
+        "notes": {
+          "it": {
+            "text": "plannàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7291,8 +7803,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "plànneven",
+        "notes": {
+          "it": {
+            "text": "plànneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -7445,8 +7961,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": " ji pain pon i kimèna u doyanunpor plata - tipo di carattere per il testo ad ampiezza variabile - font for text with variable width",
+        "notes": {
+          "it": {
+            "text": "ji pain pon i kimèna u doyanunpor plata - tipo di carattere per il testo ad ampiezza variabile - font for text with variable width",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7593,8 +8113,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "plàtena\n kione platena - escursione termica - temperature variation",
+        "notes": {
+          "it": {
+            "text": "plàtena\n kione platena - escursione termica - temperature variation",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7643,8 +8167,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hu sàr duan archais an plati tahàni po tena duzion - su tali questioni è stato facile raggiungere un ampio consenso - it was easy to reach a broad consensus on these issues",
+        "notes": {
+          "it": {
+            "text": "hu sàr duan archais an plati tahàni po tena duzion - su tali questioni è stato facile raggiungere un ampio consenso - it was easy to reach a broad consensus on these issues",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7693,8 +8221,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "platon chervian - mal di schiena - backache",
+        "notes": {
+          "it": {
+            "text": "platon chervian - mal di schiena - backache",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7743,8 +8275,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "plàtonchur",
+        "notes": {
+          "it": {
+            "text": "plàtonchur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7793,8 +8329,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "plàtoni",
+        "notes": {
+          "it": {
+            "text": "plàtoni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7898,8 +8438,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vatarais i Sodi Channi plavaisur - attraversare la Manica a nuoto - to swimn (across) the Channel",
+        "notes": {
+          "it": {
+            "text": "vatarais i Sodi Channi plavaisur - attraversare la Manica a nuoto - to swimn (across) the Channel",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8003,8 +8547,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "plavàis",
+        "notes": {
+          "it": {
+            "text": "plavàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8053,8 +8601,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "plave shindan - gara di nuoto - swimming competition\n plave vataronais an tel - traversare un fiume a nuoto - to swim accross a river",
+        "notes": {
+          "it": {
+            "text": "plave shindan - gara di nuoto - swimming competition\n plave vataronais an tel - traversare un fiume a nuoto - to swim accross a river",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8152,8 +8704,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fasòn plaza - spese di spedizione - postal (mail) charges",
+        "notes": {
+          "it": {
+            "text": "fasòn plaza - spese di spedizione - postal (mail) charges",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8202,8 +8758,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "plazàis\n plazun pu saikoneven kon gur - costerà al massimo dieci euro - it’ll cost ten euros at most",
+        "notes": {
+          "it": {
+            "text": "plazàis\n plazun pu saikoneven kon gur - costerà al massimo dieci euro - it’ll cost ten euros at most",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8298,8 +8858,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "plazakàma\n an plazakama sallodan - un albergo costoso - an expensive hotel",
+        "notes": {
+          "it": {
+            "text": "plazakàma\n an plazakama sallodan - un albergo costoso - an expensive hotel",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8348,8 +8912,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "plazakàme",
+        "notes": {
+          "it": {
+            "text": "plazakàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -8398,8 +8966,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "po plaze nedan - al prezzo di costo - at cost",
+        "notes": {
+          "it": {
+            "text": "po plaze nedan - al prezzo di costo - at cost",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8448,8 +9020,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en makuàr ten pain un pleka - non permetterò questo genere di condotta - I will not permit this type of conduct",
+        "notes": {
+          "it": {
+            "text": "en makuàr ten pain un pleka - non permetterò questo genere di condotta - I will not permit this type of conduct",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8498,8 +9074,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sanpen plekun videy an teme kanshan anka - sembrano sempre condurre una vita così interessante - they always seem to lead such interesting lives",
+        "notes": {
+          "it": {
+            "text": "sanpen plekun videy an teme kanshan anka - sembrano sempre condurre una vita così interessante - they always seem to lead such interesting lives",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8548,8 +9128,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i vinti sevin i vashanfarkos pleki - il secondo era il conducente del treno - the second was the conductor of the train",
+        "notes": {
+          "it": {
+            "text": "i vinti sevin i vashanfarkos pleki - il secondo era il conducente del treno - the second was the conductor of the train",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8598,8 +9182,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i plekon as nuva guìfan - la conduzione è ancora normale - conduction is still normal",
+        "notes": {
+          "it": {
+            "text": "i plekon as nuva guìfan - la conduzione è ancora normale - conduction is still normal",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8648,8 +9236,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i kenne foni jegon un i fonpian as an melvaute melin plekor - la leggera struttura a carbonio del carbone è un cattivo conduttore di calore - coal's lightweight carbon structure is a poor conductor of heat",
+        "notes": {
+          "it": {
+            "text": "i kenne foni jegon un i fonpian as an melvaute melin plekor - la leggera struttura a carbonio del carbone è un cattivo conduttore di calore - coal's lightweight carbon structure is a poor conductor of heat",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8698,8 +9290,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "plèje gùrion",
+        "notes": {
+          "it": {
+            "text": "plèje gùrion",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8754,8 +9350,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "plèji",
+        "notes": {
+          "it": {
+            "text": "plèji",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8804,8 +9404,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "plèyan",
+        "notes": {
+          "it": {
+            "text": "plèyan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8854,8 +9458,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "plèyanur",
+        "notes": {
+          "it": {
+            "text": "plèyanur",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8910,8 +9518,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pleyanùma",
+        "notes": {
+          "it": {
+            "text": "pleyanùma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8960,8 +9572,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pleyanùma",
+        "notes": {
+          "it": {
+            "text": "pleyanùma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9010,8 +9626,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pleyanùme",
+        "notes": {
+          "it": {
+            "text": "pleyanùme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9060,8 +9680,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pleyànni",
+        "notes": {
+          "it": {
+            "text": "pleyànni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9159,8 +9783,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "plimonfàis",
+        "notes": {
+          "it": {
+            "text": "plimonfàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9209,8 +9837,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "plimonvàis",
+        "notes": {
+          "it": {
+            "text": "plimonvàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9265,8 +9897,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ushil plocha - pannelli solari - solar panels",
+        "notes": {
+          "it": {
+            "text": "ushil plocha - pannelli solari - solar panels",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9315,8 +9951,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome maschile",
+        "notes": {
+          "it": {
+            "text": "nome maschile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -9365,8 +10005,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome femminile",
+        "notes": {
+          "it": {
+            "text": "nome femminile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -9415,8 +10059,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "plonùdur",
+        "notes": {
+          "it": {
+            "text": "plonùdur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9465,8 +10113,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ploksèna",
+        "notes": {
+          "it": {
+            "text": "ploksèna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9515,8 +10167,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ploksèni",
+        "notes": {
+          "it": {
+            "text": "ploksèni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9565,8 +10221,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "plotin duara - compact disc - compact disc",
+        "notes": {
+          "it": {
+            "text": "plotin duara - compact disc - compact disc",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9615,8 +10275,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "plufàis",
+        "notes": {
+          "it": {
+            "text": "plufàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9720,8 +10384,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "plujàis\n karon plujatan - vuoto a perdere - no deposit",
+        "notes": {
+          "it": {
+            "text": "plujàis\n karon plujatan - vuoto a perdere - no deposit",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9776,8 +10444,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kenne keman an pluma - leggera come una piuma - light as a feather",
+        "notes": {
+          "it": {
+            "text": "kenne keman an pluma - leggera come una piuma - light as a feather",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9826,8 +10498,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "po san - da me - by myself\n po venche - da giovane - when I was young\n so tizefì, suà falay po kemas - ascoltami, ti parlo da amico - listen to me, I'm speaking as a friend",
+        "notes": {
+          "it": {
+            "text": "po san - da me - by myself\n po venche - da giovane - when I was young\n so tizefì, suà falay po kemas - ascoltami, ti parlo da amico - listen to me, I'm speaking as a friend",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9912,8 +10588,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tove pamion veru kuan pion klenar sey po supun i banion - ogni genitore pensa che suo figlio sia sopra la media - every parent thinks their child is above average",
+        "notes": {
+          "it": {
+            "text": "tove pamion veru kuan pion klenar sey po supun i banion - ogni genitore pensa che suo figlio sia sopra la media - every parent thinks their child is above average",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -9962,8 +10642,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pochekàis",
+        "notes": {
+          "it": {
+            "text": "pochekàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10058,8 +10742,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pochekàis\n pochekais chere - essere in attesa di qc - to be waiting for sth\n pochekaisur an vessi vicha - in attesa di una vostra risposta - awaiting your reply\n pochekì an aksi - aspetta un attimo - wait a minute\n pocheku i suanti klan - è in attesa del terzo figlio - she is expecting her third baby",
+        "notes": {
+          "it": {
+            "text": "pochekàis\n pochekais chere - essere in attesa di qc - to be waiting for sth\n pochekaisur an vessi vicha - in attesa di una vostra risposta - awaiting your reply\n pochekì an aksi - aspetta un attimo - wait a minute\n pocheku i suanti klan - è in attesa del terzo figlio - she is expecting her third baby",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10164,8 +10852,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aspetto",
+        "notes": {
+          "it": {
+            "text": "aspetto",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10214,8 +10906,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pochekàrion",
+        "notes": {
+          "it": {
+            "text": "pochekàrion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10264,8 +10960,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pochèkeven",
+        "notes": {
+          "it": {
+            "text": "pochèkeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -10314,8 +11014,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pochèka\n i pochèka tuzukus nageven - l’attesa durò a lungo - it was a long wait\n maranaune val pochèka un vessan duone tayon - restiamo in attesa di Vostre ulteriori notizie - we look forward to hearing (further) from you\n pochèka jamubian - lista d’attesa - waiting list\n tain an nage pochèka - dopo una lunga attesa - after a long wait",
+        "notes": {
+          "it": {
+            "text": "pochèka\n i pochèka tuzukus nageven - l’attesa durò a lungo - it was a long wait\n maranaune val pochèka un vessan duone tayon - restiamo in attesa di Vostre ulteriori notizie - we look forward to hearing (further) from you\n pochèka jamubian - lista d’attesa - waiting list\n tain an nage pochèka - dopo una lunga attesa - after a long wait",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10364,8 +11068,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shente pochi - aspetto fisico - appearance\n shetais an sulon_chunte pochi - avere una bella_brutta cera - to look well_ill",
+        "notes": {
+          "it": {
+            "text": "shente pochi - aspetto fisico - appearance\n shetais an sulon_chunte pochi - avere una bella_brutta cera - to look well_ill",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10414,8 +11122,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pochuvàis",
+        "notes": {
+          "it": {
+            "text": "pochuvàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10464,8 +11176,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pòchuvan",
+        "notes": {
+          "it": {
+            "text": "pòchuvan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"

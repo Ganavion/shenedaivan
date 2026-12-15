@@ -32,8 +32,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an dian shuna nane pu tion intimais - un muso bianco non potrebbe entrarci mai - a white face would never get in there",
+        "notes": {
+          "it": {
+            "text": "an dian shuna nane pu tion intimais - un muso bianco non potrebbe entrarci mai - a white face would never get in there",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -88,8 +92,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "intìme kippon - biglietto d'entrata - (entrance) ticket",
+        "notes": {
+          "it": {
+            "text": "intìme kippon - biglietto d'entrata - (entrance) ticket",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -144,8 +152,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "esan san duà shay vauti, inuitan ruva - anch'io ti voglio bene, fratello Eskimo - I love you, too, Eskimo brother",
+        "notes": {
+          "it": {
+            "text": "esan san duà shay vauti, inuitan ruva - anch'io ti voglio bene, fratello Eskimo - I love you, too, Eskimo brother",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -201,8 +213,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pon pani vidu, i inuitan fushain shetu semma jano favinà - a quanto pare, l'incantesimo inuit ha alcuni effetti collaterali - so, apparently, the inuit spell has some side effects",
+        "notes": {
+          "it": {
+            "text": "pon pani vidu, i inuitan fushain shetu semma jano favinà - a quanto pare, l'incantesimo inuit ha alcuni effetti collaterali - so, apparently, the inuit spell has some side effects",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -264,8 +280,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hiùs gevàr it invèna u fion sinetian - deve aver dato il reperto al suo complice - she must have passed the artifact off to her co cospirator",
+        "notes": {
+          "it": {
+            "text": "hiùs gevàr it invèna u fion sinetian - deve aver dato il reperto al suo complice - she must have passed the artifact off to her co cospirator",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -320,8 +340,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as uran invenais an shene dishi lon fatan - è importante reperire un nuovo modo per farlo - it is important that we find a new way of doing it",
+        "notes": {
+          "it": {
+            "text": "as uran invenais an shene dishi lon fatan - è importante reperire un nuovo modo per farlo - it is important that we find a new way of doing it",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -376,8 +400,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "invenùnpor\n man chere venu un san, en say invenunpor - se qualcuno chiede di me, non sono reperibile - if anyone asks of me, I'm not available",
+        "notes": {
+          "it": {
+            "text": "invenùnpor\n man chere venu un san, en say invenunpor - se qualcuno chiede di me, non sono reperibile - if anyone asks of me, I'm not available",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -432,8 +460,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "invenùnpora",
+        "notes": {
+          "it": {
+            "text": "invenùnpora",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -488,8 +520,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hay kipàr seta pon an istikàra - sono diventata donna per un sortilegio - I have become a woman because of a curse",
+        "notes": {
+          "it": {
+            "text": "hay kipàr seta pon an istikàra - sono diventata donna per un sortilegio - I have become a woman because of a curse",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -544,8 +580,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ìtale",
+        "notes": {
+          "it": {
+            "text": "ìtale",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -594,8 +634,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ìtale pèsko",
+        "notes": {
+          "it": {
+            "text": "ìtale pèsko",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -650,8 +694,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "lingua",
+        "notes": {
+          "it": {
+            "text": "lingua",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -706,8 +754,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "itàleven\n rontuèna, su fara fatan matur, italeven - signori, è ora di far festa, italianamente - gentlemen, it's party time, Italian style",
+        "notes": {
+          "it": {
+            "text": "itàleven\n rontuèna, su fara fatan matur, italeven - signori, è ora di far festa, italianamente - gentlemen, it's party time, Italian style",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -762,8 +814,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fi as eksuvàr shar it itali morìna - egli è in armi sul territorio italico - he's on Italian soil under arms",
+        "notes": {
+          "it": {
+            "text": "fi as eksuvàr shar it itali morìna - egli è in armi sul territorio italico - he's on Italian soil under arms",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -819,8 +875,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "naman, gemaune ya an sulon Italian tal - allora, troviamo un bel nome italiano - so, let's find a nice Italian name",
+        "notes": {
+          "it": {
+            "text": "naman, gemaune ya an sulon Italian tal - allora, troviamo un bel nome italiano - so, let's find a nice Italian name",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -876,8 +936,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sunpunna as i italiani - magari è l'italianità - maybe it's just the Italian thing",
+        "notes": {
+          "it": {
+            "text": "sunpunna as i italiani - magari è l'italianità - maybe it's just the Italian thing",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -932,8 +996,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ker i iukan un - sotto il giogo di - under the yoke of",
+        "notes": {
+          "it": {
+            "text": "ker i iukan un - sotto il giogo di - under the yoke of",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -988,8 +1056,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suffisso che in dica il luogo\n chesivion - giaciglio - bed\n fangivion - carcere - jail\n fenkuanivion - manicomio - lunatic asylum\n lodivion - ghiacciaio - glacier\n sherivion - postazione - location\n silivion - fortezza - fortress\n tanachivion - consiglio - council\n vanjatansherivion - playstation - playstation",
+        "notes": {
+          "it": {
+            "text": "suffisso che in dica il luogo\n chesivion - giaciglio - bed\n fangivion - carcere - jail\n fenkuanivion - manicomio - lunatic asylum\n lodivion - ghiacciaio - glacier\n sherivion - postazione - location\n silivion - fortezza - fortress\n tanachivion - consiglio - council\n vanjatansherivion - playstation - playstation",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1038,8 +1110,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i nekon, sa nekon, va nekon - il gatto, il gatto (m), la gatta - the cat, tomcat, puss",
+        "notes": {
+          "it": {
+            "text": "i nekon, sa nekon, va nekon - il gatto, il gatto (m), la gatta - the cat, tomcat, puss",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "art"
@@ -1088,8 +1164,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "it anka - la vita - life",
+        "notes": {
+          "it": {
+            "text": "it anka - la vita - life",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "art"
@@ -1144,8 +1224,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ichigon fajivian - gelato alla fragola - strawberry ice cream",
+        "notes": {
+          "it": {
+            "text": "ichigon fajivian - gelato alla fragola - strawberry ice cream",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -1194,8 +1278,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suffisso che indica un luogo\n cherìn - in qualche luogo - somewhere\n enìn - in nessun luogo - nowhere\n kuìn - dove - where\n penìn - in codesto luogo - in this place\n tenìn - qui - here\n tovìn - in ogni luogo - everywhere\n venìn - là - there",
+        "notes": {
+          "it": {
+            "text": "suffisso che indica un luogo\n cherìn - in qualche luogo - somewhere\n enìn - in nessun luogo - nowhere\n kuìn - dove - where\n penìn - in codesto luogo - in this place\n tenìn - qui - here\n tovìn - in ogni luogo - everywhere\n venìn - là - there",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1250,8 +1338,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "it ishan sevu kuan bulanun su - il dottore dice che sta peggiorando - the Doctor says her life signs are deteriorating",
+        "notes": {
+          "it": {
+            "text": "it ishan sevu kuan bulanun su - il dottore dice che sta peggiorando - the Doctor says her life signs are deteriorating",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1326,8 +1418,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "derifarkos ishan - medico di bordo - ship's doctor\n vil ishan - medico di famiglia - family doctor",
+        "notes": {
+          "it": {
+            "text": "derifarkos ishan - medico di bordo - ship's doctor\n vil ishan - medico di famiglia - family doctor",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1382,8 +1478,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ja on tanoshu gi eve kemasà - probabilmente si starà divertendo con i suoi amici - she’s probably having a great time with her friends",
+        "notes": {
+          "it": {
+            "text": "ja on tanoshu gi eve kemasà - probabilmente si starà divertendo con i suoi amici - she’s probably having a great time with her friends",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1432,8 +1532,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an kamion jamma - una partita a carte - a game of cards",
+        "notes": {
+          "it": {
+            "text": "an kamion jamma - una partita a carte - a game of cards",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1498,8 +1602,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hay fàr suan fara un jabàkon - ho fatto tre ore di straordinario - I did three hours' overtime",
+        "notes": {
+          "it": {
+            "text": "hay fàr suan fara un jabàkon - ho fatto tre ore di straordinario - I did three hours' overtime",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1560,8 +1668,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jàya",
+        "notes": {
+          "it": {
+            "text": "jàya",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1616,8 +1728,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "da jaya (carità) kama (pieno di)",
+        "notes": {
+          "it": {
+            "text": "da jaya (carità) kama (pieno di)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1666,8 +1782,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jàila",
+        "notes": {
+          "it": {
+            "text": "jàila",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1716,8 +1836,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jàile\n en sì teme jaile! - non essere così crudele! - don't be so cruel!",
+        "notes": {
+          "it": {
+            "text": "jàile\n en sì teme jaile! - non essere così crudele! - don't be so cruel!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1766,8 +1890,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jàileven",
+        "notes": {
+          "it": {
+            "text": "jàileven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1822,8 +1950,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "permesso",
+        "notes": {
+          "it": {
+            "text": "permesso",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1888,8 +2020,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jàksalon, vencha jaksalon - ostello della gioventù - youth hostel",
+        "notes": {
+          "it": {
+            "text": "jàksalon, vencha jaksalon - ostello della gioventù - youth hostel",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1944,8 +2080,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as sanpen i pion jalla - è sempre la stessa canzone - it's always the same old story",
+        "notes": {
+          "it": {
+            "text": "as sanpen i pion jalla - è sempre la stessa canzone - it's always the same old story",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1994,8 +2134,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ten jallàda as un vineston okon suaneston fol, at en hu vegàr - questa cantata è di 200 o 300 pagine, e non è ancora finita - this cantata is 200 or 300 pages, and I haven't finished yet",
+        "notes": {
+          "it": {
+            "text": "ten jallàda as un vineston okon suaneston fol, at en hu vegàr - questa cantata è di 200 o 300 pagine, e non è ancora finita - this cantata is 200 or 300 pages, and I haven't finished yet",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2044,8 +2188,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jallàis",
+        "notes": {
+          "it": {
+            "text": "jallàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2094,8 +2242,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fais i jaller - fare il cantante - to be a singer",
+        "notes": {
+          "it": {
+            "text": "fais i jaller - fare il cantante - to be a singer",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2144,8 +2296,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jàllerian\n an jallerian a tianver tuan ",
+        "notes": {
+          "it": {
+            "text": "jàllerian\n an jallerian a tianver tuan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2194,8 +2350,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jalletàis",
+        "notes": {
+          "it": {
+            "text": "jalletàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2244,8 +2404,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tizun shay ven jalli, enkotì san - voglio udire quel canto, slegatemi - I want to hear that song, untie me",
+        "notes": {
+          "it": {
+            "text": "tizun shay ven jalli, enkotì san - voglio udire quel canto, slegatemi - I want to hear that song, untie me",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2294,8 +2458,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jàllikon",
+        "notes": {
+          "it": {
+            "text": "jàllikon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2393,8 +2561,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jami manna - centro sociale - community centre",
+        "notes": {
+          "it": {
+            "text": "jami manna - centro sociale - community centre",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2492,8 +2664,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jamadàis",
+        "notes": {
+          "it": {
+            "text": "jamadàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2542,8 +2718,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jamadesàis, jamadesais i miron - distogliere lo sguardo - look away",
+        "notes": {
+          "it": {
+            "text": "jamadesàis, jamadesais i miron - distogliere lo sguardo - look away",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2592,8 +2772,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "che ha",
+        "notes": {
+          "it": {
+            "text": "che ha",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2642,8 +2826,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "che è stato",
+        "notes": {
+          "it": {
+            "text": "che è stato",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2692,8 +2880,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jamàis\n su fara jamatan e arin - è ora di levare le tende - it’s time to hit the trail (pack up and go)",
+        "notes": {
+          "it": {
+            "text": "jamàis\n su fara jamatan e arin - è ora di levare le tende - it’s time to hit the trail (pack up and go)",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2807,8 +2999,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jamanàis",
+        "notes": {
+          "it": {
+            "text": "jamanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2857,8 +3053,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jamànta",
+        "notes": {
+          "it": {
+            "text": "jamànta",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2907,8 +3107,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jamantàis",
+        "notes": {
+          "it": {
+            "text": "jamantàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2957,8 +3161,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jamànte",
+        "notes": {
+          "it": {
+            "text": "jamànte",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3007,8 +3215,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jamànti",
+        "notes": {
+          "it": {
+            "text": "jamànti",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3057,8 +3269,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jamàyma",
+        "notes": {
+          "it": {
+            "text": "jamàyma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3107,8 +3323,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jamàyman",
+        "notes": {
+          "it": {
+            "text": "jamàyman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3206,8 +3426,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jambi grifatan - materiali da copertura - roofing (materials)",
+        "notes": {
+          "it": {
+            "text": "jambi grifatan - materiali da copertura - roofing (materials)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3256,8 +3480,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anti jambo - materia prima - raw material",
+        "notes": {
+          "it": {
+            "text": "anti jambo - materia prima - raw material",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3363,8 +3591,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jameventàis",
+        "notes": {
+          "it": {
+            "text": "jameventàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3413,8 +3645,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jamevènter\n fuone jameventer - immigrato clandestino - illegal immigrant",
+        "notes": {
+          "it": {
+            "text": "jamevènter\n fuone jameventer - immigrato clandestino - illegal immigrant",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3463,8 +3699,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jamevèntion",
+        "notes": {
+          "it": {
+            "text": "jamevèntion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3562,8 +3802,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jaminàis",
+        "notes": {
+          "it": {
+            "text": "jaminàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3710,8 +3954,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jamubàis",
+        "notes": {
+          "it": {
+            "text": "jamubàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3760,8 +4008,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jàmubian\n frenta jamubian - lista di nozze - wedding list\n kare jamubian - lista nera - blacklist\n pochèka jamubian - lista d’attesa - waiting list\n tabaton jamubian - lista delle vivande - menu\n vibore jamubian - lista elettorale - electoral roll_register",
+        "notes": {
+          "it": {
+            "text": "jàmubian\n frenta jamubian - lista di nozze - wedding list\n kare jamubian - lista nera - blacklist\n pochèka jamubian - lista d’attesa - waiting list\n tabaton jamubian - lista delle vivande - menu\n vibore jamubian - lista elettorale - electoral roll_register",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3810,8 +4062,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jàmubion",
+        "notes": {
+          "it": {
+            "text": "jàmubion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3860,8 +4116,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jamuzàis",
+        "notes": {
+          "it": {
+            "text": "jamuzàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3910,8 +4170,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jàmuzan",
+        "notes": {
+          "it": {
+            "text": "jàmuzan",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3966,8 +4230,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jàmuzi",
+        "notes": {
+          "it": {
+            "text": "jàmuzi",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4016,8 +4284,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jàmuzon",
+        "notes": {
+          "it": {
+            "text": "jàmuzon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4066,8 +4338,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fuankùne gurion jan (FGJ) - numero di conto bancario internazionale (IBAN) - international bank account (IBAN)",
+        "notes": {
+          "it": {
+            "text": "fuankùne gurion jan (FGJ) - numero di conto bancario internazionale (IBAN) - international bank account (IBAN)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4116,8 +4392,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fukson jana - capo di abbigliamento - article of clothing",
+        "notes": {
+          "it": {
+            "text": "fukson jana - capo di abbigliamento - article of clothing",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4166,8 +4446,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "su jandan ertauan - è semplice da capire - it’s easy to understand",
+        "notes": {
+          "it": {
+            "text": "su jandan ertauan - è semplice da capire - it’s easy to understand",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4222,8 +4506,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vinte san, teyanun saune an uran jandàna - a mio avviso, stiamo proponendo una semplificazione importante - in my opinion, what are we proposing is an important simplification",
+        "notes": {
+          "it": {
+            "text": "vinte san, teyanun saune an uran jandàna - a mio avviso, stiamo proponendo una semplificazione importante - in my opinion, what are we proposing is an important simplification",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4272,8 +4560,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jandanais",
+        "notes": {
+          "it": {
+            "text": "jandanais",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4322,8 +4614,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i liansi as tomo jandàne - l'esercizio è molto semplice - the exercise is very simple",
+        "notes": {
+          "it": {
+            "text": "i liansi as tomo jandàne - l'esercizio è molto semplice - the exercise is very simple",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4372,8 +4668,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jàndanil",
+        "notes": {
+          "it": {
+            "text": "jàndanil",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -4422,8 +4722,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "lon faune ya gi i saikon punpor jandàni - facciamolo con la massima semplicità possibile - let us make it as simple as possible",
+        "notes": {
+          "it": {
+            "text": "lon faune ya gi i saikon punpor jandàni - facciamolo con la massima semplicità possibile - let us make it as simple as possible",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4472,8 +4776,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en su mel tuan jandin shar e kezon - non è più molto saldo sulle gambe - he’s not very steady on his feet any more",
+        "notes": {
+          "it": {
+            "text": "en su mel tuan jandin shar e kezon - non è più molto saldo sulle gambe - he’s not very steady on his feet any more",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4522,8 +4830,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jàndina",
+        "notes": {
+          "it": {
+            "text": "jàndina",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4572,8 +4884,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jandìneven",
+        "notes": {
+          "it": {
+            "text": "jandìneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -4622,8 +4938,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jane bannon - mediano laterale - halfback\n jane prava - rimessa laterale - throw-in",
+        "notes": {
+          "it": {
+            "text": "jane bannon - mediano laterale - halfback\n jane prava - rimessa laterale - throw-in",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4672,8 +4992,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jane tobi geri - calcio laterale in volo - jumping sidekick",
+        "notes": {
+          "it": {
+            "text": "jane tobi geri - calcio laterale in volo - jumping sidekick",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4771,8 +5095,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "boxe",
+        "notes": {
+          "it": {
+            "text": "boxe",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4870,8 +5198,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ben hay senàr janeshùne dune hu suà chare vatàr - l'ho visto di profilo mentre mi passava vicino - I saw him in profile as he went by me",
+        "notes": {
+          "it": {
+            "text": "ben hay senàr janeshùne dune hu suà chare vatàr - l'ho visto di profilo mentre mi passava vicino - I saw him in profile as he went by me",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4920,8 +5252,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anne say i hanguan un i tiron stin ankevin - io sono il custode dell'edificio dove viveva - I am the caretaker in his building",
+        "notes": {
+          "it": {
+            "text": "anne say i hanguan un i tiron stin ankevin - io sono il custode dell'edificio dove viveva - I am the caretaker in his building",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4970,8 +5306,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "janguanàis",
+        "notes": {
+          "it": {
+            "text": "janguanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5020,8 +5360,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jànguani",
+        "notes": {
+          "it": {
+            "text": "jànguani",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5174,8 +5518,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jankàis",
+        "notes": {
+          "it": {
+            "text": "jankàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5279,8 +5627,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jankanàis",
+        "notes": {
+          "it": {
+            "text": "jankanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5427,8 +5779,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jano favinà - effetti collaterali - side effects",
+        "notes": {
+          "it": {
+            "text": "jano favinà - effetti collaterali - side effects",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5587,8 +5943,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "janpianàis",
+        "notes": {
+          "it": {
+            "text": "janpianàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5637,8 +5997,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "janpiàne benkarion - studio fotografico - photographer's studio",
+        "notes": {
+          "it": {
+            "text": "janpiàne benkarion - studio fotografico - photographer's studio",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5687,8 +6051,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hay dekàr zujinatan i janpiàner - sono riuscito a rintracciare il fotografo",
+        "notes": {
+          "it": {
+            "text": "hay dekàr zujinatan i janpiàner - sono riuscito a rintracciare il fotografo",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5835,8 +6203,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tongun shèan i shene janpin bancher - vorrei annunciare il nuovo detentore del trofeo - I'd like to announce the new owner of the trophy",
+        "notes": {
+          "it": {
+            "text": "tongun shèan i shene janpin bancher - vorrei annunciare il nuovo detentore del trofeo - I'd like to announce the new owner of the trophy",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5983,8 +6355,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "banteven beruyemàr janta - latte parzialmente scremato - semi-skimmed milk\n suko janta - latte in polvere - dried milk\n suppe janta - latte acido - sour milk\n tovene janta - latte intero - full cream milk",
+        "notes": {
+          "it": {
+            "text": "banteven beruyemàr janta - latte parzialmente scremato - semi-skimmed milk\n suko janta - latte in polvere - dried milk\n suppe janta - latte acido - sour milk\n tovene janta - latte intero - full cream milk",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6033,8 +6409,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jàntafan",
+        "notes": {
+          "it": {
+            "text": "jàntafan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6083,8 +6463,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jantàis",
+        "notes": {
+          "it": {
+            "text": "jantàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6133,8 +6517,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jante mannor - centrale del latte - central dairy",
+        "notes": {
+          "it": {
+            "text": "jante mannor - centrale del latte - central dairy",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6183,8 +6571,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jantesàton, da janta (latte) saton (zucchero)",
+        "notes": {
+          "it": {
+            "text": "jantesàton, da janta (latte) saton (zucchero)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6233,8 +6625,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jàntion",
+        "notes": {
+          "it": {
+            "text": "jàntion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6338,8 +6734,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jantonàis",
+        "notes": {
+          "it": {
+            "text": "jantonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6388,8 +6788,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jàntoner",
+        "notes": {
+          "it": {
+            "text": "jàntoner",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6438,8 +6842,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jara derifarkos - nave di linea - liner\n jara shupper - stampante di linea - line printer\n zujais an jara - tracciare una linea - to draw a line",
+        "notes": {
+          "it": {
+            "text": "jara derifarkos - nave di linea - liner\n jara shupper - stampante di linea - line printer\n zujais an jara - tracciare una linea - to draw a line",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6499,8 +6907,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jaràis",
+        "notes": {
+          "it": {
+            "text": "jaràis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6659,8 +7071,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jare derifarkos - nave di linea - liner",
+        "notes": {
+          "it": {
+            "text": "jare derifarkos - nave di linea - liner",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6709,8 +7125,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i kimèna hiùs jaremàr u dare keli tevel - il testo sarà allineato al bordo sinistro della cella - the text will be aligned at the left border of the cell",
+        "notes": {
+          "it": {
+            "text": "i kimèna hiùs jaremàr u dare keli tevel - il testo sarà allineato al bordo sinistro della cella - the text will be aligned at the left border of the cell",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6760,8 +7180,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jaretèson",
+        "notes": {
+          "it": {
+            "text": "jaretèson",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -6811,8 +7235,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dozan en as sanpen teme jari - perché non è sempre così lineare - because it's not always quite so straightforward",
+        "notes": {
+          "it": {
+            "text": "dozan en as sanpen teme jari - perché non è sempre così lineare - because it's not always quite so straightforward",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6861,8 +7289,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jàrion",
+        "notes": {
+          "it": {
+            "text": "jàrion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6911,8 +7343,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as olan an forese jaron un e peristazi - è solo uno strano allineaqmento delle circostanze - it's just a strange alignment of circumstances",
+        "notes": {
+          "it": {
+            "text": "as olan an forese jaron un e peristazi - è solo uno strano allineaqmento delle circostanze - it's just a strange alignment of circumstances",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6961,8 +7397,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jashàis\n jashàr rodina - parto pilotato - induced labour",
+        "notes": {
+          "it": {
+            "text": "jashàis\n jashàr rodina - parto pilotato - induced labour",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7011,8 +7451,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pionfe jashi - pilota automatico - automatic pilot",
+        "notes": {
+          "it": {
+            "text": "pionfe jashi - pilota automatico - automatic pilot",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7061,8 +7505,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an daine jaskin - è una grande grotta - it is a big cave",
+        "notes": {
+          "it": {
+            "text": "as an daine jaskin - è una grande grotta - it is a big cave",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7111,8 +7559,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jàuka",
+        "notes": {
+          "it": {
+            "text": "jàuka",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7161,8 +7613,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jaukàis",
+        "notes": {
+          "it": {
+            "text": "jaukàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7211,8 +7667,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jàuke",
+        "notes": {
+          "it": {
+            "text": "jàuke",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7261,8 +7721,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jàvara",
+        "notes": {
+          "it": {
+            "text": "jàvara",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7311,8 +7775,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "javaràis",
+        "notes": {
+          "it": {
+            "text": "javaràis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7361,8 +7829,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jàvare",
+        "notes": {
+          "it": {
+            "text": "jàvare",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7411,8 +7883,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jàvari",
+        "notes": {
+          "it": {
+            "text": "jàvari",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7461,8 +7937,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "javelin vanchi - lancio del giavellotto - the javelin",
+        "notes": {
+          "it": {
+            "text": "javelin vanchi - lancio del giavellotto - the javelin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7511,8 +7991,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jazànka",
+        "notes": {
+          "it": {
+            "text": "jazànka",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7567,8 +8051,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jazànki\n jazanki personeshin - personalità giuridica - legal status",
+        "notes": {
+          "it": {
+            "text": "jazànki\n jazanki personeshin - personalità giuridica - legal status",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7617,8 +8105,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jazi va jaller - cantante di jazz - vocal jazz girl",
+        "notes": {
+          "it": {
+            "text": "jazi va jaller - cantante di jazz - vocal jazz girl",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7667,8 +8159,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "je senatan - arrivederci - goodbye",
+        "notes": {
+          "it": {
+            "text": "je senatan - arrivederci - goodbye",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7723,8 +8219,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jèdushan",
+        "notes": {
+          "it": {
+            "text": "jèdushan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7773,8 +8273,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vì chapatan saman jedùshi - vai a prendermi il gladio - go and get my dagger",
+        "notes": {
+          "it": {
+            "text": "vì chapatan saman jedùshi - vai a prendermi il gladio - go and get my dagger",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7823,8 +8327,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jègesa",
+        "notes": {
+          "it": {
+            "text": "jègesa",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7873,8 +8381,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jègesafiòn",
+        "notes": {
+          "it": {
+            "text": "jègesafiòn",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7923,8 +8435,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jègesàis",
+        "notes": {
+          "it": {
+            "text": "jègesàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7973,8 +8489,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ven as i jegon un i vauke glaz - quella è la struttura dell'occhio umano - that's the structure of the human eye",
+        "notes": {
+          "it": {
+            "text": "ven as i jegon un i vauke glaz - quella è la struttura dell'occhio umano - that's the structure of the human eye",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8023,8 +8543,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jegonàis",
+        "notes": {
+          "it": {
+            "text": "jegonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8122,8 +8646,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chovais e jeyànpan - tirare le tende - to draw the curtains\n chuffin jeyànpan - tende per doccia - shower curtain",
+        "notes": {
+          "it": {
+            "text": "chovais e jeyànpan - tirare le tende - to draw the curtains\n chuffin jeyànpan - tende per doccia - shower curtain",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8172,8 +8700,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jelàis",
+        "notes": {
+          "it": {
+            "text": "jelàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8228,8 +8760,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jelènta",
+        "notes": {
+          "it": {
+            "text": "jelènta",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8284,8 +8820,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jelentàis",
+        "notes": {
+          "it": {
+            "text": "jelentàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8370,8 +8910,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jelènte",
+        "notes": {
+          "it": {
+            "text": "jelènte",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8420,8 +8964,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jelènti",
+        "notes": {
+          "it": {
+            "text": "jelènti",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8470,8 +9018,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jèlentil",
+        "notes": {
+          "it": {
+            "text": "jèlentil",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -8679,8 +9231,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jemadàis",
+        "notes": {
+          "it": {
+            "text": "jemadàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8735,8 +9291,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jemàis",
+        "notes": {
+          "it": {
+            "text": "jemàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8904,8 +9464,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jendàis",
+        "notes": {
+          "it": {
+            "text": "jendàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8954,8 +9518,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "akseven en fun pay an mel meje jendan - al momento non posso fare una diagnosi più specifica - can't give you a more specific diagnosis at the moment",
+        "notes": {
+          "it": {
+            "text": "akseven en fun pay an mel meje jendan - al momento non posso fare una diagnosi più specifica - can't give you a more specific diagnosis at the moment",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9004,8 +9572,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jendanàis",
+        "notes": {
+          "it": {
+            "text": "jendanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9054,8 +9626,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jèndane\n hay fàr an jendane kensa un tovan sane programma - ho fatto un controllo diagnostico di tutti i miei prgrammi - I have conducted a diagnostic check of all my programs",
+        "notes": {
+          "it": {
+            "text": "jèndane\n hay fàr an jendane kensa un tovan sane programma - ho fatto un controllo diagnostico di tutti i miei prgrammi - I have conducted a diagnostic check of all my programs",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9104,8 +9680,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jèndaval",
+        "notes": {
+          "it": {
+            "text": "jèndaval",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -9154,8 +9734,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "say val an jende gos - sono in un bel guaio - I’m in a real mess",
+        "notes": {
+          "it": {
+            "text": "say val an jende gos - sono in un bel guaio - I’m in a real mess",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9250,8 +9834,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jendekàma",
+        "notes": {
+          "it": {
+            "text": "jendekàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9300,8 +9888,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jendekàmi",
+        "notes": {
+          "it": {
+            "text": "jendekàmi",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9356,8 +9948,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jèndeven",
+        "notes": {
+          "it": {
+            "text": "jèndeven",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9438,8 +10034,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jèndeven",
+        "notes": {
+          "it": {
+            "text": "jèndeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -9488,8 +10088,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jèndeven",
+        "notes": {
+          "it": {
+            "text": "jèndeven",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9544,8 +10148,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jendimàis",
+        "notes": {
+          "it": {
+            "text": "jendimàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9594,8 +10202,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jèndiman",
+        "notes": {
+          "it": {
+            "text": "jèndiman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9693,8 +10305,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jendimùnpor",
+        "notes": {
+          "it": {
+            "text": "jendimùnpor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9792,8 +10408,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jendonàyma\n gi jendonayma - con realismo - realistically",
+        "notes": {
+          "it": {
+            "text": "jendonàyma\n gi jendonayma - con realismo - realistically",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9842,8 +10462,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jendonàyman",
+        "notes": {
+          "it": {
+            "text": "jendonàyman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9892,8 +10516,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jendonàis",
+        "notes": {
+          "it": {
+            "text": "jendonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9942,8 +10570,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jèndone",
+        "notes": {
+          "it": {
+            "text": "jèndone",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9992,8 +10624,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jèndonil\n i tesuàn chaksemus al an jendonil fashàr fari - il regista ha preso spunto da un fatto realmente accaduto - the director took his inspiration from a real life story",
+        "notes": {
+          "it": {
+            "text": "jèndonil\n i tesuàn chaksemus al an jendonil fashàr fari - il regista ha preso spunto da un fatto realmente accaduto - the director took his inspiration from a real life story",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10042,8 +10678,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jèndonur",
+        "notes": {
+          "it": {
+            "text": "jèndonur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10092,8 +10732,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jenfàis\n an jungan bion jenfatan tovan - un anello per domarli tutti - one ring to rule them all",
+        "notes": {
+          "it": {
+            "text": "jenfàis\n an jungan bion jenfatan tovan - un anello per domarli tutti - one ring to rule them all",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10142,8 +10786,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "palùza jenfer - domatore di cavalli - horsebreaker\n temur jenfer - domatore di leoni - lion tamer",
+        "notes": {
+          "it": {
+            "text": "palùza jenfer - domatore di cavalli - horsebreaker\n temur jenfer - domatore di leoni - lion tamer",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10192,8 +10840,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "al italian jenga - di fabbricazione italiana - made in Italy, Italian made",
+        "notes": {
+          "it": {
+            "text": "al italian jenga - di fabbricazione italiana - made in Italy, Italian made",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10242,8 +10894,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jengàis",
+        "notes": {
+          "it": {
+            "text": "jengàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10292,8 +10948,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jenge karèya - difetto di fabbricazione - manufacturing defect",
+        "notes": {
+          "it": {
+            "text": "jenge karèya - difetto di fabbricazione - manufacturing defect",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10342,8 +11002,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "taliban jenger un konborà - fabbricatore talebano di bombe - Taliban bomb-maker",
+        "notes": {
+          "it": {
+            "text": "taliban jenger un konborà - fabbricatore talebano di bombe - Taliban bomb-maker",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10392,8 +11056,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jengìvion\n brikon jengivion - fabbrica di mattoni - brickyard\n kurùma jengivion - fabbrica di automobili - car factory",
+        "notes": {
+          "it": {
+            "text": "jengìvion\n brikon jengivion - fabbrica di mattoni - brickyard\n kurùma jengivion - fabbrica di automobili - car factory",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10442,8 +11110,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jense vaishàn - camicia di seta - silk shirt",
+        "notes": {
+          "it": {
+            "text": "jense vaishàn - camicia di seta - silk shirt",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"

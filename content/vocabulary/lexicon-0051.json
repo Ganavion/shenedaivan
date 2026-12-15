@@ -26,8 +26,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anne say sa ishan, vaution! - io sono il dottore, salve! - I'm the doctor, hello!",
+        "notes": {
+          "it": {
+            "text": "anne say sa ishan, vaution! - io sono il dottore, salve! - I'm the doctor, hello!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "esc"
@@ -76,8 +80,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vautivàis\n hu vautivàr an benker kaban - ha benficiato di una borsa di studio - she's awarded a scholarship",
+        "notes": {
+          "it": {
+            "text": "vautivàis\n hu vautivàr an benker kaban - ha benficiato di una borsa di studio - she's awarded a scholarship",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -126,8 +134,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàutiver",
+        "notes": {
+          "it": {
+            "text": "vàutiver",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -176,8 +188,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàuton",
+        "notes": {
+          "it": {
+            "text": "vàuton",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -226,8 +242,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetay e vautor pon an ",
+        "notes": {
+          "it": {
+            "text": "shetay e vautor pon an",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -282,8 +302,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hay rufàr an vaya po kanga - ho lasciato una busta all'accoglienza - I left an envelope at the front desk",
+        "notes": {
+          "it": {
+            "text": "hay rufàr an vaya po kanga - ho lasciato una busta all'accoglienza - I left an envelope at the front desk",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -338,8 +362,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chen vayan - lupetto - wolf cub\n sa vayan - lupo - wolf\n va vayan - lupa - she-wolf",
+        "notes": {
+          "it": {
+            "text": "chen vayan - lupetto - wolf cub\n sa vayan - lupo - wolf\n va vayan - lupa - she-wolf",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -404,8 +432,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vayanvàza\n vidu an vayanvaza - sembra l'ululato di un lupo - it sounds like a wolf howling",
+        "notes": {
+          "it": {
+            "text": "vayanvàza\n vidu an vayanvaza - sembra l'ululato di un lupo - it sounds like a wolf howling",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -454,8 +486,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vaune ya vayanvazatan u i ski - andiamo a ululare alla Luna - let's go take a howl at the Moon",
+        "notes": {
+          "it": {
+            "text": "vaune ya vayanvazatan u i ski - andiamo a ululare alla Luna - let's go take a howl at the Moon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -504,8 +540,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vayàma\n i vayama en hu manimàr, enème - il femminismo non è morto, in nessun modo - feminism is not dead, by no means",
+        "notes": {
+          "it": {
+            "text": "vayàma\n i vayama en hu manimàr, enème - il femminismo non è morto, in nessun modo - feminism is not dead, by no means",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -554,8 +594,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàyàman",
+        "notes": {
+          "it": {
+            "text": "vàyàman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -604,8 +648,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàye",
+        "notes": {
+          "it": {
+            "text": "vàye",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -660,8 +708,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kodomon vaza - voce bianca - treble (voice)",
+        "notes": {
+          "it": {
+            "text": "kodomon vaza - voce bianca - treble (voice)",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -732,8 +784,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vazàis",
+        "notes": {
+          "it": {
+            "text": "vazàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -782,8 +838,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "on hu vazanàr ellen i vonni - si è appellato contro la sentenza - he appealed against the sentence",
+        "notes": {
+          "it": {
+            "text": "on hu vazanàr ellen i vonni - si è appellato contro la sentenza - he appealed against the sentence",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -832,8 +892,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kuyanun shèan fatan an vazani - vorrei approfittare per fare un appello - I'd like to use this opportunity to make an appeal",
+        "notes": {
+          "it": {
+            "text": "kuyanun shèan fatan an vazani - vorrei approfittare per fare un appello - I'd like to use this opportunity to make an appeal",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -882,8 +946,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vazashàis",
+        "notes": {
+          "it": {
+            "text": "vazashàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -932,8 +1000,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàzashon",
+        "notes": {
+          "it": {
+            "text": "vàzashon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -988,8 +1060,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "le vocali in shenedaivan sono (a,e,i,o,u,y); di queste (i,u,y) possono fungere da semiconsonanti (bangìa) o da vocali pure deboli; (a,e,o) sono vocali pure forti.",
+        "notes": {
+          "it": {
+            "text": "le vocali in shenedaivan sono (a,e,i,o,u,y); di queste (i,u,y) possono fungere da semiconsonanti (bangìa) o da vocali pure deboli; (a,e,o) sono vocali pure forti.",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1038,8 +1114,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "usato anche come semplice indicatore di sesso femminile plurale, senza significato di articolo",
+        "notes": {
+          "it": {
+            "text": "usato anche come semplice indicatore di sesso femminile plurale, senza significato di articolo",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "art"
@@ -1088,8 +1168,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "neshan ve tena so taskòr - nemmeno queste mi aiuteranno - these won't help me either",
+        "notes": {
+          "it": {
+            "text": "neshan ve tena so taskòr - nemmeno queste mi aiuteranno - these won't help me either",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "pro"
@@ -1138,8 +1222,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hu tovi i kanari on on pravatan - ha tutte le carte per rimettersi - he has everything he needs to get better",
+        "notes": {
+          "it": {
+            "text": "hu tovi i kanari on on pravatan - ha tutte le carte per rimettersi - he has everything he needs to get better",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1188,8 +1276,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en tudeva kuan din essevon teme some gi i vèa - non sapevo che ce n'erano così tanti con la lettera v - I never knew there were so many Vs",
+        "notes": {
+          "it": {
+            "text": "en tudeva kuan din essevon teme some gi i vèa - non sapevo che ce n'erano così tanti con la lettera v - I never knew there were so many Vs",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1238,8 +1330,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vecha fan - negozio di candele - candle shop",
+        "notes": {
+          "it": {
+            "text": "vecha fan - negozio di candele - candle shop",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1294,8 +1390,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "takàn_kise veda - parata alta_bassa - high_low block",
+        "notes": {
+          "it": {
+            "text": "takàn_kise veda - parata alta_bassa - high_low block",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1361,8 +1461,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vedàis",
+        "notes": {
+          "it": {
+            "text": "vedàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1411,8 +1515,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vèdena",
+        "notes": {
+          "it": {
+            "text": "vèdena",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1461,8 +1569,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vedenais\n vereva patan do vedenais al i jenda - credevo di poterti proteggere dalla verità - thought I could protect you from the truth",
+        "notes": {
+          "it": {
+            "text": "vedenais\n vereva patan do vedenais al i jenda - credevo di poterti proteggere dalla verità - thought I could protect you from the truth",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1511,8 +1623,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vèdene",
+        "notes": {
+          "it": {
+            "text": "vèdene",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1561,8 +1677,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vèdener",
+        "notes": {
+          "it": {
+            "text": "vèdener",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1611,8 +1731,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vèdion",
+        "notes": {
+          "it": {
+            "text": "vèdion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1667,8 +1791,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vedionkàma\n an vedionkama bonsìdi a paris - un marito e padre premuroso - a devoted husband and father",
+        "notes": {
+          "it": {
+            "text": "vedionkàma\n an vedionkama bonsìdi a paris - un marito e padre premuroso - a devoted husband and father",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1723,8 +1851,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vedionkàme",
+        "notes": {
+          "it": {
+            "text": "vedionkàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -1773,8 +1905,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vehen as i vauka kuan hay sevàr - quello è l’uomo che ho visto - that one is the man I saw",
+        "notes": {
+          "it": {
+            "text": "vehen as i vauka kuan hay sevàr - quello è l’uomo che ho visto - that one is the man I saw",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "pro"
@@ -1823,8 +1959,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hean vàr gi dan pan kipse vega - sarei venuto con te in capo al mondo - I Will be with you till the end of the world",
+        "notes": {
+          "it": {
+            "text": "hean vàr gi dan pan kipse vega - sarei venuto con te in capo al mondo - I Will be with you till the end of the world",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1904,8 +2044,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vegàis\n vegaune fona saikoneven - al massimo finiamo sabato - we’ll finish on Saturday at the outside",
+        "notes": {
+          "it": {
+            "text": "vegàis\n vegaune fona saikoneven - al massimo finiamo sabato - we’ll finish on Saturday at the outside",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2001,8 +2145,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vegàis\n vegì! - smettila! - stop it!",
+        "notes": {
+          "it": {
+            "text": "vegàis\n vegì! - smettila! - stop it!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2051,8 +2199,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chendòri vegan - strumento musicale - instrument",
+        "notes": {
+          "it": {
+            "text": "chendòri vegan - strumento musicale - instrument",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2107,8 +2259,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "veganàis",
+        "notes": {
+          "it": {
+            "text": "veganàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2157,8 +2313,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fazan vegàne akaman un cheri - fare uso strumentale di qc - to make (instrumental) use of sth",
+        "notes": {
+          "it": {
+            "text": "fazan vegàne akaman un cheri - fare uso strumentale di qc - to make (instrumental) use of sth",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2207,8 +2367,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vèganil\n i bimon guìzon pu veganil zigemais - la regolazione del fascio può essere eseguita strumentalmente - the beam adjustement may be performed instrumentally",
+        "notes": {
+          "it": {
+            "text": "vèganil\n i bimon guìzon pu veganil zigemais - la regolazione del fascio può essere eseguita strumentalmente - the beam adjustement may be performed instrumentally",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -2263,8 +2427,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ten vegàni su skapatan po tove plaza - questa strumentalizzazione è da evitare ad ogni costo - this exploitation must be avoided at all costs",
+        "notes": {
+          "it": {
+            "text": "ten vegàni su skapatan po tove plaza - questa strumentalizzazione è da evitare ad ogni costo - this exploitation must be avoided at all costs",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2313,8 +2481,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "manimèr kor un i for vega - morirai prima della fine del mese - you'll be dead before the end of the month",
+        "notes": {
+          "it": {
+            "text": "manimèr kor un i for vega - morirai prima della fine del mese - you'll be dead before the end of the month",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2363,8 +2535,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fion sujon vegefus ven monda - il suo licenziamento pose fine al caso - his dismissal ended that case",
+        "notes": {
+          "it": {
+            "text": "fion sujon vegefus ven monda - il suo licenziamento pose fine al caso - his dismissal ended that case",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2419,8 +2595,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vègeven",
+        "notes": {
+          "it": {
+            "text": "vègeven",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2475,8 +2655,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i dafan hu sheguràr u vegi mon - l'esperimento è giunto alla fase finale - it is time for our experiment to move into a final phase",
+        "notes": {
+          "it": {
+            "text": "i dafan hu sheguràr u vegi mon - l'esperimento è giunto alla fase finale - it is time for our experiment to move into a final phase",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2525,8 +2709,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aneshenna shetaune i vegin un pakachan tuzi lunedì abbiamo la finale di basket - on Monday we have a basketball final match",
+        "notes": {
+          "it": {
+            "text": "aneshenna shetaune i vegin un pakachan tuzi lunedì abbiamo la finale di basket - on Monday we have a basketball final match",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2581,8 +2769,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "e sabasha shetey i sujàbe vegùza - le comunicazioni hanno finalità di informazione - the purpose of notices is to provide information",
+        "notes": {
+          "it": {
+            "text": "e sabasha shetey i sujàbe vegùza - le comunicazioni hanno finalità di informazione - the purpose of notices is to provide information",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2637,8 +2829,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "veguzàis",
+        "notes": {
+          "it": {
+            "text": "veguzàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2687,8 +2883,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kuane i vehhàli as an vanka - quando l'aquila è una statua - when the eagle is a statue",
+        "notes": {
+          "it": {
+            "text": "kuane i vehhàli as an vanka - quando l'aquila è una statua - when the eagle is a statue",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2743,8 +2943,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kuane rufay i vehhàlion, ashirì - quando lascio l'aquilone, corri - when I let the kite go, you run",
+        "notes": {
+          "it": {
+            "text": "kuane rufay i vehhàlion, ashirì - quando lascio l'aquilone, corri - when I let the kite go, you run",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2793,8 +2997,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ten kapion sun pùn ven mate - questo tizio potrebbe essere quello giusto - listen, I think this guy could be the real thing",
+        "notes": {
+          "it": {
+            "text": "ten kapion sun pùn ven mate - questo tizio potrebbe essere quello giusto - listen, I think this guy could be the real thing",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2855,8 +3063,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vèifon",
+        "notes": {
+          "it": {
+            "text": "vèifon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2905,8 +3117,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "veishàis",
+        "notes": {
+          "it": {
+            "text": "veishàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2967,8 +3183,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vèishan",
+        "notes": {
+          "it": {
+            "text": "vèishan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3017,8 +3237,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Spartacus sus an veja a kereske tuga - Spartacus fu un successo della critica e commerciale - Spartacus was a critical and commercial success",
+        "notes": {
+          "it": {
+            "text": "Spartacus sus an veja a kereske tuga - Spartacus fu un successo della critica e commerciale - Spartacus was a critical and commercial success",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3067,8 +3291,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en shay kuan shetu an ali vejatan - non voglio che abbia un motivo per criticare - I don't want to give her any cause to criticise",
+        "notes": {
+          "it": {
+            "text": "en shay kuan shetu an ali vejatan - non voglio che abbia un motivo per criticare - I don't want to give her any cause to criticise",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3117,8 +3345,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "na dozan sanpen say teme vejan - ecco perché sono sempre così critico - that's why I'm always so critical",
+        "notes": {
+          "it": {
+            "text": "na dozan sanpen say teme vejan - ecco perché sono sempre così critico - that's why I'm always so critical",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3167,8 +3399,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vejànpor",
+        "notes": {
+          "it": {
+            "text": "vejànpor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3217,8 +3453,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vejànpora",
+        "notes": {
+          "it": {
+            "text": "vejànpora",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3267,8 +3507,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "na dozan sanpen say teme veje - ecco perché sono sempre così critico - that's why I'm always so critical",
+        "notes": {
+          "it": {
+            "text": "na dozan sanpen say teme veje - ecco perché sono sempre così critico - that's why I'm always so critical",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3323,8 +3567,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vèjeven",
+        "notes": {
+          "it": {
+            "text": "vèjeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -3373,8 +3621,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "apasmàre veji - crisi epilettica - epileptic fit\n failon veji - crisi di pianto - fit of tears\n gente veji - crisi energetica - energy crisis\n i perevion veji - la crisi degli alloggi - the housing crisis\n shinke veji - crisi di nervi - fit of hysterics, attack of nerves",
+        "notes": {
+          "it": {
+            "text": "apasmàre veji - crisi epilettica - epileptic fit\n failon veji - crisi di pianto - fit of tears\n gente veji - crisi energetica - energy crisis\n i perevion veji - la crisi degli alloggi - the housing crisis\n shinke veji - crisi di nervi - fit of hysterics, attack of nerves",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3429,8 +3681,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an sargan vejin - una sciarpa gialla - a yellow scarf",
+        "notes": {
+          "it": {
+            "text": "an sargan vejin - una sciarpa gialla - a yellow scarf",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3479,8 +3735,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "say chokàr timerekatan e vejur - sono addestrata a riconoscere le criticità - I was trained to recognize a global hot spot",
+        "notes": {
+          "it": {
+            "text": "say chokàr timerekatan e vejur - sono addestrata a riconoscere le criticità - I was trained to recognize a global hot spot",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3529,8 +3789,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kuane semi che venu u veksa sene velemion? - quando mai si chiede alla teppa la sua opinione? - since when are we expecting the people to think?",
+        "notes": {
+          "it": {
+            "text": "kuane semi che venu u veksa sene velemion? - quando mai si chiede alla teppa la sua opinione? - since when are we expecting the people to think?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3585,8 +3849,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "veksàyma",
+        "notes": {
+          "it": {
+            "text": "veksàyma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3635,8 +3903,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "veksàyman",
+        "notes": {
+          "it": {
+            "text": "veksàyman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3685,8 +3957,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "gefun deva i vekson pon an saigon vuron - dovevo riunire la banda per un ultimo colpo - I needed to get the gang back together for one last heist",
+        "notes": {
+          "it": {
+            "text": "gefun deva i vekson pon an saigon vuron - dovevo riunire la banda per un ultimo colpo - I needed to get the gang back together for one last heist",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3735,8 +4011,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Vel, nome maschile",
+        "notes": {
+          "it": {
+            "text": "Vel, nome maschile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -3791,8 +4071,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "velemàis",
+        "notes": {
+          "it": {
+            "text": "velemàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3841,8 +4125,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "velèmerian",
+        "notes": {
+          "it": {
+            "text": "velèmerian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3891,8 +4179,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "velèmion\n an velemion ellènva - un contrasto di opinioni - a difference of opinion\n saman velemion val - a mio parere - in my opinion",
+        "notes": {
+          "it": {
+            "text": "velèmion\n an velemion ellènva - un contrasto di opinioni - a difference of opinion\n saman velemion val - a mio parere - in my opinion",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3952,8 +4244,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "velemùnpor",
+        "notes": {
+          "it": {
+            "text": "velemùnpor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4002,8 +4298,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "velemùnpora",
+        "notes": {
+          "it": {
+            "text": "velemùnpora",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4052,8 +4352,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Vely, nome femminile",
+        "notes": {
+          "it": {
+            "text": "Vely, nome femminile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -4108,8 +4412,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vèlikan",
+        "notes": {
+          "it": {
+            "text": "vèlikan",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4169,8 +4477,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàl an velikàne mondàn pon fi - sei un gigantesco problema per lui - you are like this gigantic issue for him",
+        "notes": {
+          "it": {
+            "text": "sàl an velikàne mondàn pon fi - sei un gigantesco problema per lui - you are like this gigantic issue for him",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4219,8 +4531,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vellàis\n incollare",
+        "notes": {
+          "it": {
+            "text": "vellàis\n incollare",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4269,8 +4585,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "she velli un kali - attacchi di sicurezza - safety bindings",
+        "notes": {
+          "it": {
+            "text": "she velli un kali - attacchi di sicurezza - safety bindings",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4368,8 +4688,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "velonandàis",
+        "notes": {
+          "it": {
+            "text": "velonandàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4424,8 +4748,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "velofàis\n en velofay mel - non ce la faccio più (a camminare) - I can’t go on\n en velofay mel - non ce la faccio più (a sopportare) - I can’t take it any more\n velofaune? - ce la facciamo? - do you think we’ll make it?\n velofunpay - ce la posso fare",
+        "notes": {
+          "it": {
+            "text": "velofàis\n en velofay mel - non ce la faccio più (a camminare) - I can’t go on\n en velofay mel - non ce la faccio più (a sopportare) - I can’t take it any more\n velofaune? - ce la facciamo? - do you think we’ll make it?\n velofunpay - ce la posso fare",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4490,8 +4818,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "velpùsa",
+        "notes": {
+          "it": {
+            "text": "velpùsa",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4540,8 +4872,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "velpusàis",
+        "notes": {
+          "it": {
+            "text": "velpusàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4590,8 +4926,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "velpùse taburà - scene di devastazione - scenes of devastation",
+        "notes": {
+          "it": {
+            "text": "velpùse taburà - scene di devastazione - scenes of devastation",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4640,8 +4980,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "genur tudaune pane sun pùn velpùser - sappiamo entrambi quanto potrebbe essere devastante - you and I both know how devastating that would be",
+        "notes": {
+          "it": {
+            "text": "genur tudaune pane sun pùn velpùser - sappiamo entrambi quanto potrebbe essere devastante - you and I both know how devastating that would be",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4690,8 +5034,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "velpùserian",
+        "notes": {
+          "it": {
+            "text": "velpùserian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4740,8 +5088,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "a ertàr ven, shetun pèun an ponpura - e capito quello, potremmo avere una possibilità - and understanding that, we might have a chance",
+        "notes": {
+          "it": {
+            "text": "a ertàr ven, shetun pèun an ponpura - e capito quello, potremmo avere una possibilità - and understanding that, we might have a chance",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4861,8 +5213,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fi ledun stumu vena mel suabe - lui adora picchiare quelli più deboli - he loves to beat up people weaker than him",
+        "notes": {
+          "it": {
+            "text": "fi ledun stumu vena mel suabe - lui adora picchiare quelli più deboli - he loves to beat up people weaker than him",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4927,8 +5283,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "guleva tian ten bekan akrìvon venal - passeggiavo lì questa mattina proprio per quel motivo - I walked there this morning for that reason",
+        "notes": {
+          "it": {
+            "text": "guleva tian ten bekan akrìvon venal - passeggiavo lì questa mattina proprio per quel motivo - I walked there this morning for that reason",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "pro"
@@ -4983,8 +5343,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "venàis\n sada venemàr - fermata prenotata - stop requested\n venatan sada - fermata facoltativa - request stop",
+        "notes": {
+          "it": {
+            "text": "venàis\n sada venemàr - fermata prenotata - stop requested\n venatan sada - fermata facoltativa - request stop",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5059,8 +5423,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fumeyanay meventauan duz maltuy venàne - mi vergogno a ricordare cosa dissi allora - I am ashamed to remember what I said then",
+        "notes": {
+          "it": {
+            "text": "fumeyanay meventauan duz maltuy venàne - mi vergogno a ricordare cosa dissi allora - I am ashamed to remember what I said then",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "pro"
@@ -5109,8 +5477,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kuane hu manimàr, venàs vin fonta kora - quando è morta, cioè due anni fa - and that was at the time of her death, which was two years ago",
+        "notes": {
+          "it": {
+            "text": "kuane hu manimàr, venàs vin fonta kora - quando è morta, cioè due anni fa - and that was at the time of her death, which was two years ago",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -5159,8 +5531,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vencha jaksalon - ostello della gioventù - youth hostel",
+        "notes": {
+          "it": {
+            "text": "vencha jaksalon - ostello della gioventù - youth hostel",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5215,8 +5591,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "venchàis\n on venchais - ringiovanirsi - to become_look younger\n venchazan chere - ringiovanire qn - to make sb look younger",
+        "notes": {
+          "it": {
+            "text": "venchàis\n on venchais - ringiovanirsi - to become_look younger\n venchazan chere - ringiovanire qn - to make sb look younger",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5271,8 +5651,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "e venche - i giovani - the young, young people\n po venche - da giovane - when I was young\n su mel venche_tare un san - è più giovane_vecchio di me - he is younger_older than me\n venches_venchis - giovane - young woman_man",
+        "notes": {
+          "it": {
+            "text": "e venche - i giovani - the young, young people\n po venche - da giovane - when I was young\n su mel venche_tare un san - è più giovane_vecchio di me - he is younger_older than me\n venches_venchis - giovane - young woman_man",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5348,8 +5732,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "cho venchel hevin fàr i nivajan - da giovane aveva fatto il muratore - he'd been a mason when he was young",
+        "notes": {
+          "it": {
+            "text": "cho venchel hevin fàr i nivajan - da giovane aveva fatto il muratore - he'd been a mason when he was young",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5398,8 +5786,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vèncherian",
+        "notes": {
+          "it": {
+            "text": "vèncherian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5448,8 +5840,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vèncherian",
+        "notes": {
+          "it": {
+            "text": "vèncherian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5498,8 +5894,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "meventay ven venchi shan men diò shetevies - ricordo l'amore giovanile che avevate l'un l'altro - I remember that youthful love you had for each other",
+        "notes": {
+          "it": {
+            "text": "meventay ven venchi shan men diò shetevies - ricordo l'amore giovanile che avevate l'un l'altro - I remember that youthful love you had for each other",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5548,8 +5948,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vèndeglon\n vendeglon palùzion - carrozza ristorante - dining car",
+        "notes": {
+          "it": {
+            "text": "vèndeglon\n vendeglon palùzion - carrozza ristorante - dining car",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5630,8 +6034,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vendàis",
+        "notes": {
+          "it": {
+            "text": "vendàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5680,8 +6088,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i venda as an sulonpul duz - la nudità è una cosa bellissima - nudity, it's beautiful",
+        "notes": {
+          "it": {
+            "text": "i venda as an sulonpul duz - la nudità è una cosa bellissima - nudity, it's beautiful",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5730,8 +6142,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "evi sevin val an vende guani - era in uno stato di nudità - she was in a state of undress",
+        "notes": {
+          "it": {
+            "text": "evi sevin val an vende guani - era in uno stato di nudità - she was in a state of undress",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5781,8 +6197,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "say vendi, avì kimèan cheri - sono nudo, fammi indossafre qualcosa - I'm naked, let me put something on",
+        "notes": {
+          "it": {
+            "text": "say vendi, avì kimèan cheri - sono nudo, fammi indossafre qualcosa - I'm naked, let me put something on",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5838,8 +6258,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "senì, ten su tadàshil vendùz supun ton bakun daune - vedi, questo è esattamente ciò su cui dobbiamo lavorare - see, this is exactly the kind of thing that we need to work on",
+        "notes": {
+          "it": {
+            "text": "senì, ten su tadàshil vendùz supun ton bakun daune - vedi, questo è esattamente ciò su cui dobbiamo lavorare - see, this is exactly the kind of thing that we need to work on",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5904,8 +6328,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tizì, sumay ten kapion sun pùn vene mate - senti, penso che questo tizio potrebbe essere quello giusto - listen, I think this guy could be the real thing",
+        "notes": {
+          "it": {
+            "text": "tizì, sumay ten kapion sun pùn vene mate - senti, penso che questo tizio potrebbe essere quello giusto - listen, I think this guy could be the real thing",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "pro"
@@ -5954,8 +6382,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Venel, nome maschile",
+        "notes": {
+          "it": {
+            "text": "Venel, nome maschile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -6004,8 +6436,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Vènela, nome femminile",
+        "notes": {
+          "it": {
+            "text": "Vènela, nome femminile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -6054,8 +6490,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sunpu eva meventun shevin venème - forse voleva ricordarla in quel modo - well, maybe he wanted to remember her like that",
+        "notes": {
+          "it": {
+            "text": "sunpu eva meventun shevin venème - forse voleva ricordarla in quel modo - well, maybe he wanted to remember her like that",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6110,8 +6550,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ertun pay kuan veni do singlonun pùn - posso capire che ciò ti possa sconvolgere - I can understand that this might be disconcerting for you",
+        "notes": {
+          "it": {
+            "text": "ertun pay kuan veni do singlonun pùn - posso capire che ciò ti possa sconvolgere - I can understand that this might be disconcerting for you",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "pro"
@@ -6160,8 +6604,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vènia\n estère vania leshi - pura lana vergine - pure new wool",
+        "notes": {
+          "it": {
+            "text": "vènia\n estère vania leshi - pura lana vergine - pure new wool",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6210,8 +6658,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vènian",
+        "notes": {
+          "it": {
+            "text": "vènian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6260,8 +6712,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vènion",
+        "notes": {
+          "it": {
+            "text": "vènion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6316,8 +6772,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sumun say vatan venìn even sevatan cheri - sto pensando di andare là per dirle qualcosa - I'm thinking of going over there and saying something",
+        "notes": {
+          "it": {
+            "text": "sumun say vatan venìn even sevatan cheri - sto pensando di andare là per dirle qualcosa - I'm thinking of going over there and saying something",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -6366,8 +6826,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vènison",
+        "notes": {
+          "it": {
+            "text": "vènison",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6422,8 +6886,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an enkeshinàr lupion, vensu, ven un saman melvaute kemi - un omicidio irrisolto, cioè, quello del mio migliore amico - an unsolved murder, namely that of my best friend",
+        "notes": {
+          "it": {
+            "text": "an enkeshinàr lupion, vensu, ven un saman melvaute kemi - un omicidio irrisolto, cioè, quello del mio migliore amico - an unsolved murder, namely that of my best friend",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -6472,8 +6940,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vènsuan",
+        "notes": {
+          "it": {
+            "text": "vènsuan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "con"
@@ -6528,8 +7000,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ventàis",
+        "notes": {
+          "it": {
+            "text": "ventàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6684,8 +7160,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vèntiusan",
+        "notes": {
+          "it": {
+            "text": "vèntiusan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6734,8 +7214,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vènudian",
+        "notes": {
+          "it": {
+            "text": "vènudian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6784,8 +7268,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vènudianfàn",
+        "notes": {
+          "it": {
+            "text": "vènudianfàn",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6834,8 +7322,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vènulon",
+        "notes": {
+          "it": {
+            "text": "vènulon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6884,8 +7376,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "olan kabun su an teki tuan mel vepe un fi - sta solo affrontando un avversario molto più agile di lui - he's just dealing with an opponent who's much more agile",
+        "notes": {
+          "it": {
+            "text": "olan kabun su an teki tuan mel vepe un fi - sta solo affrontando un avversario molto più agile di lui - he's just dealing with an opponent who's much more agile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6934,8 +7430,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kumitun dì gi vepion a doyanna, dune shubàl gi silon - devi combattere con agilità e varietà, mentre attacchi con forza - you must fight with agility and variations, while attacking with force",
+        "notes": {
+          "it": {
+            "text": "kumitun dì gi vepion a doyanna, dune shubàl gi silon - devi combattere con agilità e varietà, mentre attacchi con forza - you must fight with agility and variations, while attacking with force",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6990,8 +7490,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mo, hay tizàr kuan ron Butler hu sàr vera-val - ora, ho sentito che il signor Butler è stato nel Nord - now, gentlemen, Mr. Butler's been up North, I hear",
+        "notes": {
+          "it": {
+            "text": "mo, hay tizàr kuan ron Butler hu sàr vera-val - ora, ho sentito che il signor Butler è stato nel Nord - now, gentlemen, Mr. Butler's been up North, I hear",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7046,8 +7550,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "veràis",
+        "notes": {
+          "it": {
+            "text": "veràis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7122,8 +7630,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "veràin",
+        "notes": {
+          "it": {
+            "text": "veràin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7172,8 +7684,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "verasìna",
+        "notes": {
+          "it": {
+            "text": "verasìna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7222,8 +7738,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "verasinjàra, da vera (nord) sina (sud) jara (linea)",
+        "notes": {
+          "it": {
+            "text": "verasinjàra, da vera (nord) sina (sud) jara (linea)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7278,8 +7798,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "verdenàis\n hu verdenàr shetauan dora - ha asserito di aver ragione - he maintained he was right",
+        "notes": {
+          "it": {
+            "text": "verdenàis\n hu verdenàr shetauan dora - ha asserito di aver ragione - he maintained he was right",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7328,8 +7852,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetàl cher minshan un daman verdèni? - ha qualche prova della sua asserzione? - do you have any proof of this allegation?",
+        "notes": {
+          "it": {
+            "text": "shetàl cher minshan un daman verdèni? - ha qualche prova della sua asserzione? - do you have any proof of this allegation?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7379,8 +7907,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "avì sane kopia nastuperen keban i vere shaston - fai avanzare le mie truppe verso la catena settentrionale - I want you to advance my troops to the northern ridge",
+        "notes": {
+          "it": {
+            "text": "avì sane kopia nastuperen keban i vere shaston - fai avanzare le mie truppe verso la catena settentrionale - I want you to advance my troops to the northern ridge",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg",
@@ -7430,8 +7962,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "KT bantian",
+        "notes": {
+          "it": {
+            "text": "KT bantian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "alt"
@@ -7481,8 +8017,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hevin sàr val lautishenna, miraisur e veredònian fiori - era stato in vacanza, guardando i fiordi norvegesi - he'd been on his vacation, looking at the Norwegian fjords",
+        "notes": {
+          "it": {
+            "text": "hevin sàr val lautishenna, miraisur e veredònian fiori - era stato in vacanza, guardando i fiordi norvegesi - he'd been on his vacation, looking at the Norwegian fjords",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -7533,8 +8073,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fàr ten pubian verema, rufay i fal u i   - fatta questa avvertenza generale, lascio la parola al Commissario - having given this general warmning, I give the floor to the Commissioner",
+        "notes": {
+          "it": {
+            "text": "fàr ten pubian verema, rufay i fal u i   - fatta questa avvertenza generale, lascio la parola al Commissario - having given this general warmning, I give the floor to the Commissioner",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -7585,8 +8129,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "veremàis",
+        "notes": {
+          "it": {
+            "text": "veremàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7668,8 +8216,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "verendàis",
+        "notes": {
+          "it": {
+            "text": "verendàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7718,8 +8270,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "melvauti kensais i verèndi sotain i derifarkos - meglio controllare il danno dall'esterno della nave - best to check the damage from outside the ship",
+        "notes": {
+          "it": {
+            "text": "melvauti kensais i verèndi sotain i derifarkos - meglio controllare il danno dall'esterno della nave - best to check the damage from outside the ship",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7774,8 +8330,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "verendikàma\n kemur verèndu i senèbi - il fumo è dannoso alla salute - smoking damages your health",
+        "notes": {
+          "it": {
+            "text": "verendikàma\n kemur verèndu i senèbi - il fumo è dannoso alla salute - smoking damages your health",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7830,8 +8390,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "verendikàme",
+        "notes": {
+          "it": {
+            "text": "verendikàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -7886,8 +8450,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "verènna",
+        "notes": {
+          "it": {
+            "text": "verènna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -7942,8 +8510,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ben timeferaune pan i spura stin hu fashenàr i verènsha - lo riportiamo al villaggio dove è avvenuto il massacro - we're taking him back to the village where the massacre took place",
+        "notes": {
+          "it": {
+            "text": "ben timeferaune pan i spura stin hu fashenàr i verènsha - lo riportiamo al villaggio dove è avvenuto il massacro - we're taking him back to the village where the massacre took place",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7998,8 +8570,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "verenshàis",
+        "notes": {
+          "it": {
+            "text": "verenshàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8054,8 +8630,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sey klarakama pon seman verèska - sono famosi per la loro ferocia - they are renowned for their savagery",
+        "notes": {
+          "it": {
+            "text": "sey klarakama pon seman verèska - sono famosi per la loro ferocia - they are renowned for their savagery",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8104,8 +8684,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vereskàis",
+        "notes": {
+          "it": {
+            "text": "vereskàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8154,8 +8738,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "keman an guron vereskàr - come un toro inferocito - like an enraged bull",
+        "notes": {
+          "it": {
+            "text": "keman an guron vereskàr - come un toro inferocito - like an enraged bull",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8204,8 +8792,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tonsùni sùn duz, sun devin maji dain a verèski even fatan ten - qualsiasi cosa fosse, doveva essere piuttosto grande e feroce, per farle questo - whatever it was, it must have been pretty big and vicious to have done that",
+        "notes": {
+          "it": {
+            "text": "tonsùni sùn duz, sun devin maji dain a verèski even fatan ten - qualsiasi cosa fosse, doveva essere piuttosto grande e feroce, per farle questo - whatever it was, it must have been pretty big and vicious to have done that",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8254,8 +8846,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vidàl an veretèpe - mi sembri un pechinese - you look like a Pekinese",
+        "notes": {
+          "it": {
+            "text": "vidàl an veretèpe - mi sembri un pechinese - you look like a Pekinese",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8304,8 +8900,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "veretèpisar",
+        "notes": {
+          "it": {
+            "text": "veretèpisar",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8354,8 +8954,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vèreven",
+        "notes": {
+          "it": {
+            "text": "vèreven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -8404,8 +9008,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an veri a ban dollar - un miliardo e mezzo di dollari - one and a half billion dollars",
+        "notes": {
+          "it": {
+            "text": "an veri a ban dollar - un miliardo e mezzo di dollari - one and a half billion dollars",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8454,8 +9062,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "veri pin - gigabyte - gigabytes",
+        "notes": {
+          "it": {
+            "text": "veri pin - gigabyte - gigabytes",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8504,8 +9116,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mais anje - avere sangue freddo - to stay calm\n vaute verin en klamiansevu - buon sangue non mente - blood will out\n verin_pinkuàna kotan - legame di sangue_parentela - blood_family tie",
+        "notes": {
+          "it": {
+            "text": "mais anje - avere sangue freddo - to stay calm\n vaute verin en klamiansevu - buon sangue non mente - blood will out\n verin_pinkuàna kotan - legame di sangue_parentela - blood_family tie",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8554,8 +9170,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "a man en tabay suà kerevu i verin satonna - e se non mangio mi scende la glicemia - and if I do not eat, the blood sugar drops",
+        "notes": {
+          "it": {
+            "text": "a man en tabay suà kerevu i verin satonna - e se non mangio mi scende la glicemia - and if I do not eat, the blood sugar drops",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8610,8 +9230,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "verinàis",
+        "notes": {
+          "it": {
+            "text": "verinàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8660,8 +9284,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vèrine",
+        "notes": {
+          "it": {
+            "text": "vèrine",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8710,8 +9338,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vèriner",
+        "notes": {
+          "it": {
+            "text": "vèriner",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8766,8 +9398,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "verinkàma",
+        "notes": {
+          "it": {
+            "text": "verinkàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8822,8 +9458,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "verinkàme",
+        "notes": {
+          "it": {
+            "text": "verinkàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -8878,8 +9518,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "verinkàmur",
+        "notes": {
+          "it": {
+            "text": "verinkàmur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8928,8 +9572,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "cheri delener an sile verinol - qualcosa che causi un forte sanguinamento - something that would cause him to bleed a lot",
+        "notes": {
+          "it": {
+            "text": "cheri delener an sile verinol - qualcosa che causi un forte sanguinamento - something that would cause him to bleed a lot",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8978,8 +9626,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an koreser veron - un impegno precedente - a previous engagement\n be veron - senza impegno - without obligation\n benkais gi veron - studiare con impegno - to study hard",
+        "notes": {
+          "it": {
+            "text": "an koreser veron - un impegno precedente - a previous engagement\n be veron - senza impegno - without obligation\n benkais gi veron - studiare con impegno - to study hard",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9040,8 +9692,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "veronàis\n kereshay on veronatan saikoneven - cerco di impegnarmi al massimo - I try to do my best",
+        "notes": {
+          "it": {
+            "text": "veronàis\n kereshay on veronatan saikoneven - cerco di impegnarmi al massimo - I try to do my best",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9101,8 +9757,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "lon vessen fachuàr tuan veròni, gamarà - ve lo renderò molto impegnativo, ragazzi - I'm going to make it very challenging for you guys",
+        "notes": {
+          "it": {
+            "text": "lon vessen fachuàr tuan veròni, gamarà - ve lo renderò molto impegnativo, ragazzi - I'm going to make it very challenging for you guys",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9151,8 +9811,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "verònne",
+        "notes": {
+          "it": {
+            "text": "verònne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9201,8 +9865,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "seje veros - credo politico - political credo",
+        "notes": {
+          "it": {
+            "text": "seje veros - credo politico - political credo",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9251,8 +9919,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "versan! - al fuoco! - fire!",
+        "notes": {
+          "it": {
+            "text": "versan! - al fuoco! - fire!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9307,8 +9979,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "versanàis",
+        "notes": {
+          "it": {
+            "text": "versanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9357,8 +10033,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fanìnjor versanatan - proiettile incendiario - dragon's breath",
+        "notes": {
+          "it": {
+            "text": "fanìnjor versanatan - proiettile incendiario - dragon's breath",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9407,8 +10087,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vèrsane\n talais e versane rendor - chiamare i vigili del fuoco - to call the fire brigade\n versane rendor - vigile del fuoco - fireman, firefighter",
+        "notes": {
+          "it": {
+            "text": "vèrsane\n talais e versane rendor - chiamare i vigili del fuoco - to call the fire brigade\n versane rendor - vigile del fuoco - fireman, firefighter",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9463,8 +10147,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "versankàma",
+        "notes": {
+          "it": {
+            "text": "versankàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9519,8 +10207,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "versankàme",
+        "notes": {
+          "it": {
+            "text": "versankàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9575,8 +10267,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "versanvàis",
+        "notes": {
+          "it": {
+            "text": "versanvàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9625,8 +10321,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vèrsion\n e versane rendor hey jenfàr i version - i vigili del fuoco hanno domato l'incendio - the firemen have got the fire under control",
+        "notes": {
+          "it": {
+            "text": "vèrsion\n e versane rendor hey jenfàr i version - i vigili del fuoco hanno domato l'incendio - the firemen have got the fire under control",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9675,8 +10375,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vèrsutan\n shilive versutan - simpatico briccone - fair knave",
+        "notes": {
+          "it": {
+            "text": "vèrsutan\n shilive versutan - simpatico briccone - fair knave",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9731,8 +10435,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "verùnpor",
+        "notes": {
+          "it": {
+            "text": "verùnpor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9787,8 +10495,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "verùnpora",
+        "notes": {
+          "it": {
+            "text": "verùnpora",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9843,8 +10555,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ves sèl - voi siete - you are\n ves funsèl - voi state facendo - you are doing\n ves sevies - voi eravate - you were\n ves sùis - voi foste - you were\n ves siès - voi sarete - you'll be\n ves sèin - voi sareste - you'd be",
+        "notes": {
+          "it": {
+            "text": "ves sèl - voi siete - you are\n ves funsèl - voi state facendo - you are doing\n ves sevies - voi eravate - you were\n ves sùis - voi foste - you were\n ves siès - voi sarete - you'll be\n ves sèin - voi sareste - you'd be",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9899,8 +10615,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "say vesàba - sono del toro - I am Taurus",
+        "notes": {
+          "it": {
+            "text": "say vesàba - sono del toro - I am Taurus",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9949,8 +10669,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sevin an nusumer pon shan un i vesel - era un ladro per amore del pericolo - he was a burglar for the sake of the danger\n sevin anje bemuta-val un i vesel - era calmo in presenza del pericolo - he was calm in the presence of the danger",
+        "notes": {
+          "it": {
+            "text": "sevin an nusumer pon shan un i vesel - era un ladro per amore del pericolo - he was a burglar for the sake of the danger\n sevin anje bemuta-val un i vesel - era calmo in presenza del pericolo - he was calm in the presence of the danger",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10016,8 +10740,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vèselan",
+        "notes": {
+          "it": {
+            "text": "vèselan",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10072,8 +10800,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "veselkàmi",
+        "notes": {
+          "it": {
+            "text": "veselkàmi",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10122,8 +10854,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "veselkàma",
+        "notes": {
+          "it": {
+            "text": "veselkàma",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10178,8 +10914,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "veselkàme",
+        "notes": {
+          "it": {
+            "text": "veselkàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -10228,8 +10968,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vèshikan\n say veshikan - sono dello scorpione - I am Scorpio",
+        "notes": {
+          "it": {
+            "text": "vèshikan\n say veshikan - sono dello scorpione - I am Scorpio",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10278,8 +11022,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nefer, fè vessème -  va bene, fate a modo vostro - fine, do it your way",
+        "notes": {
+          "it": {
+            "text": "nefer, fè vessème -  va bene, fate a modo vostro - fine, do it your way",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -10328,8 +11076,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vèssen",
+        "notes": {
+          "it": {
+            "text": "vèssen",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10389,8 +11141,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pochekaisur an vessi vicha - in attesa di una vostra risposta - awaiting your reply",
+        "notes": {
+          "it": {
+            "text": "pochekaisur an vessi vicha - in attesa di una vostra risposta - awaiting your reply",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "pro"
@@ -10439,8 +11195,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "maranaune val pochèka un vessan duone tayon - restiamo in attesa di Vostre ulteriori notizie - we look forward to hearing (further) from you",
+        "notes": {
+          "it": {
+            "text": "maranaune val pochèka un vessan duone tayon - restiamo in attesa di Vostre ulteriori notizie - we look forward to hearing (further) from you",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10516,8 +11276,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vestàis\n ten monda-val vestun dàl daman ishan - in questo caso deve informare il medico - in this case, you must inform your doctor",
+        "notes": {
+          "it": {
+            "text": "vestàis\n ten monda-val vestun dàl daman ishan - in questo caso deve informare il medico - in this case, you must inform your doctor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10567,8 +11331,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nuva shetay e jidonna val i veste fur - ho ancora gli algoritmi nel laboratorio informatico - I still have the algorithms in the computer lab",
+        "notes": {
+          "it": {
+            "text": "nuva shetay e jidonna val i veste fur - ho ancora gli algoritmi nel laboratorio informatico - I still have the algorithms in the computer lab",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -10618,8 +11386,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vèstia\n vestian pezi - ufficio informazioni - information desk",
+        "notes": {
+          "it": {
+            "text": "vèstia\n vestian pezi - ufficio informazioni - information desk",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10679,8 +11451,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vèstie",
+        "notes": {
+          "it": {
+            "text": "vèstie",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10735,8 +11511,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vestifàis",
+        "notes": {
+          "it": {
+            "text": "vestifàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10791,8 +11571,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vèstion",
+        "notes": {
+          "it": {
+            "text": "vèstion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10841,8 +11625,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vaune ya, duà kaimonay an vesha - andiamo, ti compro una cravata - come on, I'm going to buy you a tie",
+        "notes": {
+          "it": {
+            "text": "vaune ya, duà kaimonay an vesha - andiamo, ti compro una cravata - come on, I'm going to buy you a tie",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10897,8 +11685,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "veshùnna\n sa veshunna - fidanzato - fiancé\n va veshunna - fidanzata - fiancée",
+        "notes": {
+          "it": {
+            "text": "veshùnna\n sa veshunna - fidanzato - fiancé\n va veshunna - fidanzata - fiancée",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10953,8 +11745,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "veshùnni",
+        "notes": {
+          "it": {
+            "text": "veshùnni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"

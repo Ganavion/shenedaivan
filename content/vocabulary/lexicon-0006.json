@@ -32,8 +32,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chanaikòra, da chan (poco) aika (tempo) kor (prima)",
+        "notes": {
+          "it": {
+            "text": "chanaikòra, da chan (poco) aika (tempo) kor (prima)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -88,8 +92,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chanaikòre",
+        "notes": {
+          "it": {
+            "text": "chanaikòre",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -145,8 +153,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàl ven talemàr i chanbàn - sei quello che chiamano il pellegrino - you're the one they call Wanderer",
+        "notes": {
+          "it": {
+            "text": "sàl ven talemàr i chanbàn - sei quello che chiamano il pellegrino - you're the one they call Wanderer",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -202,8 +214,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tehen fachiùs i chanbàni mel zor - questo renderà il pellegrinaggio più difficile - this will make the pilgrimage most difficult",
+        "notes": {
+          "it": {
+            "text": "tehen fachiùs i chanbàni mel zor - questo renderà il pellegrinaggio più difficile - this will make the pilgrimage most difficult",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -252,8 +268,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tena sey nuresian chanbo - queste sono esche da alto mare - these are deep sea fishing lures",
+        "notes": {
+          "it": {
+            "text": "tena sey nuresian chanbo - queste sono esche da alto mare - these are deep sea fishing lures",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -308,8 +328,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàndian",
+        "notes": {
+          "it": {
+            "text": "chàndian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -358,8 +382,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kiskumo chandonà - fari antinebbia - fog lights_lamps\n zaponovì e chandon - accendi i fari - switch on your headlights",
+        "notes": {
+          "it": {
+            "text": "kiskumo chandonà - fari antinebbia - fog lights_lamps\n zaponovì e chandon - accendi i fari - switch on your headlights",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -414,8 +442,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chandonàis",
+        "notes": {
+          "it": {
+            "text": "chandonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -470,8 +502,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàndoner",
+        "notes": {
+          "it": {
+            "text": "chàndoner",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -532,8 +568,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shudder",
+        "notes": {
+          "it": {
+            "text": "shudder",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -588,8 +628,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hay senàr it allomas chane tra i gar - ho visto al stazione poco fuori al città - I've seen the station right outside of town",
+        "notes": {
+          "it": {
+            "text": "hay senàr it allomas chane tra i gar - ho visto al stazione poco fuori al città - I've seen the station right outside of town",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -660,8 +704,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chanebùnka, da chane (poca) bunka (cultura)",
+        "notes": {
+          "it": {
+            "text": "chanebùnka, da chane (poca) bunka (cultura)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -716,8 +764,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chanebùnkan",
+        "notes": {
+          "it": {
+            "text": "chanebùnkan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -773,8 +825,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàneven",
+        "notes": {
+          "it": {
+            "text": "chàneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -824,8 +880,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "changuzàis",
+        "notes": {
+          "it": {
+            "text": "changuzàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -874,8 +934,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sunpunna hu gemàr cheri val e changuzà - magari ha trovato qualcosa nelle analisi - maybe in her testing she found something",
+        "notes": {
+          "it": {
+            "text": "sunpunna hu gemàr cheri val e changuzà - magari ha trovato qualcosa nelle analisi - maybe in her testing she found something",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -924,8 +988,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "heves sevàr kuan hìan stamatàr daman changùzi - avevi detto che avresti fermato il tuo analista - you said you were going to stop your analyst",
+        "notes": {
+          "it": {
+            "text": "heves sevàr kuan hìan stamatàr daman changùzi - avevi detto che avresti fermato il tuo analista - you said you were going to stop your analyst",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -981,8 +1049,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tan, sumeva kuan sunpu hìan sadàr chani - si, pensavo che forse saresti rimasto un po' - yes, I thought that maybe you'd stay a little",
+        "notes": {
+          "it": {
+            "text": "tan, sumeva kuan sunpu hìan sadàr chani - si, pensavo che forse saresti rimasto un po' - yes, I thought that maybe you'd stay a little",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1058,8 +1130,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vaune sho chani mel tian - andiamo un po' più in là - let's go a little further",
+        "notes": {
+          "it": {
+            "text": "vaune sho chani mel tian - andiamo un po' più in là - let's go a little further",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1120,8 +1196,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chànidon",
+        "notes": {
+          "it": {
+            "text": "chànidon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1170,8 +1250,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shèan an ban channa flama - vorrei una mezza tazza di caffè - I'd like a half a cup of coffee",
+        "notes": {
+          "it": {
+            "text": "shèan an ban channa flama - vorrei una mezza tazza di caffè - I'd like a half a cup of coffee",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1242,8 +1326,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kereshun say i channi - sto cercando di trovare il canale - I'm just trying to get the channel",
+        "notes": {
+          "it": {
+            "text": "kereshun say i channi - sto cercando di trovare il canale - I'm just trying to get the channel",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1314,8 +1402,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tehen vegiùs shar i chanpiàn - questa andrà a finire sull'album - this one's going to be for the album",
+        "notes": {
+          "it": {
+            "text": "tehen vegiùs shar i chanpiàn - questa andrà a finire sull'album - this one's going to be for the album",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1370,8 +1462,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "so hèl fachàr chansan achi - mi avete reso oggetto di scherno - you have made me an object of ridicule",
+        "notes": {
+          "it": {
+            "text": "so hèl fachàr chansan achi - mi avete reso oggetto di scherno - you have made me an object of ridicule",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1426,8 +1522,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chansanàis",
+        "notes": {
+          "it": {
+            "text": "chansanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1482,8 +1582,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bakevin po chantin, en pevin - lavorava alla mensa, non poteva - he worked in the cafeteria, so he couldn't",
+        "notes": {
+          "it": {
+            "text": "bakevin po chantin, en pevin - lavorava alla mensa, non poteva - he worked in the cafeteria, so he couldn't",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1538,8 +1642,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "veray shetauan an melvaute chapa kin - credo di avere una presa migliore qui - I think I've got a better grip here",
+        "notes": {
+          "it": {
+            "text": "veray shetauan an melvaute chapa kin - credo di avere una presa migliore qui - I think I've got a better grip here",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1594,8 +1702,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chapàis",
+        "notes": {
+          "it": {
+            "text": "chapàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1706,8 +1818,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chapenàis",
+        "notes": {
+          "it": {
+            "text": "chapenàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1773,8 +1889,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chapenùnpor, da chapenais (accettare) unpor (-bile)",
+        "notes": {
+          "it": {
+            "text": "chapenùnpor, da chapenais (accettare) unpor (-bile)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1829,8 +1949,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "su vane kuan en tomu i chapi - è chiaro che non prende la pillola - she clearly wasn't on birth control",
+        "notes": {
+          "it": {
+            "text": "su vane kuan en tomu i chapi - è chiaro che non prende la pillola - she clearly wasn't on birth control",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1885,8 +2009,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i vinti kolla su ven un i chara - il secondo principio è quello della vicinanza - the second principle is that of proximity",
+        "notes": {
+          "it": {
+            "text": "i vinti kolla su ven un i chara - il secondo principio è quello della vicinanza - the second principle is that of proximity",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1942,8 +2070,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i kati sevin chare - la vittoria era vicina - victory was near",
+        "notes": {
+          "it": {
+            "text": "i kati sevin chare - la vittoria era vicina - victory was near",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2035,8 +2167,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "charemònte, da chare (vicino) e monte (lontano)",
+        "notes": {
+          "it": {
+            "text": "charemònte, da chare (vicino) e monte (lontano)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -2091,8 +2227,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "charènna",
+        "notes": {
+          "it": {
+            "text": "charènna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2147,8 +2287,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "charesèta, da chare (vicino) e seta (donna)",
+        "notes": {
+          "it": {
+            "text": "charesèta, da chare (vicino) e seta (donna)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2203,8 +2347,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "charesìdi, da chare (vicino) e sidi (uomo)",
+        "notes": {
+          "it": {
+            "text": "charesìdi, da chare (vicino) e sidi (uomo)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2259,8 +2407,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "charevàis, da chare (vicino) vais (andare)",
+        "notes": {
+          "it": {
+            "text": "charevàis, da chare (vicino) vais (andare)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2315,8 +2467,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "charevàuka, da chare (vicino) e vauka (persona)\n charevaukon - vicini - neighbours",
+        "notes": {
+          "it": {
+            "text": "charevàuka, da chare (vicino) e vauka (persona)\n charevaukon - vicini - neighbours",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2371,8 +2527,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàreven",
+        "notes": {
+          "it": {
+            "text": "chàreven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -2427,8 +2587,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chareventàis, da chare (vicino) e ventais (venire)",
+        "notes": {
+          "it": {
+            "text": "chareventàis, da chare (vicino) e ventais (venire)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2483,8 +2647,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàrevion",
+        "notes": {
+          "it": {
+            "text": "chàrevion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2533,8 +2701,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sulon proshatin, no su chari bizon - bel tentativo ma è a prova di fata - nice try, but it's fairy-proof",
+        "notes": {
+          "it": {
+            "text": "sulon proshatin, no su chari bizon - bel tentativo ma è a prova di fata - nice try, but it's fairy-proof",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2589,8 +2761,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàrion",
+        "notes": {
+          "it": {
+            "text": "chàrion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2645,8 +2821,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en mì mane chare i mona - non stare troppo vicino alla porta - don't get too close to the door",
+        "notes": {
+          "it": {
+            "text": "en mì mane chare i mona - non stare troppo vicino alla porta - don't get too close to the door",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -2695,8 +2875,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàue",
+        "notes": {
+          "it": {
+            "text": "chàue",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2751,8 +2935,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàui\n chaui vuron - colpo di vento - gust (of wind)",
+        "notes": {
+          "it": {
+            "text": "chàui\n chaui vuron - colpo di vento - gust (of wind)",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2823,8 +3011,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chauikàma, da chàui (vento) e kama (pieno di)",
+        "notes": {
+          "it": {
+            "text": "chauikàma, da chàui (vento) e kama (pieno di)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2879,8 +3071,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàuka",
+        "notes": {
+          "it": {
+            "text": "chàuka",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2941,8 +3137,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chauichàin, da chàui (vento) e chain (misuratore)",
+        "notes": {
+          "it": {
+            "text": "chauichàin, da chàui (vento) e chain (misuratore)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2997,8 +3197,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàya",
+        "notes": {
+          "it": {
+            "text": "chàya",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3053,8 +3257,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàyan\n i labe chayan - il regio erede - the royal heir",
+        "notes": {
+          "it": {
+            "text": "chàyan\n i labe chayan - il regio erede - the royal heir",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3109,8 +3317,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chayanàis",
+        "notes": {
+          "it": {
+            "text": "chayanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3165,8 +3377,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàyna",
+        "notes": {
+          "it": {
+            "text": "chàyna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3215,8 +3431,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chaza rener - allevatore di ostriche - oyster farmer",
+        "notes": {
+          "it": {
+            "text": "chaza rener - allevatore di ostriche - oyster farmer",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3271,8 +3491,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "impersonale",
+        "notes": {
+          "it": {
+            "text": "impersonale",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3433,8 +3657,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "marziale, artigianato\n chelfe teucha - mostra d'arte - art exhibition",
+        "notes": {
+          "it": {
+            "text": "marziale, artigianato\n chelfe teucha - mostra d'arte - art exhibition",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3489,8 +3717,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "marziale, artigianato",
+        "notes": {
+          "it": {
+            "text": "marziale, artigianato",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3551,8 +3783,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chèlla",
+        "notes": {
+          "it": {
+            "text": "chèlla",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3607,8 +3843,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chelumàis",
+        "notes": {
+          "it": {
+            "text": "chelumàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3663,8 +3903,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tamivor chelùma - flusso di cassa - cash flow",
+        "notes": {
+          "it": {
+            "text": "tamivor chelùma - flusso di cassa - cash flow",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3719,8 +3963,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "di età\n chen gatuman - agnello - lamb\n an chen gatuman keza - una coscia d’agnello - a leg of lamb\n chen guri - topolino - baby mouse\n chen kura - pulcino - chick\n chen palùza - puledro - colt\n chen pùrvuan - tigrotto - tiger cub\n chen temur - leoncino - lion cub\n chen sa vauka - ometto - little man",
+        "notes": {
+          "it": {
+            "text": "di età\n chen gatuman - agnello - lamb\n an chen gatuman keza - una coscia d’agnello - a leg of lamb\n chen guri - topolino - baby mouse\n chen kura - pulcino - chick\n chen palùza - puledro - colt\n chen pùrvuan - tigrotto - tiger cub\n chen temur - leoncino - lion cub\n chen sa vauka - ometto - little man",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3786,8 +4034,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mintiàne keman an chen kura - timido come un pulcino - as shy as a mouse\n nurasàr keman an chen kua - bagnato come un pulcino - soaked to the skin",
+        "notes": {
+          "it": {
+            "text": "mintiàne keman an chen kura - timido come un pulcino - as shy as a mouse\n nurasàr keman an chen kua - bagnato come un pulcino - soaked to the skin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3842,8 +4094,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chenbàn",
+        "notes": {
+          "it": {
+            "text": "chenbàn",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3904,8 +4160,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chenbàne",
+        "notes": {
+          "it": {
+            "text": "chenbàne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3960,8 +4220,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chenbàni",
+        "notes": {
+          "it": {
+            "text": "chenbàni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4016,8 +4280,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chendoràis",
+        "notes": {
+          "it": {
+            "text": "chendoràis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4072,8 +4340,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chendòra",
+        "notes": {
+          "it": {
+            "text": "chendòra",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4144,8 +4416,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chendòre",
+        "notes": {
+          "it": {
+            "text": "chendòre",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4200,8 +4476,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chendòri\n chendòri vegan - strumento musicale - instrument",
+        "notes": {
+          "it": {
+            "text": "chendòri\n chendòri vegan - strumento musicale - instrument",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4250,8 +4530,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anò - do - C\n vinò - re  - D\n suanò - mi - E\n bainò - fa - F\n shonò - sol - G\n fonò - la - A\n chinò - si  - B",
+        "notes": {
+          "it": {
+            "text": "anò - do - C\n vinò - re  - D\n suanò - mi - E\n bainò - fa - F\n shonò - sol - G\n fonò - la - A\n chinò - si  - B",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4300,8 +4584,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chendòri vèganfan",
+        "notes": {
+          "it": {
+            "text": "chendòri vèganfan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4350,8 +4638,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anne seva fuan e chene duonankàr - io ero tra i pochi sopravvissuti - I was one of a handful of survivors",
+        "notes": {
+          "it": {
+            "text": "anne seva fuan e chene duonankàr - io ero tra i pochi sopravvissuti - I was one of a handful of survivors",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4422,8 +4714,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chene-fonivizurà - oligosaccaridi - oligosaccharides",
+        "notes": {
+          "it": {
+            "text": "chene-fonivizurà - oligosaccaridi - oligosaccharides",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4478,8 +4774,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duz kuan fachu san daman mel laibe chenkon - il che mi rende il Suo suddito più leale - that makes me your most loyal subject",
+        "notes": {
+          "it": {
+            "text": "duz kuan fachu san daman mel laibe chenkon - il che mi rende il Suo suddito più leale - that makes me your most loyal subject",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4534,8 +4834,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chènkoni",
+        "notes": {
+          "it": {
+            "text": "chènkoni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4590,8 +4894,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chenkuravàza, da chen kura (pulcino) vaza (voce)",
+        "notes": {
+          "it": {
+            "text": "chenkuravàza, da chen kura (pulcino) vaza (voce)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4646,8 +4954,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chenkuravazàis, da chen kura (pulcino) vaza (voce)",
+        "notes": {
+          "it": {
+            "text": "chenkuravazàis, da chen kura (pulcino) vaza (voce)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4702,8 +5014,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chennàis",
+        "notes": {
+          "it": {
+            "text": "chennàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4752,8 +5068,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chènneven",
+        "notes": {
+          "it": {
+            "text": "chènneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4808,8 +5128,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dianna chenni - catene da neve - snow chains",
+        "notes": {
+          "it": {
+            "text": "dianna chenni - catene da neve - snow chains",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4858,8 +5182,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chensàis",
+        "notes": {
+          "it": {
+            "text": "chensàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4914,8 +5242,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chensàis\n shutine chensan - elogio funebre - funeral oration",
+        "notes": {
+          "it": {
+            "text": "chensàis\n shutine chensan - elogio funebre - funeral oration",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4970,8 +5302,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chèpian",
+        "notes": {
+          "it": {
+            "text": "chèpian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5026,8 +5362,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chepiàne",
+        "notes": {
+          "it": {
+            "text": "chepiàne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5082,8 +5422,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chèpion",
+        "notes": {
+          "it": {
+            "text": "chèpion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5132,8 +5476,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sunpu duà gevun dèan anne cher luvishan - forse dovrei darti io qualche lezione - looks like I should be the one giving the lessons",
+        "notes": {
+          "it": {
+            "text": "sunpu duà gevun dèan anne cher luvishan - forse dovrei darti io qualche lezione - looks like I should be the one giving the lessons",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5209,8 +5557,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an chera cheri - un certo non so che - an undefinable something\n an chera sunna val - in un certo senso - in a way, in a certain sense\n chera monda val - in certi casi - in some_certain cases\n chera ron Killiman - un certo signor Killiman - a (certain) Mr Killiman\n doin an chera fen - fino ad un certo punto - up to a point\n essu an chera Ganavion i ton kereshu dan - c’è un certo Ganavion che ti cerca - someone called Ganavion is looking for you\n tebayanun day an chera duzion - devo sbrigare una certa faccenda - there is a certain matter I must attend to",
+        "notes": {
+          "it": {
+            "text": "an chera cheri - un certo non so che - an undefinable something\n an chera sunna val - in un certo senso - in a way, in a certain sense\n chera monda val - in certi casi - in some_certain cases\n chera ron Killiman - un certo signor Killiman - a (certain) Mr Killiman\n doin an chera fen - fino ad un certo punto - up to a point\n essu an chera Ganavion i ton kereshu dan - c’è un certo Ganavion che ti cerca - someone called Ganavion is looking for you\n tebayanun day an chera duzion - devo sbrigare una certa faccenda - there is a certain matter I must attend to",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5265,8 +5617,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "cheràika",
+        "notes": {
+          "it": {
+            "text": "cheràika",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5321,8 +5677,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "verevin kereshun seren fa cheral - credeva lo stessero cercando per qualche motivo - he thought they were after him for some reason",
+        "notes": {
+          "it": {
+            "text": "verevin kereshun seren fa cheral - credeva lo stessero cercando per qualche motivo - he thought they were after him for some reason",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5377,8 +5737,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "cheres/cheris - di qualcuno/a - of somebody",
+        "notes": {
+          "it": {
+            "text": "cheres/cheris - di qualcuno/a - of somebody",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5433,8 +5797,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "cheràne",
+        "notes": {
+          "it": {
+            "text": "cheràne",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5495,8 +5863,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "cheràne",
+        "notes": {
+          "it": {
+            "text": "cheràne",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5557,8 +5929,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "cherbàntival, da cher (qualche) banti (parte) e val (in)",
+        "notes": {
+          "it": {
+            "text": "cherbàntival, da cher (qualche) banti (parte) e val (in)",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5619,8 +5995,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fais an zumin ellen chere - fare_muovere un’accusa a qn - to make an accusation against sb\n pochekais chere - essere in attesa di qc - to be waiting for sth\n zuminais chere - mettere qualcuno sotto accusa - to indict sb",
+        "notes": {
+          "it": {
+            "text": "fais an zumin ellen chere - fare_muovere un’accusa a qn - to make an accusation against sb\n pochekais chere - essere in attesa di qc - to be waiting for sth\n zuminais chere - mettere qualcuno sotto accusa - to indict sb",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5706,8 +6086,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "cherevàis",
+        "notes": {
+          "it": {
+            "text": "cherevàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5762,8 +6146,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chèrevion",
+        "notes": {
+          "it": {
+            "text": "chèrevion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5818,8 +6206,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "cherètan",
+        "notes": {
+          "it": {
+            "text": "cherètan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5874,8 +6266,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chèri\n an chera cheri - un certo non so che - an undefinable something\n dazan shuppanka u cheri - dare spunto a qc - to give rise to sth\n tomazan chakson al cheri - prendere spunto da qc - to take inspiration from sth",
+        "notes": {
+          "it": {
+            "text": "chèri\n an chera cheri - un certo non so che - an undefinable something\n dazan shuppanka u cheri - dare spunto a qc - to give rise to sth\n tomazan chakson al cheri - prendere spunto da qc - to take inspiration from sth",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6036,8 +6432,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chèrian",
+        "notes": {
+          "it": {
+            "text": "chèrian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6092,8 +6492,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vun dàl cherìn shesti, an sheri togomàr - devi andare in qualche luogo pubblico, un posto affollato - you need to go somewhere public, somewhere crowded",
+        "notes": {
+          "it": {
+            "text": "vun dàl cherìn shesti, an sheri togomàr - devi andare in qualche luogo pubblico, un posto affollato - you need to go somewhere public, somewhere crowded",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6154,8 +6558,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "daune avais lon tudùn cherme - dobbiamo farglielo sapere in qualche modo - well, we have to let him know somehow",
+        "notes": {
+          "it": {
+            "text": "daune avais lon tudùn cherme - dobbiamo farglielo sapere in qualche modo - well, we have to let him know somehow",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -6210,8 +6618,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chèrpena\n tain she fonta un cherpena - dopo anni di sofferenze - after years of hardship\n enfizemàr - in sofferenza - unpaid",
+        "notes": {
+          "it": {
+            "text": "chèrpena\n tain she fonta un cherpena - dopo anni di sofferenze - after years of hardship\n enfizemàr - in sofferenza - unpaid",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6266,8 +6678,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "cherpenàis",
+        "notes": {
+          "it": {
+            "text": "cherpenàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6328,8 +6744,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chèrpene",
+        "notes": {
+          "it": {
+            "text": "chèrpene",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6384,8 +6804,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chèrpeni",
+        "notes": {
+          "it": {
+            "text": "chèrpeni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6434,8 +6858,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chèrpenil",
+        "notes": {
+          "it": {
+            "text": "chèrpenil",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -6490,8 +6918,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "cheruzàis",
+        "notes": {
+          "it": {
+            "text": "cheruzàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6557,8 +6989,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chèruzer",
+        "notes": {
+          "it": {
+            "text": "chèruzer",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6613,8 +7049,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chèruzion",
+        "notes": {
+          "it": {
+            "text": "chèruzion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6669,8 +7109,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chervàis",
+        "notes": {
+          "it": {
+            "text": "chervàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6725,8 +7169,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chervàis",
+        "notes": {
+          "it": {
+            "text": "chervàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6787,8 +7235,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hèl cherve ertàr - avete capito male - you misunderstood me",
+        "notes": {
+          "it": {
+            "text": "hèl cherve ertàr - avete capito male - you misunderstood me",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6868,8 +7320,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an manimàr purvuan en pu chervefais - una tigre morta non può fare male - a dead tiger won't do any harm\n chervefun pùn pon an perchan - potrebbe far male per un secondo - this might hurt for a second",
+        "notes": {
+          "it": {
+            "text": "an manimàr purvuan en pu chervefais - una tigre morta non può fare male - a dead tiger won't do any harm\n chervefun pùn pon an perchan - potrebbe far male per un secondo - this might hurt for a second",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6918,8 +7374,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chervekàis",
+        "notes": {
+          "it": {
+            "text": "chervekàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6968,8 +7428,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chèrvekon",
+        "notes": {
+          "it": {
+            "text": "chèrvekon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7024,8 +7488,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chervemàlta, da cherve (male) e maltais (dire)",
+        "notes": {
+          "it": {
+            "text": "chervemàlta, da cherve (male) e maltais (dire)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7080,8 +7548,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chervemaltàis, da cherve (male) e maltais (dire)",
+        "notes": {
+          "it": {
+            "text": "chervemaltàis, da cherve (male) e maltais (dire)",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7142,8 +7614,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "da cherve (male) e muinàr (nascosto)",
+        "notes": {
+          "it": {
+            "text": "da cherve (male) e muinàr (nascosto)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7198,8 +7674,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chèrvian\n kamos chervian - mal d'aria - air sickness\n kurùme chervian - mal d'auto - car sickness\n zubi chervian - mal di denti - tootache\n node chervian - mal di gola - sore throat\n deri chervian - mal di mare - seasickness\n platon chervian - mal di schiena - backache\n gyomore chervian - mal di stomaco - stomach ache\n atàme chervian - mal di testa - head ache",
+        "notes": {
+          "it": {
+            "text": "chèrvian\n kamos chervian - mal d'aria - air sickness\n kurùme chervian - mal d'auto - car sickness\n zubi chervian - mal di denti - tootache\n node chervian - mal di gola - sore throat\n deri chervian - mal di mare - seasickness\n platon chervian - mal di schiena - backache\n gyomore chervian - mal di stomaco - stomach ache\n atàme chervian - mal di testa - head ache",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7259,8 +7739,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chèrvian al dèrian",
+        "notes": {
+          "it": {
+            "text": "chèrvian al dèrian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7309,8 +7793,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chèrvian al kàmos",
+        "notes": {
+          "it": {
+            "text": "chèrvian al kàmos",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7359,8 +7847,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chèrvian al kurùma",
+        "notes": {
+          "it": {
+            "text": "chèrvian al kurùma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7415,8 +7907,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nane hay senàr somo chervin keban an ruva - non ho mai visto tanta malignità verso un fratello - I have never seen such malice toward a brother",
+        "notes": {
+          "it": {
+            "text": "nane hay senàr somo chervin keban an ruva - non ho mai visto tanta malignità verso un fratello - I have never seen such malice toward a brother",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7471,8 +7967,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chervinàis",
+        "notes": {
+          "it": {
+            "text": "chervinàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7521,8 +8021,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chèrvine",
+        "notes": {
+          "it": {
+            "text": "chèrvine",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7577,8 +8081,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chervìnna",
+        "notes": {
+          "it": {
+            "text": "chervìnna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7633,8 +8141,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chervìnta\n olan hu sàr an chervinta fuan san a dan - è stato solo un farintendimento tra me e te - it was just a miscommunication between me and you",
+        "notes": {
+          "it": {
+            "text": "chervìnta\n olan hu sàr an chervinta fuan san a dan - è stato solo un farintendimento tra me e te - it was just a miscommunication between me and you",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7689,8 +8201,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chervintàis",
+        "notes": {
+          "it": {
+            "text": "chervintàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7745,8 +8261,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chesàis",
+        "notes": {
+          "it": {
+            "text": "chesàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7795,8 +8315,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kensun saune tove chesiàn un tove vashanfarkos - stiamo controllando ogni vagone di ogni treno - we're checking on every car in every train",
+        "notes": {
+          "it": {
+            "text": "kensun saune tove chesiàn un tove vashanfarkos - stiamo controllando ogni vagone di ogni treno - we're checking on every car in every train",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7857,8 +8381,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chesìvion\n lon ferì u daman chesivion - portalo al tuo giaciglio - take to your bed",
+        "notes": {
+          "it": {
+            "text": "chesìvion\n lon ferì u daman chesivion - portalo al tuo giaciglio - take to your bed",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7913,8 +8441,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chespàis",
+        "notes": {
+          "it": {
+            "text": "chespàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7969,8 +8501,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chèstia",
+        "notes": {
+          "it": {
+            "text": "chèstia",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8019,8 +8555,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chestivàis",
+        "notes": {
+          "it": {
+            "text": "chestivàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8075,8 +8615,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "maltey kuan sevin sunde keman an cheta - dicono che era grosso come una noce - big as a walnut, they do say it was",
+        "notes": {
+          "it": {
+            "text": "maltey kuan sevin sunde keman an cheta - dicono che era grosso come una noce - big as a walnut, they do say it was",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8131,8 +8675,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "gori chetin - noccioline americane - peanuts",
+        "notes": {
+          "it": {
+            "text": "gori chetin - noccioline americane - peanuts",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8188,8 +8736,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chètuan\n chetuan barva - color nocciola - hazel, light brown\n chetuan fajivian - gelato alla nocciola - hazelnut ice cream",
+        "notes": {
+          "it": {
+            "text": "chètuan\n chetuan barva - color nocciola - hazel, light brown\n chetuan fajivian - gelato alla nocciola - hazelnut ice cream",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -8245,8 +8797,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "da chetuan (nocciola) e puna (albero)",
+        "notes": {
+          "it": {
+            "text": "da chetuan (nocciola) e puna (albero)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8301,8 +8857,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chèzanor",
+        "notes": {
+          "it": {
+            "text": "chèzanor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8357,8 +8917,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chezànore",
+        "notes": {
+          "it": {
+            "text": "chezànore",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8413,8 +8977,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "timevun dì pan chezanòri - devi tornare in senato - you must return to the senate",
+        "notes": {
+          "it": {
+            "text": "timevun dì pan chezanòri - devi tornare in senato - you must return to the senate",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8469,8 +9037,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chèrever\n heva dezmentegàr, dan sàl i cherever",
+        "notes": {
+          "it": {
+            "text": "chèrever\n heva dezmentegàr, dan sàl i cherever",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8519,8 +9091,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "eni tudu chi san - non sa nulla di me - he knows nothing about me",
+        "notes": {
+          "it": {
+            "text": "eni tudu chi san - non sa nulla di me - he knows nothing about me",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8581,8 +9157,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tove chika su shakkin! - ogni promessa è debito! - I'll hold you to that!",
+        "notes": {
+          "it": {
+            "text": "tove chika su shakkin! - ogni promessa è debito! - I'll hold you to that!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8637,8 +9217,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chìkadon",
+        "notes": {
+          "it": {
+            "text": "chìkadon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8693,8 +9277,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chikàis",
+        "notes": {
+          "it": {
+            "text": "chikàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8754,8 +9342,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tukon chiki - area di servizio - service area",
+        "notes": {
+          "it": {
+            "text": "tukon chiki - area di servizio - service area",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8810,8 +9402,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chilechàis",
+        "notes": {
+          "it": {
+            "text": "chilechàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8866,8 +9462,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kladone chilèchi - provvedimento disciplinare - disciplinary measure",
+        "notes": {
+          "it": {
+            "text": "kladone chilèchi - provvedimento disciplinare - disciplinary measure",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8928,8 +9528,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an chilfe fontemàtur - fiera dell'artigianato - craft fair\n an shere chilfa fan - un negozio di artigianato locale - a shop selling local crafts\n chilfa kechan - corso di artigianato - arts and crafts course",
+        "notes": {
+          "it": {
+            "text": "an chilfe fontemàtur - fiera dell'artigianato - craft fair\n an shere chilfa fan - un negozio di artigianato locale - a shop selling local crafts\n chilfa kechan - corso di artigianato - arts and crafts course",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8984,8 +9588,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chilfavàuka, da chilfa (artigianato) e vauka (persona)",
+        "notes": {
+          "it": {
+            "text": "chilfavàuka, da chilfa (artigianato) e vauka (persona)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9040,8 +9648,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chilfe fla - pezzo d'artigianato - craftwork",
+        "notes": {
+          "it": {
+            "text": "chilfe fla - pezzo d'artigianato - craftwork",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9096,8 +9708,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "gi tuan chili - con molto peperoncino - with plenty chili",
+        "notes": {
+          "it": {
+            "text": "gi tuan chili - con molto peperoncino - with plenty chili",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "num"
@@ -9279,8 +9895,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as sulon mais giste po i chinavian (shenne) taban - è bello essere insieme per il pranzo domenicale - it's good we can get together for our Sunday dinner",
+        "notes": {
+          "it": {
+            "text": "as sulon mais giste po i chinavian (shenne) taban - è bello essere insieme per il pranzo domenicale - it's good we can get together for our Sunday dinner",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9329,8 +9949,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chinàves/chinàvis - (f) di 7 anni/(m) di 7 anni - seven years old (m)/seven years old (f)",
+        "notes": {
+          "it": {
+            "text": "chinàves/chinàvis - (f) di 7 anni/(m) di 7 anni - seven years old (m)/seven years old (f)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9385,8 +10009,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sey chin shiyonemàr, tauan, keisanaisur i shenekipsàr - sono sette impiegati, otto contando il neonato - that's seven employees, eight, if you count the infant",
+        "notes": {
+          "it": {
+            "text": "sey chin shiyonemàr, tauan, keisanaisur i shenekipsàr - sono sette impiegati, otto contando il neonato - that's seven employees, eight, if you count the infant",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "num"
@@ -9441,8 +10069,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tainishe fonta chinefòre",
+        "notes": {
+          "it": {
+            "text": "tainishe fonta chinefòre",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -9497,8 +10129,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chìnekon",
+        "notes": {
+          "it": {
+            "text": "chìnekon",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9559,8 +10195,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "070",
+        "notes": {
+          "it": {
+            "text": "070",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9621,8 +10261,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chineshènna",
+        "notes": {
+          "it": {
+            "text": "chineshènna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9677,8 +10321,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chìneven",
+        "notes": {
+          "it": {
+            "text": "chìneven",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9739,8 +10387,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chinfàis\n chinfais i bezinna un chere - violare la privacy di qn - to invade sb's privacy",
+        "notes": {
+          "it": {
+            "text": "chinfàis\n chinfais i bezinna un chere - violare la privacy di qn - to invade sb's privacy",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9861,8 +10513,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "da chin (sette) e for (mese)",
+        "notes": {
+          "it": {
+            "text": "da chin (sette) e for (mese)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9917,8 +10573,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "007",
+        "notes": {
+          "it": {
+            "text": "007",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10022,8 +10682,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "da chin (sette) e kon (dieci)",
+        "notes": {
+          "it": {
+            "text": "da chin (sette) e kon (dieci)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "num"
@@ -10133,8 +10797,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "071",
+        "notes": {
+          "it": {
+            "text": "071",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10195,8 +10863,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chinkonàves - settantenne (f) - seventy years old\n chinkonàvis - settantenne (m) - seventy years old",
+        "notes": {
+          "it": {
+            "text": "chinkonàves - settantenne (f) - seventy years old\n chinkonàvis - settantenne (m) - seventy years old",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10251,8 +10923,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "074",
+        "notes": {
+          "it": {
+            "text": "074",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10307,8 +10983,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "077",
+        "notes": {
+          "it": {
+            "text": "077",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10363,8 +11043,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "076",
+        "notes": {
+          "it": {
+            "text": "076",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10419,8 +11103,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "079",
+        "notes": {
+          "it": {
+            "text": "079",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10530,8 +11218,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "075",
+        "notes": {
+          "it": {
+            "text": "075",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10586,8 +11278,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "073",
+        "notes": {
+          "it": {
+            "text": "073",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10642,8 +11338,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "078",
+        "notes": {
+          "it": {
+            "text": "078",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10698,8 +11398,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "faula po chinkonni perchan - ammonizione al settantesimo minuto - a yellow card in the 70th minute",
+        "notes": {
+          "it": {
+            "text": "faula po chinkonni perchan - ammonizione al settantesimo minuto - a yellow card in the 70th minute",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10754,8 +11458,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "072",
+        "notes": {
+          "it": {
+            "text": "072",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10810,8 +11518,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fraz",
+        "notes": {
+          "it": {
+            "text": "fraz",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10860,8 +11572,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chendòri pahan - nota musicale - musical note",
+        "notes": {
+          "it": {
+            "text": "chendòri pahan - nota musicale - musical note",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10916,8 +11632,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ord",
+        "notes": {
+          "it": {
+            "text": "ord",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10972,8 +11692,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "lon mervenus i chintishà - l'ha ricebvuta il 7 del emse - he received it on the 7th",
+        "notes": {
+          "it": {
+            "text": "lon mervenus i chintishà - l'ha ricebvuta il 7 del emse - he received it on the 7th",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -11028,8 +11752,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "saman avimatur hu sàr chintur kora - il mio compleanno è stato sette mesi fa - my birthday was seven months ago",
+        "notes": {
+          "it": {
+            "text": "saman avimatur hu sàr chintur kora - il mio compleanno è stato sette mesi fa - my birthday was seven months ago",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -11084,8 +11812,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "say chinture, shomà - sono di sette mesi, grazie - I'm seven months, thanks",
+        "notes": {
+          "it": {
+            "text": "say chinture, shomà - sono di sette mesi, grazie - I'm seven months, thanks",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -11140,8 +11872,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hay sanpen sumàr sùn an chipian - ho sempre pensato fosse una truffa - I always thought it was a kind of scam",
+        "notes": {
+          "it": {
+            "text": "hay sanpen sumàr sùn an chipian - ho sempre pensato fosse una truffa - I always thought it was a kind of scam",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -11196,8 +11932,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chipianàis",
+        "notes": {
+          "it": {
+            "text": "chipianàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -11246,8 +11986,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en su mel an shin chipiàner - non è più un piccolo truffatore - he's not a small-time con man anymore",
+        "notes": {
+          "it": {
+            "text": "en su mel an shin chipiàner - non è più un piccolo truffatore - he's not a small-time con man anymore",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -11302,8 +12046,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "olan rekay i chira kipsi - conosco solo il mondo della medicina - all I know is the world of medicine",
+        "notes": {
+          "it": {
+            "text": "olan rekay i chira kipsi - conosco solo il mondo della medicina - all I know is the world of medicine",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -11358,8 +12106,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chirabàis",
+        "notes": {
+          "it": {
+            "text": "chirabàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -11414,8 +12166,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chìraban",
+        "notes": {
+          "it": {
+            "text": "chìraban",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -11470,8 +12226,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "deri chiran - medico di bordo - ship's doctor\n temel chiran - medico di base - general practitioner\n vil ishan - medico di famiglia - family doctor",
+        "notes": {
+          "it": {
+            "text": "deri chiran - medico di bordo - ship's doctor\n temel chiran - medico di base - general practitioner\n vil ishan - medico di famiglia - family doctor",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -11532,8 +12292,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chiranàis",
+        "notes": {
+          "it": {
+            "text": "chiranàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -11588,8 +12352,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chirane erion - professione medica - medical profession\n chirane flavima - cure mediche - medical treatment\n chirane seniva - visita medica - medical examination\n chirane tukuri - ricetta medica - prescription",
+        "notes": {
+          "it": {
+            "text": "chirane erion - professione medica - medical profession\n chirane flavima - cure mediche - medical treatment\n chirane seniva - visita medica - medical examination\n chirane tukuri - ricetta medica - prescription",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -11650,8 +12418,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chìrani",
+        "notes": {
+          "it": {
+            "text": "chìrani",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"

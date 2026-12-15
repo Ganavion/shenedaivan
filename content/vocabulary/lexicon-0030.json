@@ -81,8 +81,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mollàis\n appioppare",
+        "notes": {
+          "it": {
+            "text": "mollàis\n appioppare",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -180,8 +184,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mòlina",
+        "notes": {
+          "it": {
+            "text": "mòlina",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -230,8 +238,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "molinàis",
+        "notes": {
+          "it": {
+            "text": "molinàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -280,8 +292,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "molinùnpor",
+        "notes": {
+          "it": {
+            "text": "molinùnpor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -330,8 +346,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "e ski monà - le fasi della luna - the phases of the moon",
+        "notes": {
+          "it": {
+            "text": "e ski monà - le fasi della luna - the phases of the moon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -380,8 +400,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i korinne mona - lo sportello anteriore - the front door\n mavasher mona - bussola (porta) - revologing door\n vibus mona - sbagliò porta - he opened the wrong door",
+        "notes": {
+          "it": {
+            "text": "i korinne mona - lo sportello anteriore - the front door\n mavasher mona - bussola (porta) - revologing door\n vibus mona - sbagliò porta - he opened the wrong door",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -441,8 +465,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "monàis",
+        "notes": {
+          "it": {
+            "text": "monàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -512,8 +540,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "monasèta, da mona (porta) seta (donna)",
+        "notes": {
+          "it": {
+            "text": "monasèta, da mona (porta) seta (donna)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -562,8 +594,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "monastùver, da mona (porta) stuver (difensore)",
+        "notes": {
+          "it": {
+            "text": "monastùver, da mona (porta) stuver (difensore)",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -623,8 +659,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "monavàuka, da mona (porta) vauka (persona)",
+        "notes": {
+          "it": {
+            "text": "monavàuka, da mona (porta) vauka (persona)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -673,8 +713,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "furuker monchèz - in flazione strisciante - creeping inflation",
+        "notes": {
+          "it": {
+            "text": "furuker monchèz - in flazione strisciante - creeping inflation",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -729,8 +773,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "monchezàis",
+        "notes": {
+          "it": {
+            "text": "monchezàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -779,8 +827,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chera monda val - in certi casi - in some_certain cases",
+        "notes": {
+          "it": {
+            "text": "chera monda val - in certi casi - in some_certain cases",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -835,8 +887,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mondàis",
+        "notes": {
+          "it": {
+            "text": "mondàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -945,8 +1001,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i mondàna un e dokon avàrion su bantionil maje - la problematica dei rifiuti tossici è particolarmente seria - toxic waste is an extremely important issue",
+        "notes": {
+          "it": {
+            "text": "i mondàna un e dokon avàrion su bantionil maje - la problematica dei rifiuti tossici è particolarmente seria - toxic waste is an extremely important issue",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -995,8 +1055,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mondàne alventa - origine del problema - root of the problem",
+        "notes": {
+          "it": {
+            "text": "mondàne alventa - origine del problema - root of the problem",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1045,8 +1109,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tudaune kuan tehen as an matteven mondàni pochi - sappiamo che questo è un aspetto estremamente problematico - we are aware that this is an extremely problematic aspect",
+        "notes": {
+          "it": {
+            "text": "tudaune kuan tehen as an matteven mondàni pochi - sappiamo che questo è un aspetto estremamente problematico - we are aware that this is an extremely problematic aspect",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1144,8 +1212,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mòndeven",
+        "notes": {
+          "it": {
+            "text": "mòndeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -1194,8 +1266,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mondi mikon - campione casuale - random sample",
+        "notes": {
+          "it": {
+            "text": "mondi mikon - campione casuale - random sample",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1244,8 +1320,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mòndia",
+        "notes": {
+          "it": {
+            "text": "mòndia",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1300,8 +1380,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mòndian",
+        "notes": {
+          "it": {
+            "text": "mòndian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1350,8 +1434,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hay apentàr i vanion mondur - ho aperto il libro a caso - I opened the book at random",
+        "notes": {
+          "it": {
+            "text": "hay apentàr i vanion mondur - ho aperto il libro a caso - I opened the book at random",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1400,8 +1488,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mone dajerion - condizioni di favore - favourable terms",
+        "notes": {
+          "it": {
+            "text": "mone dajerion - condizioni di favore - favourable terms",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1450,8 +1542,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ten gaila su bantionil moner pon i kuze nera - questo clima è particolarmente propizio per la crescita dell'erba - this climate particularly favours the growth of grass",
+        "notes": {
+          "it": {
+            "text": "ten gaila su bantionil moner pon i kuze nera - questo clima è particolarmente propizio per la crescita dell'erba - this climate particularly favours the growth of grass",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1506,8 +1602,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "monfrànika",
+        "notes": {
+          "it": {
+            "text": "monfrànika",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1556,8 +1656,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "monfranikàis",
+        "notes": {
+          "it": {
+            "text": "monfranikàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1606,8 +1710,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "monfrànikon",
+        "notes": {
+          "it": {
+            "text": "monfrànikon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1662,8 +1770,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mongèzur",
+        "notes": {
+          "it": {
+            "text": "mongèzur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1712,8 +1824,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an mongol sanpen vun du palùzil - un mongolo deve sempre andare a cavallo - a Mongol has to be on a horse",
+        "notes": {
+          "it": {
+            "text": "an mongol sanpen vun du palùzil - un mongolo deve sempre andare a cavallo - a Mongol has to be on a horse",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1762,8 +1878,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mòngole",
+        "notes": {
+          "it": {
+            "text": "mòngole",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1961,8 +2081,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "monni-val un - in favore di - in favour of",
+        "notes": {
+          "it": {
+            "text": "monni-val un - in favore di - in favour of",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2017,8 +2141,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sahan fìan an monna? - mi daresti una cortesia? - would you do me a favour?",
+        "notes": {
+          "it": {
+            "text": "sahan fìan an monna? - mi daresti una cortesia? - would you do me a favour?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2067,8 +2195,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en as monne chiudanais - non è coprtese interrompere - it's not polite to interrupt",
+        "notes": {
+          "it": {
+            "text": "en as monne chiudanais - non è coprtese interrompere - it's not polite to interrupt",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2117,8 +2249,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "val monta - in lontananza - in the distance",
+        "notes": {
+          "it": {
+            "text": "val monta - in lontananza - in the distance",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2258,8 +2394,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "montefàis",
+        "notes": {
+          "it": {
+            "text": "montefàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2308,8 +2448,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i vantoran jingemiùs pon montefaksi - il destinatario ne è avvisato mediante telefax - the adressee shall be so informed by telefax",
+        "notes": {
+          "it": {
+            "text": "i vantoran jingemiùs pon montefaksi - il destinatario ne è avvisato mediante telefax - the adressee shall be so informed by telefax",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2364,8 +2508,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "montelàis",
+        "notes": {
+          "it": {
+            "text": "montelàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2420,8 +2568,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "montèlion",
+        "notes": {
+          "it": {
+            "text": "montèlion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2519,8 +2671,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "akuàne montesèni - televisione satellitare - satellite television",
+        "notes": {
+          "it": {
+            "text": "akuàne montesèni - televisione satellitare - satellite television",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2624,8 +2780,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "monteshùpperian da monte (lontano) shupperian (stampatrice)\n monteshupperian karin - addetto al telex - telex operator",
+        "notes": {
+          "it": {
+            "text": "monteshùpperian da monte (lontano) shupperian (stampatrice)\n monteshupperian karin - addetto al telex - telex operator",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2674,8 +2834,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "montevàis",
+        "notes": {
+          "it": {
+            "text": "montevàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2724,8 +2888,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "semmi  fun su monteven bijunpor u ven - non sta facendo niente di lontanamente paragonabile a quello - he's not doing anything remotely close to that",
+        "notes": {
+          "it": {
+            "text": "semmi  fun su monteven bijunpor u ven - non sta facendo niente di lontanamente paragonabile a quello - he's not doing anything remotely close to that",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2823,8 +2991,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "moràis",
+        "notes": {
+          "it": {
+            "text": "moràis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2873,8 +3045,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an moràshi doranna - un movente plausibile - a plausible motive",
+        "notes": {
+          "it": {
+            "text": "an moràshi doranna - un movente plausibile - a plausible motive",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3027,8 +3203,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mòrelon",
+        "notes": {
+          "it": {
+            "text": "mòrelon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3413,8 +3593,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "moshàis",
+        "notes": {
+          "it": {
+            "text": "moshàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3463,8 +3647,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tomi moshi - top model - supermodel",
+        "notes": {
+          "it": {
+            "text": "tomi moshi - top model - supermodel",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3568,8 +3756,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mostifàis",
+        "notes": {
+          "it": {
+            "text": "mostifàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3618,8 +3810,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mostifèrian",
+        "notes": {
+          "it": {
+            "text": "mostifèrian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3668,8 +3864,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mòstian",
+        "notes": {
+          "it": {
+            "text": "mòstian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3779,8 +3979,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "motàis",
+        "notes": {
+          "it": {
+            "text": "motàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3884,8 +4088,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "moyasàis",
+        "notes": {
+          "it": {
+            "text": "moyasàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3934,8 +4142,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mòyasan",
+        "notes": {
+          "it": {
+            "text": "mòyasan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3984,8 +4196,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mòyaser",
+        "notes": {
+          "it": {
+            "text": "mòyaser",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4034,8 +4250,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "MePeSuàn",
+        "notes": {
+          "it": {
+            "text": "MePeSuàn",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4090,8 +4310,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "saune tesàr keban i vibàr mubian - siamo diretti verso l'obiettivo sbagliato - we're heading for the wrong target",
+        "notes": {
+          "it": {
+            "text": "saune tesàr keban i vibàr mubian - siamo diretti verso l'obiettivo sbagliato - we're heading for the wrong target",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4146,8 +4370,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nefer, mo shetu an daksan mudi - beh, ora ha uno scopo diverso - well, she has a different purpose now",
+        "notes": {
+          "it": {
+            "text": "nefer, mo shetu an daksan mudi - beh, ora ha uno scopo diverso - well, she has a different purpose now",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4202,8 +4430,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mùdrian",
+        "notes": {
+          "it": {
+            "text": "mùdrian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4258,8 +4490,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mùdrion",
+        "notes": {
+          "it": {
+            "text": "mùdrion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4314,8 +4550,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mughénna",
+        "notes": {
+          "it": {
+            "text": "mughénna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4364,8 +4604,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mugènne",
+        "notes": {
+          "it": {
+            "text": "mugènne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4421,8 +4665,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i chaika as an neviter a mugenni sheri - la mente è un posto immenso e meraviglioso - the brain is a vast and wonderful landscape",
+        "notes": {
+          "it": {
+            "text": "i chaika as an neviter a mugenni sheri - la mente è un posto immenso e meraviglioso - the brain is a vast and wonderful landscape",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4478,8 +4726,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "muinàis",
+        "notes": {
+          "it": {
+            "text": "muinàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4528,8 +4780,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "muinàrion, da muinais (nascondere) arion (camera)",
+        "notes": {
+          "it": {
+            "text": "muinàrion, da muinais (nascondere) arion (camera)",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4584,8 +4840,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pon mukàcha maur i pelkemas - per vigliaccheria davanti al nemico - for cowardice in the face of enemy",
+        "notes": {
+          "it": {
+            "text": "pon mukàcha maur i pelkemas - per vigliaccheria davanti al nemico - for cowardice in the face of enemy",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4634,8 +4894,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as i bulan mukàche pain - è il peggior tipo di vigliaccheria - that's the worst kind of cowardice",
+        "notes": {
+          "it": {
+            "text": "as i bulan mukàche pain - è il peggior tipo di vigliaccheria - that's the worst kind of cowardice",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4685,8 +4949,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en su dion kuan an mukàchi nusumer - non è altro che un vile ladro - he's nothing but a cowardly thief",
+        "notes": {
+          "it": {
+            "text": "en su dion kuan an mukàchi nusumer - non è altro che un vile ladro - he's nothing but a cowardly thief",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -4736,8 +5004,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "no fa frentais hu sàr an mukachidùz - ma sposare lui è stata una vigliaccata - but marrying him was a betrayal_(low blow)",
+        "notes": {
+          "it": {
+            "text": "no fa frentais hu sàr an mukachidùz - ma sposare lui è stata una vigliaccata - but marrying him was a betrayal_(low blow)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4786,8 +5058,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mukanshàis",
+        "notes": {
+          "it": {
+            "text": "mukanshàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4836,8 +5112,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "trigay dan kuan en say mukanshàr - Le assicuro che non sono distaccato - let I assure you, I am not detached",
+        "notes": {
+          "it": {
+            "text": "trigay dan kuan en say mukanshàr - Le assicuro che non sono distaccato - let I assure you, I am not detached",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4892,8 +5172,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mukànshin",
+        "notes": {
+          "it": {
+            "text": "mukànshin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4948,8 +5232,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "animale morto\n man as an mukur lon kautun duàr - se è una carogna, dovrò bruciarla - if it's carrion, I'll have to burn it\n pon ven mukur en fèan semmi - per quella carogna non farei nulla - I wouldn't get my finger out, for that bastard",
+        "notes": {
+          "it": {
+            "text": "animale morto\n man as an mukur lon kautun duàr - se è una carogna, dovrò bruciarla - if it's carrion, I'll have to burn it\n pon ven mukur en fèan semmi - per quella carogna non farei nulla - I wouldn't get my finger out, for that bastard",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5004,8 +5292,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "a dan, en fì i mula - e lei non faccia la civetta - and you, don't flirt so much",
+        "notes": {
+          "it": {
+            "text": "a dan, en fì i mula - e lei non faccia la civetta - and you, don't flirt so much",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5060,8 +5352,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "talemu 'mule folian' - si chiama 'nido della civetta' - it's called 'owl's nest'",
+        "notes": {
+          "it": {
+            "text": "talemu 'mule folian' - si chiama 'nido della civetta' - it's called 'owl's nest'",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5122,8 +5418,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetay an kurushi po muna - ho un dolore al petto - I've got a pain in my chest",
+        "notes": {
+          "it": {
+            "text": "shetay an kurushi po muna - ho un dolore al petto - I've got a pain in my chest",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5178,8 +5478,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mune vaza - voce di petto - chest voice",
+        "notes": {
+          "it": {
+            "text": "mune vaza - voce di petto - chest voice",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5228,8 +5532,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "munimènta",
+        "notes": {
+          "it": {
+            "text": "munimènta",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5278,8 +5586,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "munimentàis\n lon hu munimentàr befiza - me l’ha riparato gratis - he repaired it for me for nothing",
+        "notes": {
+          "it": {
+            "text": "munimentàis\n lon hu munimentàr befiza - me l’ha riparato gratis - he repaired it for me for nothing",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5328,8 +5640,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "munimèntion",
+        "notes": {
+          "it": {
+            "text": "munimèntion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5378,8 +5694,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vaute mur - buontempo - fine weather\n sulon mur - bel tempo - fine weather\n pelvaute mur - maltempo - ",
+        "notes": {
+          "it": {
+            "text": "vaute mur - buontempo - fine weather\n sulon mur - bel tempo - fine weather\n pelvaute mur - maltempo -",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5444,8 +5764,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "be stauan mura - senza fissa dimora - of no fixed address",
+        "notes": {
+          "it": {
+            "text": "be stauan mura - senza fissa dimora - of no fixed address",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5494,8 +5818,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as panne gi ten murachar - è utile con questo tempaccio - it'd come in handy in this weather",
+        "notes": {
+          "it": {
+            "text": "as panne gi ten murachar - è utile con questo tempaccio - it'd come in handy in this weather",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5544,8 +5872,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "muràis\n Buddha maltus 'en murì val i vatàr' - Buddha disse 'non dimorare nel passato' - Buddha said 'do not dwell in the past'",
+        "notes": {
+          "it": {
+            "text": "muràis\n Buddha maltus 'en murì val i vatàr' - Buddha disse 'non dimorare nel passato' - Buddha said 'do not dwell in the past'",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5594,8 +5926,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mure eki - stazione meteo - weather station",
+        "notes": {
+          "it": {
+            "text": "mure eki - stazione meteo - weather station",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5644,8 +5980,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "murelìnda, da mure (meteo) linda (scienza)",
+        "notes": {
+          "it": {
+            "text": "murelìnda, da mure (meteo) linda (scienza)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5694,8 +6034,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "murelìnde",
+        "notes": {
+          "it": {
+            "text": "murelìnde",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5744,8 +6088,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "murelìnder",
+        "notes": {
+          "it": {
+            "text": "murelìnder",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5794,8 +6142,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "e muri key vatan keban e shene akan - gli armenti si incamminano verso le nuove terre - animals start their path to the new lands",
+        "notes": {
+          "it": {
+            "text": "e muri key vatan keban e shene akan - gli armenti si incamminano verso le nuove terre - animals start their path to the new lands",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5844,8 +6196,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mùrian",
+        "notes": {
+          "it": {
+            "text": "mùrian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5894,8 +6250,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vais u murosà - andare alle urne - to vote, to go to polls",
+        "notes": {
+          "it": {
+            "text": "vais u murosà - andare alle urne - to vote, to go to polls",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5944,8 +6304,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mùruchan",
+        "notes": {
+          "it": {
+            "text": "mùruchan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5994,8 +6358,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mushe shinna - cuore arido - heart of stone",
+        "notes": {
+          "it": {
+            "text": "mushe shinna - cuore arido - heart of stone",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6044,8 +6412,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "po tovan banti i pion mushi - da tutte le parti la stessa aridità - everywhere, I came upon the same drought",
+        "notes": {
+          "it": {
+            "text": "po tovan banti i pion mushi - da tutte le parti la stessa aridità - everywhere, I came upon the same drought",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6094,8 +6466,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "assu viksonil satin vunbi avatan an muskan konnu - c'è a stento abbastanza polvere per far sparare un moschetto - there's barely enough powder to fire a musket",
+        "notes": {
+          "it": {
+            "text": "assu viksonil satin vunbi avatan an muskan konnu - c'è a stento abbastanza polvere per far sparare un moschetto - there's barely enough powder to fire a musket",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6144,8 +6520,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mùskani",
+        "notes": {
+          "it": {
+            "text": "mùskani",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6194,8 +6574,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mùstian",
+        "notes": {
+          "it": {
+            "text": "mùstian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6244,8 +6628,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mejì i tal un tove muta - specifica il nome di ciascun indice - for each index specify the name",
+        "notes": {
+          "it": {
+            "text": "mejì i tal un tove muta - specifica il nome di ciascun indice - for each index specify the name",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6294,8 +6682,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mutàis",
+        "notes": {
+          "it": {
+            "text": "mutàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6355,8 +6747,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mutàna",
+        "notes": {
+          "it": {
+            "text": "mutàna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6411,8 +6807,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mùterian\n sunpu shetaune an muterian runa - forse abbiamo un'impronta dell'indice - all right, we might get a print off the index finger",
+        "notes": {
+          "it": {
+            "text": "mùterian\n sunpu shetaune an muterian runa - forse abbiamo un'impronta dell'indice - all right, we might get a print off the index finger",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6510,8 +6910,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mùtua",
+        "notes": {
+          "it": {
+            "text": "mùtua",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6615,8 +7019,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "muvelìnda, da muve (linguistica) linda (scienza)",
+        "notes": {
+          "it": {
+            "text": "muvelìnda, da muve (linguistica) linda (scienza)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6665,8 +7073,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "muvelìnde",
+        "notes": {
+          "it": {
+            "text": "muvelìnde",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6715,8 +7127,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tovània muvi - lingua franca - lingua franca\n ma muvi - lingua madre - mother tongue",
+        "notes": {
+          "it": {
+            "text": "tovània muvi - lingua franca - lingua franca\n ma muvi - lingua madre - mother tongue",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6765,8 +7181,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mùvion",
+        "notes": {
+          "it": {
+            "text": "mùvion",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6919,8 +7339,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "muyankàma, da muyàn (vanità) kama (pieno di)",
+        "notes": {
+          "it": {
+            "text": "muyankàma, da muyàn (vanità) kama (pieno di)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6969,8 +7393,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "muyankamètan, diminutivo di muyankàma",
+        "notes": {
+          "it": {
+            "text": "muyankamètan, diminutivo di muyankàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7068,8 +7496,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "muzumàis",
+        "notes": {
+          "it": {
+            "text": "muzumàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7222,8 +7654,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "na kin - ecco qui - here it is\n na tian - ecco là - there it is\n na - ecco - here you are\n na i vaukefàrkos - ecco l'autobus - here's the bus\n na san - eccomi - here I am\n na dozan - ecco perché - that's why",
+        "notes": {
+          "it": {
+            "text": "na kin - ecco qui - here it is\n na tian - ecco là - there it is\n na - ecco - here you are\n na i vaukefàrkos - ecco l'autobus - here's the bus\n na san - eccomi - here I am\n na dozan - ecco perché - that's why",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7288,8 +7724,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an nafàka tuane akamàr val udan kunia - è un cereale molto usato nel nostro Paese - it's a cereal widely used in our country",
+        "notes": {
+          "it": {
+            "text": "as an nafàka tuane akamàr val udan kunia - è un cereale molto usato nel nostro Paese - it's a cereal widely used in our country",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7338,8 +7778,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "(mat)",
+        "notes": {
+          "it": {
+            "text": "(mat)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7394,8 +7838,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nagàis",
+        "notes": {
+          "it": {
+            "text": "nagàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7455,8 +7903,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i for nagàr - il mese scorso - last month",
+        "notes": {
+          "it": {
+            "text": "i for nagàr - il mese scorso - last month",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7505,8 +7957,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tain an nage pochèka - dopo una lunga attesa - after a long wait",
+        "notes": {
+          "it": {
+            "text": "tain an nage pochèka - dopo una lunga attesa - after a long wait",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7571,8 +8027,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "val i saigon tur hu kipàr betunne, nage shuna - nell'ultimo mese è diventato apatico, musone - over the last month, he's grown listless and moody",
+        "notes": {
+          "it": {
+            "text": "val i saigon tur hu kipàr betunne, nage shuna - nell'ultimo mese è diventato apatico, musone - over the last month, he's grown listless and moody",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7621,8 +8081,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nagemiràis",
+        "notes": {
+          "it": {
+            "text": "nagemiràis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7671,8 +8135,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "do puray - ti inv ito cordialmente ad uynirti a me nella contemplazione dell'infinito - I cordially invite you to join me in contemplation of the infinite",
+        "notes": {
+          "it": {
+            "text": "do puray - ti inv ito cordialmente ad uynirti a me nella contemplazione dell'infinito - I cordially invite you to join me in contemplation of the infinite",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7721,8 +8189,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nagenna tobi - salto in lungo - long jump",
+        "notes": {
+          "it": {
+            "text": "nagenna tobi - salto in lungo - long jump",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7777,8 +8249,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i pochèka tuzukus nageven - l’attesa durò a lungo - it was a long wait",
+        "notes": {
+          "it": {
+            "text": "i pochèka tuzukus nageven - l’attesa durò a lungo - it was a long wait",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -7876,8 +8352,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nàgishan",
+        "notes": {
+          "it": {
+            "text": "nàgishan",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7932,8 +8412,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nagishàneven",
+        "notes": {
+          "it": {
+            "text": "nagishàneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -8031,8 +8515,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "naguzàis",
+        "notes": {
+          "it": {
+            "text": "naguzàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8136,8 +8624,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nailon poncha - calze di nailon - nylons, (nylon) stockings_tights",
+        "notes": {
+          "it": {
+            "text": "nailon poncha - calze di nailon - nylons, (nylon) stockings_tights",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8186,8 +8678,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nàive\n naive tamagon - uova sode - hard-boiled eggs\n ventì u fen! - vieni al sodo! - come to the point!",
+        "notes": {
+          "it": {
+            "text": "nàive\n naive tamagon - uova sode - hard-boiled eggs\n ventì u fen! - vieni al sodo! - come to the point!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8236,8 +8732,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nàjika\n najika nimòti - bagaglio in eccedenza - excess baggage",
+        "notes": {
+          "it": {
+            "text": "nàjika\n najika nimòti - bagaglio in eccedenza - excess baggage",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8286,8 +8786,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "najikàis",
+        "notes": {
+          "it": {
+            "text": "najikàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8336,8 +8840,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "najìkeven",
+        "notes": {
+          "it": {
+            "text": "najìkeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -8386,8 +8894,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nàjikin",
+        "notes": {
+          "it": {
+            "text": "nàjikin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8436,8 +8948,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nàjikon",
+        "notes": {
+          "it": {
+            "text": "nàjikon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8486,8 +9002,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ashi nali - unghia del piede - toenail\n shalle nali - unghia della mano - fingernail",
+        "notes": {
+          "it": {
+            "text": "ashi nali - unghia del piede - toenail\n shalle nali - unghia della mano - fingernail",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8536,8 +9056,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mellin nama - giudizio positivo - positive judgement\n vinte chere - a giudizio di qn - in sb’s opinion",
+        "notes": {
+          "it": {
+            "text": "mellin nama - giudizio positivo - positive judgement\n vinte chere - a giudizio di qn - in sb’s opinion",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8592,8 +9116,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "namàis",
+        "notes": {
+          "it": {
+            "text": "namàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8785,8 +9313,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "name pezon - ufficiale giudiziario - bailiff",
+        "notes": {
+          "it": {
+            "text": "name pezon - ufficiale giudiziario - bailiff",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8835,8 +9367,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jara namer - giudice di linea - linesman\n sais namer - essere giudice imparziale - hold the scales even",
+        "notes": {
+          "it": {
+            "text": "jara namer - giudice di linea - linesman\n sais namer - essere giudice imparziale - hold the scales even",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8885,8 +9421,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nàmerian",
+        "notes": {
+          "it": {
+            "text": "nàmerian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8935,8 +9475,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dezerais i nandi don - abbandonare la retta via - to stray from the straight and narrow\n mochais i nandi don - seguire la retta via - to keep to the straight and narrow",
+        "notes": {
+          "it": {
+            "text": "dezerais i nandi don - abbandonare la retta via - to stray from the straight and narrow\n mochais i nandi don - seguire la retta via - to keep to the straight and narrow",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8985,8 +9529,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nàndior",
+        "notes": {
+          "it": {
+            "text": "nàndior",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9140,8 +9688,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "su nanetizàr! - è inaudito! - it's outrageous!",
+        "notes": {
+          "it": {
+            "text": "su nanetizàr! - è inaudito! - it's outrageous!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9190,8 +9742,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shidin nasa - teoria relazionale - relational theory",
+        "notes": {
+          "it": {
+            "text": "shidin nasa - teoria relazionale - relational theory",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9240,8 +9796,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nasàis",
+        "notes": {
+          "it": {
+            "text": "nasàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9290,8 +9850,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mikonor nasan - teorema del campionamento - sampling theorem",
+        "notes": {
+          "it": {
+            "text": "mikonor nasan - teorema del campionamento - sampling theorem",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9389,8 +9953,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nàseven\n i juvi su naseven mate - l’idea è teoricamente giusta - the idea is justified in theory",
+        "notes": {
+          "it": {
+            "text": "nàseven\n i juvi su naseven mate - l’idea è teoricamente giusta - the idea is justified in theory",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -9488,8 +10056,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nashipùna\n da nashi (pera) puna (albero)",
+        "notes": {
+          "it": {
+            "text": "nashipùna\n da nashi (pera) puna (albero)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9538,8 +10110,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nashipùnavar\n da nashi (pera) puna (albero) var",
+        "notes": {
+          "it": {
+            "text": "nashipùnavar\n da nashi (pera) puna (albero) var",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9588,8 +10164,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nàshutan",
+        "notes": {
+          "it": {
+            "text": "nàshutan",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9698,8 +10278,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nastupàis\n (mil)",
+        "notes": {
+          "it": {
+            "text": "nastupàis\n (mil)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9748,8 +10332,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nàstupion\n (mil)",
+        "notes": {
+          "it": {
+            "text": "nàstupion\n (mil)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9798,8 +10386,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "deri natùma - dattero di mare - razor-clam",
+        "notes": {
+          "it": {
+            "text": "deri natùma - dattero di mare - razor-clam",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9848,8 +10440,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "natùme fìnika",
+        "notes": {
+          "it": {
+            "text": "natùme fìnika",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9898,8 +10494,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nauta ril - età dell'obbligo - ",
+        "notes": {
+          "it": {
+            "text": "nauta ril - età dell'obbligo -",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9948,8 +10548,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nautàis",
+        "notes": {
+          "it": {
+            "text": "nautàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10004,8 +10608,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nàuti",
+        "notes": {
+          "it": {
+            "text": "nàuti",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10103,8 +10711,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "navèneven",
+        "notes": {
+          "it": {
+            "text": "navèneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -10153,8 +10765,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "naveràis",
+        "notes": {
+          "it": {
+            "text": "naveràis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10203,8 +10819,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "navèreven\n hu sàr navereven kin - è stato sicuramente qui - he’s definitely been here",
+        "notes": {
+          "it": {
+            "text": "navèreven\n hu sàr navereven kin - è stato sicuramente qui - he’s definitely been here",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -10253,8 +10873,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tehen as an navèna - questa è un’ingenuità - that’s completely naive",
+        "notes": {
+          "it": {
+            "text": "tehen as an navèna - questa è un’ingenuità - that’s completely naive",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10303,8 +10927,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as tuan navène - è molto ingenua - she’s very naive\n en fì i navène, tudàl tomo nefer un duz falay - non fare l’ingenuo, sai benissimo di cosa parlo - don’t act the innocent, you know perfecty well what I’m talking about\n keman fàl satan teme navène? - come fai ad essere così ingenuo? - how can you be so naive?",
+        "notes": {
+          "it": {
+            "text": "as tuan navène - è molto ingenua - she’s very naive\n en fì i navène, tudàl tomo nefer un duz falay - non fare l’ingenuo, sai benissimo di cosa parlo - don’t act the innocent, you know perfecty well what I’m talking about\n keman fàl satan teme navène? - come fai ad essere così ingenuo? - how can you be so naive?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10560,8 +11188,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nàvika",
+        "notes": {
+          "it": {
+            "text": "nàvika",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10610,8 +11242,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "navikàis",
+        "notes": {
+          "it": {
+            "text": "navikàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"

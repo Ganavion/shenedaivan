@@ -26,8 +26,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "biòne",
+        "notes": {
+          "it": {
+            "text": "biòne",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -82,8 +86,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "biònna",
+        "notes": {
+          "it": {
+            "text": "biònna",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -144,8 +152,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "san a dan - io e te - me and you",
+        "notes": {
+          "it": {
+            "text": "san a dan - io e te - me and you",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "con"
@@ -249,8 +261,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "da nuva (ancora) e maltaisur (dicendo)",
+        "notes": {
+          "it": {
+            "text": "da nuva (ancora) e maltaisur (dicendo)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -305,8 +321,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "letteralmente: e così via",
+        "notes": {
+          "it": {
+            "text": "letteralmente: e così via",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -361,8 +381,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "she galli, italian a teme des - francesi, italiani e così via - French, Italian, and so on",
+        "notes": {
+          "it": {
+            "text": "she galli, italian a teme des - francesi, italiani e così via - French, Italian, and so on",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -417,8 +441,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Commento",
+        "notes": {
+          "it": {
+            "text": "Commento",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -473,8 +501,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àbirgan",
+        "notes": {
+          "it": {
+            "text": "àbirgan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -529,8 +561,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an abràste fachina - un delitto mostruoso - a terrible crime",
+        "notes": {
+          "it": {
+            "text": "an abràste fachina - un delitto mostruoso - a terrible crime",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -591,8 +627,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "abràstil",
+        "notes": {
+          "it": {
+            "text": "abràstil",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -647,8 +687,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàl an abràstin un klaiva - sei un mostro di bravura - you're a genius",
+        "notes": {
+          "it": {
+            "text": "sàl an abràstin un klaiva - sei un mostro di bravura - you're a genius",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -703,8 +747,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sanpen mel abrùpion - sempre più scosceso - steeper and steeper",
+        "notes": {
+          "it": {
+            "text": "sanpen mel abrùpion - sempre più scosceso - steeper and steeper",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -753,8 +801,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àbura",
+        "notes": {
+          "it": {
+            "text": "àbura",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -803,8 +855,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àbure",
+        "notes": {
+          "it": {
+            "text": "àbure",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -864,8 +920,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àburi",
+        "notes": {
+          "it": {
+            "text": "àburi",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -920,8 +980,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aburipùna, da aburi (oliva)",
+        "notes": {
+          "it": {
+            "text": "aburipùna, da aburi (oliva)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -970,8 +1034,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aburipùnavar, da aburi (oliva), puna (albero) e var (che indica un insieme di cose)",
+        "notes": {
+          "it": {
+            "text": "aburipùnavar, da aburi (oliva), puna (albero) e var (che indica un insieme di cose)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1020,8 +1088,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ushinemàr achi pezi - ufficio oggetti smarriti - lost property office (lost and found)",
+        "notes": {
+          "it": {
+            "text": "ushinemàr achi pezi - ufficio oggetti smarriti - lost property office (lost and found)",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1076,8 +1148,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àdakan\n adakan faundil - viale, in fondo al - up the road",
+        "notes": {
+          "it": {
+            "text": "àdakan\n adakan faundil - viale, in fondo al - up the road",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1126,8 +1202,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an bevauka adan - un'isola deserta - a desert island",
+        "notes": {
+          "it": {
+            "text": "an bevauka adan - un'isola deserta - a desert island",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1176,8 +1256,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "adanàis\n en falun saune un an fashon adanàr - non stiamo parlando di un accadimento isolato - this is not an isolated case",
+        "notes": {
+          "it": {
+            "text": "adanàis\n en falun saune un an fashon adanàr - non stiamo parlando di un accadimento isolato - this is not an isolated case",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1226,8 +1310,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "e adansònia vochi hopemey al e puna - i frutti del baobab vengono raccolti dagli alberi - the baobal fruits are harvested from trees",
+        "notes": {
+          "it": {
+            "text": "e adansònia vochi hopemey al e puna - i frutti del baobab vengono raccolti dagli alberi - the baobal fruits are harvested from trees",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1282,8 +1370,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "adarmàis",
+        "notes": {
+          "it": {
+            "text": "adarmàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1338,8 +1430,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "adàna bumi - reparto d'isolamento - isolation ward\n kione adàna - isolamento termico - thermal insulation\n tizike adàna - isolamento acustico - soundproofing",
+        "notes": {
+          "it": {
+            "text": "adàna bumi - reparto d'isolamento - isolation ward\n kione adàna - isolamento termico - thermal insulation\n tizike adàna - isolamento acustico - soundproofing",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1394,8 +1490,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hu fàr an pushepuga un tovi adàncha - ha fatto una radiografia di tutto l'addome - she did a full abdomninal X-ray",
+        "notes": {
+          "it": {
+            "text": "hu fàr an pushepuga un tovi adàncha - ha fatto una radiografia di tutto l'addome - she did a full abdomninal X-ray",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1450,8 +1550,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an adànche kurushi - un dolore addominale - an abdominal pain",
+        "notes": {
+          "it": {
+            "text": "an adànche kurushi - un dolore addominale - an abdominal pain",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1506,8 +1610,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "katan, jintonaune ann daine adàne fla - intanto possediamo un grande pezzo dell'isola - for a start, we own a large chunk of the island\n keshinais i adàne mondàn - risolvere il problema dell'isola - to resolve the island's problem",
+        "notes": {
+          "it": {
+            "text": "katan, jintonaune ann daine adàne fla - intanto possediamo un grande pezzo dell'isola - for a start, we own a large chunk of the island\n keshinais i adàne mondàn - risolvere il problema dell'isola - to resolve the island's problem",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1562,8 +1670,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Costa Rica - Costa Rica - Costa Rica\n derifarkais chare adàrma - navigare sotto costa - to hug the coast\n Lune Adàrma - la Costa Azzurra - the French Riviera\n Penbe Adàrma - Costa d'Avorio - Ivory Coast",
+        "notes": {
+          "it": {
+            "text": "Costa Rica - Costa Rica - Costa Rica\n derifarkais chare adàrma - navigare sotto costa - to hug the coast\n Lune Adàrma - la Costa Azzurra - the French Riviera\n Penbe Adàrma - Costa d'Avorio - Ivory Coast",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1618,8 +1730,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an adàrme gar - una città sulla costa - a town on the coast",
+        "notes": {
+          "it": {
+            "text": "an adàrme gar - una città sulla costa - a town on the coast",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1668,8 +1784,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an kinayan adàrmon - un ironico accostamento - an ironic juxtaposition",
+        "notes": {
+          "it": {
+            "text": "an kinayan adàrmon - un ironico accostamento - an ironic juxtaposition",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1718,8 +1838,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "adevenàis",
+        "notes": {
+          "it": {
+            "text": "adevenàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1768,8 +1892,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "adèveni",
+        "notes": {
+          "it": {
+            "text": "adèveni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1818,8 +1946,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "adèvenil",
+        "notes": {
+          "it": {
+            "text": "adèvenil",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1868,8 +2000,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "adèle sebatan - idoneo all'insegnamento - qualified to teach",
+        "notes": {
+          "it": {
+            "text": "adèle sebatan - idoneo all'insegnamento - qualified to teach",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1918,8 +2054,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "adèlon badàn - esame di idoneità - qualifying examination",
+        "notes": {
+          "it": {
+            "text": "adèlon badàn - esame di idoneità - qualifying examination",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1968,8 +2108,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stinna vèr eshan san vuàr, adès - dove andrai, andrò io, ecc - where you go, I will go, etcetera",
+        "notes": {
+          "it": {
+            "text": "stinna vèr eshan san vuàr, adès - dove andrai, andrò io, ecc - where you go, I will go, etcetera",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2024,8 +2168,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àdichan",
+        "notes": {
+          "it": {
+            "text": "àdichan",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2080,8 +2228,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Adìnavar, nome maschile - male name",
+        "notes": {
+          "it": {
+            "text": "Adìnavar, nome maschile - male name",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -2130,8 +2282,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aditàis\n kinsimon aditauan - divieto di accesso - no entry",
+        "notes": {
+          "it": {
+            "text": "aditàis\n kinsimon aditauan - divieto di accesso - no entry",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2180,8 +2336,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àditan\n as keman man rekey ude aditan fadian - è come se comnoscessero i nostri codici di accesso - it's as if they know our access codes",
+        "notes": {
+          "it": {
+            "text": "àditan\n as keman man rekey ude aditan fadian - è come se comnoscessero i nostri codici di accesso - it's as if they know our access codes",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2230,8 +2390,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aditùnpor",
+        "notes": {
+          "it": {
+            "text": "aditùnpor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2280,8 +2444,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aditùnpora",
+        "notes": {
+          "it": {
+            "text": "aditùnpora",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2330,8 +2498,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "adivàis",
+        "notes": {
+          "it": {
+            "text": "adivàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2380,8 +2552,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an tomo kanari adivion - un'aggiunta quanto mai necessaria - a much-needed addition",
+        "notes": {
+          "it": {
+            "text": "an tomo kanari adivion - un'aggiunta quanto mai necessaria - a much-needed addition",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2430,8 +2606,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome femminile - female name",
+        "notes": {
+          "it": {
+            "text": "nome femminile - female name",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -2480,8 +2660,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "adonàis",
+        "notes": {
+          "it": {
+            "text": "adonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2536,8 +2720,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àdoni",
+        "notes": {
+          "it": {
+            "text": "àdoni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2586,8 +2774,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àfalon",
+        "notes": {
+          "it": {
+            "text": "àfalon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2636,8 +2828,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "afonà - mirtilli - blueberries\n an keston un afonà - un cestino di mirtilli - a punnet of blueberries",
+        "notes": {
+          "it": {
+            "text": "afonà - mirtilli - blueberries\n an keston un afonà - un cestino di mirtilli - a punnet of blueberries",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2686,8 +2882,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hu shetàr an agron tuga - ha avuto un enorme successo - it was a huge success",
+        "notes": {
+          "it": {
+            "text": "hu shetàr an agron tuga - ha avuto un enorme successo - it was a huge success",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2736,8 +2936,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "lon hay fizàr an agròna - l'ho pagato un'enormità - I paid a fortune for it",
+        "notes": {
+          "it": {
+            "text": "lon hay fizàr an agròna - l'ho pagato un'enormità - I paid a fortune for it",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2786,8 +2990,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ahò, stin as i Marsala? - ahò, dov'è il Marsala? - where's the Marsala?",
+        "notes": {
+          "it": {
+            "text": "ahò, stin as i Marsala? - ahò, dov'è il Marsala? - where's the Marsala?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "esc"
@@ -2836,8 +3044,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aichisàis",
+        "notes": {
+          "it": {
+            "text": "aichisàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2886,8 +3098,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àichisan",
+        "notes": {
+          "it": {
+            "text": "àichisan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2942,8 +3158,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aichisàne",
+        "notes": {
+          "it": {
+            "text": "aichisàne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2992,8 +3212,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aichisùnpor",
+        "notes": {
+          "it": {
+            "text": "aichisùnpor",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3053,8 +3277,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aichisùnpora",
+        "notes": {
+          "it": {
+            "text": "aichisùnpora",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3103,8 +3331,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aichisùnpore",
+        "notes": {
+          "it": {
+            "text": "aichisùnpore",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -3153,8 +3385,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aichisùnpra",
+        "notes": {
+          "it": {
+            "text": "aichisùnpra",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3203,8 +3439,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àida",
+        "notes": {
+          "it": {
+            "text": "àida",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3253,8 +3493,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àidan\n film",
+        "notes": {
+          "it": {
+            "text": "àidan\n film",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3303,8 +3547,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àide\n aide bekan - in mattinata - in the morning\n aide geran - in nottata - in the night\n aide e taban - durante i pasti - during meals\n aide i rodina - durante il parto - during labour\n aide i shennur - durante la giornata, in giornata - during the day\n aide puzan - in serata - in the evening\n aide shennur - in giornata - by the end of the day",
+        "notes": {
+          "it": {
+            "text": "àide\n aide bekan - in mattinata - in the morning\n aide geran - in nottata - in the night\n aide e taban - durante i pasti - during meals\n aide i rodina - durante il parto - during labour\n aide i shennur - durante la giornata, in giornata - during the day\n aide puzan - in serata - in the evening\n aide shennur - in giornata - by the end of the day",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3369,8 +3617,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aideshènna",
+        "notes": {
+          "it": {
+            "text": "aideshènna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -3419,8 +3671,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àika\n crono\n panaika kora? - quanto tempo fa? - how long ago?",
+        "notes": {
+          "it": {
+            "text": "àika\n crono\n panaika kora? - quanto tempo fa? - how long ago?",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3620,8 +3876,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "gi an aikabial matteven tomoginàr - con un calendario estremamente serrato - with a tight timetable",
+        "notes": {
+          "it": {
+            "text": "gi an aikabial matteven tomoginàr - con un calendario estremamente serrato - with a tight timetable",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3670,8 +3930,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aikàis",
+        "notes": {
+          "it": {
+            "text": "aikàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3720,8 +3984,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aikapàis",
+        "notes": {
+          "it": {
+            "text": "aikapàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3776,8 +4044,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aikatàme",
+        "notes": {
+          "it": {
+            "text": "aikatàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3826,8 +4098,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aikavimàis, da aika (tempo) vimais (cambiare)",
+        "notes": {
+          "it": {
+            "text": "aikavimàis, da aika (tempo) vimais (cambiare)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3876,8 +4152,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aikavìmere",
+        "notes": {
+          "it": {
+            "text": "aikavìmere",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3926,8 +4206,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aikavìma",
+        "notes": {
+          "it": {
+            "text": "aikavìma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3976,8 +4260,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àike\n aike faràikon - segnale orario - time signal",
+        "notes": {
+          "it": {
+            "text": "àike\n aike faràikon - segnale orario - time signal",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4026,8 +4314,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àikeven",
+        "notes": {
+          "it": {
+            "text": "àikeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -4076,8 +4368,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àikon",
+        "notes": {
+          "it": {
+            "text": "àikon",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4132,8 +4428,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aikòna",
+        "notes": {
+          "it": {
+            "text": "aikòna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4182,8 +4482,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àin",
+        "notes": {
+          "it": {
+            "text": "àin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4232,8 +4536,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àisa",
+        "notes": {
+          "it": {
+            "text": "àisa",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4288,8 +4596,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aisàis",
+        "notes": {
+          "it": {
+            "text": "aisàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4338,8 +4650,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aisalìnda",
+        "notes": {
+          "it": {
+            "text": "aisalìnda",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4388,8 +4704,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aisalìnder",
+        "notes": {
+          "it": {
+            "text": "aisalìnder",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4438,8 +4758,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àise",
+        "notes": {
+          "it": {
+            "text": "àise",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4488,8 +4812,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àiseven",
+        "notes": {
+          "it": {
+            "text": "àiseven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -4538,8 +4866,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àizon",
+        "notes": {
+          "it": {
+            "text": "àizon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4588,8 +4920,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aizonàis",
+        "notes": {
+          "it": {
+            "text": "aizonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4638,8 +4974,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àizonor",
+        "notes": {
+          "it": {
+            "text": "àizonor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4688,8 +5028,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "akamàis",
+        "notes": {
+          "it": {
+            "text": "akamàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4759,8 +5103,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "akamàisur",
+        "notes": {
+          "it": {
+            "text": "akamàisur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -4815,8 +5163,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àkaman",
+        "notes": {
+          "it": {
+            "text": "àkaman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4865,8 +5217,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as un saman akan - è della mia terra - he is a fellow countryman\n saman akan - la mia terra - my native land\n val foresan akan - in terra straniera - in foreign parts",
+        "notes": {
+          "it": {
+            "text": "as un saman akan - è della mia terra - he is a fellow countryman\n saman akan - la mia terra - my native land\n val foresan akan - in terra straniera - in foreign parts",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4927,8 +5283,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "akanàis",
+        "notes": {
+          "it": {
+            "text": "akanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4988,8 +5348,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àkanor, da akan (terra)",
+        "notes": {
+          "it": {
+            "text": "àkanor, da akan (terra)",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5044,8 +5408,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "akanshèter",
+        "notes": {
+          "it": {
+            "text": "akanshèter",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5094,8 +5462,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "akashàis",
+        "notes": {
+          "it": {
+            "text": "akashàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5144,8 +5516,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vapsin akasher - componente gassoso - gas component",
+        "notes": {
+          "it": {
+            "text": "vapsin akasher - componente gassoso - gas component",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5194,8 +5570,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tehen en as an sochin akàshi - questo non è un composto organico - this is not an organic compound",
+        "notes": {
+          "it": {
+            "text": "tehen en as an sochin akàshi - questo non è un composto organico - this is not an organic compound",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5244,8 +5624,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "akavilàis",
+        "notes": {
+          "it": {
+            "text": "akavilàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5294,8 +5678,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "akavìl tovari - articoli da regalo - gift items",
+        "notes": {
+          "it": {
+            "text": "akavìl tovari - articoli da regalo - gift items",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5344,8 +5732,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suà gevì i akàpsin, kuan lon damen mishay - mi dia l'accappatoio, che glielo lavo - let me take that robe, and I wash it for you",
+        "notes": {
+          "it": {
+            "text": "suà gevì i akàpsin, kuan lon damen mishay - mi dia l'accappatoio, che glielo lavo - let me take that robe, and I wash it for you",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5394,8 +5786,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tudun dèan mel supun i akàshi - dovrei sapere di più sulla composizione - I need to know more about its composition",
+        "notes": {
+          "it": {
+            "text": "tudun dèan mel supun i akàshi - dovrei sapere di più sulla composizione - I need to know more about its composition",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5444,8 +5840,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "akitàis",
+        "notes": {
+          "it": {
+            "text": "akitàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5494,8 +5894,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àkiton",
+        "notes": {
+          "it": {
+            "text": "àkiton",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5544,8 +5948,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "on stamatuvon val an akìchi val i mor - si fermarono in un spiazzo nel bosco - they stopped in a clearing in the forest",
+        "notes": {
+          "it": {
+            "text": "on stamatuvon val an akìchi val i mor - si fermarono in un spiazzo nel bosco - they stopped in a clearing in the forest",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5594,8 +6002,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suà venàl savershatan an akìda - mi chiedi di commettere un reato - you're asking me to commit a felony",
+        "notes": {
+          "it": {
+            "text": "suà venàl savershatan an akìda - mi chiedi di commettere un reato - you're asking me to commit a felony",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5644,8 +6056,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ledais gi i akìmbos - percuotere qn con la verga - to cane sb",
+        "notes": {
+          "it": {
+            "text": "ledais gi i akìmbos - percuotere qn con la verga - to cane sb",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5694,8 +6110,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fasòn akka - agenzia di spedizione - forwarding agency",
+        "notes": {
+          "it": {
+            "text": "fasòn akka - agenzia di spedizione - forwarding agency",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5744,8 +6164,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "akkàis",
+        "notes": {
+          "it": {
+            "text": "akkàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5794,8 +6218,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anbi akkon - agente di vendita - sales agent\n avaner akkon - agente provocatore - agent provocateur\n deri akkon - agente marittimo - shipping agent\n fange akkon - agente di custodia - prison officer\n koban akkon - agente di polizia, agente di Pubblica Sicurezza - police officer\n mur protiver - resistente agli agenti atmosferici - per akkon - agente immobiliare - estate agent, realtor\n shetene akkon - agente segreto - secret agent\n sinàz akkon - agente teatrale - theatrical agent\n trigi akkon - agente assicurativo - insurance agent\n vima akkon - agente di cambio - stockbrocker",
+        "notes": {
+          "it": {
+            "text": "anbi akkon - agente di vendita - sales agent\n avaner akkon - agente provocatore - agent provocateur\n deri akkon - agente marittimo - shipping agent\n fange akkon - agente di custodia - prison officer\n koban akkon - agente di polizia, agente di Pubblica Sicurezza - police officer\n mur protiver - resistente agli agenti atmosferici - per akkon - agente immobiliare - estate agent, realtor\n shetene akkon - agente segreto - secret agent\n sinàz akkon - agente teatrale - theatrical agent\n trigi akkon - agente assicurativo - insurance agent\n vima akkon - agente di cambio - stockbrocker",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5866,8 +6294,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vaute_pelvaute akkùza - buona_cattiva azione - good_bad deed",
+        "notes": {
+          "it": {
+            "text": "vaute_pelvaute akkùza - buona_cattiva azione - good_bad deed",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5922,8 +6354,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "akkùze pil - film d'azione - action movie",
+        "notes": {
+          "it": {
+            "text": "akkùze pil - film d'azione - action movie",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5972,8 +6408,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aklàstama",
+        "notes": {
+          "it": {
+            "text": "aklàstama",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6028,8 +6468,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aklastamàis",
+        "notes": {
+          "it": {
+            "text": "aklastamàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6084,8 +6528,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aklinàis",
+        "notes": {
+          "it": {
+            "text": "aklinàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6134,8 +6582,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "semma gol akrìvon en ertay dan - certe volte non ti capisco proprio - sometimes I just don’t understand you",
+        "notes": {
+          "it": {
+            "text": "semma gol akrìvon en ertay dan - certe volte non ti capisco proprio - sometimes I just don’t understand you",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6200,8 +6652,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "e kon aksan - i dieci Comandamenti - the Ten Commandments",
+        "notes": {
+          "it": {
+            "text": "e kon aksan - i dieci Comandamenti - the Ten Commandments",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6250,8 +6706,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en avì on keuzèan un ten saman aksàna un piontùda - non farmi pentire di questo mio sprazzo di coscienza - don't make me regret of this flash of conscience",
+        "notes": {
+          "it": {
+            "text": "en avì on keuzèan un ten saman aksàna un piontùda - non farmi pentire di questo mio sprazzo di coscienza - don't make me regret of this flash of conscience",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6300,8 +6760,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as i akse vauka - è l'uomo del momento - he's the man of the moment",
+        "notes": {
+          "it": {
+            "text": "as i akse vauka - è l'uomo del momento - he's the man of the moment",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6356,8 +6820,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àkseven\n saune grozil kama akseven - siamo terribilmente pieni al momento - we’re terribly busy at the moment",
+        "notes": {
+          "it": {
+            "text": "àkseven\n saune grozil kama akseven - siamo terribilmente pieni al momento - we’re terribly busy at the moment",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -6412,8 +6880,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àkseven",
+        "notes": {
+          "it": {
+            "text": "àkseven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -6462,8 +6934,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "val an aksi - in un attimo - in a moment",
+        "notes": {
+          "it": {
+            "text": "val an aksi - in un attimo - in a moment",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6533,8 +7009,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "val ten aksi - in questo momento - at the moment, at present",
+        "notes": {
+          "it": {
+            "text": "val ten aksi - in questo momento - at the moment, at present",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6630,8 +7110,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ten as an aksinèka val an shida - questo è un momento magico in una relazione - this is a magical time in a relationship",
+        "notes": {
+          "it": {
+            "text": "ten as an aksinèka val an shida - questo è un momento magico in una relazione - this is a magical time in a relationship",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6686,8 +7170,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àkuan\n akuan pur - città satellite - satellite town",
+        "notes": {
+          "it": {
+            "text": "àkuan\n akuan pur - città satellite - satellite town",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6736,8 +7224,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "akuàne antenna - antenna satellitare - satellite aerial\n akuàne montesèni - televisione satellitare - satellite television",
+        "notes": {
+          "it": {
+            "text": "akuàne antenna - antenna satellitare - satellite aerial\n akuàne montesèni - televisione satellitare - satellite television",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6792,8 +7284,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àkuman",
+        "notes": {
+          "it": {
+            "text": "àkuman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6848,8 +7344,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "akumantàis",
+        "notes": {
+          "it": {
+            "text": "akumantàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6904,8 +7404,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "keman akumànta sàl koveril endostovàr - come divinità sei paurosamente inadeguato - you're frightfully inadequate for a deity",
+        "notes": {
+          "it": {
+            "text": "keman akumànta sàl koveril endostovàr - come divinità sei paurosamente inadeguato - you're frightfully inadequate for a deity",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6960,8 +7464,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "akumpusàis",
+        "notes": {
+          "it": {
+            "text": "akumpusàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7010,8 +7518,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "akushàis",
+        "notes": {
+          "it": {
+            "text": "akushàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7067,8 +7579,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an akutò no ehen an luper - è un furfante ma non un omicida - he is a rogue but not a murderer",
+        "notes": {
+          "it": {
+            "text": "as an akutò no ehen an luper - è un furfante ma non un omicida - he is a rogue but not a murderer",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -7118,8 +7634,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an akùsha - un applauso _ a round of applause\n even faune an sulon akùsha - facciamole un bel applauso - let's give her a big hand\n hey mervenàr tuena akùsha - hanno ricevuto molti applausi - they got a lot of applause",
+        "notes": {
+          "it": {
+            "text": "an akùsha - un applauso _ a round of applause\n even faune an sulon akùsha - facciamole un bel applauso - let's give her a big hand\n hey mervenàr tuena akùsha - hanno ricevuto molti applausi - they got a lot of applause",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7168,8 +7688,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Antaral - figlio di Antar - Antar's son",
+        "notes": {
+          "it": {
+            "text": "Antaral - figlio di Antar - Antar's son",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7218,8 +7742,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "e lama rufey vadomon al e zapon - gli animali lasciano messaggi attraverso gli odori - animals do deliver messages through scent",
+        "notes": {
+          "it": {
+            "text": "e lama rufey vadomon al e zapon - gli animali lasciano messaggi attraverso gli odori - animals do deliver messages through scent",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7384,8 +7912,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "olan anja a yasùmi al mo pan tain - solo tranquillità e riposo d'ora in poi - it's all relaxation and rest from here on out",
+        "notes": {
+          "it": {
+            "text": "olan anja a yasùmi al mo pan tain - solo tranquillità e riposo d'ora in poi - it's all relaxation and rest from here on out",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7434,8 +7966,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ala un paris - figlia di papà - daddy's girl\n as tutan ala - è figlia unica - she's an only child",
+        "notes": {
+          "it": {
+            "text": "ala un paris - figlia di papà - daddy's girl\n as tutan ala - è figlia unica - she's an only child",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7484,8 +8020,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "alàis",
+        "notes": {
+          "it": {
+            "text": "alàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7540,8 +8080,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àlame",
+        "notes": {
+          "it": {
+            "text": "àlame",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7602,8 +8146,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "alàmeven",
+        "notes": {
+          "it": {
+            "text": "alàmeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -7658,8 +8206,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àlamon",
+        "notes": {
+          "it": {
+            "text": "àlamon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7708,8 +8260,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "naman senèr it alamòne tulon - allora vedrai il confine dell'universo - then you can see the edge of the universe\n sàl i bulan alamòne amifarkas - sei il peggiore navigatore dell'universo - you are the worst navigator in the universe",
+        "notes": {
+          "it": {
+            "text": "naman senèr it alamòne tulon - allora vedrai il confine dell'universo - then you can see the edge of the universe\n sàl i bulan alamòne amifarkas - sei il peggiore navigatore dell'universo - you are the worst navigator in the universe",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7758,8 +8314,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i alamòngon as keman an janpiàngon pon an pil - l'universogramma è come un fotogramma per un film - the universe frame is like a frame in a film",
+        "notes": {
+          "it": {
+            "text": "i alamòngon as keman an janpiàngon pon an pil - l'universogramma è come un fotogramma per un film - the universe frame is like a frame in a film",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7814,8 +8374,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àlapa",
+        "notes": {
+          "it": {
+            "text": "àlapa",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7864,8 +8428,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "alapàis",
+        "notes": {
+          "it": {
+            "text": "alapàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7969,8 +8537,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "alapennàis",
+        "notes": {
+          "it": {
+            "text": "alapennàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8019,8 +8591,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Alàya, nome femminile - female name",
+        "notes": {
+          "it": {
+            "text": "Alàya, nome femminile - female name",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -8069,8 +8645,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Alàyan, nome maschile - male name",
+        "notes": {
+          "it": {
+            "text": "Alàyan, nome maschile - male name",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -8119,8 +8699,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "lingua",
+        "notes": {
+          "it": {
+            "text": "lingua",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8169,8 +8753,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an bukur un i albàne heishodan - un membro della mafia albanese - a member of the Albanian mafia",
+        "notes": {
+          "it": {
+            "text": "an bukur un i albàne heishodan - un membro della mafia albanese - a member of the Albanian mafia",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8219,8 +8807,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "senuy an albàni - ho visto un albanese - I saw an Albanian",
+        "notes": {
+          "it": {
+            "text": "senuy an albàni - ho visto un albanese - I saw an Albanian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8269,8 +8861,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àlbian\n albian shoton - pino silvestre - Scots pine\n an darani albian spanti - un tipico piatto scozzese - a traditional Scottish dish",
+        "notes": {
+          "it": {
+            "text": "àlbian\n albian shoton - pino silvestre - Scots pine\n an darani albian spanti - un tipico piatto scozzese - a traditional Scottish dish",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8319,8 +8915,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i koli ale - la filiale principale - the main branch",
+        "notes": {
+          "it": {
+            "text": "i koli ale - la filiale principale - the main branch",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8369,8 +8969,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Aleksàndros",
+        "notes": {
+          "it": {
+            "text": "Aleksàndros",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -8419,8 +9023,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hàl senàr an alèna jame per? - hai visto una renna dentro casa? - you saw a reindeer in the house?",
+        "notes": {
+          "it": {
+            "text": "hàl senàr an alèna jame per? - hai visto una renna dentro casa? - you saw a reindeer in the house?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8469,8 +9077,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an alène stechi - una giacca di renna - a suede coat",
+        "notes": {
+          "it": {
+            "text": "an alène stechi - una giacca di renna - a suede coat",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8519,8 +9131,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "be ali - senza motivo - for no reason",
+        "notes": {
+          "it": {
+            "text": "be ali - senza motivo - for no reason",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8575,8 +9191,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en alikun pèl an kamiche seta - non potete far impiccare una donna innocente - you can't hang a woman when she's innocent",
+        "notes": {
+          "it": {
+            "text": "en alikun pèl an kamiche seta - non potete far impiccare una donna innocente - you can't hang a woman when she's innocent",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8631,8 +9251,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "alinàis",
+        "notes": {
+          "it": {
+            "text": "alinàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8681,8 +9305,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "it alìna buneril shestivemiùs - la motivazione sarà pubblicata separatamente - the explanatory statement will be published separately",
+        "notes": {
+          "it": {
+            "text": "it alìna buneril shestivemiùs - la motivazione sarà pubblicata separatamente - the explanatory statement will be published separately",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8737,8 +9365,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àlliman, città - town",
+        "notes": {
+          "it": {
+            "text": "àlliman, città - town",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "alt"
@@ -8787,8 +9419,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àllomas\n duonvion allomas - stazione di transito - transit station",
+        "notes": {
+          "it": {
+            "text": "àllomas\n duonvion allomas - stazione di transito - transit station",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8853,8 +9489,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an allungaron fukur - uno spicchio d'aglio - a clove of garlic",
+        "notes": {
+          "it": {
+            "text": "an allungaron fukur - uno spicchio d'aglio - a clove of garlic",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8909,8 +9549,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "almashumàis",
+        "notes": {
+          "it": {
+            "text": "almashumàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8959,8 +9603,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "almon glazà - occhi a mandorla - almond(-shaped) eyes",
+        "notes": {
+          "it": {
+            "text": "almon glazà - occhi a mandorla - almond(-shaped) eyes",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9015,8 +9663,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "almosàis",
+        "notes": {
+          "it": {
+            "text": "almosàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9077,8 +9729,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àlmosan",
+        "notes": {
+          "it": {
+            "text": "àlmosan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9133,8 +9789,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "almosètan",
+        "notes": {
+          "it": {
+            "text": "almosètan",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9195,8 +9855,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "torinun nonseva un sane alon - avevo bisogno di sbarazzarmi di figli e figlie - I needed to get rid of sons and daughters",
+        "notes": {
+          "it": {
+            "text": "torinun nonseva un sane alon - avevo bisogno di sbarazzarmi di figli e figlie - I needed to get rid of sons and daughters",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9245,8 +9909,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "alprìnne",
+        "notes": {
+          "it": {
+            "text": "alprìnne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9295,8 +9963,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetàl eni sevatan, altran? - hai niente da dire, forestiero? - you got anything to say, stranger?",
+        "notes": {
+          "it": {
+            "text": "shetàl eni sevatan, altran? - hai niente da dire, forestiero? - you got anything to say, stranger?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9345,8 +10017,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "she altran kunia - paesi stranieri - foreign countries",
+        "notes": {
+          "it": {
+            "text": "she altran kunia - paesi stranieri - foreign countries",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9395,8 +10071,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "alvènta\n kais al e alventa - cominciare dalle origini - to start at the beginning",
+        "notes": {
+          "it": {
+            "text": "alvènta\n kais al e alventa - cominciare dalle origini - to start at the beginning",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9445,8 +10125,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "alventàis",
+        "notes": {
+          "it": {
+            "text": "alventàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9495,8 +10179,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "alvènte\n alvente sheri_kunia - luogo_Paese d'origine - place_country of origin",
+        "notes": {
+          "it": {
+            "text": "alvènte\n alvente sheri_kunia - luogo_Paese d'origine - place_country of origin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9545,8 +10233,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "alvènteven_alvèntil",
+        "notes": {
+          "it": {
+            "text": "alvènteven_alvèntil",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -9595,8 +10287,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "alvènti",
+        "notes": {
+          "it": {
+            "text": "alvènti",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9645,8 +10341,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "alvèntion",
+        "notes": {
+          "it": {
+            "text": "alvèntion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9695,8 +10395,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as alvèntur Rima-al - è rogonario di Roma - he is a native of Rome, he's from Rome",
+        "notes": {
+          "it": {
+            "text": "as alvèntur Rima-al - è rogonario di Roma - he is a native of Rome, he's from Rome",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9745,8 +10449,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "amàis",
+        "notes": {
+          "it": {
+            "text": "amàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9795,8 +10503,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "amàis",
+        "notes": {
+          "it": {
+            "text": "amàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9851,8 +10563,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "amal a shan - amore e passione - love and passion",
+        "notes": {
+          "it": {
+            "text": "amal a shan - amore e passione - love and passion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9901,8 +10617,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "amalàis",
+        "notes": {
+          "it": {
+            "text": "amalàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9957,8 +10677,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àmaler",
+        "notes": {
+          "it": {
+            "text": "àmaler",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10013,8 +10737,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "amàleven",
+        "notes": {
+          "it": {
+            "text": "amàleven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -10063,8 +10791,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Amèrika\n Sine Amerika - l’America del Sud - South America",
+        "notes": {
+          "it": {
+            "text": "Amèrika\n Sine Amerika - l’America del Sud - South America",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "geo"
@@ -10113,8 +10845,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fay ames pon i Napoli - faccio il tifo per il Napoli - I support Napoli",
+        "notes": {
+          "it": {
+            "text": "fay ames pon i Napoli - faccio il tifo per il Napoli - I support Napoli",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10170,8 +10906,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ameskàma",
+        "notes": {
+          "it": {
+            "text": "ameskàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -10221,8 +10961,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ami val - in rete - online",
+        "notes": {
+          "it": {
+            "text": "ami val - in rete - online",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10271,8 +11015,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "amifun dàl i shupper u i fajjin - devi collegare la stampante al computer - you have to connect the printer to the computer",
+        "notes": {
+          "it": {
+            "text": "amifun dàl i shupper u i fajjin - devi collegare la stampante al computer - you have to connect the printer to the computer",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10321,8 +11069,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "amifarkàis\n rete",
+        "notes": {
+          "it": {
+            "text": "amifarkàis\n rete",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10371,8 +11123,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rete",
+        "notes": {
+          "it": {
+            "text": "rete",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10421,8 +11177,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rete",
+        "notes": {
+          "it": {
+            "text": "rete",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10471,8 +11231,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rete",
+        "notes": {
+          "it": {
+            "text": "rete",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10521,8 +11285,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rete",
+        "notes": {
+          "it": {
+            "text": "rete",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10571,8 +11339,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àmion",
+        "notes": {
+          "it": {
+            "text": "àmion",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10627,8 +11399,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "àmion\n privikan amion - cliente abituale - regular customer",
+        "notes": {
+          "it": {
+            "text": "àmion\n privikan amion - cliente abituale - regular customer",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10677,8 +11453,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "amionkàma",
+        "notes": {
+          "it": {
+            "text": "amionkàma",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10733,8 +11513,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "amitàyon, da ami (rete) tayon (notizia)\n amitayon tashizon - sommario del telegiornale - news headlines",
+        "notes": {
+          "it": {
+            "text": "amitàyon, da ami (rete) tayon (notizia)\n amitayon tashizon - sommario del telegiornale - news headlines",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10783,8 +11567,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "amitàyon",
+        "notes": {
+          "it": {
+            "text": "amitàyon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10833,8 +11621,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "amivàis\n amivais - collegarsi in rete - to get connected to the Net",
+        "notes": {
+          "it": {
+            "text": "amivàis\n amivais - collegarsi in rete - to get connected to the Net",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",

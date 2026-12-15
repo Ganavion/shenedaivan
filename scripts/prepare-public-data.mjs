@@ -21,7 +21,7 @@ function publicRecord(entry) {
     legacyId: entry.legacyId,
     lemma: entry.lemma,
     variants: entry.variants,
-    senses: entry.senses.map(({ id, categories, labels, translations, examples, notes, legacyNotes, references }) => ({ id, categories, labels, translations, examples, notes, ...(legacyNotes ? { legacyNotes } : {}), references: references.map(({ type, targetId, legacyNumber }) => ({ type, targetId, ...(legacyNumber == null ? {} : { legacyNumber }) })) })),
+    senses: entry.senses.map(({ id, categories, labels, translations, examples, notes, references }) => ({ id, categories, labels, translations, examples, notes, references: references.map(({ type, targetId, legacyNumber }) => ({ type, targetId, ...(legacyNumber == null ? {} : { legacyNumber }) })) })),
     status: entry.status,
   };
   return { schemaVersion: 2, id: entry.id, legacyId: entry.legacyId, shenedaivan: entry.shenedaivan, pronunciation: entry.pronunciation, translations: entry.translations, status: entry.status };

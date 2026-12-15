@@ -26,8 +26,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duvan, fiàr i saigon sharva - domani faremo l'ultima salita - tomorrow we do the last climb",
+        "notes": {
+          "it": {
+            "text": "duvan, fiàr i saigon sharva - domani faremo l'ultima salita - tomorrow we do the last climb",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -76,8 +80,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sharvàis",
+        "notes": {
+          "it": {
+            "text": "sharvàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -126,8 +134,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sharventàis",
+        "notes": {
+          "it": {
+            "text": "sharventàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -176,8 +188,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Diane Shasta - Monte Bianco - Mont Blanc\n Aburipune Shasta - il Monte degli Ulivi - the Mount of Olives",
+        "notes": {
+          "it": {
+            "text": "Diane Shasta - Monte Bianco - Mont Blanc\n Aburipune Shasta - il Monte degli Ulivi - the Mount of Olives",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -226,8 +242,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shaste sekiman - guida alpina - mountain guide",
+        "notes": {
+          "it": {
+            "text": "shaste sekiman - guida alpina - mountain guide",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -276,8 +296,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shàstia\n chen i shastia - capretto - kid",
+        "notes": {
+          "it": {
+            "text": "shàstia\n chen i shastia - capretto - kid",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -326,8 +350,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shastiavàza, da shastia (capra) e vàza (voce)",
+        "notes": {
+          "it": {
+            "text": "shastiavàza, da shastia (capra) e vàza (voce)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -376,8 +404,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shastiavazàis",
+        "notes": {
+          "it": {
+            "text": "shastiavazàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -426,8 +458,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "skauankama shaston - montagne rocciose - Rocky Mountains",
+        "notes": {
+          "it": {
+            "text": "skauankama shaston - montagne rocciose - Rocky Mountains",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -476,8 +512,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shastonkàma\n an shastonkama falagon - un terreno montuoso -  a mountainous terrain",
+        "notes": {
+          "it": {
+            "text": "shastonkàma\n an shastonkama falagon - un terreno montuoso -  a mountainous terrain",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -526,8 +566,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vashàne shavan - volontà ferrea - iron will",
+        "notes": {
+          "it": {
+            "text": "vashàne shavan - volontà ferrea - iron will",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -576,8 +620,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "evi suà maltus an vibàr sarishèri shavàne - mi disse apposta un indirizzo sbagliato - she told me a wrong address on purpose",
+        "notes": {
+          "it": {
+            "text": "evi suà maltus an vibàr sarishèri shavàne - mi disse apposta un indirizzo sbagliato - she told me a wrong address on purpose",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -626,8 +674,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vanchì i sheprìn pan an aizon shavane pon e avàrion - getti la siringa in un contenitore apposito per i rifiuti - throw away the syringe into a dedicated waste container",
+        "notes": {
+          "it": {
+            "text": "vanchì i sheprìn pan an aizon shavane pon e avàrion - getti la siringa in un contenitore apposito per i rifiuti - throw away the syringe into a dedicated waste container",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -682,8 +734,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "say keze, shavàni a navikan - sono pronto, volenteroso e abile - I am ready, willing and able",
+        "notes": {
+          "it": {
+            "text": "say keze, shavàni a navikan - sono pronto, volenteroso e abile - I am ready, willing and able",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -733,8 +789,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shavànna",
+        "notes": {
+          "it": {
+            "text": "shavànna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -784,8 +844,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shavànneven",
+        "notes": {
+          "it": {
+            "text": "shavànneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -834,8 +898,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shàvanur",
+        "notes": {
+          "it": {
+            "text": "shàvanur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -884,8 +952,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shàya",
+        "notes": {
+          "it": {
+            "text": "shàya",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -934,8 +1006,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shàyan",
+        "notes": {
+          "it": {
+            "text": "shàyan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -990,8 +1066,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "antishà - primo del mese - first day of the month",
+        "notes": {
+          "it": {
+            "text": "antishà - primo del mese - first day of the month",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1040,8 +1120,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "soggetto\n kemure she tanni - segnali di fumo - smoke signals\n she kemure tanni - i segnali di fumo - the smoke signals",
+        "notes": {
+          "it": {
+            "text": "soggetto\n kemure she tanni - segnali di fumo - smoke signals\n she kemure tanni - i segnali di fumo - the smoke signals",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1126,8 +1210,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anne say i Thauran sheàr - sono lo sheàr di Thauran - I am the sheàr of Thauran",
+        "notes": {
+          "it": {
+            "text": "anne say i Thauran sheàr - sono lo sheàr di Thauran - I am the sheàr of Thauran",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1176,8 +1264,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sheàre vaston - scorta dello sheàr - sheàr's escort",
+        "notes": {
+          "it": {
+            "text": "sheàre vaston - scorta dello sheàr - sheàr's escort",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1232,8 +1324,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shehàis\n shehais klopon - piantare grane - to cause trouble",
+        "notes": {
+          "it": {
+            "text": "shehàis\n shehais klopon - piantare grane - to cause trouble",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1288,8 +1384,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "toviper necher, sheher un tovan duz - Dio onnipotente, creatore di tutte le cose - God almighty, creator of all things",
+        "notes": {
+          "it": {
+            "text": "toviper necher, sheher un tovan duz - Dio onnipotente, creatore di tutte le cose - God almighty, creator of all things",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1338,8 +1438,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shèhur",
+        "notes": {
+          "it": {
+            "text": "shèhur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1389,8 +1493,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shehurkàma",
+        "notes": {
+          "it": {
+            "text": "shehurkàma",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1446,8 +1554,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shehurkàmi",
+        "notes": {
+          "it": {
+            "text": "shehurkàmi",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1551,8 +1663,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shedàis",
+        "notes": {
+          "it": {
+            "text": "shedàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1622,8 +1738,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shedàrion",
+        "notes": {
+          "it": {
+            "text": "shedàrion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1721,8 +1841,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shèderian",
+        "notes": {
+          "it": {
+            "text": "shèderian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1936,8 +2060,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shegiùs saikoneven fon fara - arriverà al massimo alle sei - she’ll arrive at six at the latest",
+        "notes": {
+          "it": {
+            "text": "shegiùs saikoneven fon fara - arriverà al massimo alle sei - she’ll arrive at six at the latest",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2047,8 +2175,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shegenàis",
+        "notes": {
+          "it": {
+            "text": "shegenàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2097,8 +2229,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shègener",
+        "notes": {
+          "it": {
+            "text": "shègener",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2147,8 +2283,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shegevàis",
+        "notes": {
+          "it": {
+            "text": "shegevàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2197,8 +2337,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shègiusan",
+        "notes": {
+          "it": {
+            "text": "shègiusan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2247,8 +2391,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suà diorì kuane shegèr pan Katulia - telefonami qando arrivi in Katulia - phone me when you arrive in Katulia",
+        "notes": {
+          "it": {
+            "text": "suà diorì kuane shegèr pan Katulia - telefonami qando arrivi in Katulia - phone me when you arrive in Katulia",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2297,8 +2445,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sheguràis",
+        "notes": {
+          "it": {
+            "text": "sheguràis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2347,8 +2499,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome maschile - male name",
+        "notes": {
+          "it": {
+            "text": "nome maschile - male name",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -2397,8 +2553,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Sheyànna, nome femminile - female name",
+        "notes": {
+          "it": {
+            "text": "Sheyànna, nome femminile - female name",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -2447,8 +2607,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i jungan shegevus u shehon - l’anello pervenne alla creatura - the ring came to the creature",
+        "notes": {
+          "it": {
+            "text": "i jungan shegevus u shehon - l’anello pervenne alla creatura - the ring came to the creature",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2497,8 +2661,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome maschile - male name",
+        "notes": {
+          "it": {
+            "text": "nome maschile - male name",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -2547,8 +2715,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sheledais",
+        "notes": {
+          "it": {
+            "text": "sheledais",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2597,8 +2769,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shèledan",
+        "notes": {
+          "it": {
+            "text": "shèledan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2647,8 +2823,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sheledùnfor",
+        "notes": {
+          "it": {
+            "text": "sheledùnfor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2697,8 +2877,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shelèste",
+        "notes": {
+          "it": {
+            "text": "shelèste",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2747,8 +2931,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shelèsti",
+        "notes": {
+          "it": {
+            "text": "shelèsti",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2797,8 +2985,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shelèstion",
+        "notes": {
+          "it": {
+            "text": "shelèstion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2853,8 +3045,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome femminile - female name",
+        "notes": {
+          "it": {
+            "text": "nome femminile - female name",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -2903,8 +3099,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shemàis",
+        "notes": {
+          "it": {
+            "text": "shemàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3002,8 +3202,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shenàis",
+        "notes": {
+          "it": {
+            "text": "shenàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3052,8 +3256,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shèndian",
+        "notes": {
+          "it": {
+            "text": "shèndian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3102,8 +3310,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shendinàis",
+        "notes": {
+          "it": {
+            "text": "shendinàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3152,8 +3364,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shèndion",
+        "notes": {
+          "it": {
+            "text": "shèndion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3284,8 +3500,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shenedàivan",
+        "notes": {
+          "it": {
+            "text": "shenedàivan",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3340,8 +3560,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shenedàive",
+        "notes": {
+          "it": {
+            "text": "shenedàive",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3416,8 +3640,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shène derianakàne",
+        "notes": {
+          "it": {
+            "text": "shène derianakàne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3466,8 +3694,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shenekipsàr, da shene (nuovo) kipsàr (nato)",
+        "notes": {
+          "it": {
+            "text": "shenekipsàr, da shene (nuovo) kipsàr (nato)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3565,8 +3797,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shèneven",
+        "notes": {
+          "it": {
+            "text": "shèneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -3615,8 +3851,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shèneven",
+        "notes": {
+          "it": {
+            "text": "shèneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -3714,8 +3954,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shènfona\n amal shenfona - il turbine della passione - the turmoil of passion\n dianna shenfona - turbine di neve - gust of snow\n i shenfona un vudàn - il turbine della danza - the whirl of dance\n tiva shenfona - turbine di sabbia - sandstorm\n vunbi shenfona - turbine di polvere - dust storm",
+        "notes": {
+          "it": {
+            "text": "shènfona\n amal shenfona - il turbine della passione - the turmoil of passion\n dianna shenfona - turbine di neve - gust of snow\n i shenfona un vudàn - il turbine della danza - the whirl of dance\n tiva shenfona - turbine di sabbia - sandstorm\n vunbi shenfona - turbine di polvere - dust storm",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3770,8 +4014,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shenfonàis",
+        "notes": {
+          "it": {
+            "text": "shenfonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3869,8 +4117,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shenjipàis",
+        "notes": {
+          "it": {
+            "text": "shenjipàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3919,8 +4171,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shènjipon",
+        "notes": {
+          "it": {
+            "text": "shènjipon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3969,8 +4225,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fukson shenga - industria dell’abbigliamento - fashion business",
+        "notes": {
+          "it": {
+            "text": "fukson shenga - industria dell’abbigliamento - fashion business",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4019,8 +4279,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shengàis",
+        "notes": {
+          "it": {
+            "text": "shengàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4124,8 +4388,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shengàyma",
+        "notes": {
+          "it": {
+            "text": "shengàyma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4174,8 +4442,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shengàyman",
+        "notes": {
+          "it": {
+            "text": "shengàyman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4224,8 +4496,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hay sekimàr tovi shenna_seli - ho guidato tutto il giorno_notte - I drove all day_night",
+        "notes": {
+          "it": {
+            "text": "hay sekimàr tovi shenna_seli - ho guidato tutto il giorno_notte - I drove all day_night",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4385,8 +4661,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aneshenna - lunedì - Monday\n vineshenna - martedì - Tuesday\n suaneshenna - mercoledì - Wednesday\n baineshenna - giovedì - Thursday\n shoneshenna - venerdì - Friday\n foneshenna - sabato - Saturday\n chineshenna - domenica - Sunday",
+        "notes": {
+          "it": {
+            "text": "aneshenna - lunedì - Monday\n vineshenna - martedì - Tuesday\n suaneshenna - mercoledì - Wednesday\n baineshenna - giovedì - Thursday\n shoneshenna - venerdì - Friday\n foneshenna - sabato - Saturday\n chineshenna - domenica - Sunday",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4442,8 +4722,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shenne spanti - piatto del giorno - dish of the day, plat du jour",
+        "notes": {
+          "it": {
+            "text": "shenne spanti - piatto del giorno - dish of the day, plat du jour",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4509,8 +4793,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shènne tabàis",
+        "notes": {
+          "it": {
+            "text": "shènne tabàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4559,8 +4847,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shenne taban - seconda colazione - lunch",
+        "notes": {
+          "it": {
+            "text": "shenne taban - seconda colazione - lunch",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4615,8 +4907,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shènneven",
+        "notes": {
+          "it": {
+            "text": "shènneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -4665,8 +4961,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shennetàin",
+        "notes": {
+          "it": {
+            "text": "shennetàin",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4721,8 +5021,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "val sinferatan shenni - in data da convenire - on a date to be agreed",
+        "notes": {
+          "it": {
+            "text": "val sinferatan shenni - in data da convenire - on a date to be agreed",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4771,8 +5075,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shennivàis",
+        "notes": {
+          "it": {
+            "text": "shennivàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4827,8 +5135,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "val bude shennon - a giorni alterni - every other day, on alternate days\n vin shennon kora - due giorni fa - two days ago",
+        "notes": {
+          "it": {
+            "text": "val bude shennon - a giorni alterni - every other day, on alternate days\n vin shennon kora - due giorni fa - two days ago",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4913,8 +5225,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aide shennur - durante la giornata - during the day\n shennur frenche - fresco di giornata - new-laid",
+        "notes": {
+          "it": {
+            "text": "aide shennur - durante la giornata - during the day\n shennur frenche - fresco di giornata - new-laid",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4984,8 +5300,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i anti daijin pocheku an shennùza -  il primo ministro attende un aggiornamento - the prime minister’s waiting for an update",
+        "notes": {
+          "it": {
+            "text": "i anti daijin pocheku an shennùza -  il primo ministro attende un aggiornamento - the prime minister’s waiting for an update",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5083,8 +5403,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shennuzàis",
+        "notes": {
+          "it": {
+            "text": "shennuzàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5231,8 +5555,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shente gusan - contatto fisico - physical contact\n shente pochi - aspetto fisico - appearance",
+        "notes": {
+          "it": {
+            "text": "shente gusan - contatto fisico - physical contact\n shente pochi - aspetto fisico - appearance",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5281,8 +5609,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetu an sulon shenti - ha un bel fisico - she has a good figure",
+        "notes": {
+          "it": {
+            "text": "shetu an sulon shenti - ha un bel fisico - she has a good figure",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5337,8 +5669,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shènpure",
+        "notes": {
+          "it": {
+            "text": "shènpure",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5485,8 +5821,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shenpùreven",
+        "notes": {
+          "it": {
+            "text": "shenpùreven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -5535,8 +5875,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shènpuri",
+        "notes": {
+          "it": {
+            "text": "shènpuri",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5585,8 +5929,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shènpurian",
+        "notes": {
+          "it": {
+            "text": "shènpurian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5635,8 +5983,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "meventay dan vanchais san pan i shenuàn - ricordo te gettarmi in un abisso - I remember you tossing me into an abyss",
+        "notes": {
+          "it": {
+            "text": "meventay dan vanchais san pan i shenuàn - ricordo te gettarmi in un abisso - I remember you tossing me into an abyss",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5685,8 +6037,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "essu an tiramàte shenur val i benkarion - c'è una cartuccia di riserva nello studio - there's a spare cartridge in the home office",
+        "notes": {
+          "it": {
+            "text": "essu an tiramàte shenur val i benkarion - c'è una cartuccia di riserva nello studio - there's a spare cartridge in the home office",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5735,8 +6091,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shenuràizon",
+        "notes": {
+          "it": {
+            "text": "shenuràizon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5785,8 +6145,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shepesàis",
+        "notes": {
+          "it": {
+            "text": "shepesàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5835,8 +6199,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shèpesur",
+        "notes": {
+          "it": {
+            "text": "shèpesur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5885,8 +6253,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tomus i sheprìn gi i dare shall - prese la siringa con la mano sinistra - he picked up the dropper in his left hand",
+        "notes": {
+          "it": {
+            "text": "tomus i sheprìn gi i dare shall - prese la siringa con la mano sinistra - he picked up the dropper in his left hand",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5941,8 +6313,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vatun seva aika po i shere melka - stavo passando il tempo all'abbeveratoio locale - I was making time at the local watering hole",
+        "notes": {
+          "it": {
+            "text": "vatun seva aika po i shere melka - stavo passando il tempo all'abbeveratoio locale - I was making time at the local watering hole",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5997,8 +6373,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sheri sekimatan - posto di guida - driving seat\n tra sheri - fuori luogo - out of place",
+        "notes": {
+          "it": {
+            "text": "sheri sekimatan - posto di guida - driving seat\n tra sheri - fuori luogo - out of place",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6108,8 +6488,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Shèriàn\n nome maschile - male name",
+        "notes": {
+          "it": {
+            "text": "Shèriàn\n nome maschile - male name",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -6158,8 +6542,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Sheriànna\n nome femminile - female name",
+        "notes": {
+          "it": {
+            "text": "Sheriànna\n nome femminile - female name",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -6208,8 +6596,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shèridan",
+        "notes": {
+          "it": {
+            "text": "shèridan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6258,8 +6650,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shèridon",
+        "notes": {
+          "it": {
+            "text": "shèridon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6308,8 +6704,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shèrima\n balashàn un kine sherima - auguri di pronta guarigione - best wishes for a speedy recovery\n say val don un sherima - sono in via di guarigione - I’m on the way_road to recovery",
+        "notes": {
+          "it": {
+            "text": "shèrima\n balashàn un kine sherima - auguri di pronta guarigione - best wishes for a speedy recovery\n say val don un sherima - sono in via di guarigione - I’m on the way_road to recovery",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6358,8 +6758,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sherimàis",
+        "notes": {
+          "it": {
+            "text": "sherimàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6414,8 +6818,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sherimafàis, da sherima (guarigione) e fais (fare)",
+        "notes": {
+          "it": {
+            "text": "sherimafàis, da sherima (guarigione) e fais (fare)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6464,8 +6872,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i sherion su val Landon - la sede centrale è a Londra - the head office is in London",
+        "notes": {
+          "it": {
+            "text": "i sherion su val Landon - la sede centrale è a Londra - the head office is in London",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6514,8 +6926,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shèrivion",
+        "notes": {
+          "it": {
+            "text": "shèrivion",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6570,8 +6986,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jendeven tenshenna as sunnevil sherul - veramente oggi è sorprendentemente a posto - actually, he's been surprisingly okay tonight",
+        "notes": {
+          "it": {
+            "text": "jendeven tenshenna as sunnevil sherul - veramente oggi è sorprendentemente a posto - actually, he's been surprisingly okay tonight",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6626,8 +7046,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Shèuran, nome maschile - male name",
+        "notes": {
+          "it": {
+            "text": "Shèuran, nome maschile - male name",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -6676,8 +7100,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i shesti fanna - la scuola pubblica - state school\n shesti preba - prestito pubblico - public borrowing\n shesti valla - impresa pubblica - state-owned enterprise",
+        "notes": {
+          "it": {
+            "text": "i shesti fanna - la scuola pubblica - state school\n shesti preba - prestito pubblico - public borrowing\n shesti valla - impresa pubblica - state-owned enterprise",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6726,8 +7154,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "da shesti (pubblico) e kurùma (auto)",
+        "notes": {
+          "it": {
+            "text": "da shesti (pubblico) e kurùma (auto)",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6792,8 +7224,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "na dozan fu i shestikurùmer mo",
+        "notes": {
+          "it": {
+            "text": "na dozan fu i shestikurùmer mo",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6848,8 +7284,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shèstion\n i shestion un e sheder\n il pubblico dei lettori - the reading public",
+        "notes": {
+          "it": {
+            "text": "shèstion\n i shestion un e sheder\n il pubblico dei lettori - the reading public",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6898,8 +7338,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shestivàis",
+        "notes": {
+          "it": {
+            "text": "shestivàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6959,8 +7403,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pirvone shestìvia - pubblicazione periodica - periodical",
+        "notes": {
+          "it": {
+            "text": "pirvone shestìvia - pubblicazione periodica - periodical",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7010,8 +7458,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shestìvie hargàmi - cartello pubblicitario - advertising poster\n shestìvie gema - trovata pubblicitaria - pubblicity stunt, (advertising) gimmick",
+        "notes": {
+          "it": {
+            "text": "shestìvie hargàmi - cartello pubblicitario - advertising poster\n shestìvie gema - trovata pubblicitaria - pubblicity stunt, (advertising) gimmick",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -7061,8 +7513,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shestìvion",
+        "notes": {
+          "it": {
+            "text": "shestìvion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7111,8 +7567,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hay senàr i shestìviur kina-val - ho visto la pubblicità sul giornale - I saw the advert in the paper",
+        "notes": {
+          "it": {
+            "text": "hay senàr i shestìviur kina-val - ho visto la pubblicità sul giornale - I saw the advert in the paper",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7161,8 +7621,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tindi sheston - palo della luce - lamppost",
+        "notes": {
+          "it": {
+            "text": "tindi sheston - palo della luce - lamppost",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7211,8 +7675,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shestonàis",
+        "notes": {
+          "it": {
+            "text": "shestonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7261,8 +7729,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en mì tian shestonemàr, fì cheri! - non startene lì impalato, fai qualcosa! - don't just stand there, do something!",
+        "notes": {
+          "it": {
+            "text": "en mì tian shestonemàr, fì cheri! - non startene lì impalato, fai qualcosa! - don't just stand there, do something!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7311,8 +7783,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetàis\n shetais i juba ankatan - avere il sufficiente per vivere - to have enough to live on\n shetèr ven kuan dahan shindanu - avrai ciò che ti compete - you’ll have what is due to you",
+        "notes": {
+          "it": {
+            "text": "shetàis\n shetais i juba ankatan - avere il sufficiente per vivere - to have enough to live on\n shetèr ven kuan dahan shindanu - avrai ciò che ti compete - you’ll have what is due to you",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7647,8 +8123,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetais seme shetan - avere delle proprietà - to own property",
+        "notes": {
+          "it": {
+            "text": "shetais seme shetan - avere delle proprietà - to own property",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7697,8 +8177,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shètena",
+        "notes": {
+          "it": {
+            "text": "shètena",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7758,8 +8242,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetenàis",
+        "notes": {
+          "it": {
+            "text": "shetenàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7808,8 +8296,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shètene",
+        "notes": {
+          "it": {
+            "text": "shètene",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7858,8 +8350,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shèterian",
+        "notes": {
+          "it": {
+            "text": "shèterian",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7914,8 +8410,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shètion",
+        "notes": {
+          "it": {
+            "text": "shètion",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7971,8 +8471,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "menshun seva chere tuan mel sheudan - stavo sognando qualcuno molto più romantico - I was dreaming of someone much more romantic",
+        "notes": {
+          "it": {
+            "text": "menshun seva chere tuan mel sheudan - stavo sognando qualcuno molto più romantico - I was dreaming of someone much more romantic",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -8022,8 +8526,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dakon e inkàrin en deley i sheudanayma - quindi ai cowboy non piace il roamnticismo - well, let me guess, cowboys don't do romance",
+        "notes": {
+          "it": {
+            "text": "dakon e inkàrin en deley i sheudanayma - quindi ai cowboy non piace il roamnticismo - well, let me guess, cowboys don't do romance",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8072,8 +8580,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "avì shetèan an sheul madine viza - fammi avere un litro di acqua minerale - send up a liter of mineral water",
+        "notes": {
+          "it": {
+            "text": "avì shetèan an sheul madine viza - fammi avere un litro di acqua minerale - send up a liter of mineral water",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8122,8 +8634,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shèura",
+        "notes": {
+          "it": {
+            "text": "shèura",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8172,8 +8688,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shèure",
+        "notes": {
+          "it": {
+            "text": "shèure",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8222,8 +8742,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sheurefàrkos\n da sheure (galattico) e farkos (mezzo)",
+        "notes": {
+          "it": {
+            "text": "sheurefàrkos\n da sheure (galattico) e farkos (mezzo)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8272,8 +8796,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shibin vanji - soldatino - toy solodier",
+        "notes": {
+          "it": {
+            "text": "shibin vanji - soldatino - toy solodier",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8322,8 +8850,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shìbine",
+        "notes": {
+          "it": {
+            "text": "shìbine",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8378,8 +8910,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shibìnna",
+        "notes": {
+          "it": {
+            "text": "shibìnna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8428,8 +8964,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shìbinur",
+        "notes": {
+          "it": {
+            "text": "shìbinur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8478,8 +9018,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "su mel zor banjais an shibe vauka - è più difficile rapire un uomo grasso - fat men are harder to kidnap",
+        "notes": {
+          "it": {
+            "text": "su mel zor banjais an shibe vauka - è più difficile rapire un uomo grasso - fat men are harder to kidnap",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8528,8 +9072,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "be shibo - senza grassi - fat free\n fiton shibo - grasso vegetale - vegetable fat\n kujìra shibo - grasso di balena - blubber\n lame shibo - grasso animale - animal fat\n shibo vabatan - grasso per cucinare - cooking fat",
+        "notes": {
+          "it": {
+            "text": "be shibo - senza grassi - fat free\n fiton shibo - grasso vegetale - vegetable fat\n kujìra shibo - grasso di balena - blubber\n lame shibo - grasso animale - animal fat\n shibo vabatan - grasso per cucinare - cooking fat",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8578,8 +9126,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shay an nuràr shida supun i aizonor un vena bunshor - voglio una relazione approfondita sul contenuto di quei documenti - I want a complete report on the contents of these documents",
+        "notes": {
+          "it": {
+            "text": "shay an nuràr shida supun i aizonor un vena bunshor - voglio una relazione approfondita sul contenuto di quei documenti - I want a complete report on the contents of these documents",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8628,8 +9180,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shidàyma",
+        "notes": {
+          "it": {
+            "text": "shidàyma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8679,8 +9235,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shidàyman",
+        "notes": {
+          "it": {
+            "text": "shidàyman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -8730,8 +9290,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shidàis",
+        "notes": {
+          "it": {
+            "text": "shidàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8780,8 +9344,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sevin i sunde pubian nasa un i shidan un Einstein - era la grande teoria generale della relatività di Einstein - it was Einstein's great general theory of relativity",
+        "notes": {
+          "it": {
+            "text": "sevin i sunde pubian nasa un i shidan un Einstein - era la grande teoria generale della relatività di Einstein - it was Einstein's great general theory of relativity",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8830,8 +9398,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anne shetay an tuan shidàne fen un sena supun i kali - io ho un punto di vista molto relativistico della sicurezza - I have a very relastivistic view of relativity",
+        "notes": {
+          "it": {
+            "text": "anne shetay an tuan shidàne fen un sena supun i kali - io ho un punto di vista molto relativistico della sicurezza - I have a very relastivistic view of relativity",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8880,8 +9452,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vatay mo u i shide aizonor - passo ora al contenuto della relazione - I now come to the content of the report",
+        "notes": {
+          "it": {
+            "text": "vatay mo u i shide aizonor - passo ora al contenuto della relazione - I now come to the content of the report",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8930,8 +9506,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shìderian",
+        "notes": {
+          "it": {
+            "text": "shìderian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8980,8 +9560,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dakse lon senay tovi shidi - altrimenti lo vedo tutto relativo - otherwise, I'd see it all as relative",
+        "notes": {
+          "it": {
+            "text": "dakse lon senay tovi shidi - altrimenti lo vedo tutto relativo - otherwise, I'd see it all as relative",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9030,8 +9614,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shikibàis",
+        "notes": {
+          "it": {
+            "text": "shikibàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9080,8 +9668,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shìkibon\n skor chapun su pion shikibon - presto, sta prendendo la bacchetta - hurry, he's going for his wand",
+        "notes": {
+          "it": {
+            "text": "shìkibon\n skor chapun su pion shikibon - presto, sta prendendo la bacchetta - hurry, he's going for his wand",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9136,8 +9728,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "economico",
+        "notes": {
+          "it": {
+            "text": "economico",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9186,8 +9782,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shìkine, economico",
+        "notes": {
+          "it": {
+            "text": "shìkine, economico",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9236,8 +9836,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "da shikin (fondi) hopi (raccolta)",
+        "notes": {
+          "it": {
+            "text": "da shikin (fondi) hopi (raccolta)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9286,8 +9890,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kava, i shikon kiùs fuan konshon perchan - attenzione il varo comincerà tra 15 minuti - launch will commence in 15 minutes\n tahan! kaleven pochekun pèl cher tana kor un i shikon - certo, potete sicuramente aspettare qualche settimana prima del avro - sure, you can absolutely wait a few weeks before you launch",
+        "notes": {
+          "it": {
+            "text": "kava, i shikon kiùs fuan konshon perchan - attenzione il varo comincerà tra 15 minuti - launch will commence in 15 minutes\n tahan! kaleven pochekun pèl cher tana kor un i shikon - certo, potete sicuramente aspettare qualche settimana prima del avro - sure, you can absolutely wait a few weeks before you launch",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9336,8 +9944,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shikonàis",
+        "notes": {
+          "it": {
+            "text": "shikonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9386,8 +9998,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shìlivan",
+        "notes": {
+          "it": {
+            "text": "shìlivan",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9442,8 +10058,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shìlive",
+        "notes": {
+          "it": {
+            "text": "shìlive",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9492,8 +10112,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shìlivion",
+        "notes": {
+          "it": {
+            "text": "shìlivion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9542,8 +10166,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shimàis",
+        "notes": {
+          "it": {
+            "text": "shimàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9592,8 +10220,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "essu an punavar shime pon mailà - c'è un bosco fitto per miglia",
+        "notes": {
+          "it": {
+            "text": "essu an punavar shime pon mailà - c'è un bosco fitto per miglia",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9642,8 +10274,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shìmeven",
+        "notes": {
+          "it": {
+            "text": "shìmeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -9692,8 +10328,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shimeràis",
+        "notes": {
+          "it": {
+            "text": "shimeràis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9748,8 +10388,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shìmeran",
+        "notes": {
+          "it": {
+            "text": "shìmeran",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9798,8 +10442,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shìmerion",
+        "notes": {
+          "it": {
+            "text": "shìmerion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9953,8 +10601,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "(grandezza) (st)",
+        "notes": {
+          "it": {
+            "text": "(grandezza) (st)",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10025,8 +10677,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pon san sun pùn tonsùni shin gamar - per me potrebbe essere qualsiasi ragazzino - to me it looks like it could be any kid",
+        "notes": {
+          "it": {
+            "text": "pon san sun pùn tonsùni shin gamar - per me potrebbe essere qualsiasi ragazzino - to me it looks like it could be any kid",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10075,8 +10731,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shin kàravian",
+        "notes": {
+          "it": {
+            "text": "shin kàravian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10125,8 +10785,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tizike shin shaba - cornetto acustico - ear trumpet",
+        "notes": {
+          "it": {
+            "text": "tizike shin shaba - cornetto acustico - ear trumpet",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10181,8 +10845,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shomà pon e shin shallagrifial - grazie per i guantini - thank you for the mittens",
+        "notes": {
+          "it": {
+            "text": "shomà pon e shin shallagrifial - grazie per i guantini - thank you for the mittens",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10231,8 +10899,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "danshe ten shin sutùmi as teme uran - perciò questo pacchetto è così importante - that is why this package is so important",
+        "notes": {
+          "it": {
+            "text": "danshe ten shin sutùmi as teme uran - perciò questo pacchetto è così importante - that is why this package is so important",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10281,8 +10953,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "da shin (piccola) e adan (isola)",
+        "notes": {
+          "it": {
+            "text": "da shin (piccola) e adan (isola)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10331,8 +11007,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shinàkon, da shin (piccoli) e hakon (cassa)\n la h di hakon cade perché altrimenti nh si pronuncerebbe come la gn italiana\n eskùtian shinàkon - cassetta delle lettere - mail box",
+        "notes": {
+          "it": {
+            "text": "shinàkon, da shin (piccoli) e hakon (cassa)\n la h di hakon cade perché altrimenti nh si pronuncerebbe come la gn italiana\n eskùtian shinàkon - cassetta delle lettere - mail box",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10381,8 +11061,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "da shin (piccola) e apènta (apertura)",
+        "notes": {
+          "it": {
+            "text": "da shin (piccola) e apènta (apertura)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10431,8 +11115,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "da shin (piccola) e bakan (scarpa)",
+        "notes": {
+          "it": {
+            "text": "da shin (piccola) e bakan (scarpa)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10481,8 +11169,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ninde ganjini - scarpetta - bread-dipping",
+        "notes": {
+          "it": {
+            "text": "ninde ganjini - scarpetta - bread-dipping",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10531,8 +11223,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "eni keshiniàr menaisur i shinbon - non risolveremo nulla perdendo la pazienza",
+        "notes": {
+          "it": {
+            "text": "eni keshiniàr menaisur i shinbon - non risolveremo nulla perdendo la pazienza",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10581,8 +11277,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shinbonàis",
+        "notes": {
+          "it": {
+            "text": "shinbonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10631,8 +11331,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shìnbone\n hay sàr shinbone pon fon fonta - sono stata paziente per sei anni - I've been patient for six years",
+        "notes": {
+          "it": {
+            "text": "shìnbone\n hay sàr shinbone pon fon fonta - sono stata paziente per sei anni - I've been patient for six years",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10681,8 +11385,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shinbòneven",
+        "notes": {
+          "it": {
+            "text": "shinbòneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -10731,8 +11439,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "she fonta un shinda gi saman mares - anni di allenamento con mia madre - years of training at my mother's knee",
+        "notes": {
+          "it": {
+            "text": "she fonta un shinda gi saman mares - anni di allenamento con mia madre - years of training at my mother's knee",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10787,8 +11499,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ventuàr po_pan dan tain i shindan - verrò da lei dopo la gara - I'll look you up after the race",
+        "notes": {
+          "it": {
+            "text": "ventuàr po_pan dan tain i shindan - verrò da lei dopo la gara - I'll look you up after the race",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10837,8 +11553,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shindaiman, da shin (piccola) e daiman (ragazza)",
+        "notes": {
+          "it": {
+            "text": "shindaiman, da shin (piccola) e daiman (ragazza)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10887,8 +11607,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shindàis",
+        "notes": {
+          "it": {
+            "text": "shindàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10943,8 +11667,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shindanàis\n en sahan shindanu - non mi compete - it’s not my responsability\n jubu on maltevais u shindaner pezi - basta rivolgersi all’ufficio competente - you just have to contact the relevant department\n shetèr ven kuan dahan shindanu - avrai ciò che ti compete - you’ll have what is due to you",
+        "notes": {
+          "it": {
+            "text": "shindanàis\n en sahan shindanu - non mi compete - it’s not my responsability\n jubu on maltevais u shindaner pezi - basta rivolgersi all’ufficio competente - you just have to contact the relevant department\n shetèr ven kuan dahan shindanu - avrai ciò che ti compete - you’ll have what is due to you",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"

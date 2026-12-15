@@ -27,8 +27,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòsakan",
+        "notes": {
+          "it": {
+            "text": "tòsakan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -78,8 +82,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shannay, eni un mane tosàki",
+        "notes": {
+          "it": {
+            "text": "shannay, eni un mane tosàki",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -128,8 +136,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "toshàis\n e diancha toshun pey she fonta - le indagini possono durare anni - the investigation could take years",
+        "notes": {
+          "it": {
+            "text": "toshàis\n e diancha toshun pey she fonta - le indagini possono durare anni - the investigation could take years",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -178,8 +190,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "toshàma kami - carta d'identità - identity card",
+        "notes": {
+          "it": {
+            "text": "toshàma kami - carta d'identità - identity card",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -229,8 +245,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "toshàmerian",
+        "notes": {
+          "it": {
+            "text": "toshàmerian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -280,8 +300,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "punpor toshàmi tanna shar i mike maurain - possibile segno di identificazione sopra l'avambraccio destro - possible identifyiong mark on right forearm",
+        "notes": {
+          "it": {
+            "text": "punpor toshàmi tanna shar i mike maurain - possibile segno di identificazione sopra l'avambraccio destro - possible identifyiong mark on right forearm",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -330,8 +354,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "toshamàis",
+        "notes": {
+          "it": {
+            "text": "toshamàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -380,8 +408,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "in anni\n anke toshan - durata della vita - life span\n bani anke toshan - durata media della vita - life expectancy\n po mizike_nage toshan - di breve_lunga durata - short(-lived)_long-lasting\n pon tovi toshan un - per tutta la durata di - throughout",
+        "notes": {
+          "it": {
+            "text": "in anni\n anke toshan - durata della vita - life span\n bani anke toshan - durata media della vita - life expectancy\n po mizike_nage toshan - di breve_lunga durata - short(-lived)_long-lasting\n pon tovi toshan un - per tutta la durata di - throughout",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -430,8 +462,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "della durata di un anno\n obicheven e shahàda shetey toshe manka - i contratti hanno solitamente scadenza annuale - usually the collective agreements are made for a term of one year",
+        "notes": {
+          "it": {
+            "text": "della durata di un anno\n obicheven e shahàda shetey toshe manka - i contratti hanno solitamente scadenza annuale - usually the collective agreements are made for a term of one year",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -480,8 +516,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "durata",
+        "notes": {
+          "it": {
+            "text": "durata",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -536,8 +576,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an vaute toshin - un buon investimento - a good investment",
+        "notes": {
+          "it": {
+            "text": "an vaute toshin - un buon investimento - a good investment",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -586,8 +630,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "toshinàis",
+        "notes": {
+          "it": {
+            "text": "toshinàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -636,8 +684,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòshiner",
+        "notes": {
+          "it": {
+            "text": "tòshiner",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -686,8 +738,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "toshìnna\n mil",
+        "notes": {
+          "it": {
+            "text": "toshìnna\n mil",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -742,8 +798,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "toshinnàis\n mil",
+        "notes": {
+          "it": {
+            "text": "toshinnàis\n mil",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -792,8 +852,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tessaveyes gi san toval - ti arrabbiavi con me per ogni motivo - you'd get angry with me for all sorts of reasons",
+        "notes": {
+          "it": {
+            "text": "tessaveyes gi san toval - ti arrabbiavi con me per ogni motivo - you'd get angry with me for all sorts of reasons",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -842,8 +906,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "se tovan - tutti (m) - all\n ve tovan - tutte - all\n en as satin tami pon tovan - non c’è spazio sufficiente per tutti - there is not enough room for everyone",
+        "notes": {
+          "it": {
+            "text": "se tovan - tutti (m) - all\n ve tovan - tutte - all\n en as satin tami pon tovan - non c’è spazio sufficiente per tutti - there is not enough room for everyone",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -948,8 +1016,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hay sanpen sàr kanshinàr po i dainon - sono sempre stato interessato al cervello - I've always been interested in the brain",
+        "notes": {
+          "it": {
+            "text": "hay sanpen sàr kanshinàr po i dainon - sono sempre stato interessato al cervello - I've always been interested in the brain",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -998,8 +1070,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tovània muvi - lingua franca - lingua franca",
+        "notes": {
+          "it": {
+            "text": "tovània muvi - lingua franca - lingua franca",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1048,8 +1124,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tovànna",
+        "notes": {
+          "it": {
+            "text": "tovànna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1098,8 +1178,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tovannàyma",
+        "notes": {
+          "it": {
+            "text": "tovannàyma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1148,8 +1232,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tovannàyman",
+        "notes": {
+          "it": {
+            "text": "tovannàyman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1198,8 +1286,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tovannàis",
+        "notes": {
+          "it": {
+            "text": "tovannàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1248,8 +1340,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tovànne",
+        "notes": {
+          "it": {
+            "text": "tovànne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1298,8 +1394,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tovànnes",
+        "notes": {
+          "it": {
+            "text": "tovànnes",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1348,8 +1448,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tovànni",
+        "notes": {
+          "it": {
+            "text": "tovànni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1398,8 +1502,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tovànnur",
+        "notes": {
+          "it": {
+            "text": "tovànnur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1448,8 +1556,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòvari",
+        "notes": {
+          "it": {
+            "text": "tòvari",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1498,8 +1610,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rekay tove liman, tove channi, tove ",
+        "notes": {
+          "it": {
+            "text": "rekay tove liman, tove channi, tove",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1585,8 +1701,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chapè tove an channa, she keti - prendete una tazza ciascuno, piccoli - take one cup each, my little ones ",
+        "notes": {
+          "it": {
+            "text": "chapè tove an channa, she keti - prendete una tazza ciascuno, piccoli - take one cup each, my little ones",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg",
@@ -1636,8 +1756,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sun shèan panne, tovème punpor - vorrei essere utile, in ogni modo possibile - I'd like to be helpful in any way I can",
+        "notes": {
+          "it": {
+            "text": "sun shèan panne, tovème punpor - vorrei essere utile, in ogni modo possibile - I'd like to be helpful in any way I can",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1692,8 +1816,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòvena",
+        "notes": {
+          "it": {
+            "text": "tòvena",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1742,8 +1870,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pùn sais toven trasèran u i monda - potrebbe essere del tutto estraneo al caso - it could also be completely unrelated to the case",
+        "notes": {
+          "it": {
+            "text": "pùn sais toven trasèran u i monda - potrebbe essere del tutto estraneo al caso - it could also be completely unrelated to the case",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -1792,8 +1924,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kaneshan tehen toven shangu al dan, roi - naturalmente questo dipende interamente da lei, signora - of course, that would be entirely up to you, mum",
+        "notes": {
+          "it": {
+            "text": "kaneshan tehen toven shangu al dan, roi - naturalmente questo dipende interamente da lei, signora - of course, that would be entirely up to you, mum",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -1842,8 +1978,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòvene",
+        "notes": {
+          "it": {
+            "text": "tòvene",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1898,8 +2038,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "toves - ognuno (f) - everybody\n tovis - ognuno (m) - everybody",
+        "notes": {
+          "it": {
+            "text": "toves - ognuno (f) - everybody\n tovis - ognuno (m) - everybody",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1955,8 +2099,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "toveshènna",
+        "notes": {
+          "it": {
+            "text": "toveshènna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -2006,8 +2154,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "toveshènni",
+        "notes": {
+          "it": {
+            "text": "toveshènni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2057,8 +2209,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tovetàber",
+        "notes": {
+          "it": {
+            "text": "tovetàber",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -2108,8 +2264,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tovetòshe",
+        "notes": {
+          "it": {
+            "text": "tovetòshe",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -2164,8 +2324,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hay sekimàr tovi shenna_seli - ho guidato tutto il giorno_notte - I drove all day_night",
+        "notes": {
+          "it": {
+            "text": "hay sekimàr tovi shenna_seli - ho guidato tutto il giorno_notte - I drove all day_night",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2315,8 +2479,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòvian",
+        "notes": {
+          "it": {
+            "text": "tòvian",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2371,8 +2539,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "no anne sun pay po pion aksi tovìn - ma io posso essere allo stesso istante in ogni luogo - but I can be everywhere at once",
+        "notes": {
+          "it": {
+            "text": "no anne sun pay po pion aksi tovìn - ma io posso essere allo stesso istante in ogni luogo - but I can be everywhere at once",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2421,8 +2593,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tovìnna",
+        "notes": {
+          "it": {
+            "text": "tovìnna",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2477,8 +2653,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tovinnàis",
+        "notes": {
+          "it": {
+            "text": "tovinnàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2527,8 +2707,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tovìnne\n tovinne pelkurushi - anestesia totale - general anaesthetic",
+        "notes": {
+          "it": {
+            "text": "tovìnne\n tovinne pelkurushi - anestesia totale - general anaesthetic",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2583,8 +2767,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuday duz jelentu kovais i tovinnetòmor - so cosa vuol dire avere paura delle tenebre - I know what it ios to be scared of the dark",
+        "notes": {
+          "it": {
+            "text": "tuday duz jelentu kovais i tovinnetòmor - so cosa vuol dire avere paura delle tenebre - I know what it ios to be scared of the dark",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2633,8 +2821,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tovìnneven",
+        "notes": {
+          "it": {
+            "text": "tovìnneven",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2689,8 +2881,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tovìnnor",
+        "notes": {
+          "it": {
+            "text": "tovìnnor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2788,8 +2984,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòvipèr",
+        "notes": {
+          "it": {
+            "text": "tòvipèr",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2838,8 +3038,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "toviplànne",
+        "notes": {
+          "it": {
+            "text": "toviplànne",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2895,8 +3099,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "toviplànni",
+        "notes": {
+          "it": {
+            "text": "toviplànni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -2946,8 +3154,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anne sanpen say tovur kemi - io sono sempre amico di tutti - I've always been a friend to everyone",
+        "notes": {
+          "it": {
+            "text": "anne sanpen say tovur kemi - io sono sempre amico di tutti - I've always been a friend to everyone",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2996,8 +3208,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shemu an vaute toya un kugan - ci vuole una buona dose di coraggio - it takes a lot of courage",
+        "notes": {
+          "it": {
+            "text": "shemu an vaute toya un kugan - ci vuole una buona dose di coraggio - it takes a lot of courage",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3046,8 +3262,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vibais i toyan - sbagliare il dosaggio - to get the amount wrong",
+        "notes": {
+          "it": {
+            "text": "vibais i toyan - sbagliare il dosaggio - to get the amount wrong",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3096,8 +3316,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "toyanun tudais pion silonà - saper dosare le proprie forze - to know how much effort to make",
+        "notes": {
+          "it": {
+            "text": "toyanun tudais pion silonà - saper dosare le proprie forze - to know how much effort to make",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3146,8 +3370,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tra sheri - fuori luogo - out of place\n vais tra shoron - andare fuori tema - to go off the subject",
+        "notes": {
+          "it": {
+            "text": "tra sheri - fuori luogo - out of place\n vais tra shoron - andare fuori tema - to go off the subject",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3242,8 +3470,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sumay kuan udan inkàrin fu tra shin bakonà - penso che il nostro cowboy faccia dei lavoretti extra - I think our cowboy's running a little side business",
+        "notes": {
+          "it": {
+            "text": "sumay kuan udan inkàrin fu tra shin bakonà - penso che il nostro cowboy faccia dei lavoretti extra - I think our cowboy's running a little side business",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3298,8 +3530,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "say an tra aule a ventay al Thauran pineshan - sono un extraterrestre e vengo dal pianeta Thauran - I am an extraterrestrial from the planet Thauran",
+        "notes": {
+          "it": {
+            "text": "say an tra aule a ventay al Thauran pineshan - sono un extraterrestre e vengo dal pianeta Thauran - I am an extraterrestrial from the planet Thauran",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3359,8 +3595,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "su trami - non è connesso alla rete - it's off the grid",
+        "notes": {
+          "it": {
+            "text": "su trami - non è connesso alla rete - it's off the grid",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3409,8 +3649,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "trapànkon, da tra (fuori) pankon (squadra)",
+        "notes": {
+          "it": {
+            "text": "trapànkon, da tra (fuori) pankon (squadra)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3459,8 +3703,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "lon sekimevin an foàvis trapleyànni be bunshorà - lo guidava un minorenne extracomunitario senza documenti - an non European citizen without an ID was driving it",
+        "notes": {
+          "it": {
+            "text": "lon sekimevin an foàvis trapleyànni be bunshorà - lo guidava un minorenne extracomunitario senza documenti - an non European citizen without an ID was driving it",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3509,8 +3757,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "trapolàis",
+        "notes": {
+          "it": {
+            "text": "trapolàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3559,8 +3811,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tràpolon",
+        "notes": {
+          "it": {
+            "text": "tràpolon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3610,8 +3866,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "trasèran tuka - corpo estraneo - foreign body",
+        "notes": {
+          "it": {
+            "text": "trasèran tuka - corpo estraneo - foreign body",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -3661,8 +3921,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "getion un traseràni - sensazione di estraneità - feeling of otherness",
+        "notes": {
+          "it": {
+            "text": "getion un traseràni - sensazione di estraneità - feeling of otherness",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3711,8 +3975,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "travàis",
+        "notes": {
+          "it": {
+            "text": "travàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3777,8 +4045,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "lauti travan - libera uscita - leave",
+        "notes": {
+          "it": {
+            "text": "lauti travan - libera uscita - leave",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3848,8 +4120,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "traventàis",
+        "notes": {
+          "it": {
+            "text": "traventàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3898,8 +4174,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "travènter",
+        "notes": {
+          "it": {
+            "text": "travènter",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3948,8 +4228,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i traver Thingor shetu chin seje fain (val daina suiton) - il Parlamento uscente ha sette gruppi politici (in ordine di grandezza) - in the outgoing Parliament there are seven political groups (in order of size)",
+        "notes": {
+          "it": {
+            "text": "i traver Thingor shetu chin seje fain (val daina suiton) - il Parlamento uscente ha sette gruppi politici (in ordine di grandezza) - in the outgoing Parliament there are seven political groups (in order of size)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3998,8 +4282,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tràverin",
+        "notes": {
+          "it": {
+            "text": "tràverin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4048,8 +4336,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "travezàis",
+        "notes": {
+          "it": {
+            "text": "travezàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4098,8 +4390,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duà elukay ten pevakur keman travèzi - ti offro questa birra come libagione - I offer you this ale as a libation",
+        "notes": {
+          "it": {
+            "text": "duà elukay ten pevakur keman travèzi - ti offro questa birra come libagione - I offer you this ale as a libation",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4148,8 +4444,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "poi travial - sull'uscio - on the doorstep",
+        "notes": {
+          "it": {
+            "text": "poi travial - sull'uscio - on the doorstep",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4198,8 +4498,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "travuzàis",
+        "notes": {
+          "it": {
+            "text": "travuzàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4248,8 +4552,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tràvuze",
+        "notes": {
+          "it": {
+            "text": "tràvuze",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4298,8 +4606,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "travùzion",
+        "notes": {
+          "it": {
+            "text": "travùzion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4348,8 +4660,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "daman treda as i nedan men fizun sàl pon i pori - la tua castrazione è il prezzo che stai pagando per il potere - your emascualtion is the price you're paying for power",
+        "notes": {
+          "it": {
+            "text": "daman treda as i nedan men fizun sàl pon i pori - la tua castrazione è il prezzo che stai pagando per il potere - your emascualtion is the price you're paying for power",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4398,8 +4714,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tredais an vauki serian as enzakònte - castrare un essere umano è illegale - it's illegal to spay a human being",
+        "notes": {
+          "it": {
+            "text": "tredais an vauki serian as enzakònte - castrare un essere umano è illegale - it's illegal to spay a human being",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4448,8 +4768,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nefer, anne en hay sàr tredemàr - be', io non sono stato castrato - well, I haven't been neutered",
+        "notes": {
+          "it": {
+            "text": "nefer, anne en hay sàr tredemàr - be', io non sono stato castrato - well, I haven't been neutered",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4504,8 +4828,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "moto",
+        "notes": {
+          "it": {
+            "text": "moto",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4565,8 +4893,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stato",
+        "notes": {
+          "it": {
+            "text": "stato",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -4621,8 +4953,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "na i triga men gevisun sheva - ecco l'assicurazione che volevo fornire - that is the insurance which I wanted to give you",
+        "notes": {
+          "it": {
+            "text": "na i triga men gevisun sheva - ecco l'assicurazione che volevo fornire - that is the insurance which I wanted to give you",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4677,8 +5013,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "trigàis",
+        "notes": {
+          "it": {
+            "text": "trigàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4738,8 +5078,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "trigevàis",
+        "notes": {
+          "it": {
+            "text": "trigevàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4788,8 +5132,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "trìgevan",
+        "notes": {
+          "it": {
+            "text": "trìgevan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4838,8 +5186,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "trìgever",
+        "notes": {
+          "it": {
+            "text": "trìgever",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4894,8 +5246,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "trigi grifòna - copertura assicurativa - insurance cover",
+        "notes": {
+          "it": {
+            "text": "trigi grifòna - copertura assicurativa - insurance cover",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4944,8 +5300,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "trinàis",
+        "notes": {
+          "it": {
+            "text": "trinàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4994,8 +5354,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "archì san supun i vudin un i mel takan trinatàma - raggiungimi sul tetto del grattacielo più alto - come to the roof of the building that's closest to the sky",
+        "notes": {
+          "it": {
+            "text": "archì san supun i vudin un i mel takan trinatàma - raggiungimi sul tetto del grattacielo più alto - come to the roof of the building that's closest to the sky",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5050,8 +5414,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pion keman an trinna - proprio come una grattugia - just like a grater",
+        "notes": {
+          "it": {
+            "text": "pion keman an trinna - proprio come una grattugia - just like a grater",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5100,8 +5468,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "trinnàis",
+        "notes": {
+          "it": {
+            "text": "trinnàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5150,8 +5522,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pane sutu an trinsòra keman ven? - quanto vale un grattacielo come quello? - how much is a building like that worth?",
+        "notes": {
+          "it": {
+            "text": "pane sutu an trinsòra keman ven? - quanto vale un grattacielo come quello? - how much is a building like that worth?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5200,8 +5576,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ten vessan trol en vessen geviùs mel niprian - questo vostro troll non vi darà più fastidio - this troll of yours will trouble you no more",
+        "notes": {
+          "it": {
+            "text": "ten vessan trol en vessen geviùs mel niprian - questo vostro troll non vi darà più fastidio - this troll of yours will trouble you no more",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5250,8 +5630,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mus",
+        "notes": {
+          "it": {
+            "text": "mus",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5300,8 +5684,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tudì, sumay kuan i trucha hiùs fàr favin dune sekimevin - sai, penso che il veleno avrà fatto effetto mentre guidava - you know, I'm thinking that the poison must have kicked in while he was driving",
+        "notes": {
+          "it": {
+            "text": "tudì, sumay kuan i trucha hiùs fàr favin dune sekimevin - sai, penso che il veleno avrà fatto effetto mentre guidava - you know, I'm thinking that the poison must have kicked in while he was driving",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5350,8 +5738,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetun du cher truche pain val i kauza - deve avere qualche tipo di veleno nell'organismo - there's got to be some kind of poison in his system",
+        "notes": {
+          "it": {
+            "text": "shetun du cher truche pain val i kauza - deve avere qualche tipo di veleno nell'organismo - there's got to be some kind of poison in his system",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5400,8 +5792,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "truchefàis",
+        "notes": {
+          "it": {
+            "text": "truchefàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5450,8 +5846,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "truchevàis",
+        "notes": {
+          "it": {
+            "text": "truchevàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5500,8 +5900,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "trùchefian",
+        "notes": {
+          "it": {
+            "text": "trùchefian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5550,8 +5954,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "trùchefion",
+        "notes": {
+          "it": {
+            "text": "trùchefion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5600,8 +6008,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "truchekàma",
+        "notes": {
+          "it": {
+            "text": "truchekàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5650,8 +6062,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "truchekàme",
+        "notes": {
+          "it": {
+            "text": "truchekàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -5700,8 +6116,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "trullo jeppa - scala a chiocciola - spiral staircase",
+        "notes": {
+          "it": {
+            "text": "trullo jeppa - scala a chiocciola - spiral staircase",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5750,8 +6170,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "trunutàis",
+        "notes": {
+          "it": {
+            "text": "trunutàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5800,8 +6224,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "trùnutal",
+        "notes": {
+          "it": {
+            "text": "trùnutal",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5850,8 +6278,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "trùnuter",
+        "notes": {
+          "it": {
+            "text": "trùnuter",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5900,8 +6332,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tain tonàr",
+        "notes": {
+          "it": {
+            "text": "tain tonàr",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5950,8 +6386,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "saman tùa kemi, kipaune tare - mio caro amico, diventiamo vecchi - my darling friend, we are getting old",
+        "notes": {
+          "it": {
+            "text": "saman tùa kemi, kipaune tare - mio caro amico, diventiamo vecchi - my darling friend, we are getting old",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6000,8 +6440,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuàn",
+        "notes": {
+          "it": {
+            "text": "tuàn",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6091,8 +6535,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuàn",
+        "notes": {
+          "it": {
+            "text": "tuàn",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6141,8 +6589,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuàna",
+        "notes": {
+          "it": {
+            "text": "tuàna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6191,8 +6643,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuanbenkàma",
+        "notes": {
+          "it": {
+            "text": "tuanbenkàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6241,8 +6697,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sumay u an tuanchàre shente gusan - penso che si tratti di un contatto fisico ravvicinato - I'm thinking close physical contact",
+        "notes": {
+          "it": {
+            "text": "sumay u an tuanchàre shente gusan - penso che si tratti di un contatto fisico ravvicinato - I'm thinking close physical contact",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6297,8 +6757,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuàne",
+        "notes": {
+          "it": {
+            "text": "tuàne",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6353,8 +6817,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuàne",
+        "notes": {
+          "it": {
+            "text": "tuàne",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6469,8 +6937,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuaneràin",
+        "notes": {
+          "it": {
+            "text": "tuaneràin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6519,8 +6991,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuaneràine",
+        "notes": {
+          "it": {
+            "text": "tuaneràine",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -6569,8 +7045,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuangèver",
+        "notes": {
+          "it": {
+            "text": "tuangèver",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6619,8 +7099,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sumuy sùn an tuangèvur farvan - pensai fosse un atto di generosità - I thought it was an act of kindness",
+        "notes": {
+          "it": {
+            "text": "sumuy sùn an tuangèvur farvan - pensai fosse un atto di generosità - I thought it was an act of kindness",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6669,8 +7153,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "at udi tuangèvur chapenaune daman velemion - e noi accettiamo ge ",
+        "notes": {
+          "it": {
+            "text": "at udi tuangèvur chapenaune daman velemion - e noi accettiamo ge",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -6719,8 +7207,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuàngol\n tuangol personeshin - personalità multipla - multiple personality",
+        "notes": {
+          "it": {
+            "text": "tuàngol\n tuangol personeshin - personalità multipla - multiple personality",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -6769,8 +7261,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuàneven",
+        "notes": {
+          "it": {
+            "text": "tuàneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -6819,8 +7315,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuàni\n chere un udi en senus pon tuani shenna tain ven - dopo ciò, qualcuna di noi non vide per parecchi giorni - some of the people couldn't see for several days after that",
+        "notes": {
+          "it": {
+            "text": "tuàni\n chere un udi en senus pon tuani shenna tain ven - dopo ciò, qualcuna di noi non vide per parecchi giorni - some of the people couldn't see for several days after that",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6869,8 +7369,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuansàme",
+        "notes": {
+          "it": {
+            "text": "tuansàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6919,8 +7423,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tùbur\n pelfuzan tubur - tubo di scarico - waste pipe\n tanperon tubur - tubo di scappamento - exhaust pipe",
+        "notes": {
+          "it": {
+            "text": "tùbur\n pelfuzan tubur - tubo di scarico - waste pipe\n tanperon tubur - tubo di scappamento - exhaust pipe",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6969,8 +7477,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuchàis",
+        "notes": {
+          "it": {
+            "text": "tuchàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7019,8 +7531,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "a supuntovi tuday kuan so hevin tuchàr - e soprattutto so che mi aveva derubato - and most important of all, I know he stole from me\n hay tuchemàr - mi hanno derubato - I've been robbed",
+        "notes": {
+          "it": {
+            "text": "a supuntovi tuday kuan so hevin tuchàr - e soprattutto so che mi aveva derubato - and most important of all, I know he stole from me\n hay tuchemàr - mi hanno derubato - I've been robbed",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7069,8 +7585,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tùdachar\n i tudachar kin maltevin i jenda - il saputello qui diceva la verità - smartass here was telling the truth",
+        "notes": {
+          "it": {
+            "text": "tùdachar\n i tudachar kin maltevin i jenda - il saputello qui diceva la verità - smartass here was telling the truth",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7119,8 +7639,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tudàis\n en klamiansevun tudais - non saper mentire - to be a poor liar\n tudàl sekimais? - sai guidare ? - can you drive?",
+        "notes": {
+          "it": {
+            "text": "tudàis\n en klamiansevun tudais - non saper mentire - to be a poor liar\n tudàl sekimais? - sai guidare ? - can you drive?",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7390,8 +7914,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i tuder charevus u sen a vautesevus sen - il sapiente si avvicinò a loro e li benedisse - the wise man went up to them and blessed them",
+        "notes": {
+          "it": {
+            "text": "i tuder charevus u sen a vautesevus sen - il sapiente si avvicinò a loro e li benedisse - the wise man went up to them and blessed them",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7440,8 +7968,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tùderian",
+        "notes": {
+          "it": {
+            "text": "tùderian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7490,8 +8022,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuderiànchon",
+        "notes": {
+          "it": {
+            "text": "tuderiànchon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7540,8 +8076,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en shetay ellèna supun i tudi men Yggdrasil suà jotu - non ho controllo sulla sapienza che Yggdrasil mi trasmette - I can't control what wisdom Yggdrasil bestows on me",
+        "notes": {
+          "it": {
+            "text": "en shetay ellèna supun i tudi men Yggdrasil suà jotu - non ho controllo sulla sapienza che Yggdrasil mi trasmette - I can't control what wisdom Yggdrasil bestows on me",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7590,8 +8130,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sanpen tùe suà sus ten olin hokan - sempre caro mi fu quest'ermo colle - it was always dear to me this lonely hill",
+        "notes": {
+          "it": {
+            "text": "sanpen tùe suà sus ten olin hokan - sempre caro mi fu quest'ermo colle - it was always dear to me this lonely hill",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7640,8 +8184,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuèna",
+        "notes": {
+          "it": {
+            "text": "tuèna",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7721,8 +8269,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuènafal",
+        "notes": {
+          "it": {
+            "text": "tuènafal",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7771,8 +8323,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuenàis",
+        "notes": {
+          "it": {
+            "text": "tuenàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7822,8 +8378,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "olan an tuenàise numusùn an sadin - solo un pagano ruberebbe una reliquia - only a heathen would steal a holy relic",
+        "notes": {
+          "it": {
+            "text": "olan an tuenàise numusùn an sadin - solo un pagano ruberebbe una reliquia - only a heathen would steal a holy relic",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -7874,8 +8434,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuène",
+        "notes": {
+          "it": {
+            "text": "tuène",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7931,8 +8495,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuèneven\n duvan bekan gemun shay ten miskàni tueneven karoni - domani mattina voglio trovare questo appartamento completamente vuoto - tomorrow morning I want to find this apartment completely empty",
+        "notes": {
+          "it": {
+            "text": "tuèneven\n duvan bekan gemun shay ten miskàni tueneven karoni - domani mattina voglio trovare questo appartamento completamente vuoto - tomorrow morning I want to find this apartment completely empty",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7987,8 +8555,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuèneven",
+        "notes": {
+          "it": {
+            "text": "tuèneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -8037,8 +8609,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "a ten tufa pianfu val i rimi - e questa sfera galleggia nello spazio - and the sphere kind of floats in space",
+        "notes": {
+          "it": {
+            "text": "a ten tufa pianfu val i rimi - e questa sfera galleggia nello spazio - and the sphere kind of floats in space",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8087,8 +8663,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an shin tufe divor - è un piccolo dispositivo sferico - it is a small spherical device",
+        "notes": {
+          "it": {
+            "text": "as an shin tufe divor - è un piccolo dispositivo sferico - it is a small spherical device",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8137,8 +8717,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chare i tuffe, kare flama stol - vicino al tavolo da caffè, tondo, nero - by the black, round coffee table",
+        "notes": {
+          "it": {
+            "text": "chare i tuffe, kare flama stol - vicino al tavolo da caffè, tondo, nero - by the black, round coffee table",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8187,8 +8771,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kemi, eshan olan i vuchi tufor un  daman atàma fachu dan sunde - amico, anche solo la perfetta sfericità della tua testa ti rende grande - dude, the perfect cocoa roundness of your head alone makes you great",
+        "notes": {
+          "it": {
+            "text": "kemi, eshan olan i vuchi tufor un  daman atàma fachu dan sunde - amico, anche solo la perfetta sfericità della tua testa ti rende grande - dude, the perfect cocoa roundness of your head alone makes you great",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8237,8 +8825,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tufarchàis",
+        "notes": {
+          "it": {
+            "text": "tufarchàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8287,8 +8879,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tahan kuan shetaune chirane minshan, ene vonpèni supun i tufàrchon - certo che abbiamo prove mediche, nessun dubbio sulla penetrazione - and we do have medical evidence, no doubt about penetration",
+        "notes": {
+          "it": {
+            "text": "tahan kuan shetaune chirane minshan, ene vonpèni supun i tufàrchon - certo che abbiamo prove mediche, nessun dubbio sulla penetrazione - and we do have medical evidence, no doubt about penetration",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8337,8 +8933,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duà balashay senebi, fellìni a tuga val daman anka - ti auguro salute, felicità e successo nella tua vita - good health, happiness, and success in your personal life",
+        "notes": {
+          "it": {
+            "text": "duà balashay senebi, fellìni a tuga val daman anka - ti auguro salute, felicità e successo nella tua vita - good health, happiness, and success in your personal life",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8387,8 +8987,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tugàis",
+        "notes": {
+          "it": {
+            "text": "tugàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8437,8 +9041,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tugakàma\n jendeven seva an tugakama zakonterian - ero davvero un avvocato di successo - well, I was a very successful lawyer",
+        "notes": {
+          "it": {
+            "text": "tugakàma\n jendeven seva an tugakama zakonterian - ero davvero un avvocato di successo - well, I was a very successful lawyer",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8487,8 +9095,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "e fuansèkon fenà un an teson at an tuyàn - i punti di intersezione di una retta e di una ellisse - the point of intersection of a straight line and an ellipse",
+        "notes": {
+          "it": {
+            "text": "e fuansèkon fenà un an teson at an tuyàn - i punti di intersezione di una retta e di una ellisse - the point of intersection of a straight line and an ellipse",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8537,8 +9149,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as i mel tare  tuyàne dugan mosti kipsi-val - è il più vecchio ponte ad arco ellittico del mondo - it's the oldest elliptic arch bridge in the world",
+        "notes": {
+          "it": {
+            "text": "as i mel tare  tuyàne dugan mosti kipsi-val - è il più vecchio ponte ad arco ellittico del mondo - it's the oldest elliptic arch bridge in the world",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8587,8 +9203,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuifàis\n fion kueza hu tuifemàr - la sua domanda è stata respinta - his application was rejected\n tuifais i tuzi - respingere la palla - to kick the ball back",
+        "notes": {
+          "it": {
+            "text": "tuifàis\n fion kueza hu tuifemàr - la sua domanda è stata respinta - his application was rejected\n tuifais i tuzi - respingere la palla - to kick the ball back",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8637,8 +9257,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuidonàis",
+        "notes": {
+          "it": {
+            "text": "tuidonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8687,8 +9311,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "no fin geviùs an shin tuìdon - ma gli darà un piccolo stimolo - but it will give him a little incentive",
+        "notes": {
+          "it": {
+            "text": "no fin geviùs an shin tuìdon - ma gli darà un piccolo stimolo - but it will give him a little incentive",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8737,8 +9365,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "val pelon monda, assu i fensha un an 'chain refoulement' (chenneven tuìfon) - in caso contrario vi è il rischio di un 'chain refoulement' (respingimento a catena) - if not, the risk of chain refoulement arises",
+        "notes": {
+          "it": {
+            "text": "val pelon monda, assu i fensha un an 'chain refoulement' (chenneven tuìfon) - in caso contrario vi è il rischio di un 'chain refoulement' (respingimento a catena) - if not, the risk of chain refoulement arises",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8793,8 +9425,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ten tuyùr gamafu sen - questo temporale li terrorizza - this storm terrifies them",
+        "notes": {
+          "it": {
+            "text": "ten tuyùr gamafu sen - questo temporale li terrorizza - this storm terrifies them",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8843,8 +9479,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tujàis",
+        "notes": {
+          "it": {
+            "text": "tujàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8899,8 +9539,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tujon jesho - recepimento di una raccomandazione - implementation of a reccomendation",
+        "notes": {
+          "it": {
+            "text": "tujon jesho - recepimento di una raccomandazione - implementation of a reccomendation",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8949,8 +9593,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuka u tuka - corpo a corpo - hand-to-hand",
+        "notes": {
+          "it": {
+            "text": "tuka u tuka - corpo a corpo - hand-to-hand",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8999,8 +9647,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tukàin",
+        "notes": {
+          "it": {
+            "text": "tukàin",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9060,8 +9712,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tukàis\n puma tukatan - cucchiaio da portata - serving spoon\n tukatan persi - persona di servizio - domestic servant",
+        "notes": {
+          "it": {
+            "text": "tukàis\n puma tukatan - cucchiaio da portata - serving spoon\n tukatan persi - persona di servizio - domestic servant",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9131,8 +9787,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an tukàna aviùs i sorefarkos akanùn - un passeggero farà atterrare l'aereo - a passenger is going to land that plane\n shetaune an dion tukàna pan shegon - abbiamo un altro passeggero in arrivo - we've got one more passenger in route",
+        "notes": {
+          "it": {
+            "text": "an tukàna aviùs i sorefarkos akanùn - un passeggero farà atterrare l'aereo - a passenger is going to land that plane\n shetaune an dion tukàna pan shegon - abbiamo un altro passeggero in arrivo - we've got one more passenger in route",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9202,8 +9862,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tukàne derifarkos - nave passeggeri - passenger ship",
+        "notes": {
+          "it": {
+            "text": "tukàne derifarkos - nave passeggeri - passenger ship",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9252,8 +9916,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tukànna",
+        "notes": {
+          "it": {
+            "text": "tukànna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9302,8 +9970,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mutun dì an meje tuke banti - devi indicare una parte specifica del corpo - you have to point to a specific part of the body",
+        "notes": {
+          "it": {
+            "text": "mutun dì an meje tuke banti - devi indicare una parte specifica del corpo - you have to point to a specific part of the body",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9352,8 +10024,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dunian tuki - moneta corrente - currency",
+        "notes": {
+          "it": {
+            "text": "dunian tuki - moneta corrente - currency",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9402,8 +10078,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i tukin suta - il valore monetario - the monetary value",
+        "notes": {
+          "it": {
+            "text": "i tukin suta - il valore monetario - the monetary value",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9452,8 +10132,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tukinàis",
+        "notes": {
+          "it": {
+            "text": "tukinàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9502,8 +10186,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en essu an sele tukon - non c’è un servizio notturno - there is no night service\n sanki tukon - servizio militare - military service",
+        "notes": {
+          "it": {
+            "text": "en essu an sele tukon - non c’è un servizio notturno - there is no night service\n sanki tukon - servizio militare - military service",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9552,8 +10240,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tùkone",
+        "notes": {
+          "it": {
+            "text": "tùkone",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9608,8 +10300,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tukor melin - calore corporeo - body temperature",
+        "notes": {
+          "it": {
+            "text": "tukor melin - calore corporeo - body temperature",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9658,8 +10354,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tukùnpor",
+        "notes": {
+          "it": {
+            "text": "tukùnpor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9708,8 +10408,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "un bani tukur - di corporatura media - of medium build",
+        "notes": {
+          "it": {
+            "text": "un bani tukur - di corporatura media - of medium build",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9758,8 +10462,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chirane tukuri - ricetta medica - prescription",
+        "notes": {
+          "it": {
+            "text": "chirane tukuri - ricetta medica - prescription",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9814,8 +10522,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome maschile",
+        "notes": {
+          "it": {
+            "text": "nome maschile",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9875,8 +10587,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "say tula - sono della bilancia - I am Libra",
+        "notes": {
+          "it": {
+            "text": "say tula - sono della bilancia - I am Libra",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9925,8 +10641,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tepy un Danakan",
+        "notes": {
+          "it": {
+            "text": "tepy un Danakan",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9981,8 +10701,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tulàyma",
+        "notes": {
+          "it": {
+            "text": "tulàyma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10031,8 +10755,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tulàis",
+        "notes": {
+          "it": {
+            "text": "tulàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10081,8 +10809,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tùlarian",
+        "notes": {
+          "it": {
+            "text": "tùlarian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10131,8 +10863,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "thule mallon - il golfo di Thula - Thula Gulf",
+        "notes": {
+          "it": {
+            "text": "thule mallon - il golfo di Thula - Thula Gulf",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10181,8 +10917,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sai an laberklan un i laba tuler gi daman - sono un principe del regno confinante col tuo - I'm a prince of your neighboring country",
+        "notes": {
+          "it": {
+            "text": "sai an laberklan un i laba tuler gi daman - sono un principe del regno confinante col tuo - I'm a prince of your neighboring country",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10231,8 +10971,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nane tuday supun i tulas kipsi - non so niente sul mondo spirituale - I don't know anything about the spiritual world",
+        "notes": {
+          "it": {
+            "text": "nane tuday supun i tulas kipsi - non so niente sul mondo spirituale - I don't know anything about the spiritual world",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10281,8 +11025,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "zanner, ten gepur su be tuli - spiacente questa macchina è senza anima - sorry, there is no ghost in the machine",
+        "notes": {
+          "it": {
+            "text": "zanner, ten gepur su be tuli - spiacente questa macchina è senza anima - sorry, there is no ghost in the machine",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10331,8 +11079,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tùlian",
+        "notes": {
+          "it": {
+            "text": "tùlian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10381,8 +11133,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tulikàma",
+        "notes": {
+          "it": {
+            "text": "tulikàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10431,8 +11187,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tulikàmi\n fun pay be dane tulikami - non ho bisogno delle tue spiritosaggini - I can di without your clever remarks",
+        "notes": {
+          "it": {
+            "text": "tulikàmi\n fun pay be dane tulikami - non ho bisogno delle tue spiritosaggini - I can di without your clever remarks",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10481,8 +11241,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tulikàme",
+        "notes": {
+          "it": {
+            "text": "tulikàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -10531,8 +11295,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "man supu i tulon saune tovan manimàr - se supera il confine siamo tutti morti - if he steps over this line, we're all dead",
+        "notes": {
+          "it": {
+            "text": "man supu i tulon saune tovan manimàr - se supera il confine siamo tutti morti - if he steps over this line, we're all dead",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10581,8 +11349,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuloshàis",
+        "notes": {
+          "it": {
+            "text": "tuloshàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10631,8 +11403,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tùloshan",
+        "notes": {
+          "it": {
+            "text": "tùloshan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10681,8 +11457,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tùlosher",
+        "notes": {
+          "it": {
+            "text": "tùlosher",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10731,8 +11511,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "feri_bani_nage tuma - onde corte_medie_lunghe - short_medium_long wave",
+        "notes": {
+          "it": {
+            "text": "feri_bani_nage tuma - onde corte_medie_lunghe - short_medium_long wave",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10787,8 +11571,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an mela_studon tumàda - un'ondata di caldo_freddo - a heatwave, a cold spell_snap",
+        "notes": {
+          "it": {
+            "text": "an mela_studon tumàda - un'ondata di caldo_freddo - a heatwave, a cold spell_snap",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10837,8 +11625,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tumàin\n en samen hu dabàr tumàin - non mi ha ispirato fiducia - he didn't inspire confidence",
+        "notes": {
+          "it": {
+            "text": "tumàin\n en samen hu dabàr tumàin - non mi ha ispirato fiducia - he didn't inspire confidence",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10887,8 +11679,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tumàis",
+        "notes": {
+          "it": {
+            "text": "tumàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"

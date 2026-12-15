@@ -26,8 +26,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tìrone",
+        "notes": {
+          "it": {
+            "text": "tìrone",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -76,8 +80,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tiva shenfona - turbine di sabbia - sandstorm",
+        "notes": {
+          "it": {
+            "text": "tiva shenfona - turbine di sabbia - sandstorm",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -126,8 +134,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tivàis",
+        "notes": {
+          "it": {
+            "text": "tivàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -176,8 +188,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ten falagon su tuan tive - questo terreno è molto sabbioso - this soil is very sandy",
+        "notes": {
+          "it": {
+            "text": "ten falagon su tuan tive - questo terreno è molto sabbioso - this soil is very sandy",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -275,8 +291,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sevin fi i tivon prager - era lui il promnotore dell'insabbiamento - he was the prime mover behind the cover-up",
+        "notes": {
+          "it": {
+            "text": "sevin fi i tivon prager - era lui il promnotore dell'insabbiamento - he was the prime mover behind the cover-up",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -325,8 +345,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vinte san seniùs kuan su dain keman an tivùka - secondo me vedrà che è grande come un granello di sabbia - I think he'll notice it's the size of a grain of sand",
+        "notes": {
+          "it": {
+            "text": "vinte san seniùs kuan su dain keman an tivùka - secondo me vedrà che è grande come un granello di sabbia - I think he'll notice it's the size of a grain of sand",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -381,8 +405,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "timerekèan daman vaza fuan tiza - riconoscerei la tua voce tra mille - I'd know your voice in a thousand",
+        "notes": {
+          "it": {
+            "text": "timerekèan daman vaza fuan tiza - riconoscerei la tua voce tra mille - I'd know your voice in a thousand",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -437,8 +465,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ban tiza guìva - mezzo chilo di ciliegie - half a kilo of cherries",
+        "notes": {
+          "it": {
+            "text": "ban tiza guìva - mezzo chilo di ciliegie - half a kilo of cherries",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -487,8 +519,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tizafònta, da tiza (mille) e fonta (anno)",
+        "notes": {
+          "it": {
+            "text": "tizafònta, da tiza (mille) e fonta (anno)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -537,8 +573,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tizagìsa, da tiza (mille) e gisa (foglia)",
+        "notes": {
+          "it": {
+            "text": "tizagìsa, da tiza (mille) e gisa (foglia)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -587,8 +627,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tizàis",
+        "notes": {
+          "it": {
+            "text": "tizàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -643,8 +687,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tizàis",
+        "notes": {
+          "it": {
+            "text": "tizàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -714,8 +762,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "e sangàra hey lupàr i tizàshi? - le formiche hanno ucciso il millepiedi? - did the ant kill the caterpillar?",
+        "notes": {
+          "it": {
+            "text": "e sangàra hey lupàr i tizàshi? - le formiche hanno ucciso il millepiedi? - did the ant kill the caterpillar?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -764,8 +816,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tìzati\n ord",
+        "notes": {
+          "it": {
+            "text": "tìzati\n ord",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -814,8 +870,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "guìfanil, sey suan (pon) tize - normalmente sono 3 al chilo - normally, they're 3 a kilo",
+        "notes": {
+          "it": {
+            "text": "guìfanil, sey suan (pon) tize - normalmente sono 3 al chilo - normally, they're 3 a kilo",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -864,8 +924,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tìzedol",
+        "notes": {
+          "it": {
+            "text": "tìzedol",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -920,8 +984,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tizedòle",
+        "notes": {
+          "it": {
+            "text": "tizedòle",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -970,8 +1038,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tizefàis",
+        "notes": {
+          "it": {
+            "text": "tizefàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1031,8 +1103,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tìzefan",
+        "notes": {
+          "it": {
+            "text": "tìzefan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1081,8 +1157,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tìzemer",
+        "notes": {
+          "it": {
+            "text": "tìzemer",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1137,8 +1217,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tìzemin",
+        "notes": {
+          "it": {
+            "text": "tìzemin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1187,8 +1271,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shonkon tizemin pon fara - cinquanta chilometri all'ora - thirty miles per hour",
+        "notes": {
+          "it": {
+            "text": "shonkon tizemin pon fara - cinquanta chilometri all'ora - thirty miles per hour",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -1237,8 +1325,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tìzeven",
+        "notes": {
+          "it": {
+            "text": "tìzeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -1287,8 +1379,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fraz",
+        "notes": {
+          "it": {
+            "text": "fraz",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1337,8 +1433,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tìzika\n it arion shetu an neferpul tizika - la sala ha un'ottima acustica - the hall has excellent acoustics",
+        "notes": {
+          "it": {
+            "text": "tìzika\n it arion shetu an neferpul tizika - la sala ha un'ottima acustica - the hall has excellent acoustics",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1387,8 +1487,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tìzike\n tizike chondion - chitarra acustica - acoustic guitar\n tizike dokonna - inquinamento acustico - noise pollution\n tizike ful - apparecchio acustico - hearing aid\n tizike shin shaba - cornetto acustico - ear trumpet",
+        "notes": {
+          "it": {
+            "text": "tìzike\n tizike chondion - chitarra acustica - acoustic guitar\n tizike dokonna - inquinamento acustico - noise pollution\n tizike ful - apparecchio acustico - hearing aid\n tizike shin shaba - cornetto acustico - ear trumpet",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1437,8 +1541,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tizìkeven",
+        "notes": {
+          "it": {
+            "text": "tizìkeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -1487,8 +1595,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an tizimin suà vidu an tizemin - un millimetro mi sembra un chilometro - an inch feels like a mile",
+        "notes": {
+          "it": {
+            "text": "an tizimin suà vidu an tizemin - un millimetro mi sembra un chilometro - an inch feels like a mile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1537,8 +1649,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuani tizon tohon - parecchie migliaia di copie - several thousand copies",
+        "notes": {
+          "it": {
+            "text": "tuani tizon tohon - parecchie migliaia di copie - several thousand copies",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1587,8 +1703,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vineston tizon - duecento mila - two hundred thousand",
+        "notes": {
+          "it": {
+            "text": "vineston tizon - duecento mila - two hundred thousand",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1637,8 +1757,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tìzoni",
+        "notes": {
+          "it": {
+            "text": "tìzoni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1687,8 +1811,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "to, i zubon su frantàr - toh, l'imbracatura si è rotta - toh, the sling is broken",
+        "notes": {
+          "it": {
+            "text": "to, i zubon su frantàr - toh, l'imbracatura si è rotta - toh, the sling is broken",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1737,8 +1865,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tobàis",
+        "notes": {
+          "it": {
+            "text": "tobàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1787,8 +1919,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an daine toban maur - un grande balzo in avanti - a great leap forward",
+        "notes": {
+          "it": {
+            "text": "an daine toban maur - un grande balzo in avanti - a great leap forward",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1837,8 +1973,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tobanàis",
+        "notes": {
+          "it": {
+            "text": "tobanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1887,8 +2027,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tobànna",
+        "notes": {
+          "it": {
+            "text": "tobànna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1937,8 +2081,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tobannàis",
+        "notes": {
+          "it": {
+            "text": "tobannàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1987,8 +2135,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tobetàis",
+        "notes": {
+          "it": {
+            "text": "tobetàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2037,8 +2189,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "cher tobètan pon melània - qualche saltello di riscaldamento - a few jumping jacks just to warm up",
+        "notes": {
+          "it": {
+            "text": "cher tobètan pon melània - qualche saltello di riscaldamento - a few jumping jacks just to warm up",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2087,8 +2243,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "takanna tobi - salto in alto - high jump\n suangol tobi - salto triplo - triple jump\n nagenna tobi - salto in lungo - long jump\n tobi pan ponùrian - salto nel buio - leap in the dark",
+        "notes": {
+          "it": {
+            "text": "takanna tobi - salto in alto - high jump\n suangol tobi - salto triplo - triple jump\n nagenna tobi - salto in lungo - long jump\n tobi pan ponùrian - salto nel buio - leap in the dark",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2148,8 +2308,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tobikeràis\n on tobikerais - tuffarsi - to dive",
+        "notes": {
+          "it": {
+            "text": "tobikeràis\n on tobikerais - tuffarsi - to dive",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2198,8 +2362,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fais an tobikèron pan i vatàr - fare un tuffo nel passato - to jump back into the past",
+        "notes": {
+          "it": {
+            "text": "fais an tobikèron pan i vatàr - fare un tuffo nel passato - to jump back into the past",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2248,8 +2416,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "eforian tobon - evasione fiscale - tax evasion",
+        "notes": {
+          "it": {
+            "text": "eforian tobon - evasione fiscale - tax evasion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2298,8 +2470,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tobonàis\n hey tobonàr eton i fangivion - sono evasi dal carcere - they escaped from prison",
+        "notes": {
+          "it": {
+            "text": "tobonàis\n hey tobonàr eton i fangivion - sono evasi dal carcere - they escaped from prison",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2348,8 +2524,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ene hu semi tobonàr eton kin - nessuno è mai evaso da qui - no prisoner has ever escaped from here",
+        "notes": {
+          "it": {
+            "text": "ene hu semi tobonàr eton kin - nessuno è mai evaso da qui - no prisoner has ever escaped from here",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2398,8 +2578,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòboni",
+        "notes": {
+          "it": {
+            "text": "tòboni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2448,8 +2632,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tochigàis",
+        "notes": {
+          "it": {
+            "text": "tochigàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2498,8 +2686,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i peshi su nuva tochigàr - la situazione è ancora confusa - the situation is still confused\n say chani tochigàr - sono un po' confuso - I'm a bit confused",
+        "notes": {
+          "it": {
+            "text": "i peshi su nuva tochigàr - la situazione è ancora confusa - the situation is still confused\n say chani tochigàr - sono un po' confuso - I'm a bit confused",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2548,8 +2740,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòchigil",
+        "notes": {
+          "it": {
+            "text": "tòchigil",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -2598,8 +2794,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòchigon\n eme tochigon! - che confusione! - what a mess!",
+        "notes": {
+          "it": {
+            "text": "tòchigon\n eme tochigon! - che confusione! - what a mess!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2648,8 +2848,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stanna tofa - ciocca di capelli - lock of hair",
+        "notes": {
+          "it": {
+            "text": "stanna tofa - ciocca di capelli - lock of hair",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2698,8 +2902,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fais an togàma u chere - fare un rimprovero a qn - to reproach sb, to tell sb off",
+        "notes": {
+          "it": {
+            "text": "fais an togàma u chere - fare un rimprovero a qn - to reproach sb, to tell sb off",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2748,8 +2956,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "togamàis\n ben hey togamàr dozan hevin timeventàr uan - l'hanno rimproverato perché era tornato tardi - he was told off for coming home late\n shetay eni on togamatan - non ho niente da rimproverarmi - I've nothing to reproach myself with",
+        "notes": {
+          "it": {
+            "text": "togamàis\n ben hey togamàr dozan hevin timeventàr uan - l'hanno rimproverato perché era tornato tardi - he was told off for coming home late\n shetay eni on togamatan - non ho niente da rimproverarmi - I've nothing to reproach myself with",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2798,8 +3010,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "varon ven togàme mira? - perché quello sguardo di rimprovero? - why so reproving a look?",
+        "notes": {
+          "it": {
+            "text": "varon ven togàme mira? - perché quello sguardo di rimprovero? - why so reproving a look?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2848,8 +3064,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "togomàis",
+        "notes": {
+          "it": {
+            "text": "togomàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2898,8 +3118,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tògomi\n i koban hu frennàr i togomi - la polizia ha disperso la folla - the police dispersed the crowd",
+        "notes": {
+          "it": {
+            "text": "tògomi\n i koban hu frennàr i togomi - la polizia ha disperso la folla - the police dispersed the crowd",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2948,8 +3172,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chunte tohon - brutta copia - rough copy\n fonpian tohon - copia carbone - carbon copy\n malùza tohon - copia omaggio - presentation copy\n sulon tohon - bella copia - final copy\n tohon naveremàr - copia conforme - certified copy",
+        "notes": {
+          "it": {
+            "text": "chunte tohon - brutta copia - rough copy\n fonpian tohon - copia carbone - carbon copy\n malùza tohon - copia omaggio - presentation copy\n sulon tohon - bella copia - final copy\n tohon naveremàr - copia conforme - certified copy",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3009,8 +3237,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "olan su an tohonàda - è solo una scopiazzatura - it's just a rip-off",
+        "notes": {
+          "it": {
+            "text": "olan su an tohonàda - è solo una scopiazzatura - it's just a rip-off",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3059,8 +3291,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tohonadàis",
+        "notes": {
+          "it": {
+            "text": "tohonadàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3109,8 +3345,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tohonàis\n en dè tohonais - non dovete copiare - you mustn't copy",
+        "notes": {
+          "it": {
+            "text": "tohonàis\n en dè tohonais - non dovete copiare - you mustn't copy",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3159,8 +3399,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tohòneron",
+        "notes": {
+          "it": {
+            "text": "tohòneron",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3209,8 +3453,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "desanderion po orionàr tohonsami - edizione a tiratura limitata - limited edition",
+        "notes": {
+          "it": {
+            "text": "desanderion po orionàr tohonsami - edizione a tiratura limitata - limited edition",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3259,8 +3507,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tojàis",
+        "notes": {
+          "it": {
+            "text": "tojàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3309,8 +3561,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vay pan tojàn vin gol pon tana - vado in palestra due volte alla settimana - I go to gym twice a week",
+        "notes": {
+          "it": {
+            "text": "vay pan tojàn vin gol pon tana - vado in palestra due volte alla settimana - I go to gym twice a week",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3359,8 +3615,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ene on pochekevin fion tojo - nessuno si aspettava la sua comparsa - no one expected him to turn up",
+        "notes": {
+          "it": {
+            "text": "ene on pochekevin fion tojo - nessuno si aspettava la sua comparsa - no one expected him to turn up",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3409,8 +3669,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "olan an tojur, so avatan seneren - giusto una comparsata, per farmi vedere - you know, just check in, show my face",
+        "notes": {
+          "it": {
+            "text": "olan an tojur, so avatan seneren - giusto una comparsata, per farmi vedere - you know, just check in, show my face",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3459,8 +3723,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tokàis",
+        "notes": {
+          "it": {
+            "text": "tokàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3515,8 +3783,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòkatan",
+        "notes": {
+          "it": {
+            "text": "tòkatan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3565,8 +3837,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tokenàis\n no essey mani bantion e ton en tokeney - ma ci sono troppi particolari che non tornano - but there's just too many things that don't add up",
+        "notes": {
+          "it": {
+            "text": "tokenàis\n no essey mani bantion e ton en tokeney - ma ci sono troppi particolari che non tornano - but there's just too many things that don't add up",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3615,8 +3891,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ondakon en tunkeray fion toki kuan e rina hey vegàr - tuttavia non condivido la sua convinzione che le violenze siano finite - I am not as convinced as he is that the violence is actually over",
+        "notes": {
+          "it": {
+            "text": "ondakon en tunkeray fion toki kuan e rina hey vegàr - tuttavia non condivido la sua convinzione che le violenze siano finite - I am not as convinced as he is that the violence is actually over",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3665,8 +3945,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòkiba",
+        "notes": {
+          "it": {
+            "text": "tòkiba",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3715,8 +3999,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tokibàis",
+        "notes": {
+          "it": {
+            "text": "tokibàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3765,8 +4053,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòkiber",
+        "notes": {
+          "it": {
+            "text": "tòkiber",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3815,8 +4107,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòkibon",
+        "notes": {
+          "it": {
+            "text": "tòkibon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3865,8 +4161,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tokishàis",
+        "notes": {
+          "it": {
+            "text": "tokishàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3915,8 +4215,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòkishon\n tokishon pezi - ufficio brevetti - patent office",
+        "notes": {
+          "it": {
+            "text": "tòkishon\n tokishon pezi - ufficio brevetti - patent office",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3965,8 +4269,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòkion",
+        "notes": {
+          "it": {
+            "text": "tòkion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4015,8 +4323,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "arma",
+        "notes": {
+          "it": {
+            "text": "arma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4065,8 +4377,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "un tomo vaute toksi - di ottima_prima qualità - top quality",
+        "notes": {
+          "it": {
+            "text": "un tomo vaute toksi - di ottima_prima qualità - top quality",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4115,8 +4431,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòksival un",
+        "notes": {
+          "it": {
+            "text": "tòksival un",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -4165,8 +4485,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòkuban",
+        "notes": {
+          "it": {
+            "text": "tòkuban",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4215,8 +4539,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tolfrèdeven",
+        "notes": {
+          "it": {
+            "text": "tolfrèdeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -4265,8 +4593,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tolfrèdi",
+        "notes": {
+          "it": {
+            "text": "tolfrèdi",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4315,8 +4647,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tolfrèdian",
+        "notes": {
+          "it": {
+            "text": "tolfrèdian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4365,8 +4701,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tolfrèdion",
+        "notes": {
+          "it": {
+            "text": "tolfrèdion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4415,8 +4755,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tolka toya - dose d'urto - massive dose",
+        "notes": {
+          "it": {
+            "text": "tolka toya - dose d'urto - massive dose",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4471,8 +4815,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tolkàis",
+        "notes": {
+          "it": {
+            "text": "tolkàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4521,8 +4869,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tolkinàis\n hu tolkinàr i sagon pan i jeppi - ha battuto il mento sul gradino - he hit his chin on the step",
+        "notes": {
+          "it": {
+            "text": "tolkinàis\n hu tolkinàr i sagon pan i jeppi - ha battuto il mento sul gradino - he hit his chin on the step",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4571,8 +4923,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòloma",
+        "notes": {
+          "it": {
+            "text": "tòloma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4621,8 +4977,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tolomàis",
+        "notes": {
+          "it": {
+            "text": "tolomàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4671,8 +5031,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòlome",
+        "notes": {
+          "it": {
+            "text": "tòlome",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4721,8 +5085,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòlomon",
+        "notes": {
+          "it": {
+            "text": "tòlomon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4771,8 +5139,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòlomur",
+        "notes": {
+          "it": {
+            "text": "tòlomur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4821,8 +5193,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tomàlapa",
+        "notes": {
+          "it": {
+            "text": "tomàlapa",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4871,8 +5247,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tomàlapa",
+        "notes": {
+          "it": {
+            "text": "tomàlapa",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4921,8 +5301,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tomàis\n bus\n tomazan chakson al cheri - prendere spunto da qc - to take inspiration from sth\n ben tomì - prendilo_a - get him_her\n lon tomì - prendilo - get it\n sa tomì - prendilo - get him\n va tomì - prendila - get her",
+        "notes": {
+          "it": {
+            "text": "tomàis\n bus\n tomazan chakson al cheri - prendere spunto da qc - to take inspiration from sth\n ben tomì - prendilo_a - get him_her\n lon tomì - prendilo - get it\n sa tomì - prendilo - get him\n va tomì - prendila - get her",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5047,8 +5431,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "on sitakè u tuene tomàra un tovan e gushi - prepararsi allo spegnimento completo di tutti i sistemi - prepare for a full system shutdown",
+        "notes": {
+          "it": {
+            "text": "on sitakè u tuene tomàra un tovan e gushi - prepararsi allo spegnimento completo di tutti i sistemi - prepare for a full system shutdown",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5097,8 +5485,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tomaràis",
+        "notes": {
+          "it": {
+            "text": "tomaràis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5153,8 +5545,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tomàton spagetti - spaghetti al pomodoro - spaghetti with tomato sauce",
+        "notes": {
+          "it": {
+            "text": "tomàton spagetti - spaghetti al pomodoro - spaghetti with tomato sauce",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5209,8 +5605,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an tome dore fusti - una gonna verde scuro - a dark green skirt",
+        "notes": {
+          "it": {
+            "text": "an tome dore fusti - una gonna verde scuro - a dark green skirt",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5265,8 +5665,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tomi moshi - top model - supermodel",
+        "notes": {
+          "it": {
+            "text": "tomi moshi - top model - supermodel",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5315,8 +5719,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "olan lon maltàl dozan su frentàr gi an tomi moshi - lo dici solo perché è sposato con una top model - you are just saying that because he's married to a supermodel",
+        "notes": {
+          "it": {
+            "text": "olan lon maltàl dozan su frentàr gi an tomi moshi - lo dici solo perché è sposato con una top model - you are just saying that because he's married to a supermodel",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5365,8 +5773,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tomo duan - facile facile - easy-peasy\n tomo inkon - bistecca alla fiorentina - sirloin steak",
+        "notes": {
+          "it": {
+            "text": "tomo duan - facile facile - easy-peasy\n tomo inkon - bistecca alla fiorentina - sirloin steak",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5446,8 +5858,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shtèr an kodomon a siùs tomo sulon - avrà un bambino e sarà bellissimo - you'll see, it'll be a beautiful baby",
+        "notes": {
+          "it": {
+            "text": "shtèr an kodomon a siùs tomo sulon - avrà un bambino e sarà bellissimo - you'll see, it'll be a beautiful baby",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5496,8 +5912,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàl supun an tomo deri pama - sei su un volo oceanico - you're on an oceanic flight",
+        "notes": {
+          "it": {
+            "text": "sàl supun an tomo deri pama - sei su un volo oceanico - you're on an oceanic flight",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5546,8 +5966,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Atalane_Barate_Meteler tomo derian - Oceano Atlantico_Indiano_Pacifico - Atlantic_Indian_Pacific Ocean",
+        "notes": {
+          "it": {
+            "text": "Atalane_Barate_Meteler tomo derian - Oceano Atlantico_Indiano_Pacifico - Atlantic_Indian_Pacific Ocean",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5596,8 +6020,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "naman veternì, sin sàl tomo fatigan - dormi allora, sarai stanco moprto - go to sleep, you must be exhausted",
+        "notes": {
+          "it": {
+            "text": "naman veternì, sin sàl tomo fatigan - dormi allora, sarai stanco moprto - go to sleep, you must be exhausted",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5646,8 +6074,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hu essàr ani men hu rekàr tongon fuanami - c'èn stato uno che ha conosciuto via internet - there was a guy she met online",
+        "notes": {
+          "it": {
+            "text": "hu essàr ani men hu rekàr tongon fuanami - c'èn stato uno che ha conosciuto via internet - there was a guy she met online",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5702,8 +6134,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hu fa tokàr on frentauan tovi grente, hu fa mazàr - lo ha convinto a sposarsi di tutta fretta, lo ha manipolato - she rushed him into marriage, she manipulated him",
+        "notes": {
+          "it": {
+            "text": "hu fa tokàr on frentauan tovi grente, hu fa mazàr - lo ha convinto a sposarsi di tutta fretta, lo ha manipolato - she rushed him into marriage, she manipulated him",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5752,8 +6188,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tasku valduòn denchatan i toppe kuyuchin - aiuta inoltre a spiegare il motore a scoppio - it also helps explain the combustion engine",
+        "notes": {
+          "it": {
+            "text": "tasku valduòn denchatan i toppe kuyuchin - aiuta inoltre a spiegare il motore a scoppio - it also helps explain the combustion engine",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5802,8 +6242,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tomoginàis\n tomoginais e kupion_zubi - serrare i pugni_denti - to clench one's fists_teeth\n tomoginais_frantais e rain - serrare_rompere le file - to close_break ranks\n tomoginais i pelkemas - serrare il nemico - to close in on the enemy",
+        "notes": {
+          "it": {
+            "text": "tomoginàis\n tomoginais e kupion_zubi - serrare i pugni_denti - to clench one's fists_teeth\n tomoginais_frantais e rain - serrare_rompere le file - to close_break ranks\n tomoginais i pelkemas - serrare il nemico - to close in on the enemy",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5852,8 +6296,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "gi an aikabial matteven tomoginàr - con un calendario estremamente serrato - with a tight timetable",
+        "notes": {
+          "it": {
+            "text": "gi an aikabial matteven tomoginàr - con un calendario estremamente serrato - with a tight timetable",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5902,8 +6350,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sevin bushe i tomo kova - era in preda al panico - he was in a panic, he was panicking",
+        "notes": {
+          "it": {
+            "text": "sevin bushe i tomo kova - era in preda al panico - he was in a panic, he was panicking",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5952,8 +6404,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "clear, obvious",
+        "notes": {
+          "it": {
+            "text": "clear, obvious",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6008,8 +6464,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fartay tomo nefer, shomà, hatian - sto benissimo, grazie, capitano - I am very well, thank you Captain",
+        "notes": {
+          "it": {
+            "text": "fartay tomo nefer, shomà, hatian - sto benissimo, grazie, capitano - I am very well, thank you Captain",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -6058,8 +6518,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dark, obscure",
+        "notes": {
+          "it": {
+            "text": "dark, obscure",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6124,8 +6588,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tomonàis",
+        "notes": {
+          "it": {
+            "text": "tomonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6174,8 +6642,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòmoni\n frutto",
+        "notes": {
+          "it": {
+            "text": "tòmoni\n frutto",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6224,8 +6696,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tomonipùna",
+        "notes": {
+          "it": {
+            "text": "tomonipùna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6274,8 +6750,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tomonvàis",
+        "notes": {
+          "it": {
+            "text": "tomonvàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6324,8 +6804,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòmonil",
+        "notes": {
+          "it": {
+            "text": "tòmonil",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6380,8 +6864,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tomosìle",
+        "notes": {
+          "it": {
+            "text": "tomosìle",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6430,8 +6918,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tomosìle",
+        "notes": {
+          "it": {
+            "text": "tomosìle",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6480,8 +6972,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tomosùnda",
+        "notes": {
+          "it": {
+            "text": "tomosùnda",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6530,8 +7026,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tomosùnda",
+        "notes": {
+          "it": {
+            "text": "tomosùnda",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6580,8 +7080,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tomosùnda",
+        "notes": {
+          "it": {
+            "text": "tomosùnda",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6630,8 +7134,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i arion kimippus pan tomor - la stanza piombò nell'oscurità - the room was plunged into darkness",
+        "notes": {
+          "it": {
+            "text": "i arion kimippus pan tomor - la stanza piombò nell'oscurità - the room was plunged into darkness",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6680,8 +7188,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "on hay kestàr gi an tomo surudòy kezon kurushi - mi sono svegliato con un dolore lancinante alla gamba - I woke up with a shooting pain in my leg",
+        "notes": {
+          "it": {
+            "text": "on hay kestàr gi an tomo surudòy kezon kurushi - mi sono svegliato con un dolore lancinante alla gamba - I woke up with a shooting pain in my leg",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6730,8 +7242,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòmuna",
+        "notes": {
+          "it": {
+            "text": "tòmuna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6780,8 +7296,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tomunàis",
+        "notes": {
+          "it": {
+            "text": "tomunàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6831,8 +7351,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "essu an chera Ganavion i ton kereshu dan - c’è un certo Ganavion che ti cerca - someone called Ganavion is looking for you",
+        "notes": {
+          "it": {
+            "text": "essu an chera Ganavion i ton kereshu dan - c’è un certo Ganavion che ti cerca - someone called Ganavion is looking for you",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7028,8 +7552,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en dekay shedatan fion tona - non riesco a leggere la sua scrittura - I can't read his writing",
+        "notes": {
+          "it": {
+            "text": "en dekay shedatan fion tona - non riesco a leggere la sua scrittura - I can't read his writing",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7078,8 +7606,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tonàis",
+        "notes": {
+          "it": {
+            "text": "tonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7154,8 +7686,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "val i tonarian che klavu u i chanaikòra gonfèna - nell'articolo si fa riferimento al recente scandalo - there's a reference in the article to the recent scandal",
+        "notes": {
+          "it": {
+            "text": "val i tonarian che klavu u i chanaikòra gonfèna - nell'articolo si fa riferimento al recente scandalo - there's a reference in the article to the recent scandal",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7204,8 +7740,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "che ha scritto",
+        "notes": {
+          "it": {
+            "text": "che ha scritto",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7254,8 +7794,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetàl an evan janpiàn shar daman tonashèri - hai una sua foto sulla scrivania - you have a picture of her on the desk",
+        "notes": {
+          "it": {
+            "text": "shetàl an evan janpiàn shar daman tonashèri - hai una sua foto sulla scrivania - you have a picture of her on the desk",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7310,8 +7854,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tonchàis",
+        "notes": {
+          "it": {
+            "text": "tonchàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7371,8 +7919,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "goluban tonchi - tiro al piccione - pigeon shooting\n stokon tonchi - tiro al bersaglio - target shooting",
+        "notes": {
+          "it": {
+            "text": "goluban tonchi - tiro al piccione - pigeon shooting\n stokon tonchi - tiro al bersaglio - target shooting",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7421,8 +7973,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "senaune u tone jalla hey shegàr - vediamo a quale canzone sono arrivati - let's see how the recording is going",
+        "notes": {
+          "it": {
+            "text": "senaune u tone jalla hey shegàr - vediamo a quale canzone sono arrivati - let's see how the recording is going",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7477,8 +8033,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tudun shevin tone fara vegay - voleva sapere a che ora finisco - wanted to know what time I'm finishing up here",
+        "notes": {
+          "it": {
+            "text": "tudun shevin tone fara vegay - voleva sapere a che ora finisco - wanted to know what time I'm finishing up here",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7553,8 +8113,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": " che è stato scritto",
+        "notes": {
+          "it": {
+            "text": "che è stato scritto",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7603,8 +8167,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en so ledì, say an toner - non picchiarmi, sono uno scrittore - don't hurt me, I'm a writer",
+        "notes": {
+          "it": {
+            "text": "en so ledì, say an toner - non picchiarmi, sono uno scrittore - don't hurt me, I'm a writer",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7653,8 +8221,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàl an uran tonerian - sei uno scrittore importante - you're a hotshot novelist",
+        "notes": {
+          "it": {
+            "text": "sàl an uran tonerian - sei uno scrittore importante - you're a hotshot novelist",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7709,8 +8281,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "harventus be tongemais - entrò senza farsi annubnciare - he came unannounced\n i nomasanchain tongu dosha - il barometro annuncia pioggia - the barometer is indicating rain\n tongais u chere an chunte tayon - annunciare a qn una brutta notizia - to break bad news to sb",
+        "notes": {
+          "it": {
+            "text": "harventus be tongemais - entrò senza farsi annubnciare - he came unannounced\n i nomasanchain tongu dosha - il barometro annuncia pioggia - the barometer is indicating rain\n tongais u chere an chunte tayon - annunciare a qn una brutta notizia - to break bad news to sb",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7759,8 +8335,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "avuàr i tongerian sevùn cheri - farò dire qualcosa all'annunciatore - I'll have the newsreader say something",
+        "notes": {
+          "it": {
+            "text": "avuàr i tongerian sevùn cheri - farò dire qualcosa all'annunciatore - I'll have the newsreader say something",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7809,8 +8389,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "manimi tongi - annuncio mortuario - death announcement\n shestìvie tongi - annuncio pubblicitario - advertisement",
+        "notes": {
+          "it": {
+            "text": "manimi tongi - annuncio mortuario - death announcement\n shestìvie tongi - annuncio pubblicitario - advertisement",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7859,8 +8443,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tongon derian - via mare - by sea",
+        "notes": {
+          "it": {
+            "text": "tongon derian - via mare - by sea",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7915,8 +8503,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "she toni un daksan hian - scritti di varia natura - writings of various kinds",
+        "notes": {
+          "it": {
+            "text": "she toni un daksan hian - scritti di varia natura - writings of various kinds",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7965,8 +8557,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòniflan",
+        "notes": {
+          "it": {
+            "text": "tòniflan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8015,8 +8611,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en sey an dionkipsan famur i ton shu i fuansheure tonja - non sono una razza aliena che vuole la dominazione intergalattica - they're not an alien race bent on intergalactic domination",
+        "notes": {
+          "it": {
+            "text": "en sey an dionkipsan famur i ton shu i fuansheure tonja - non sono una razza aliena che vuole la dominazione intergalattica - they're not an alien race bent on intergalactic domination",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8065,8 +8665,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tonjàis",
+        "notes": {
+          "it": {
+            "text": "tonjàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8115,8 +8719,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hu kipàr i tonjànsan suma fanna - è diventata la scuola di pensiero dominante - it's become the dominant school of thought",
+        "notes": {
+          "it": {
+            "text": "hu kipàr i tonjànsan suma fanna - è diventata la scuola di pensiero dominante - it's become the dominant school of thought",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8165,8 +8773,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duonankun pey olan kipaisur i tonjànse shuron - possono sopravvivere solo diventando la specie dominante - they can survive only by becoming the dominant species",
+        "notes": {
+          "it": {
+            "text": "duonankun pey olan kipaisur i tonjànse shuron - possono sopravvivere solo diventando la specie dominante - they can survive only by becoming the dominant species",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8215,8 +8827,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tònjerian",
+        "notes": {
+          "it": {
+            "text": "tònjerian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8265,8 +8881,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tomnji un pion - dominio di sé - self-control",
+        "notes": {
+          "it": {
+            "text": "tomnji un pion - dominio di sé - self-control",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8315,8 +8935,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en tudeva man che sùn an tebi un sheten tonpa, okon dion - non sapevo se ci fosse una sorta di bussata segreta, o altro - I didn't know if there was some kind of secret knock or something",
+        "notes": {
+          "it": {
+            "text": "en tudeva man che sùn an tebi un sheten tonpa, okon dion - non sapevo se ci fosse una sorta di bussata segreta, o altro - I didn't know if there was some kind of secret knock or something",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8365,8 +8989,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tonpàis\n tonpais po mona - bussare alla porta - to knock at the door\n tonpun sey - stanno bussando - there's somebody at the door",
+        "notes": {
+          "it": {
+            "text": "tonpàis\n tonpais po mona - bussare alla porta - to knock at the door\n tonpun sey - stanno bussando - there's somebody at the door",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8415,8 +9043,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tonponàis\n hay tonponàr shar i zulin - ho inciampato nel tappeto - I tripped over the carpet",
+        "notes": {
+          "it": {
+            "text": "tonponàis\n hay tonponàr shar i zulin - ho inciampato nel tappeto - I tripped over the carpet",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8465,8 +9097,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tonsùna talu, sevì kuan en essay - chiunque chiami, dì che non ci sono - if anyone phones, tell them I'm not in",
+        "notes": {
+          "it": {
+            "text": "tonsùna talu, sevì kuan en essay - chiunque chiami, dì che non ci sono - if anyone phones, tell them I'm not in",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8521,8 +9157,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "val tonsùni aksi - in qualsiasi momento - at any time",
+        "notes": {
+          "it": {
+            "text": "val tonsùni aksi - in qualsiasi momento - at any time",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8607,8 +9247,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pon fi fèan tonsùni duz - per lui farei qualunquer cosa - I'd do anything for him",
+        "notes": {
+          "it": {
+            "text": "pon fi fèan tonsùni duz - per lui farei qualunquer cosa - I'd do anything for him",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8668,8 +9312,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vuzenun daune i jendon tonval ankaune - dobbiamo comprendere la realtà in cui viviamo - we have to understand the reality in which we live",
+        "notes": {
+          "it": {
+            "text": "vuzenun daune i jendon tonval ankaune - dobbiamo comprendere la realtà in cui viviamo - we have to understand the reality in which we live",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8724,8 +9372,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "topì shar an deshin lon sichatan - fai click su un bit per commutarlo - click on a bit to toggle it",
+        "notes": {
+          "it": {
+            "text": "topì shar an deshin lon sichatan - fai click su un bit per commutarlo - click on a bit to toggle it",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8774,8 +9426,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "topì stanavatan teseven an shene mosha - fare click per installare direttamente un nuovo modello - click to install a new template directly",
+        "notes": {
+          "it": {
+            "text": "topì stanavatan teseven an shene mosha - fare click per installare direttamente un nuovo modello - click to install a new template directly",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8824,8 +9480,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chapais e topiàn - prendere i voti - to take one's voes\n chudais i saikon un e topiàn - ottenere il massimo dei voti - to get full marks\n hey katàr pon chene topiàn - hanno vinto per pochi voti - they won by a few votes\n topiàn vimina - voto di scambio - vote-buying\n tumain topiàn - voto di fiducia - vote of confidence\n vuzais topianatan - mettere ai voti - to put to the vote",
+        "notes": {
+          "it": {
+            "text": "chapais e topiàn - prendere i voti - to take one's voes\n chudais i saikon un e topiàn - ottenere il massimo dei voti - to get full marks\n hey katàr pon chene topiàn - hanno vinto per pochi voti - they won by a few votes\n topiàn vimina - voto di scambio - vote-buying\n tumain topiàn - voto di fiducia - vote of confidence\n vuzais topianatan - mettere ai voti - to put to the vote",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8874,8 +9534,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "topianàis",
+        "notes": {
+          "it": {
+            "text": "topianàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8930,8 +9594,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "topiàn kanurà tundikemey pon cher perchan - le operazioni di voto sono sospese per qualche minuto - voting is suspended for a few minutes",
+        "notes": {
+          "it": {
+            "text": "topiàn kanurà tundikemey pon cher perchan - le operazioni di voto sono sospese per qualche minuto - voting is suspended for a few minutes",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8980,8 +9648,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vegi topiàni - votazione finale - results",
+        "notes": {
+          "it": {
+            "text": "vegi topiàni - votazione finale - results",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9030,8 +9702,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "toppàis",
+        "notes": {
+          "it": {
+            "text": "toppàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9080,8 +9756,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sebiton toppa - scoppio di risa - a burst of laughter",
+        "notes": {
+          "it": {
+            "text": "sebiton toppa - scoppio di risa - a burst of laughter",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9130,8 +9810,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tasku denchatan valduòn i toppe kuyuchin - aiuta inoltre a spiegare il motore a scoppio - it also helps explain the combustion engine",
+        "notes": {
+          "it": {
+            "text": "tasku denchatan valduòn i toppe kuyuchin - aiuta inoltre a spiegare il motore a scoppio - it also helps explain the combustion engine",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9180,8 +9864,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "toppetàis",
+        "notes": {
+          "it": {
+            "text": "toppetàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9230,8 +9918,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòppetan",
+        "notes": {
+          "it": {
+            "text": "tòppetan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9280,8 +9972,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en fun sèr cher toppi, jende? - non starai facendo qualche stramberia, vero? - you're not doing anything funny, are you?",
+        "notes": {
+          "it": {
+            "text": "en fun sèr cher toppi, jende? - non starai facendo qualche stramberia, vero? - you're not doing anything funny, are you?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9330,8 +10026,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en on urevin vidatan toppin - non gli importava di sembrare strambo - he didn't mind looking freaky",
+        "notes": {
+          "it": {
+            "text": "en on urevin vidatan toppin - non gli importava di sembrare strambo - he didn't mind looking freaky",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9380,8 +10080,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "olan an toppin suma - solo un pensiero strampalato - it's an odd thought",
+        "notes": {
+          "it": {
+            "text": "olan an toppin suma - solo un pensiero strampalato - it's an odd thought",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9430,8 +10134,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "torà - piazze - squares",
+        "notes": {
+          "it": {
+            "text": "torà - piazze - squares",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9491,8 +10199,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "torànja",
+        "notes": {
+          "it": {
+            "text": "torànja",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9541,8 +10253,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tore ensuvanna - disordini di piazza - riots",
+        "notes": {
+          "it": {
+            "text": "tore ensuvanna - disordini di piazza - riots",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9591,8 +10307,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòrezhan",
+        "notes": {
+          "it": {
+            "text": "tòrezhan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9641,8 +10361,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "torezhankàma",
+        "notes": {
+          "it": {
+            "text": "torezhankàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9691,8 +10415,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "torezhankàme",
+        "notes": {
+          "it": {
+            "text": "torezhankàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -9741,8 +10469,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an tori su tiza veri - un tera sono mille giga - a terabyte is one thousand gigabytes",
+        "notes": {
+          "it": {
+            "text": "an tori su tiza veri - un tera sono mille giga - a terabyte is one thousand gigabytes",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9791,8 +10523,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "torinàis",
+        "notes": {
+          "it": {
+            "text": "torinàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9841,8 +10577,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "torisàis",
+        "notes": {
+          "it": {
+            "text": "torisàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9891,8 +10631,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòrisan",
+        "notes": {
+          "it": {
+            "text": "tòrisan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9941,8 +10685,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòrisha",
+        "notes": {
+          "it": {
+            "text": "tòrisha",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9991,8 +10739,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "torishàis",
+        "notes": {
+          "it": {
+            "text": "torishàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10041,8 +10793,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòrishi\n moni puvì saman torishi shendian - perdoni il tono inquisitorio - forgive me for being so inquisitive",
+        "notes": {
+          "it": {
+            "text": "tòrishi\n moni puvì saman torishi shendian - perdoni il tono inquisitorio - forgive me for being so inquisitive",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10091,8 +10847,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hu fàr an turan torma - ha fatto una brusca frenata - he braked suddenly",
+        "notes": {
+          "it": {
+            "text": "hu fàr an turan torma - ha fatto una brusca frenata - he braked suddenly",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10141,8 +10901,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tormàis",
+        "notes": {
+          "it": {
+            "text": "tormàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10191,8 +10955,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duara tormi - freno a disco - disc brake",
+        "notes": {
+          "it": {
+            "text": "duara tormi - freno a disco - disc brake",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10241,8 +11009,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòronkan",
+        "notes": {
+          "it": {
+            "text": "tòronkan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10291,8 +11063,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sevin torvian shuna-val - era torvo in viso - he looked grim",
+        "notes": {
+          "it": {
+            "text": "sevin torvian shuna-val - era torvo in viso - he looked grim",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10341,8 +11117,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "reku i torzhèna shenni a sheri conosce la data e luogo dell'invasione - he knows the date and place of the invasion",
+        "notes": {
+          "it": {
+            "text": "reku i torzhèna shenni a sheri conosce la data e luogo dell'invasione - he knows the date and place of the invasion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10391,8 +11171,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "torzhenàis",
+        "notes": {
+          "it": {
+            "text": "torzhenàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10441,8 +11225,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tòrzhener",
+        "notes": {
+          "it": {
+            "text": "tòrzhener",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10491,8 +11279,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anne seva i anker minshan un evan tosàka - io ero la prova vivente della sua perversione - I was the living proof of her perversity",
+        "notes": {
+          "it": {
+            "text": "anne seva i anker minshan un evan tosàka - io ero la prova vivente della sua perversione - I was the living proof of her perversity",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10541,8 +11333,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tosakàis",
+        "notes": {
+          "it": {
+            "text": "tosakàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"

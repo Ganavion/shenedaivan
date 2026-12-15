@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useLocale } from "@/components/LocaleProvider";
 import { sitePath } from "@/lib/site-path";
-import { entryLegacyNotes, entryTranslation, type VocabularyEntry } from "@/lib/content-model";
+import { entryNoteMap, entryTranslation, type VocabularyEntry } from "@/lib/content-model";
 import type { FeaturedWord, SeasonalPeriod } from "@/lib/seasonal-words";
 
 type PublicManifest = { vocabulary: string[] };
@@ -68,7 +68,7 @@ export function HomePageContent({ vocabularyCount, phraseCount, grammarCount, se
       const candidates = entries.filter((entry) => entry.lemma.text.trim() && entryTranslation(entry, key).trim());
       const selected = pick(candidates);
       if (!selected) throw new Error("empty vocabulary");
-      setFeatured({ id: selected.legacyId, sh: selected.lemma.text, it: entryTranslation(selected, "it"), en: entryTranslation(selected, "en"), pinji: entryLegacyNotes(selected) });
+      setFeatured({ id: selected.legacyId, sh: selected.lemma.text, it: entryTranslation(selected, "it"), en: entryTranslation(selected, "en"), notes: entryNoteMap(selected) });
       setSource("random");
     } catch {
       setDrawError(true);
@@ -100,7 +100,7 @@ export function HomePageContent({ vocabularyCount, phraseCount, grammarCount, se
               <p className="featured-source">{t(source === "seasonal" ? "seasonalWord" : "randomWordSource")}</p>
               <p className="featured-word">{featured.sh}</p>
               <p className="featured-translation">{locale === "it" ? featured.it : featured.en}</p>
-              {featured.pinji ? <p className="featured-example">{featured.pinji.split(/\r?\n/)[0]}</p> : null}
+              {featured.notes[locale]?.text || featured.notes.en?.text ? <p className="featured-example">{(featured.notes[locale]?.text ?? featured.notes.en?.text)?.split(/\r?\n/)[0]}</p> : null}
               <Link className="text-link" href={`/vocabolario?q=${encodeURIComponent(featured.sh)}`}>{t("openEntry")} <span aria-hidden="true">↗</span></Link>
             </> : <p className="featured-example">{t("choosingSeasonalWord")}</p>}
             <button type="button" className="featured-random" onClick={drawRandomWord} disabled={drawing}>

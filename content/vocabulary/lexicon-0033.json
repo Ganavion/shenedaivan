@@ -26,8 +26,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pàule\n paule sheterian - proprietario del locale - club owner",
+        "notes": {
+          "it": {
+            "text": "pàule\n paule sheterian - proprietario del locale - club owner",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -76,8 +80,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pàuna",
+        "notes": {
+          "it": {
+            "text": "pàuna",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -137,8 +145,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pàur",
+        "notes": {
+          "it": {
+            "text": "pàur",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -193,8 +205,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pàhhur",
+        "notes": {
+          "it": {
+            "text": "pàhhur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -243,8 +259,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Pàuran, nome maschile",
+        "notes": {
+          "it": {
+            "text": "Pàuran, nome maschile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -293,8 +313,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pàure",
+        "notes": {
+          "it": {
+            "text": "pàure",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -343,8 +367,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Pàures, nome femminile",
+        "notes": {
+          "it": {
+            "text": "Pàures, nome femminile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -393,8 +421,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pavashandàis",
+        "notes": {
+          "it": {
+            "text": "pavashandàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -443,8 +475,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an tare jalla okon an paves - una vecchia canzone o un poema - an old song or a poem",
+        "notes": {
+          "it": {
+            "text": "an tare jalla okon an paves - una vecchia canzone o un poema - an old song or a poem",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -493,8 +529,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàl an pavin, ehen an rokon binta - sei un poeta, non una rockstar - you are a poet, not a rock star",
+        "notes": {
+          "it": {
+            "text": "sàl an pavin, ehen an rokon binta - sei un poeta, non una rockstar - you are a poet, not a rock star",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -543,8 +583,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bakun seva u saman shene pavion - stavo lavorando alla mia nuova poesia - I was working on my new poem\n mo suà besonì cheri un ven pavion - adesso mi reciti qualcosa di quella poesia - now, quote me a little of that poetry",
+        "notes": {
+          "it": {
+            "text": "bakun seva u saman shene pavion - stavo lavorando alla mia nuova poesia - I was working on my new poem\n mo suà besonì cheri un ven pavion - adesso mi reciti qualcosa di quella poesia - now, quote me a little of that poetry",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -593,8 +637,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pàvoska\n i daine_shine pavoska - il Grande_Piccolo Carro - the Great_Little Bear\n lama pavoska - carro bestiame - animal wagon\n shanpin pavoska - carro merci - goods wagon, freight car\n shutine pavoska - carro funebre - hearse",
+        "notes": {
+          "it": {
+            "text": "pàvoska\n i daine_shine pavoska - il Grande_Piccolo Carro - the Great_Little Bear\n lama pavoska - carro bestiame - animal wagon\n shanpin pavoska - carro merci - goods wagon, freight car\n shutine pavoska - carro funebre - hearse",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -643,8 +691,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pàvushan, mat\n as an pavushan kajon - è l'equazione di una parabola - that's the equatioon for a parabola",
+        "notes": {
+          "it": {
+            "text": "pàvushan, mat\n as an pavushan kajon - è l'equazione di una parabola - that's the equatioon for a parabola",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -693,8 +745,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pavushàne antenna - antenna parabolica - (satellite) dish",
+        "notes": {
+          "it": {
+            "text": "pavushàne antenna - antenna parabolica - (satellite) dish",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -743,8 +799,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pàykachan\n rime paykachan - veicolo spaziale - spacecraft",
+        "notes": {
+          "it": {
+            "text": "pàykachan\n rime paykachan - veicolo spaziale - spacecraft",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -793,8 +853,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "paykachanàis",
+        "notes": {
+          "it": {
+            "text": "paykachanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -843,8 +907,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "uden gevì an paykachàne mashevion - dacci una descrizione del veicolo - give us a description of the vehicle",
+        "notes": {
+          "it": {
+            "text": "uden gevì an paykachàne mashevion - dacci una descrizione del veicolo - give us a description of the vehicle",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -893,8 +961,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ciò che si può fare",
+        "notes": {
+          "it": {
+            "text": "ciò che si può fare",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -943,8 +1015,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "uda suvinè olan an aksi, pazhà - scusateci solo un momento, prego - excuse us just for a second, please",
+        "notes": {
+          "it": {
+            "text": "uda suvinè olan an aksi, pazhà - scusateci solo un momento, prego - excuse us just for a second, please",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1004,8 +1080,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pe do\n plotin duara - compact disc - compact disc",
+        "notes": {
+          "it": {
+            "text": "pe do\n plotin duara - compact disc - compact disc",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1054,8 +1134,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rufais i pe per - lasciare la casa paterna - to leave one's father's house",
+        "notes": {
+          "it": {
+            "text": "rufais i pe per - lasciare la casa paterna - to leave one's father's house",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1153,8 +1237,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kuri pecha - pollo arrosto - roast chicken\n sa inka pecha - arrosto di manzo - roast beef",
+        "notes": {
+          "it": {
+            "text": "kuri pecha - pollo arrosto - roast chicken\n sa inka pecha - arrosto di manzo - roast beef",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1203,8 +1291,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pèchafan",
+        "notes": {
+          "it": {
+            "text": "pèchafan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1253,8 +1345,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pechàis\n pechatan kuri - pollo da fare arrosto - roasting chicken",
+        "notes": {
+          "it": {
+            "text": "pechàis\n pechatan kuri - pollo da fare arrosto - roasting chicken",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1309,8 +1405,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pechan kuri - pollo arrosto - roast chicken",
+        "notes": {
+          "it": {
+            "text": "pechan kuri - pollo arrosto - roast chicken",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1359,8 +1459,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pasta pechemàr - pasta al forno - oven-baked pasta\n pechon sakàna - pesce al forno - backed fish",
+        "notes": {
+          "it": {
+            "text": "pasta pechemàr - pasta al forno - oven-baked pasta\n pechon sakàna - pesce al forno - backed fish",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1409,8 +1513,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "alvente sheri - luogo di origine, provenienza - place of origin\n fachina sheri - luogo del delitto - scene of the crime\n folmeran pedan - luogo geometrico - locus\n kipson sheri - luogo di nascita - birthplace, place of birth\n pleyan sheri - luogo comune - commonplace, clichéshesti sheri - luogo pubblico - public place",
+        "notes": {
+          "it": {
+            "text": "alvente sheri - luogo di origine, provenienza - place of origin\n fachina sheri - luogo del delitto - scene of the crime\n folmeran pedan - luogo geometrico - locus\n kipson sheri - luogo di nascita - birthplace, place of birth\n pleyan sheri - luogo comune - commonplace, clichéshesti sheri - luogo pubblico - public place",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1459,8 +1567,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "konshon fonta kora chevin frentauan chere pedàne - 15 anni fa stava per sposare qualcuno del luogo - 15 years ago she was to marry a local",
+        "notes": {
+          "it": {
+            "text": "konshon fonta kora chevin frentauan chere pedàne - 15 anni fa stava per sposare qualcuno del luogo - 15 years ago she was to marry a local",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1509,8 +1621,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pedèlfi, sorella di padre",
+        "notes": {
+          "it": {
+            "text": "pedèlfi, sorella di padre",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1559,8 +1675,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pon peyàn - per educazione - out of politeness\n vaukayme peyàn - educazione umanistica - classical education\n vaute_pelvaute peyàn - buona_cattiva educazione - good_bad manners",
+        "notes": {
+          "it": {
+            "text": "pon peyàn - per educazione - out of politeness\n vaukayme peyàn - educazione umanistica - classical education\n vaute_pelvaute peyàn - buona_cattiva educazione - good_bad manners",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1620,8 +1740,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peyanàis",
+        "notes": {
+          "it": {
+            "text": "peyanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1670,8 +1794,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an tuan peyàne gamar - è un ragazzo molto educato - he's a very polite boy",
+        "notes": {
+          "it": {
+            "text": "as an tuan peyàne gamar - è un ragazzo molto educato - he's a very polite boy",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1720,8 +1848,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hay peyanemàr gi she vanion tonemàr polkèmi-val - sono stato educato con libri scritti in polacco - I was raised on books in Polish",
+        "notes": {
+          "it": {
+            "text": "hay peyanemàr gi she vanion tonemàr polkèmi-val - sono stato educato con libri scritti in polacco - I was raised on books in Polish",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1770,8 +1902,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peyàneven",
+        "notes": {
+          "it": {
+            "text": "peyàneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -1820,8 +1956,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peyansèta, da peyan (educazione) seta (donna)",
+        "notes": {
+          "it": {
+            "text": "peyansèta, da peyan (educazione) seta (donna)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1870,8 +2010,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peyanvàuka, da peyan (educazione) vauka (persona)",
+        "notes": {
+          "it": {
+            "text": "peyanvàuka, da peyan (educazione) vauka (persona)",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1926,8 +2070,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pekaràis",
+        "notes": {
+          "it": {
+            "text": "pekaràis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1976,8 +2124,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pèkaran",
+        "notes": {
+          "it": {
+            "text": "pèkaran",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2032,8 +2184,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pèkeres",
+        "notes": {
+          "it": {
+            "text": "pèkeres",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2082,8 +2238,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "foranna pekùna - credito d'imposta - tax credit",
+        "notes": {
+          "it": {
+            "text": "foranna pekùna - credito d'imposta - tax credit",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2132,8 +2292,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "e pekùne curagan sey fanunpor vegan e ton konbizey an shakkin unimon - i titoli di credito sono strumenti negoziabili che comprovano l'esistenza di un debito - debt securities are negotiable instruments serving as evidence of a debt",
+        "notes": {
+          "it": {
+            "text": "e pekùne curagan sey fanunpor vegan e ton konbizey an shakkin unimon - i titoli di credito sono strumenti negoziabili che comprovano l'esistenza di un debito - debt securities are negotiable instruments serving as evidence of a debt",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2182,8 +2346,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en essu luncha po fion pekùne kami - non c'è attività sulla sua carta di credito - there's no activity on his credit card",
+        "notes": {
+          "it": {
+            "text": "en essu luncha po fion pekùne kami - non c'è attività sulla sua carta di credito - there's no activity on his credit card",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2297,8 +2465,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en akamiàr i pelpitirion shanpuan - non useremo lo shampoo antiforfora - we shan't use the anti-dandruff shampoo",
+        "notes": {
+          "it": {
+            "text": "en akamiàr i pelpitirion shanpuan - non useremo lo shampoo antiforfora - we shan't use the anti-dandruff shampoo",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "pre"
@@ -2347,8 +2519,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelhadavàis",
+        "notes": {
+          "it": {
+            "text": "pelhadavàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2397,8 +2573,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "zannay, no en as teme kuan fayonu i pelhadavia - spiacente, ma non funziona così l'assoluzione - I'm afraid that's not how absolution works",
+        "notes": {
+          "it": {
+            "text": "zannay, no en as teme kuan fayonu i pelhadavia - spiacente, ma non funziona così l'assoluzione - I'm afraid that's not how absolution works",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2447,8 +2627,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "eshan man suàr pelhadavemàr, say vegàr",
+        "notes": {
+          "it": {
+            "text": "eshan man suàr pelhadavemàr, say vegàr",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2497,8 +2681,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pèlauan",
+        "notes": {
+          "it": {
+            "text": "pèlauan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2547,8 +2735,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pèlauan",
+        "notes": {
+          "it": {
+            "text": "pèlauan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2597,8 +2789,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an aika sevin an pelavàda shetais an skambia fenàr tukanna - un tempo era una rarità avere una  pistola puntata addosso - it use to be having a gun trained on me was a rarity",
+        "notes": {
+          "it": {
+            "text": "an aika sevin an pelavàda shetais an skambia fenàr tukanna - un tempo era una rarità avere una  pistola puntata addosso - it use to be having a gun trained on me was a rarity",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2647,8 +2843,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en as teme pelàvade pon an fodàr - non è così raro per un rifugiato - it's not so uncommon for a refugee",
+        "notes": {
+          "it": {
+            "text": "en as teme pelàvade pon an fodàr - non è così raro per un rifugiato - it's not so uncommon for a refugee",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2703,8 +2903,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelavàdeven",
+        "notes": {
+          "it": {
+            "text": "pelavàdeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -2753,8 +2957,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelbukuràis",
+        "notes": {
+          "it": {
+            "text": "pelbukuràis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2803,8 +3011,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peldìgon",
+        "notes": {
+          "it": {
+            "text": "peldìgon",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2859,8 +3071,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peldigonkàma",
+        "notes": {
+          "it": {
+            "text": "peldigonkàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2909,8 +3125,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peldigonkàme",
+        "notes": {
+          "it": {
+            "text": "peldigonkàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -2959,8 +3179,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peldongùnpor, da pel (indica il contrario) dongais (muovere) unpor (-bile)",
+        "notes": {
+          "it": {
+            "text": "peldongùnpor, da pel (indica il contrario) dongais (muovere) unpor (-bile)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3009,8 +3233,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peldongùnpora, da pel (indica il contrario) dongais (muovere) unpora (-bilità)",
+        "notes": {
+          "it": {
+            "text": "peldongùnpora, da pel (indica il contrario) dongais (muovere) unpora (-bilità)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3059,8 +3287,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peldoràis\n no dan peldoràl! - ma tu vaneggi! - you must be mad!\n peldorun sàl! - stai farneticando! - you're talking nonsense!",
+        "notes": {
+          "it": {
+            "text": "peldoràis\n no dan peldoràl! - ma tu vaneggi! - you must be mad!\n peldorun sàl! - stai farneticando! - you're talking nonsense!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3109,8 +3341,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peldòron",
+        "notes": {
+          "it": {
+            "text": "peldòron",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3159,8 +3395,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "assu an pelefenban fodur - c'è un rifugio anti-tempesta - they've got a storm shelter",
+        "notes": {
+          "it": {
+            "text": "assu an pelefenban fodur - c'è un rifugio anti-tempesta - they've got a storm shelter",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3209,8 +3449,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peleskìnna",
+        "notes": {
+          "it": {
+            "text": "peleskìnna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3259,8 +3503,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peleskìnna",
+        "notes": {
+          "it": {
+            "text": "peleskìnna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3309,8 +3557,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peleskìnne",
+        "notes": {
+          "it": {
+            "text": "peleskìnne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3359,8 +3611,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peleskìnne",
+        "notes": {
+          "it": {
+            "text": "peleskìnne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3409,8 +3665,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pèleshan",
+        "notes": {
+          "it": {
+            "text": "pèleshan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3459,8 +3719,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelfajàis",
+        "notes": {
+          "it": {
+            "text": "pelfajàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3509,8 +3773,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelfàjon",
+        "notes": {
+          "it": {
+            "text": "pelfàjon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3559,8 +3827,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelfùzan",
+        "notes": {
+          "it": {
+            "text": "pelfùzan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3609,8 +3881,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelfuzanàis",
+        "notes": {
+          "it": {
+            "text": "pelfuzanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3659,8 +3935,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelfùzi",
+        "notes": {
+          "it": {
+            "text": "pelfùzi",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3709,8 +3989,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelgrifàis\n i koban hu pelgrifàr an bantikon runa - la polizia ha scoperto un'impronta parziale - the police recovered a partial fingerprint",
+        "notes": {
+          "it": {
+            "text": "pelgrifàis\n i koban hu pelgrifàr an bantikon runa - la polizia ha scoperto un'impronta parziale - the police recovered a partial fingerprint",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3759,8 +4043,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelgrìfon",
+        "notes": {
+          "it": {
+            "text": "pelgrìfon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3809,8 +4097,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peljòga",
+        "notes": {
+          "it": {
+            "text": "peljòga",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3859,8 +4151,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peljòge",
+        "notes": {
+          "it": {
+            "text": "peljòge",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3909,8 +4205,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peljukùnne",
+        "notes": {
+          "it": {
+            "text": "peljukùnne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3959,8 +4259,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pèlion\n diane pelion - carni bianche - white meat\n inka pelion - manzo - beef\n raude pelion - carni rosse - red meat",
+        "notes": {
+          "it": {
+            "text": "pèlion\n diane pelion - carni bianche - white meat\n inka pelion - manzo - beef\n raude pelion - carni rosse - red meat",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4009,8 +4313,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelionkàma, da pelion (carne) kama (pieno di)",
+        "notes": {
+          "it": {
+            "text": "pelionkàma, da pelion (carne) kama (pieno di)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4059,8 +4367,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peliontàber, da pelion (carne) taber (mangiatore)",
+        "notes": {
+          "it": {
+            "text": "peliontàber, da pelion (carne) taber (mangiatore)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4109,8 +4421,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelkatàcha\n an erafrède pelkatacha - una malformazione genetica - a genetic defect",
+        "notes": {
+          "it": {
+            "text": "pelkatàcha\n an erafrède pelkatacha - una malformazione genetica - a genetic defect",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4159,8 +4475,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelkèmas\n pelkemes - nemica - enemy\n pelkemis - nemico - enemy\n an sutan pelkemis - un valoroso nemico - a worthy enemy",
+        "notes": {
+          "it": {
+            "text": "pelkèmas\n pelkemes - nemica - enemy\n pelkemis - nemico - enemy\n an sutan pelkemis - un valoroso nemico - a worthy enemy",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4225,8 +4545,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelkiba\n ven kodomon as saman pelkiba - quel bambino è la mia disperazione - that child drives me mad",
+        "notes": {
+          "it": {
+            "text": "pelkiba\n ven kodomon as saman pelkiba - quel bambino è la mia disperazione - that child drives me mad",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4275,8 +4599,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelkibàis",
+        "notes": {
+          "it": {
+            "text": "pelkibàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4325,8 +4653,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelkìbe",
+        "notes": {
+          "it": {
+            "text": "pelkìbe",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4375,8 +4707,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelkìbeven",
+        "notes": {
+          "it": {
+            "text": "pelkìbeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -4425,8 +4761,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelkuenàis",
+        "notes": {
+          "it": {
+            "text": "pelkuenàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4475,8 +4815,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelkuène",
+        "notes": {
+          "it": {
+            "text": "pelkuène",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4525,8 +4869,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelkuèneven",
+        "notes": {
+          "it": {
+            "text": "pelkuèneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -4575,8 +4923,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelkuèni",
+        "notes": {
+          "it": {
+            "text": "pelkuèni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4625,8 +4977,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelkurùshi\n tovinne pelkurushi - anestesia totale - general anaesthetic",
+        "notes": {
+          "it": {
+            "text": "pelkurùshi\n tovinne pelkurushi - anestesia totale - general anaesthetic",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4675,8 +5031,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelkurùshin",
+        "notes": {
+          "it": {
+            "text": "pelkurùshin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4725,8 +5085,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pellànpa",
+        "notes": {
+          "it": {
+            "text": "pellànpa",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4775,8 +5139,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pellanpàis",
+        "notes": {
+          "it": {
+            "text": "pellanpàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4825,8 +5193,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pellànpe",
+        "notes": {
+          "it": {
+            "text": "pellànpe",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4875,8 +5247,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pellenvàis",
+        "notes": {
+          "it": {
+            "text": "pellenvàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4925,8 +5301,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pellènvos\n tove shenna fujuvaune u pellenvos - quotidianamente assistiamo allo sbarco di immigrati clandestini - we are facing the disambarkation of illegal immigrants on a day-to-day basis",
+        "notes": {
+          "it": {
+            "text": "pellènvos\n tove shenna fujuvaune u pellenvos - quotidianamente assistiamo allo sbarco di immigrati clandestini - we are facing the disambarkation of illegal immigrants on a day-to-day basis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4975,8 +5355,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pellùncha",
+        "notes": {
+          "it": {
+            "text": "pellùncha",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5026,8 +5410,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pellùnche",
+        "notes": {
+          "it": {
+            "text": "pellùnche",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -5077,8 +5465,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelluràis",
+        "notes": {
+          "it": {
+            "text": "pelluràis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5127,8 +5519,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelmàntian",
+        "notes": {
+          "it": {
+            "text": "pelmàntian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5177,8 +5573,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelmantiàne",
+        "notes": {
+          "it": {
+            "text": "pelmantiàne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5227,8 +5627,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelmàte",
+        "notes": {
+          "it": {
+            "text": "pelmàte",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5277,8 +5681,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelmattàis",
+        "notes": {
+          "it": {
+            "text": "pelmattàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5327,8 +5735,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelmàttur",
+        "notes": {
+          "it": {
+            "text": "pelmàttur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5377,8 +5789,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelmònne",
+        "notes": {
+          "it": {
+            "text": "pelmònne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5427,8 +5843,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelmoràis",
+        "notes": {
+          "it": {
+            "text": "pelmoràis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5477,8 +5897,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelmòron",
+        "notes": {
+          "it": {
+            "text": "pelmòron",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5527,8 +5951,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelnaguzàr",
+        "notes": {
+          "it": {
+            "text": "pelnaguzàr",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5577,8 +6005,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelnòman",
+        "notes": {
+          "it": {
+            "text": "pelnòman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5627,8 +6059,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelnomànna",
+        "notes": {
+          "it": {
+            "text": "pelnomànna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5677,8 +6113,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelnovàis",
+        "notes": {
+          "it": {
+            "text": "pelnovàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5727,8 +6167,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jendeven, say kin fatan i pelon - veramente sono qui per fare il contrario - actually, I'm here to do the opposite",
+        "notes": {
+          "it": {
+            "text": "jendeven, say kin fatan i pelon - veramente sono qui per fare il contrario - actually, I'm here to do the opposite",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5777,8 +6221,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelonàis",
+        "notes": {
+          "it": {
+            "text": "pelonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5827,8 +6275,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pèloni",
+        "notes": {
+          "it": {
+            "text": "pèloni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5877,8 +6329,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pèlonil",
+        "notes": {
+          "it": {
+            "text": "pèlonil",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5927,8 +6383,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelpeyàn",
+        "notes": {
+          "it": {
+            "text": "pelpeyàn",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5977,8 +6437,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelpeyanàis",
+        "notes": {
+          "it": {
+            "text": "pelpeyanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6027,8 +6491,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelpeyàne",
+        "notes": {
+          "it": {
+            "text": "pelpeyàne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6077,8 +6545,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelpeyanemàr",
+        "notes": {
+          "it": {
+            "text": "pelpeyanemàr",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6127,8 +6599,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelpeyàneven",
+        "notes": {
+          "it": {
+            "text": "pelpeyàneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -6177,8 +6653,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelpìtirion\n en akamiàr i pelpitirion shanpuan - non useremo lo shampoo antiforfora - we shan't use the anti-dandruff shampoo",
+        "notes": {
+          "it": {
+            "text": "pelpìtirion\n en akamiàr i pelpitirion shanpuan - non useremo lo shampoo antiforfora - we shan't use the anti-dandruff shampoo",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6227,8 +6707,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelpurgàis\n (con chiavi)",
+        "notes": {
+          "it": {
+            "text": "pelpurgàis\n (con chiavi)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6277,8 +6761,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelsenàis",
+        "notes": {
+          "it": {
+            "text": "pelsenàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6327,8 +6815,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelsèni",
+        "notes": {
+          "it": {
+            "text": "pelsèni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6377,8 +6869,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelsùper",
+        "notes": {
+          "it": {
+            "text": "pelsùper",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6427,8 +6923,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelsùperon",
+        "notes": {
+          "it": {
+            "text": "pelsùperon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6477,8 +6977,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelshàn",
+        "notes": {
+          "it": {
+            "text": "pelshàn",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6527,8 +7031,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelshanàis\n Shel a Vel diona pelshaney - Shel e Vel si odiano - Shel and Vel hate each other",
+        "notes": {
+          "it": {
+            "text": "pelshanàis\n Shel a Vel diona pelshaney - Shel e Vel si odiano - Shel and Vel hate each other",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6577,8 +7085,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelshanùnda\n sàl pelshanunda - sei odioso - you're horrible",
+        "notes": {
+          "it": {
+            "text": "pelshanùnda\n sàl pelshanunda - sei odioso - you're horrible",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6627,8 +7139,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelshinbonàis",
+        "notes": {
+          "it": {
+            "text": "pelshinbonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6688,8 +7204,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peltauànker",
+        "notes": {
+          "it": {
+            "text": "peltauànker",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6738,8 +7258,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peltokàis",
+        "notes": {
+          "it": {
+            "text": "peltokàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6788,8 +7312,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peltòkion",
+        "notes": {
+          "it": {
+            "text": "peltòkion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6838,8 +7366,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peltutàis",
+        "notes": {
+          "it": {
+            "text": "peltutàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6888,8 +7420,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peltutemàr",
+        "notes": {
+          "it": {
+            "text": "peltutemàr",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6938,8 +7474,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peltùti",
+        "notes": {
+          "it": {
+            "text": "peltùti",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6988,8 +7528,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peltrùcha",
+        "notes": {
+          "it": {
+            "text": "peltrùcha",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7044,8 +7588,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelvàis",
+        "notes": {
+          "it": {
+            "text": "pelvàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7110,8 +7658,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelvàuta",
+        "notes": {
+          "it": {
+            "text": "pelvàuta",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7166,8 +7718,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelvàute\n pelvaute mur - maltempo - bad weather\n pelvaute pitagon - assegno a vuoto - dud cheque (bad check)",
+        "notes": {
+          "it": {
+            "text": "pelvàute\n pelvaute mur - maltempo - bad weather\n pelvaute pitagon - assegno a vuoto - dud cheque (bad check)",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7237,8 +7793,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pèlvion",
+        "notes": {
+          "it": {
+            "text": "pèlvion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7287,8 +7847,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelzhàla",
+        "notes": {
+          "it": {
+            "text": "pelzhàla",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7337,8 +7901,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pelzhàli",
+        "notes": {
+          "it": {
+            "text": "pelzhàli",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7387,8 +7955,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sevin un saman pemar - era di mia nonna paterna - it belonged to my dad's mom",
+        "notes": {
+          "it": {
+            "text": "sevin un saman pemar - era di mia nonna paterna - it belonged to my dad's mom",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7437,8 +8009,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hemisà shetey lifa e ton nerey peme - i maschi hanno barbe che crescono in  codesto modo - males have beards growing like this",
+        "notes": {
+          "it": {
+            "text": "hemisà shetey lifa e ton nerey peme - i maschi hanno barbe che crescono in  codesto modo - males have beards growing like this",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -7487,8 +8063,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pèmelon",
+        "notes": {
+          "it": {
+            "text": "pèmelon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7538,8 +8118,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suvi, duà vidu pen an dishi sumatan? - scusa, ti sembra codesto un modo di pensare? - I'm sorry, but is that a way to look at things?",
+        "notes": {
+          "it": {
+            "text": "suvi, duà vidu pen an dishi sumatan? - scusa, ti sembra codesto un modo di pensare? - I'm sorry, but is that a way to look at things?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg",
@@ -7589,8 +8173,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en delay mirazan pena marafon - non mi va di guardare questi aggeggi - I don't like looking down one of those",
+        "notes": {
+          "it": {
+            "text": "en delay mirazan pena marafon - non mi va di guardare questi aggeggi - I don't like looking down one of those",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7737,8 +8325,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stude keman penba - freddo come l'avorio - cool like ivory",
+        "notes": {
+          "it": {
+            "text": "stude keman penba - freddo come l'avorio - cool like ivory",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7787,8 +8379,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Penbe Adàrma - Costa d'Avorio - Ivory Coast\n penbe mindon - torre d'avorio - ivory tower",
+        "notes": {
+          "it": {
+            "text": "Penbe Adàrma - Costa d'Avorio - Ivory Coast\n penbe mindon - torre d'avorio - ivory tower",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7837,8 +8433,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "penbanàis\n kibevin penbanatan dan - sperava di imbattersi in te - she was hoping to run into you",
+        "notes": {
+          "it": {
+            "text": "penbanàis\n kibevin penbanatan dan - sperava di imbattersi in te - she was hoping to run into you",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7985,8 +8585,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pènian",
+        "notes": {
+          "it": {
+            "text": "pènian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8035,8 +8639,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kafùppa penka - verniciatura a spruzzo - spray painting",
+        "notes": {
+          "it": {
+            "text": "kafùppa penka - verniciatura a spruzzo - spray painting",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8085,8 +8693,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "penkàis",
+        "notes": {
+          "it": {
+            "text": "penkàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8135,8 +8747,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "frenche penki - vernice fresca - wet paint",
+        "notes": {
+          "it": {
+            "text": "frenche penki - vernice fresca - wet paint",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8185,8 +8801,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ventè penìn, enmanimunporà - venite in codesto luogo, immortali - come hither, immortals",
+        "notes": {
+          "it": {
+            "text": "ventè penìn, enmanimunporà - venite in codesto luogo, immortali - come hither, immortals",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8284,8 +8904,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peparà - nonni paterni - paternal grandparents",
+        "notes": {
+          "it": {
+            "text": "peparà - nonni paterni - paternal grandparents",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8334,8 +8958,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i pepare avimàtur - il compleanno del nonno paterno - paternal grandfather's birthday",
+        "notes": {
+          "it": {
+            "text": "i pepare avimàtur - il compleanno del nonno paterno - paternal grandfather's birthday",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8384,8 +9012,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "be per - senza casa - homeless\n kande per - casa di tolleranza - brothel\n perà - case - houses",
+        "notes": {
+          "it": {
+            "text": "be per - senza casa - homeless\n kande per - casa di tolleranza - brothel\n perà - case - houses",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8445,8 +9077,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hay gemàr valteshon an peran-val - ho trovato ospitalità in un casale - I am lodging in a farmhouse",
+        "notes": {
+          "it": {
+            "text": "hay gemàr valteshon an peran-val - ho trovato ospitalità in un casale - I am lodging in a farmhouse",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8495,8 +9131,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hàl an perchan falatan gi san? - avrebbe un minuto per parlare con me? - would you have a moment to spend with me, to talk?",
+        "notes": {
+          "it": {
+            "text": "hàl an perchan falatan gi san? - avrebbe un minuto per parlare con me? - would you have a moment to spend with me, to talk?",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8561,8 +9201,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pere dior - telefono fisso - landline",
+        "notes": {
+          "it": {
+            "text": "pere dior - telefono fisso - landline",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8617,8 +9261,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peremènda\n peremenda fan - negozio di caramelle - candy shop",
+        "notes": {
+          "it": {
+            "text": "peremènda\n peremenda fan - negozio di caramelle - candy shop",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8667,8 +9315,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "perènna\n moto",
+        "notes": {
+          "it": {
+            "text": "perènna\n moto",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8743,8 +9395,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "perevàis",
+        "notes": {
+          "it": {
+            "text": "perevàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8793,8 +9449,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pèreviòn\n i perevion veji - la crisi degli alloggi - the housing crisis\n kereshais perevion - cercare alloggio - to look for somewhere to live\n perevion peychan - housing benefit - indennità di vitto e alloggio\n tabazan a perevion - vitto e alloggio - board and lodging",
+        "notes": {
+          "it": {
+            "text": "pèreviòn\n i perevion veji - la crisi degli alloggi - the housing crisis\n kereshais perevion - cercare alloggio - to look for somewhere to live\n perevion peychan - housing benefit - indennità di vitto e alloggio\n tabazan a perevion - vitto e alloggio - board and lodging",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8849,8 +9509,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pèreven\n stato",
+        "notes": {
+          "it": {
+            "text": "pèreven\n stato",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8910,8 +9574,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "perìstazi",
+        "notes": {
+          "it": {
+            "text": "perìstazi",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8960,8 +9628,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "gunsor, vuzì chani suvanna fuan ven permion - sergente, metti un po' d'ordine tra quella marmaglia - sergeant, get that rabble in some kind of order",
+        "notes": {
+          "it": {
+            "text": "gunsor, vuzì chani suvanna fuan ven permion - sergente, metti un po' d'ordine tra quella marmaglia - sergeant, get that rabble in some kind of order",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9010,8 +9682,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dahan skapenay e peron - ti risparmio i particolari - I’ll spare you the details",
+        "notes": {
+          "it": {
+            "text": "dahan skapenay e peron - ti risparmio i particolari - I’ll spare you the details",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9066,8 +9742,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peronàis",
+        "notes": {
+          "it": {
+            "text": "peronàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9116,8 +9796,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pèrone",
+        "notes": {
+          "it": {
+            "text": "pèrone",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9166,8 +9850,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pèroner",
+        "notes": {
+          "it": {
+            "text": "pèroner",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9216,8 +9904,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "peròneven",
+        "notes": {
+          "it": {
+            "text": "peròneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -9266,8 +9958,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fion genepama persa su shetene - l'identità dei suoi genitori è segreta - the identity of his parents has been sealed",
+        "notes": {
+          "it": {
+            "text": "fion genepama persa su shetene - l'identità dei suoi genitori è segreta - the identity of his parents has been sealed",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9316,8 +10012,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "persavàis",
+        "notes": {
+          "it": {
+            "text": "persavàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9366,8 +10066,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "persàis",
+        "notes": {
+          "it": {
+            "text": "persàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9422,8 +10126,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an uran persan - un personaggio di rilievo - an important person\n an kintore persan - un personaggio storico - a historical figure",
+        "notes": {
+          "it": {
+            "text": "an uran persan - un personaggio di rilievo - an important person\n an kintore persan - un personaggio storico - a historical figure",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9472,8 +10180,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "perse kami - carta d'identità - identity card",
+        "notes": {
+          "it": {
+            "text": "perse kami - carta d'identità - identity card",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9528,8 +10240,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tukatan persi - persona di servizio - domestic servant",
+        "notes": {
+          "it": {
+            "text": "tukatan persi - persona di servizio - domestic servant",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9579,8 +10295,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "persian nekon - gatto persiano - Persian cat",
+        "notes": {
+          "it": {
+            "text": "persian nekon - gatto persiano - Persian cat",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -9630,8 +10350,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suà ferun pàl i persial? - puoi portarmi il mestolo? - can you bring me the ladle?",
+        "notes": {
+          "it": {
+            "text": "suà ferun pàl i persial? - puoi portarmi il mestolo? - can you bring me the ladle?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9680,8 +10404,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pèrsimon",
+        "notes": {
+          "it": {
+            "text": "pèrsimon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9730,8 +10458,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pèrsone\n persone pezi - ufficio del personale - personnel department",
+        "notes": {
+          "it": {
+            "text": "pèrsone\n persone pezi - ufficio del personale - personnel department",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9786,8 +10518,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "persòneshin\n jazanki personeshin - personalità giuridica - legal status\n shetu an sile personeshin - ha una forte personalità - he's got a strong personality",
+        "notes": {
+          "it": {
+            "text": "persòneshin\n jazanki personeshin - personalità giuridica - legal status\n shetu an sile personeshin - ha una forte personalità - he's got a strong personality",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9836,8 +10572,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "persòneven",
+        "notes": {
+          "it": {
+            "text": "persòneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -9886,8 +10626,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pertunvàis\n en pertunvun shèan - non vorrei disturbare - I don't want to be a suisance\n pertunvemàl man kemuray? eneven pertunvemay - la disturba se fumo? non mi disturba affatto - do you mind if I smoke? - no, I don't mind at all",
+        "notes": {
+          "it": {
+            "text": "pertunvàis\n en pertunvun shèan - non vorrei disturbare - I don't want to be a suisance\n pertunvemàl man kemuray? eneven pertunvemay - la disturba se fumo? non mi disturba affatto - do you mind if I smoke? - no, I don't mind at all",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9936,8 +10680,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "melvauti en kuchemais gi an pertùnver, kin - meglio non essere beccati con un disturbatore, qui - you really don't want to be found wirth a jammer in here",
+        "notes": {
+          "it": {
+            "text": "melvauti en kuchemais gi an pertùnver, kin - meglio non essere beccati con un disturbatore, qui - you really don't want to be found wirth a jammer in here",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9986,8 +10734,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "on suvinaune pon i pertùnvion - ci scusiamo per il disturbo - we apologize for any inconvenience",
+        "notes": {
+          "it": {
+            "text": "on suvinaune pon i pertùnvion - ci scusiamo per il disturbo - we apologize for any inconvenience",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10042,8 +10794,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "(fratello di padre)",
+        "notes": {
+          "it": {
+            "text": "(fratello di padre)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10092,8 +10848,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "supun i kare pervàzion - sul davanzale nero - on the black windowsill",
+        "notes": {
+          "it": {
+            "text": "supun i kare pervàzion - sul davanzale nero - on the black windowsill",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10142,8 +10902,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pervàuka",
+        "notes": {
+          "it": {
+            "text": "pervàuka",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10192,8 +10956,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pesèjan gembi chiriza - curvatura della spina dorsale - curvature of the spine",
+        "notes": {
+          "it": {
+            "text": "pesèjan gembi chiriza - curvatura della spina dorsale - curvature of the spine",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10242,8 +11010,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "(a, sul)\n nel nuoto: backstroke\n plavais pesèje - nuotare a dorso - to do the backstroke",
+        "notes": {
+          "it": {
+            "text": "(a, sul)\n nel nuoto: backstroke\n plavais pesèje - nuotare a dorso - to do the backstroke",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"

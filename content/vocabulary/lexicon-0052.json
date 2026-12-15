@@ -32,8 +32,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vetàis",
+        "notes": {
+          "it": {
+            "text": "vetàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -94,8 +98,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "veterfàis",
+        "notes": {
+          "it": {
+            "text": "veterfàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -150,8 +158,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "veternàis",
+        "notes": {
+          "it": {
+            "text": "veternàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -216,8 +228,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "veternàma\n on kestì, veternama! - sveglia, dormiglione! - wake up, sleepyhead!",
+        "notes": {
+          "it": {
+            "text": "veternàma\n on kestì, veternama! - sveglia, dormiglione! - wake up, sleepyhead!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -266,8 +282,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shesti veternivion - dormitorio pubblico - night shelter\n veternivion pur - città dormitorio - dormitory town",
+        "notes": {
+          "it": {
+            "text": "shesti veternivion - dormitorio pubblico - night shelter\n veternivion pur - città dormitorio - dormitory town",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -322,8 +342,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vetervàis",
+        "notes": {
+          "it": {
+            "text": "vetervàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -383,8 +407,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "gazorin veza - consumo di benzina - petrol_gas consumption",
+        "notes": {
+          "it": {
+            "text": "gazorin veza - consumo di benzina - petrol_gas consumption",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -439,8 +467,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vezàyma",
+        "notes": {
+          "it": {
+            "text": "vezàyma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -489,8 +521,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vezàyman",
+        "notes": {
+          "it": {
+            "text": "vezàyman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -545,8 +581,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vezàis",
+        "notes": {
+          "it": {
+            "text": "vezàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -595,8 +635,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i vezer du vedenemais, su duane senunpor - il consumatore deve essere protetto, è ovvio - the consumer must be protected, so much is clear ",
+        "notes": {
+          "it": {
+            "text": "i vezer du vedenemais, su duane senunpor - il consumatore deve essere protetto, è ovvio - the consumer must be protected, so much is clear",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -645,8 +689,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "viànkoshan",
+        "notes": {
+          "it": {
+            "text": "viànkoshan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -695,8 +743,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "a i sorelin viankoshànil on ellenfu u i vimion - e l'aviazione si oppone tenacemente al cambiamento - and the Air Force is very resistant to changing",
+        "notes": {
+          "it": {
+            "text": "a i sorelin viankoshànil on ellenfu u i vimion - e l'aviazione si oppone tenacemente al cambiamento - and the Air Force is very resistant to changing",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -751,8 +803,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "viànkoshin",
+        "notes": {
+          "it": {
+            "text": "viànkoshin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -801,8 +857,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "viàzi\n viazi tiganemàr - patate fritte - chips_French fries",
+        "notes": {
+          "it": {
+            "text": "viàzi\n viazi tiganemàr - patate fritte - chips_French fries",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -851,8 +911,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "viba rena -  margine di errore - margin of error",
+        "notes": {
+          "it": {
+            "text": "viba rena -  margine di errore - margin of error",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -907,8 +971,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vibàis\n en assu on vibatan - non c’è da sbagliarsi - there can be no mistakes\n vibais don - sbagliare strada - to take the wrong road\n vibazan taza - sbagliare mira - to miss one’s aim\n vibazan vashanfarkos - sbagliare treno - to take the wrong train\n vibus mona - sbagliò porta - he opened the wrong door",
+        "notes": {
+          "it": {
+            "text": "vibàis\n en assu on vibatan - non c’è da sbagliarsi - there can be no mistakes\n vibais don - sbagliare strada - to take the wrong road\n vibazan taza - sbagliare mira - to miss one’s aim\n vibazan vashanfarkos - sbagliare treno - to take the wrong train\n vibus mona - sbagliò porta - he opened the wrong door",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -983,8 +1051,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "seje viborà - elezioni politiche - parliamentary_congressional election(s)",
+        "notes": {
+          "it": {
+            "text": "seje viborà - elezioni politiche - parliamentary_congressional election(s)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1033,8 +1105,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "viboràis",
+        "notes": {
+          "it": {
+            "text": "viboràis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1083,8 +1159,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìboras\n vibores - elettrice - woman voter_elector",
+        "notes": {
+          "it": {
+            "text": "vìboras\n vibores - elettrice - woman voter_elector",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1133,8 +1213,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìbore\n vibore arionètan - cabina elettorale - polling box",
+        "notes": {
+          "it": {
+            "text": "vìbore\n vibore arionètan - cabina elettorale - polling box",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1184,8 +1268,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i metul telezemàr - il popolo eletto - the chosen people",
+        "notes": {
+          "it": {
+            "text": "i metul telezemàr - il popolo eletto - the chosen people",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -1235,8 +1323,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìborion",
+        "notes": {
+          "it": {
+            "text": "vìborion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1285,8 +1377,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pochekaisur an vessi vicha - in attesa di una vostra risposta - awaiting your reply",
+        "notes": {
+          "it": {
+            "text": "pochekaisur an vessi vicha - in attesa di una vostra risposta - awaiting your reply",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1347,8 +1443,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vichàis",
+        "notes": {
+          "it": {
+            "text": "vichàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1408,8 +1508,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kibay i vichin ventiùs nefer - spedro che la replica venga bene - I hope the replica turns out well",
+        "notes": {
+          "it": {
+            "text": "kibay i vichin ventiùs nefer - spedro che la replica venga bene - I hope the replica turns out well",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1470,8 +1574,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vichinàis",
+        "notes": {
+          "it": {
+            "text": "vichinàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1520,8 +1628,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "siùs melvauti shetais an chirane vida, prinne - sarà meglio avere un parere medico, prima - maybe we should get the doctor's opinion first",
+        "notes": {
+          "it": {
+            "text": "siùs melvauti shetais an chirane vida, prinne - sarà meglio avere un parere medico, prima - maybe we should get the doctor's opinion first",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1570,8 +1682,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vidàis",
+        "notes": {
+          "it": {
+            "text": "vidàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1631,8 +1747,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vidàis",
+        "notes": {
+          "it": {
+            "text": "vidàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1692,8 +1812,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vidavàis\n e daminà hey vidavemàr sefon - gli ostaggi sono stati rilasciati ieri - the hostages were released yesterday\n vidavais an sengon - rilasciare una dichiarazione - to make a statement",
+        "notes": {
+          "it": {
+            "text": "vidavàis\n e daminà hey vidavemàr sefon - gli ostaggi sono stati rilasciati ieri - the hostages were released yesterday\n vidavais an sengon - rilasciare una dichiarazione - to make a statement",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1742,8 +1866,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìdaviòn",
+        "notes": {
+          "it": {
+            "text": "vìdaviòn",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1792,8 +1920,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kensaune i vifa a tain talay saman mares - controlliamo l'equipaggiamento e poi chiamo mia madre  - let's do an equipment check, after I call my mom",
+        "notes": {
+          "it": {
+            "text": "kensaune i vifa a tain talay saman mares - controlliamo l'equipaggiamento e poi chiamo mia madre  - let's do an equipment check, after I call my mom",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1842,8 +1974,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vifàis",
+        "notes": {
+          "it": {
+            "text": "vifàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1892,8 +2028,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sitakay an vadomon pon i vifan - preparo un messaggio per l'equipaggio - I'll prepare a message for the crew",
+        "notes": {
+          "it": {
+            "text": "sitakay an vadomon pon i vifan - preparo un messaggio per l'equipaggio - I'll prepare a message for the crew",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1942,8 +2082,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìgashan",
+        "notes": {
+          "it": {
+            "text": "vìgashan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1992,8 +2136,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vigashàne",
+        "notes": {
+          "it": {
+            "text": "vigashàne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -2042,8 +2190,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vigashàni",
+        "notes": {
+          "it": {
+            "text": "vigashàni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2092,8 +2244,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "unimu val ponson tove gar a vikon un i nora - esiste in quasi ogni città e borgo della nazione - it exists in almost every city and hamlet in the country",
+        "notes": {
+          "it": {
+            "text": "unimu val ponson tove gar a vikon un i nora - esiste in quasi ogni città e borgo della nazione - it exists in almost every city and hamlet in the country",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2143,8 +2299,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìkone\n an vikone vil - una famiglia borghese - a middle-class family",
+        "notes": {
+          "it": {
+            "text": "vìkone\n an vikone vil - una famiglia borghese - a middle-class family",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -2194,8 +2354,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vikònia\n sunde_shin vikònia - alta_bassa borghesia - upper_lower middle classes",
+        "notes": {
+          "it": {
+            "text": "vikònia\n sunde_shin vikònia - alta_bassa borghesia - upper_lower middle classes",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2250,8 +2414,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetais i viksa - avere la pancia - to have a potbelly",
+        "notes": {
+          "it": {
+            "text": "shetais i viksa - avere la pancia - to have a potbelly",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2300,8 +2468,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "viksakàma",
+        "notes": {
+          "it": {
+            "text": "viksakàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2350,8 +2522,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vikse tobikèron - tuffo di pancia - belly dive",
+        "notes": {
+          "it": {
+            "text": "vikse tobikèron - tuffo di pancia - belly dive",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2400,8 +2576,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ankais fuan e vikson - vivere tra gli stenti - to live a life of hardship_privation",
+        "notes": {
+          "it": {
+            "text": "ankais fuan e vikson - vivere tra gli stenti - to live a life of hardship_privation",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2450,8 +2630,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "viksonàis",
+        "notes": {
+          "it": {
+            "text": "viksonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2500,8 +2684,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìksone\n an viksone anka - una vita di stenti - a life of hardship_privation",
+        "notes": {
+          "it": {
+            "text": "vìksone\n an viksone anka - una vita di stenti - a life of hardship_privation",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2550,8 +2738,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìksonil",
+        "notes": {
+          "it": {
+            "text": "vìksonil",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -2600,8 +2792,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sais al vaute vil - essere di buona famiglia - to come from a good family",
+        "notes": {
+          "it": {
+            "text": "sais al vaute vil - essere di buona famiglia - to come from a good family",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2666,8 +2862,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sunpu biandun dìan gi mel vilàja - forse dovresti espriomerti con maggiore chiarezza - maybe you should be a little more clear",
+        "notes": {
+          "it": {
+            "text": "sunpu biandun dìan gi mel vilàja - forse dovresti espriomerti con maggiore chiarezza - maybe you should be a little more clear",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2716,8 +2916,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vilajàis",
+        "notes": {
+          "it": {
+            "text": "vilajàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2767,8 +2971,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìlajan",
+        "notes": {
+          "it": {
+            "text": "vìlajan",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2824,8 +3032,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suà sevì man chere duà vidu vilan - dimmi se qualcuno ti sembra famigliare - tell me if one of them looks familiar",
+        "notes": {
+          "it": {
+            "text": "suà sevì man chere duà vidu vilan - dimmi se qualcuno ti sembra famigliare - tell me if one of them looks familiar",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2874,8 +3086,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "heta su i vilhati? - chi pè il capo famiglia? - who's the head of the household?",
+        "notes": {
+          "it": {
+            "text": "heta su i vilhati? - chi pè il capo famiglia? - who's the head of the household?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2924,8 +3140,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vile valla - impresa familiare - family firm",
+        "notes": {
+          "it": {
+            "text": "vile valla - impresa familiare - family firm",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2980,8 +3200,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìletal",
+        "notes": {
+          "it": {
+            "text": "vìletal",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3036,8 +3260,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Vilian i Kender - Guglielmo il Conquistatore - William the Conqueror",
+        "notes": {
+          "it": {
+            "text": "Vilian i Kender - Guglielmo il Conquistatore - William the Conqueror",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -3086,8 +3314,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "naman dedessendun dèan ves tra al i villon - allora dovrei cacciarvi fuori dal clan - then I'll have to expel you from our clan",
+        "notes": {
+          "it": {
+            "text": "naman dedessendun dèan ves tra al i villon - allora dovrei cacciarvi fuori dal clan - then I'll have to expel you from our clan",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3142,8 +3374,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vima foron - tasso di cambio - rate of exchange",
+        "notes": {
+          "it": {
+            "text": "vima foron - tasso di cambio - rate of exchange",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3198,8 +3434,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vimafàis",
+        "notes": {
+          "it": {
+            "text": "vimafàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3248,8 +3488,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vimafemàr",
+        "notes": {
+          "it": {
+            "text": "vimafemàr",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3304,8 +3548,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìmafion",
+        "notes": {
+          "it": {
+            "text": "vìmafion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3354,8 +3602,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìmafur",
+        "notes": {
+          "it": {
+            "text": "vìmafur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3404,8 +3656,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vimàis\n vimais e kamion stola val - cambiare le carte in tavola - to shift one's ground",
+        "notes": {
+          "it": {
+            "text": "vimàis\n vimais e kamion stola val - cambiare le carte in tavola - to shift one's ground",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3505,8 +3761,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìmina\n an fanga vimina - uno scambio di prigionieri - an exchange of prisoners\n bunke vimina - scambi culturali - cultural exchanges\n faune an vimina? - facciamo uno scambio? - shall we swap?\n lauti vimina - libero scambio - free trade\n lize vimina - scambio ionico - ion exchange\n stra vimina - scambi con l'estero - foreign trade\n topiàn vimina - voto di scambio - vote-buying\n velemion vimina - scambio di opinioni - an exchange of views",
+        "notes": {
+          "it": {
+            "text": "vìmina\n an fanga vimina - uno scambio di prigionieri - an exchange of prisoners\n bunke vimina - scambi culturali - cultural exchanges\n faune an vimina? - facciamo uno scambio? - shall we swap?\n lauti vimina - libero scambio - free trade\n lize vimina - scambio ionico - ion exchange\n stra vimina - scambi con l'estero - foreign trade\n topiàn vimina - voto di scambio - vote-buying\n velemion vimina - scambio di opinioni - an exchange of views",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3555,8 +3815,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "viminàis",
+        "notes": {
+          "it": {
+            "text": "viminàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3605,8 +3869,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìmini\n vimini keston - cestino di vimini - wicker basket",
+        "notes": {
+          "it": {
+            "text": "vìmini\n vimini keston - cestino di vimini - wicker basket",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3655,8 +3923,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìmion",
+        "notes": {
+          "it": {
+            "text": "vìmion",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3711,8 +3983,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vin po_tain vin - a due a due - in twos, two by two\n vin shennon kora - due giorni fa - two days ago",
+        "notes": {
+          "it": {
+            "text": "vin po_tain vin - a due a due - in twos, two by two\n vin shennon kora - due giorni fa - two days ago",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3782,8 +4058,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dune e anti vin toshi - durante il primo biennio - during the first two years",
+        "notes": {
+          "it": {
+            "text": "dune e anti vin toshi - durante il primo biennio - during the first two years",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3832,8 +4112,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tan, sun dùn po dan vina bekan - sì, dovrebbe essere da lei martedì mattina - yes, it looks like that will be to you Tuesday morning",
+        "notes": {
+          "it": {
+            "text": "tan, sun dùn po dan vina bekan - sì, dovrebbe essere da lei martedì mattina - yes, it looks like that will be to you Tuesday morning",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3882,8 +4166,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vantur vinais - estrarre a sorte - to draw lots",
+        "notes": {
+          "it": {
+            "text": "vantur vinais - estrarre a sorte - to draw lots",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3932,8 +4220,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "eni, olan chani vinàksa - niente, solo un po' d'elio - nothing, just a bit of helium",
+        "notes": {
+          "it": {
+            "text": "eni, olan chani vinàksa - niente, solo un po' d'elio - nothing, just a bit of helium",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3982,8 +4274,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "e vinàkse genshi sun devon tuan sterover - gli atomi di elio dovevano essere molto distanti - the helium atoms had to be very far apart",
+        "notes": {
+          "it": {
+            "text": "e vinàkse genshi sun devon tuan sterover - gli atomi di elio dovevano essere molto distanti - the helium atoms had to be very far apart",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4032,8 +4328,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vinàvis",
+        "notes": {
+          "it": {
+            "text": "vinàvis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4082,8 +4382,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "a en duà fun pay an vincha - e non posso fartene una colpa - and I can't read no fault in you",
+        "notes": {
+          "it": {
+            "text": "a en duà fun pay an vincha - e non posso fartene una colpa - and I can't read no fault in you",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4132,8 +4436,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vinchafais",
+        "notes": {
+          "it": {
+            "text": "vinchafais",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4182,8 +4490,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vinchàis",
+        "notes": {
+          "it": {
+            "text": "vinchàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4232,8 +4544,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vinchàyma",
+        "notes": {
+          "it": {
+            "text": "vinchàyma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4282,8 +4598,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vinchàyman",
+        "notes": {
+          "it": {
+            "text": "vinchàyman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4332,8 +4652,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "olan say vincher kumitauan pon vaukon keman udi - sono solo colpevole di combattere per persone come noi - the only thing I'm guilty of is fighting for people like us",
+        "notes": {
+          "it": {
+            "text": "olan say vincher kumitauan pon vaukon keman udi - sono solo colpevole di combattere per persone come noi - the only thing I'm guilty of is fighting for people like us",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4382,8 +4706,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vindajàis",
+        "notes": {
+          "it": {
+            "text": "vindajàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4432,8 +4760,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vindajàis",
+        "notes": {
+          "it": {
+            "text": "vindajàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4482,8 +4814,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chere fun pùn vine mel vin - qualcuno potrebbe fare due più due - someone could put two and two together",
+        "notes": {
+          "it": {
+            "text": "chere fun pùn vine mel vin - qualcuno potrebbe fare due più due - someone could put two and two together",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "num"
@@ -4532,8 +4868,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vine-fonivizurà - disaccaridi - disaccharides",
+        "notes": {
+          "it": {
+            "text": "vine-fonivizurà - disaccaridi - disaccharides",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4593,8 +4933,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "H2O",
+        "notes": {
+          "it": {
+            "text": "H2O",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4643,8 +4987,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i vine tauanka su mane zor kepatan nurasàr - il diossido è troppo difficile da mantenere bagnato - the dioxide's too hard to keep wet",
+        "notes": {
+          "it": {
+            "text": "i vine tauanka su mane zor kepatan nurasàr - il diossido è troppo difficile da mantenere bagnato - the dioxide's too hard to keep wet",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4693,8 +5041,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìnekon",
+        "notes": {
+          "it": {
+            "text": "vìnekon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "num"
@@ -4743,8 +5095,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kipson vinemàr - estratto di nascita - birth certificate\n pelion vinemàr - estratto di carne - meat extract",
+        "notes": {
+          "it": {
+            "text": "kipson vinemàr - estratto di nascita - birth certificate\n pelion vinemàr - estratto di carne - meat extract",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4793,8 +5149,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìnèston",
+        "notes": {
+          "it": {
+            "text": "vìnèston",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "num"
@@ -4843,8 +5203,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vineshènna",
+        "notes": {
+          "it": {
+            "text": "vineshènna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4893,8 +5257,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìneven",
+        "notes": {
+          "it": {
+            "text": "vìneven",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4949,8 +5317,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fa mochaune mirèna-val eton vinfor - lo teniamo sotto osservazione da febbraio - we've had him under surveillance since February",
+        "notes": {
+          "it": {
+            "text": "fa mochaune mirèna-val eton vinfor - lo teniamo sotto osservazione da febbraio - we've had him under surveillance since February",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4999,8 +5371,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìnfore",
+        "notes": {
+          "it": {
+            "text": "vìnfore",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5049,8 +5425,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vingol stiklò - doppi vetri - double-glazing",
+        "notes": {
+          "it": {
+            "text": "vingol stiklò - doppi vetri - double-glazing",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5099,8 +5479,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ben haune shitumàr jo vingol - lo abbiamo interrogato già due volte - we've already questioned him twice",
+        "notes": {
+          "it": {
+            "text": "ben haune shitumàr jo vingol - lo abbiamo interrogato già due volte - we've already questioned him twice",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5165,8 +5549,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vingolàis",
+        "notes": {
+          "it": {
+            "text": "vingolàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5215,8 +5603,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìngolan",
+        "notes": {
+          "it": {
+            "text": "vìngolan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5265,8 +5657,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sadì tian, sitakay an vinion - resta lì, preparo un'estrazione - sit tight, I'll arrange an extraction",
+        "notes": {
+          "it": {
+            "text": "sadì tian, sitakay an vinion - resta lì, preparo un'estrazione - sit tight, I'll arrange an extraction",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5315,8 +5711,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "timun nonsafùn ten liansi vinkon gol - bisognerebbe ripetere questo esercizio venti volte - so you need to repeat this exercise twenty times",
+        "notes": {
+          "it": {
+            "text": "timun nonsafùn ten liansi vinkon gol - bisognerebbe ripetere questo esercizio venti volte - so you need to repeat this exercise twenty times",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5382,8 +5782,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "021 vinkonànna",
+        "notes": {
+          "it": {
+            "text": "021 vinkonànna",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5438,8 +5842,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vinkonànnivian",
+        "notes": {
+          "it": {
+            "text": "vinkonànnivian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5488,8 +5896,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "a udi dakon kibaune kuan archun paune an gauta val i tianja po i vinkon antishà - e ci auguriamo quindi che nella conciliazione prevista per il 21 di questo mese riusciremo a raggiungere un accordo - and we therefore hope that we can reach an agreement at the conciliation on the 21st",
+        "notes": {
+          "it": {
+            "text": "a udi dakon kibaune kuan archun paune an gauta val i tianja po i vinkon antishà - e ci auguriamo quindi che nella conciliazione prevista per il 21 di questo mese riusciremo a raggiungere un accordo - and we therefore hope that we can reach an agreement at the conciliation on the 21st",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5539,8 +5951,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vinkonàvis",
+        "notes": {
+          "it": {
+            "text": "vinkonàvis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -5590,8 +6006,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "024 vinkonbàina",
+        "notes": {
+          "it": {
+            "text": "024 vinkonbàina",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5640,8 +6060,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kuan as suaneshenna, vinkon baintishà - che è mercoledì, il 24 - that's Wednesday, the 24th",
+        "notes": {
+          "it": {
+            "text": "kuan as suaneshenna, vinkon baintishà - che è mercoledì, il 24 - that's Wednesday, the 24th",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5696,8 +6120,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "027 vinkonchìnna",
+        "notes": {
+          "it": {
+            "text": "027 vinkonchìnna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5746,8 +6174,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "naman as karevàr, tanpèr po geran i vinkon chintishà - allora è deciso, scapperai di notte il 27 - then it's settled, you flee by night on the 27th",
+        "notes": {
+          "it": {
+            "text": "naman as karevàr, tanpèr po geran i vinkon chintishà - allora è deciso, scapperai di notte il 27 - then it's settled, you flee by night on the 27th",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5796,8 +6228,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "026 vinkonfònna",
+        "notes": {
+          "it": {
+            "text": "026 vinkonfònna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5846,8 +6282,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sunpu senun paune an pil i vinkon fontishà - forse possiamo vedere un film il 26 - maybe we could do a movie on the 26th",
+        "notes": {
+          "it": {
+            "text": "sunpu senun paune an pil i vinkon fontishà - forse possiamo vedere un film il 26 - maybe we could do a movie on the 26th",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5896,8 +6336,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "029 vinkonjònna",
+        "notes": {
+          "it": {
+            "text": "029 vinkonjònna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5946,8 +6390,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ven hu sàr prinne, vinfor, i vinkon jontishà - quello è stato prima, il 29 febbraio - that was earlier, February the 29th",
+        "notes": {
+          "it": {
+            "text": "ven hu sàr prinne, vinfor, i vinkon jontishà - quello è stato prima, il 29 febbraio - that was earlier, February the 29th",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5996,8 +6444,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vinkònni\n fraz",
+        "notes": {
+          "it": {
+            "text": "vinkònni\n fraz",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "num"
@@ -6046,8 +6498,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "023 vinkonsuànna",
+        "notes": {
+          "it": {
+            "text": "023 vinkonsuànna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6096,8 +6552,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i gauta su ",
+        "notes": {
+          "it": {
+            "text": "i gauta su",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6146,8 +6606,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "025 vinkonshònna",
+        "notes": {
+          "it": {
+            "text": "025 vinkonshònna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6196,8 +6660,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "a fin sevì i vinkon shontishà, keman gaute - e digli il 25, come d'accordo - tell him the 25th, as agreed",
+        "notes": {
+          "it": {
+            "text": "a fin sevì i vinkon shontishà, keman gaute - e digli il 25, come d'accordo - tell him the 25th, as agreed",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6246,8 +6714,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "020 vìnkontal",
+        "notes": {
+          "it": {
+            "text": "020 vìnkontal",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6302,8 +6774,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vinkontàlivian",
+        "notes": {
+          "it": {
+            "text": "vinkontàlivian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6352,8 +6828,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "028 vinkontauànna",
+        "notes": {
+          "it": {
+            "text": "028 vinkontauànna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6451,8 +6931,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vinkònti\n ord",
+        "notes": {
+          "it": {
+            "text": "vinkònti\n ord",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6550,8 +7034,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vinkontòshi",
+        "notes": {
+          "it": {
+            "text": "vinkontòshi",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6600,8 +7088,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "022 vinkonvìnna",
+        "notes": {
+          "it": {
+            "text": "022 vinkonvìnna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6650,8 +7142,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vinkonvìnnivian",
+        "notes": {
+          "it": {
+            "text": "vinkonvìnnivian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6814,8 +7310,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìnnavian",
+        "notes": {
+          "it": {
+            "text": "vìnnavian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6864,8 +7364,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fraz\n saune u vinni mail eton i kurumadon - siamo a mezzo miglio dall'autostrada - we're hald a mile from the freeway",
+        "notes": {
+          "it": {
+            "text": "fraz\n saune u vinni mail eton i kurumadon - siamo a mezzo miglio dall'autostrada - we're hald a mile from the freeway",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6914,8 +7418,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vinshènna",
+        "notes": {
+          "it": {
+            "text": "vinshènna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6964,8 +7472,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vinshènnon",
+        "notes": {
+          "it": {
+            "text": "vinshènnon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7014,8 +7526,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nefer, naman saene vinshi, mo - bene, allora adesso siamo pari - well, then I guess now we're even",
+        "notes": {
+          "it": {
+            "text": "nefer, naman saene vinshi, mo - bene, allora adesso siamo pari - well, then I guess now we're even",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7124,8 +7640,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vintais",
+        "notes": {
+          "it": {
+            "text": "vintais",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7180,8 +7700,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "be shanni, su vintakama lupion - senza intenzionalità, è omicidio colposo - without intent, it's manslaughter",
+        "notes": {
+          "it": {
+            "text": "be shanni, su vintakama lupion - senza intenzionalità, è omicidio colposo - without intent, it's manslaughter",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7230,8 +7754,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vinte chere - a giudizio di qn - in sb’s opinion\n vinte san - secondo me - in my opinion\n vinte dan - secondo te - in your opinion\n vinte fi - secondo lui - in his opinion",
+        "notes": {
+          "it": {
+            "text": "vinte chere - a giudizio di qn - in sb’s opinion\n vinte san - secondo me - in my opinion\n vinte dan - secondo te - in your opinion\n vinte fi - secondo lui - in his opinion",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7366,8 +7894,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìntian",
+        "notes": {
+          "it": {
+            "text": "vìntian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7416,8 +7948,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vintiàne\n vintiàne bumon - ramo cadetto - cadet branch",
+        "notes": {
+          "it": {
+            "text": "vintiàne\n vintiàne bumon - ramo cadetto - cadet branch",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7466,8 +8002,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìntion\n (minuto)",
+        "notes": {
+          "it": {
+            "text": "vìntion\n (minuto)",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7522,8 +8062,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìntionul",
+        "notes": {
+          "it": {
+            "text": "vìntionul",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -7621,8 +8165,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìntizon\n vintizon konvin - duemila dodici - two thousand twelve",
+        "notes": {
+          "it": {
+            "text": "vìntizon\n vintizon konvin - duemila dodici - two thousand twelve",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7671,8 +8219,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "timeventuàr fuan vintur - tornerò tra due mesi - I'll be back in two months",
+        "notes": {
+          "it": {
+            "text": "timeventuàr fuan vintur - tornerò tra due mesi - I'll be back in two months",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7721,8 +8273,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìnture",
+        "notes": {
+          "it": {
+            "text": "vìnture",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7771,8 +8327,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nane essu kuan dimu daman vintùza - non c'è niente che provi la tua colpevolezza - there is nothing here that points to your guilt",
+        "notes": {
+          "it": {
+            "text": "nane essu kuan dimu daman vintùza - non c'è niente che provi la tua colpevolezza - there is nothing here that points to your guilt",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7876,8 +8436,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vinublàis",
+        "notes": {
+          "it": {
+            "text": "vinublàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7926,8 +8490,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vinurdùna",
+        "notes": {
+          "it": {
+            "text": "vinurdùna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7976,8 +8544,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chendòri pahan - nota musicale - musical note",
+        "notes": {
+          "it": {
+            "text": "chendòri pahan - nota musicale - musical note",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8026,8 +8598,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "viòn",
+        "notes": {
+          "it": {
+            "text": "viòn",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8174,8 +8750,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "visàis",
+        "notes": {
+          "it": {
+            "text": "visàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8224,8 +8804,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "visenpàis",
+        "notes": {
+          "it": {
+            "text": "visenpàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8274,8 +8858,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "she visenpion un an kova be tall - sussurri di una paura senza nome - whispers of a nameless fear",
+        "notes": {
+          "it": {
+            "text": "she visenpion un an kova be tall - sussurri di una paura senza nome - whispers of a nameless fear",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8324,8 +8912,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shinvaya - tangente - kickback\n shinvaya fonfèna - scandalo delle tangenti - the kickback scandal",
+        "notes": {
+          "it": {
+            "text": "shinvaya - tangente - kickback\n shinvaya fonfèna - scandalo delle tangenti - the kickback scandal",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8374,8 +8966,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "visilàis",
+        "notes": {
+          "it": {
+            "text": "visilàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8473,8 +9069,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìsiliòn",
+        "notes": {
+          "it": {
+            "text": "vìsiliòn",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8572,8 +9172,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vitàis",
+        "notes": {
+          "it": {
+            "text": "vitàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8628,8 +9232,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vitàis",
+        "notes": {
+          "it": {
+            "text": "vitàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8794,8 +9402,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vite bakan - scarpe sportive - trainers\n vite setubion - attrezzature sportive - sports facilities\n vite tenkion - classifica (di gara sportiva) - placings\n vite tovari - articoli sportivi - sports items",
+        "notes": {
+          "it": {
+            "text": "vite bakan - scarpe sportive - trainers\n vite setubion - attrezzature sportive - sports facilities\n vite tenkion - classifica (di gara sportiva) - placings\n vite tovari - articoli sportivi - sports items",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8850,8 +9462,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "viter manna - centro sportivo - sports centre",
+        "notes": {
+          "it": {
+            "text": "viter manna - centro sportivo - sports centre",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8900,8 +9516,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìterian",
+        "notes": {
+          "it": {
+            "text": "vìterian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9011,8 +9631,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mele viza kaban - borsa dell'acqua calda - hot water bottle",
+        "notes": {
+          "it": {
+            "text": "mele viza kaban - borsa dell'acqua calda - hot water bottle",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9078,8 +9702,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vizàrion\n makimòna un vizarion kami - rotolo di carta igiernica - roll of toilet paper\n shesti vizarion - bagni pubblici - public baths",
+        "notes": {
+          "it": {
+            "text": "vizàrion\n makimòna un vizarion kami - rotolo di carta igiernica - roll of toilet paper\n shesti vizarion - bagni pubblici - public baths",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9140,8 +9768,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vize kiovan - umor acqueo - aqueous humo(u)r\n vize paron - vapor acqueo - water vapo(u)r",
+        "notes": {
+          "it": {
+            "text": "vize kiovan - umor acqueo - aqueous humo(u)r\n vize paron - vapor acqueo - water vapo(u)r",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9196,8 +9828,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vize shadàn - idro blocco - hydro lock",
+        "notes": {
+          "it": {
+            "text": "vize shadàn - idro blocco - hydro lock",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9252,8 +9888,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vize bisha - biscia d'acqua - water snake",
+        "notes": {
+          "it": {
+            "text": "vize bisha - biscia d'acqua - water snake",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9313,8 +9953,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vizedàpan, da vize (idro-) dapan (massaggio)",
+        "notes": {
+          "it": {
+            "text": "vizedàpan, da vize (idro-) dapan (massaggio)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9363,8 +10007,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìzedon, da vize (d’acqua) don (via)",
+        "notes": {
+          "it": {
+            "text": "vìzedon, da vize (d’acqua) don (via)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9413,8 +10061,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìzele",
+        "notes": {
+          "it": {
+            "text": "vìzele",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9463,8 +10115,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vizèleven",
+        "notes": {
+          "it": {
+            "text": "vizèleven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -9513,8 +10169,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vizèlion",
+        "notes": {
+          "it": {
+            "text": "vizèlion",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9624,8 +10284,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vizepìnchi, da vize (d’acqua) pinchi (bottiglia)",
+        "notes": {
+          "it": {
+            "text": "vizepìnchi, da vize (d’acqua) pinchi (bottiglia)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9674,8 +10338,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vìzion",
+        "notes": {
+          "it": {
+            "text": "vìzion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9724,8 +10392,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vizionàis",
+        "notes": {
+          "it": {
+            "text": "vizionàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9774,8 +10446,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i vizur on tenasu val shin, dian, fuantindikama fuvelion okon chirinà\n l'idrato si presenta in cristalli o granuli traslucidi, bianchi e piccoli - the hydrate occurs as small, white, translucent crystals or granules",
+        "notes": {
+          "it": {
+            "text": "i vizur on tenasu val shin, dian, fuantindikama fuvelion okon chirinà\n l'idrato si presenta in cristalli o granuli traslucidi, bianchi e piccoli - the hydrate occurs as small, white, translucent crystals or granules",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9824,8 +10500,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vochàis",
+        "notes": {
+          "it": {
+            "text": "vochàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9874,8 +10554,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "frenche vocha - frutta fresca - fresh fruit\n meusin vocha - frutta di stagione - seasonal fruit\n sais u vega - essere alla frutta - to be finished\n shàl vocha? - vuoi della frutta? - would you like some fruit?\n suko vocha - frutta secca - dried fruit\n tuan delay i vocha - mi piace molto la frutta - I love fruit\n voche fajivian - gelato alla frutta - fruit-flavoured ice cream\n voche nejan - torta alla frutta - fruit gateau",
+        "notes": {
+          "it": {
+            "text": "frenche vocha - frutta fresca - fresh fruit\n meusin vocha - frutta di stagione - seasonal fruit\n sais u vega - essere alla frutta - to be finished\n shàl vocha? - vuoi della frutta? - would you like some fruit?\n suko vocha - frutta secca - dried fruit\n tuan delay i vocha - mi piace molto la frutta - I love fruit\n voche fajivian - gelato alla frutta - fruit-flavoured ice cream\n voche nejan - torta alla frutta - fruit gateau",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9924,8 +10608,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "voche shala - macedonia - fruit salad",
+        "notes": {
+          "it": {
+            "text": "voche shala - macedonia - fruit salad",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10023,8 +10711,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vochisàton, da vochi (frutto) saton (zucchero)",
+        "notes": {
+          "it": {
+            "text": "vochisàton, da vochi (frutto) saton (zucchero)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10073,8 +10765,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vochitàber, da vochi (frutto) taber (mangiatore)",
+        "notes": {
+          "it": {
+            "text": "vochitàber, da vochi (frutto) taber (mangiatore)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10227,8 +10923,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vòleven",
+        "notes": {
+          "it": {
+            "text": "vòleven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -10277,8 +10977,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "art fem pl",
+        "notes": {
+          "it": {
+            "text": "art fem pl",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "art"
@@ -10327,8 +11031,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vonnàis",
+        "notes": {
+          "it": {
+            "text": "vonnàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10426,8 +11134,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vonpenàyma",
+        "notes": {
+          "it": {
+            "text": "vonpenàyma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10477,8 +11189,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vonpenàyman",
+        "notes": {
+          "it": {
+            "text": "vonpenàyman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -10534,8 +11250,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vonpenàis",
+        "notes": {
+          "it": {
+            "text": "vonpenàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"

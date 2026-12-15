@@ -1,7 +1,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import type { ContentLocale, VocabularyEntry } from "@/lib/content-model";
-import { categoryIds, legacyNotes, localizedText, senseTranslation } from "@/lib/content-model";
+import { categoryIds, entryNoteMap, entryNotes, localizedText, senseTranslation } from "@/lib/content-model";
 
 export type { VocabularyEntry } from "@/lib/content-model";
 const vocabularyPath = path.join(process.cwd(), "content", "vocabulary");
@@ -33,7 +33,7 @@ function searchFields(entry: SearchEntry, locale: string): string[] {
     entry.lemma.text,
     ...entry.variants.map((variant) => variant.text),
     ...translations,
-    ...entry.senses.flatMap((sense) => [sense.legacyNotes ?? "", ...sense.examples.map((example) => example.shenedaivan), ...Object.values(sense.notes).map((note) => note?.text ?? "")]),
+    ...entry.senses.flatMap((sense) => [...sense.examples.map((example) => example.shenedaivan), ...Object.values(sense.notes).map((note) => note?.text ?? "")]),
     ...categories,
     ...entry.senses.flatMap((sense) => sense.labels),
   ].map((value) => normalizeForSearch(value, locale));
@@ -96,8 +96,12 @@ export function getEntryVariantText(entry: VocabularyEntry): string {
   return entry.variants.map((variant) => variant.text).filter(Boolean).join(", ");
 }
 
-export function getEntryLegacyNotes(entry: VocabularyEntry): string {
-  return legacyNotes(entry);
+export function getEntryNotes(entry: VocabularyEntry, locale: string): string {
+  return entryNotes(entry, locale);
+}
+
+export function getEntryNoteMap(entry: VocabularyEntry) {
+  return entryNoteMap(entry);
 }
 
 export function getLocalizedValue(value: import("@/lib/content-model").LocalizedText | undefined, locale: string): string {

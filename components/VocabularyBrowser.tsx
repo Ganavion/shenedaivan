@@ -7,7 +7,7 @@ import { normalizeForSearch, vocabularyRank } from "@/lib/search-ranking";
 import { sitePath } from "@/lib/site-path";
 import { useLocale } from "@/components/LocaleProvider";
 import { vocabularyLanguage } from "@/lib/i18n";
-import { entryLegacyNotes, entryTranslation, entryVariants, categoryIds } from "@/lib/content-model";
+import { entryNotes, entryTranslation, entryVariants, categoryIds } from "@/lib/content-model";
 import categories from "@/content/taxonomies/lexical-categories.json";
 
 const categoryLabels = new Map(categories.map((category) => [category.id, category.labels]));
@@ -93,9 +93,9 @@ export function VocabularyBrowser({
           if (grammarType && !categoryIds(entry).includes(grammarType)) return false;
           if (!normalizedQuery) return true;
           const translation = entryTranslation(entry, searchIn);
-          const legacyNotes = entryLegacyNotes(entry);
+          const notes = entryNotes(entry, locale);
           const variants = entryVariants(entry);
-          return [entry.lemma.text, translation, variants, legacyNotes]
+          return [entry.lemma.text, translation, variants, notes]
             .some((value) => normalizeForSearch(value).includes(normalizedQuery));
         });
 
@@ -219,10 +219,10 @@ export function VocabularyBrowser({
               <div className="entry-translations">
                 {entryTranslation(entry, searchIn) ? <p><span>{searchIn.toUpperCase()}</span>{entryTranslation(entry, searchIn)}</p> : null}
               </div>
-              {entryLegacyNotes(entry) ? (
+              {entryNotes(entry, locale) ? (
                 <details className="entry-examples">
                   <summary>{t("examplesNotes")} <span aria-hidden="true">＋</span></summary>
-                  <p>{entryLegacyNotes(entry)}</p>
+                  <p>{entryNotes(entry, locale)}</p>
                 </details>
               ) : null}
               {entry.senses.some((sense) => sense.references.length) ? <p className="entry-reference">{t("references")} {entry.senses.flatMap((sense) => sense.references).map((reference, index) => reference.targetId ? <span key={reference.targetId}><Link href={`/frasi?id=${encodeURIComponent(reference.targetId)}`}>{reference.legacyNumber ?? index + 1}</Link>{index < entry.senses.flatMap((sense) => sense.references).length - 1 ? ", " : ""}</span> : <span key={`missing-${index}`}>{reference.legacyNumber ?? "?"}</span>)}</p> : null}

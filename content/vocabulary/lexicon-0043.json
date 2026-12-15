@@ -75,8 +75,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stumàis",
+        "notes": {
+          "it": {
+            "text": "stumàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -125,8 +129,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stumàis",
+        "notes": {
+          "it": {
+            "text": "stumàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -181,8 +189,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an norman stumi - è un antico idolo - it's an ancient idol",
+        "notes": {
+          "it": {
+            "text": "as an norman stumi - è un antico idolo - it's an ancient idol",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -231,8 +243,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stupon val - in colonna - in a column",
+        "notes": {
+          "it": {
+            "text": "stupon val - in colonna - in a column",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -281,8 +297,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stuponais",
+        "notes": {
+          "it": {
+            "text": "stuponais",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -429,8 +449,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stuvàis",
+        "notes": {
+          "it": {
+            "text": "stuvàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -626,8 +650,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stuvishùbi",
+        "notes": {
+          "it": {
+            "text": "stuvishùbi",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -725,8 +753,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suàngol tòbi",
+        "notes": {
+          "it": {
+            "text": "suàngol tòbi",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -781,8 +813,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suàn tòshi",
+        "notes": {
+          "it": {
+            "text": "suàn tòshi",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -831,8 +867,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suàba\n e suaba - i deboli - the weak\n shetu an suaba pon san - ha un debole per me - she’s got a soft spot for me",
+        "notes": {
+          "it": {
+            "text": "suàba\n e suaba - i deboli - the weak\n shetu an suaba pon san - ha un debole per me - she’s got a soft spot for me",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -881,8 +921,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suabàis",
+        "notes": {
+          "it": {
+            "text": "suabàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -931,8 +975,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suàbe",
+        "notes": {
+          "it": {
+            "text": "suàbe",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -987,8 +1035,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suàbeven",
+        "notes": {
+          "it": {
+            "text": "suàbeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -1037,8 +1089,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suàbi",
+        "notes": {
+          "it": {
+            "text": "suàbi",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1087,8 +1143,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suàla",
+        "notes": {
+          "it": {
+            "text": "suàla",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1137,8 +1197,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suàn\n suan po_tain suan - a tre a tre - in threes,three by three",
+        "notes": {
+          "it": {
+            "text": "suàn\n suan po_tain suan - a tre a tre - in threes,three by three",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1203,8 +1267,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suàna",
+        "notes": {
+          "it": {
+            "text": "suàna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1253,8 +1321,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "003 suànal",
+        "notes": {
+          "it": {
+            "text": "003 suànal",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1309,8 +1381,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suànale",
+        "notes": {
+          "it": {
+            "text": "suànale",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1359,8 +1435,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suanàvis",
+        "notes": {
+          "it": {
+            "text": "suanàvis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1409,8 +1489,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suàne",
+        "notes": {
+          "it": {
+            "text": "suàne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1459,8 +1543,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suànekon",
+        "notes": {
+          "it": {
+            "text": "suànekon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "num"
@@ -1509,8 +1597,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "030 suanekònna",
+        "notes": {
+          "it": {
+            "text": "030 suanekònna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1559,8 +1651,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suaneshènna",
+        "notes": {
+          "it": {
+            "text": "suaneshènna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1609,8 +1705,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suàneven",
+        "notes": {
+          "it": {
+            "text": "suàneven",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1665,8 +1765,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suànfor\n doval suanfor - entro marzo - by the end of March",
+        "notes": {
+          "it": {
+            "text": "suànfor\n doval suanfor - entro marzo - by the end of March",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1715,8 +1819,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suànfore",
+        "notes": {
+          "it": {
+            "text": "suànfore",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1765,8 +1873,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suàngol",
+        "notes": {
+          "it": {
+            "text": "suàngol",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1821,8 +1933,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suànkon",
+        "notes": {
+          "it": {
+            "text": "suànkon",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1877,8 +1993,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "031 suankonànni",
+        "notes": {
+          "it": {
+            "text": "031 suankonànni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1976,8 +2096,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suankonàvis",
+        "notes": {
+          "it": {
+            "text": "suankonàvis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2026,8 +2150,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "034 suankonbàini",
+        "notes": {
+          "it": {
+            "text": "034 suankonbàini",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2076,8 +2204,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "037 suankonchìnal",
+        "notes": {
+          "it": {
+            "text": "037 suankonchìnal",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2132,8 +2264,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "036 suankonfonàksa",
+        "notes": {
+          "it": {
+            "text": "036 suankonfonàksa",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2188,8 +2324,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "039 suankonjònna",
+        "notes": {
+          "it": {
+            "text": "039 suankonjònna",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2244,8 +2384,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fraz\n suankònni",
+        "notes": {
+          "it": {
+            "text": "fraz\n suankònni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2294,8 +2438,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "033 suankonsuàni",
+        "notes": {
+          "it": {
+            "text": "033 suankonsuàni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2344,8 +2492,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ord\n suankònti",
+        "notes": {
+          "it": {
+            "text": "ord\n suankònti",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2443,8 +2595,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "035",
+        "notes": {
+          "it": {
+            "text": "035",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2499,8 +2655,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "038",
+        "notes": {
+          "it": {
+            "text": "038",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2555,8 +2715,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suànkon tòshi",
+        "notes": {
+          "it": {
+            "text": "suànkon tòshi",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2605,8 +2769,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suankonvìni",
+        "notes": {
+          "it": {
+            "text": "suankonvìni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2655,8 +2823,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fraz\n suànni",
+        "notes": {
+          "it": {
+            "text": "fraz\n suànni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2705,8 +2877,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suànti\n ord\n pocheku i suanti klan - è in attesa del terzo figlio - she is expecting her third baby",
+        "notes": {
+          "it": {
+            "text": "suànti\n ord\n pocheku i suanti klan - è in attesa del terzo figlio - she is expecting her third baby",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2810,8 +2986,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suàntur",
+        "notes": {
+          "it": {
+            "text": "suàntur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2860,8 +3040,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suànture",
+        "notes": {
+          "it": {
+            "text": "suànture",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2910,8 +3094,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suanurdùna",
+        "notes": {
+          "it": {
+            "text": "suanurdùna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2960,8 +3148,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chendòri pahan - nota musicale - musical note",
+        "notes": {
+          "it": {
+            "text": "chendòri pahan - nota musicale - musical note",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3010,8 +3202,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sevì suà - dimmi - tell me\n sahan maltì - dimmi - tell me",
+        "notes": {
+          "it": {
+            "text": "sevì suà - dimmi - tell me\n sahan maltì - dimmi - tell me",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3101,8 +3297,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "subarlìnda",
+        "notes": {
+          "it": {
+            "text": "subarlìnda",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3158,8 +3358,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suvarun pèl po shoràn suedìn pochekèl - potete sedervi al bar mentre aspettate - you can sit in the bar while you wait",
+        "notes": {
+          "it": {
+            "text": "suvarun pèl po shoràn suedìn pochekèl - potete sedervi al bar mentre aspettate - you can sit in the bar while you wait",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3215,8 +3419,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i anti kirkon shar daman suba - la priam tacca sulla tua elsa - the first notch on your hilt",
+        "notes": {
+          "it": {
+            "text": "i anti kirkon shar daman suba - la priam tacca sulla tua elsa - the first notch on your hilt",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3265,8 +3473,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "subaràis",
+        "notes": {
+          "it": {
+            "text": "subaràis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3315,8 +3527,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùbaran\n eme subaran - è una vera cannonata - it's fantastic!",
+        "notes": {
+          "it": {
+            "text": "sùbaran\n eme subaran - è una vera cannonata - it's fantastic!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3365,8 +3581,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fiùs an subaràshi bakon gi daman koton - farà un lavoro strepitoso con la tua storia - he's going to do an awesome job with your story\n sùn tonsùni duz, su subaràshi! - qualsiasi cosa sia, è strepitoso! - whatever it is, it's awesome!",
+        "notes": {
+          "it": {
+            "text": "fiùs an subaràshi bakon gi daman koton - farà un lavoro strepitoso con la tua storia - he's going to do an awesome job with your story\n sùn tonsùni duz, su subaràshi! - qualsiasi cosa sia, è strepitoso! - whatever it is, it's awesome!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3415,8 +3635,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mo ushèri sàl subaràshe rapine - ora invece sei strepitosamente affascinante - now you're just downright handsome",
+        "notes": {
+          "it": {
+            "text": "mo ushèri sàl subaràshe rapine - ora invece sei strepitosamente affascinante - now you're just downright handsome",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -3465,8 +3689,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetais subarìa - avere fantasia - to have imagination",
+        "notes": {
+          "it": {
+            "text": "shetais subarìa - avere fantasia - to have imagination",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3515,8 +3743,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "su keze gevatan vestia, sugùra - è pronto a dare informazioni, Eminenza - he is ready to impart information, Eminence",
+        "notes": {
+          "it": {
+            "text": "su keze gevatan vestia, sugùra - è pronto a dare informazioni, Eminenza - he is ready to impart information, Eminence",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3565,8 +3797,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dan on gemeves hedan i tuka un an sugùre seberian - Lei si trovava accanto al corpo di un eminente professore - you were found next to the corpse of a prominent professor",
+        "notes": {
+          "it": {
+            "text": "dan on gemeves hedan i tuka un an sugùre seberian - Lei si trovava accanto al corpo di un eminente professore - you were found next to the corpse of a prominent professor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3615,8 +3851,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kare_raude sugùri - ribes nero_rosso - black-red currant\n dore sugùri - uva spina - gooseberry",
+        "notes": {
+          "it": {
+            "text": "kare_raude sugùri - ribes nero_rosso - black-red currant\n dore sugùri - uva spina - gooseberry",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3665,8 +3905,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùguril",
+        "notes": {
+          "it": {
+            "text": "sùguril",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -3715,8 +3959,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chere ten pur-val shetu i suja lupatan - qualcuno in questa città ha la licenza di uccidere - someone in this town has a license to kill",
+        "notes": {
+          "it": {
+            "text": "chere ten pur-val shetu i suja lupatan - qualcuno in questa città ha la licenza di uccidere - someone in this town has a license to kill",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3771,8 +4019,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sujàis",
+        "notes": {
+          "it": {
+            "text": "sujàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3821,8 +4073,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fion sujon vegefus ven monda - il suo licenziamento pose fine al caso - his dismissal ended that case",
+        "notes": {
+          "it": {
+            "text": "fion sujon vegefus ven monda - il suo licenziamento pose fine al caso - his dismissal ended that case",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3871,8 +4127,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ehen dokuan dan en suà gevàl prinne cher sujàba - no finché non mi dà Lei qualche informazione, prima - not until you give me some information first",
+        "notes": {
+          "it": {
+            "text": "ehen dokuan dan en suà gevàl prinne cher sujàba - no finché non mi dà Lei qualche informazione, prima - not until you give me some information first",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3921,8 +4181,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sujabàis",
+        "notes": {
+          "it": {
+            "text": "sujabàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3977,8 +4241,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i sujabe jazanka un e tukàna - il diritto d'informazione dei passeggeri - the passengers' right to information",
+        "notes": {
+          "it": {
+            "text": "i sujabe jazanka un e tukàna - il diritto d'informazione dei passeggeri - the passengers' right to information",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4028,8 +4296,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bakun say supun i bindur alventa - sto lavorando alla fonte del virus informatico - I'm working on the origin of the computer virus",
+        "notes": {
+          "it": {
+            "text": "bakun say supun i bindur alventa - sto lavorando alla fonte del virus informatico - I'm working on the origin of the computer virus",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -4079,8 +4351,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùjabiòn\n obichil maltay kuan on shimeray un sujabion - di solito dico che mi occupo di informatica - I usually say I'm in information technology",
+        "notes": {
+          "it": {
+            "text": "sùjabiòn\n obichil maltay kuan on shimeray un sujabion - di solito dico che mi occupo di informatica - I usually say I'm in information technology",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4129,8 +4405,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "man olan dekèun fatan vimais juvi u i sujàn - se solo riuscissimo a far cambiare idea al vescovo - if only we could persuade the Bishop to change his mind",
+        "notes": {
+          "it": {
+            "text": "man olan dekèun fatan vimais juvi u i sujàn - se solo riuscissimo a far cambiare idea al vescovo - if only we could persuade the Bishop to change his mind",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4179,8 +4459,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "taskus tuena, be kuan i sujàni lon tudùn - aiutò molti, senza che il Vescovato lo sapessehe helped a lot of people, without the Bishopic knowing",
+        "notes": {
+          "it": {
+            "text": "taskus tuena, be kuan i sujàni lon tudùn - aiutò molti, senza che il Vescovato lo sapessehe helped a lot of people, without the Bishopic knowing",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4229,8 +4513,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vidu an suìnfon glaz - sembra l'occhio di un ciclone - it's like the eye of a hurricane",
+        "notes": {
+          "it": {
+            "text": "vidu an suìnfon glaz - sembra l'occhio di un ciclone - it's like the eye of a hurricane",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4279,8 +4567,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suissàis",
+        "notes": {
+          "it": {
+            "text": "suissàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4329,8 +4621,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suissetàis",
+        "notes": {
+          "it": {
+            "text": "suissetàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4379,8 +4675,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mo, man en fayonu, akamè i suissètan - ora, se non funziona, usate il fischietto - now, if that doesn't work, blow your whistle",
+        "notes": {
+          "it": {
+            "text": "mo, man en fayonu, akamè i suissètan - ora, se non funziona, usate il fischietto - now, if that doesn't work, blow your whistle",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4429,8 +4729,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "man menemì, akamì i vile suìsson - se dovessi perderti, usa il fischio di famiglia - if you get lost, use the family whistle",
+        "notes": {
+          "it": {
+            "text": "man menemì, akamì i vile suìsson - se dovessi perderti, usa il fischio di famiglia - if you get lost, use the family whistle",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4479,8 +4783,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suitàis",
+        "notes": {
+          "it": {
+            "text": "suitàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4535,8 +4843,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i traver Thingor shetu chin seje fain (val daina suiton) - il Parlamento uscente ha sette gruppi politici (in ordine di grandezza) - in the outgoing Parliament there are seven political groups (in order of size)",
+        "notes": {
+          "it": {
+            "text": "i traver Thingor shetu chin seje fain (val daina suiton) - il Parlamento uscente ha sette gruppi politici (in ordine di grandezza) - in the outgoing Parliament there are seven political groups (in order of size)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4585,8 +4897,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "yujè i suìter vadomon pan San Francisco - inviare il seguente messaggio a San Francisco - I want the following message transmitted to San Francisco",
+        "notes": {
+          "it": {
+            "text": "yujè i suìter vadomon pan San Francisco - inviare il seguente messaggio a San Francisco - I want the following message transmitted to San Francisco",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4635,8 +4951,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suitevàis",
+        "notes": {
+          "it": {
+            "text": "suitevàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4685,8 +5005,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "a man manimùn suìteven u kanur? - e se morisse in seguito all'operazione? - and what if he dies as a result of the operation?",
+        "notes": {
+          "it": {
+            "text": "a man manimùn suìteven u kanur? - e se morisse in seguito all'operazione? - and what if he dies as a result of the operation?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -4735,8 +5059,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an takani sami un monda zarvemu be suìton - un elevato numero di casi viene chiuso senza seguito - many cases are closed without follow-up",
+        "notes": {
+          "it": {
+            "text": "an takani sami un monda zarvemu be suìton - un elevato numero di casi viene chiuso senza seguito - many cases are closed without follow-up",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4785,8 +5113,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i suìtur as an tovene sami - l'ordinale è un numero intero - order number is an integer value",
+        "notes": {
+          "it": {
+            "text": "i suìtur as an tovene sami - l'ordinale è un numero intero - order number is an integer value",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4884,8 +5216,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "olan fi tudu saman suka, jame a tra - solo lui conosce la mia vagina, dentro e fuori - he's the only one that knows my vagina inside and out",
+        "notes": {
+          "it": {
+            "text": "olan fi tudu saman suka, jame a tra - solo lui conosce la mia vagina, dentro e fuori - he's the only one that knows my vagina inside and out",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "bad"
@@ -4934,8 +5270,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "semma seton sun pey vurin al suke verinol - alcune donne possono essere affette da sanguinamento vaginale - vaginal bleeding may occur in some females",
+        "notes": {
+          "it": {
+            "text": "semma seton sun pey vurin al suke verinol - alcune donne possono essere affette da sanguinamento vaginale - vaginal bleeding may occur in some females",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "bad"
@@ -4984,8 +5324,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suko siko - fico secco - dried fig",
+        "notes": {
+          "it": {
+            "text": "suko siko - fico secco - dried fig",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5034,8 +5378,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suko stafìli bingan - biscotti all'uva passa - oatmeal raisin",
+        "notes": {
+          "it": {
+            "text": "suko stafìli bingan - biscotti all'uva passa - oatmeal raisin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5084,8 +5432,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sukùnna",
+        "notes": {
+          "it": {
+            "text": "sukùnna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5134,8 +5486,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sevin akrìvon tain i vinti kipse sul - era proprio dopo la seconda guerra mondiale - the time was right after the second world war",
+        "notes": {
+          "it": {
+            "text": "sevin akrìvon tain i vinti kipse sul - era proprio dopo la seconda guerra mondiale - the time was right after the second world war",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5220,8 +5576,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i sula as kuan anne jendeven sen deleva - il bekllo è che a me piacevano davvero - the thing is, I actually liked them",
+        "notes": {
+          "it": {
+            "text": "i sula as kuan anne jendeven sen deleva - il bekllo è che a me piacevano davvero - the thing is, I actually liked them",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5270,8 +5630,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sulchàis",
+        "notes": {
+          "it": {
+            "text": "sulchàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5320,8 +5684,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sulderifàrkos, da sul (guerra) deri (marino) farkos (mezzo)",
+        "notes": {
+          "it": {
+            "text": "sulderifàrkos, da sul (guerra) deri (marino) farkos (mezzo)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5370,8 +5738,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sule sengon - dichiarazione di guerra - declaration of war",
+        "notes": {
+          "it": {
+            "text": "sule sengon - dichiarazione di guerra - declaration of war",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5420,8 +5792,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an sule benton okon an chonti eksuvàr - un evento bellico o un conflitto armato - an act of war or an armed conflict",
+        "notes": {
+          "it": {
+            "text": "an sule benton okon an chonti eksuvàr - un evento bellico o un conflitto armato - an act of war or an armed conflict",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5470,8 +5846,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùleval",
+        "notes": {
+          "it": {
+            "text": "sùleval",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5531,8 +5911,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùleven",
+        "notes": {
+          "it": {
+            "text": "sùleven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -5581,8 +5965,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùlion",
+        "notes": {
+          "it": {
+            "text": "sùlion",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5642,8 +6030,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ene sulla tanna tamera-val - nessun segno di lotta nella stanza - no sign of struggle in the room",
+        "notes": {
+          "it": {
+            "text": "ene sulla tanna tamera-val - nessun segno di lotta nella stanza - no sign of struggle in the room",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5692,8 +6084,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sullàis",
+        "notes": {
+          "it": {
+            "text": "sullàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5797,8 +6193,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sullanfàin, da sullan (guerriero) fain (gruppo)\n stin as i sullanfain? - dov'è il drappello? - where's the posse?",
+        "notes": {
+          "it": {
+            "text": "sullanfàin, da sullan (guerriero) fain (gruppo)\n stin as i sullanfain? - dov'è il drappello? - where's the posse?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5847,8 +6247,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sheteva i melvaute don suller un i gar, mo en sa shetay mel - avevo il migliore lottatore di strada della città, ora non ce l'ho più - I used to have the best street fighter in the city, now I don't",
+        "notes": {
+          "it": {
+            "text": "sheteva i melvaute don suller un i gar, mo en sa shetay mel - avevo il migliore lottatore di strada della città, ora non ce l'ho più - I used to have the best street fighter in the city, now I don't",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5897,8 +6301,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùllivan\n di boxe, ecc",
+        "notes": {
+          "it": {
+            "text": "sùllivan\n di boxe, ecc",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5947,8 +6355,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sun du sulon shetais ven pain un kali - deve essere bello avere quella sicurezza - must be nice to have that kind of security",
+        "notes": {
+          "it": {
+            "text": "sun du sulon shetais ven pain un kali - deve essere bello avere quella sicurezza - must be nice to have that kind of security",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6068,8 +6480,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sulonàis",
+        "notes": {
+          "it": {
+            "text": "sulonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6118,8 +6534,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "a udan sulòni mon kiùs fenel-val - e la fase di abbellimento comincerà in primavera - and our beautification phase will be underway in the spring",
+        "notes": {
+          "it": {
+            "text": "a udan sulòni mon kiùs fenel-val - e la fase di abbellimento comincerà in primavera - and our beautification phase will be underway in the spring",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6168,8 +6588,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùlonpul",
+        "notes": {
+          "it": {
+            "text": "sùlonpul",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6218,8 +6642,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùletas\n suletes - più bella - more beautiful\n suletis - più bello - more beautiful",
+        "notes": {
+          "it": {
+            "text": "sùletas\n suletes - più bella - more beautiful\n suletis - più bello - more beautiful",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6268,8 +6696,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suletèus",
+        "notes": {
+          "it": {
+            "text": "suletèus",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6318,8 +6750,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sulunkrùz, da sul (guerra) un (di) kruz (croce)",
+        "notes": {
+          "it": {
+            "text": "sulunkrùz, da sul (guerra) un (di) kruz (croce)",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6374,8 +6810,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sulunkrùza",
+        "notes": {
+          "it": {
+            "text": "sulunkrùza",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6424,8 +6864,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rufun shèan ves gi an saigon suma - vorrei lasciarvi con un ultimo pensiero - let me leave you with one last thought",
+        "notes": {
+          "it": {
+            "text": "rufun shèan ves gi an saigon suma - vorrei lasciarvi con un ultimo pensiero - let me leave you with one last thought",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6474,8 +6918,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sumàis\n sumàl kuan i ninda sùn juba? - pensi che il pane sia sufficiente? - do you think there’s enough bread?",
+        "notes": {
+          "it": {
+            "text": "sumàis\n sumàl kuan i ninda sùn juba? - pensi che il pane sia sufficiente? - do you think there’s enough bread?",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6606,8 +7054,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sumakàma",
+        "notes": {
+          "it": {
+            "text": "sumakàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6656,8 +7108,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sumàrion",
+        "notes": {
+          "it": {
+            "text": "sumàrion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6706,8 +7162,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùmena",
+        "notes": {
+          "it": {
+            "text": "sùmena",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6756,8 +7216,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sumenàis",
+        "notes": {
+          "it": {
+            "text": "sumenàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6812,8 +7276,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùmenul",
+        "notes": {
+          "it": {
+            "text": "sùmenul",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6862,8 +7330,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "olan an jende sumerian deku dochenatan tena solo un vero pensatore riesce ad apprezzare questi versi - only a true thinker can appreciate such verse",
+        "notes": {
+          "it": {
+            "text": "olan an jende sumerian deku dochenatan tena solo un vero pensatore riesce ad apprezzare questi versi - only a true thinker can appreciate such verse",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6967,8 +7439,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùmerian",
+        "notes": {
+          "it": {
+            "text": "sùmerian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7017,8 +7493,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùmerian",
+        "notes": {
+          "it": {
+            "text": "sùmerian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7067,8 +7547,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sumilàis",
+        "notes": {
+          "it": {
+            "text": "sumilàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7117,8 +7601,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kibay dan en sàl mane sumilemàr - spero tu non sia troppo stupito - I just hope you're not too surprised",
+        "notes": {
+          "it": {
+            "text": "kibay dan en sàl mane sumilemàr - spero tu non sia troppo stupito - I just hope you're not too surprised",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7167,8 +7655,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùmilon",
+        "notes": {
+          "it": {
+            "text": "sùmilon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7223,8 +7715,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nefer, pochekì, din sumò - va bene, aspetta, pensiamoci - all right, wait, let's think this out",
+        "notes": {
+          "it": {
+            "text": "nefer, pochekì, din sumò - va bene, aspetta, pensiamoci - all right, wait, let's think this out",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7273,8 +7769,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tabùnnil shedun su dane sumon - probabilmente ti sta leggendo i pensieri - she's probably reading your mind right now",
+        "notes": {
+          "it": {
+            "text": "tabùnnil shedun su dane sumon - probabilmente ti sta leggendo i pensieri - she's probably reading your mind right now",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7323,8 +7823,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sunchàis\n saman paris hu jendeven tessavàr at hu fa sunchàr - mio padre si è veramente arrabbiato e l'ha sgridato - my dad go really angry and told him off",
+        "notes": {
+          "it": {
+            "text": "sunchàis\n saman paris hu jendeven tessavàr at hu fa sunchàr - mio padre si è veramente arrabbiato e l'ha sgridato - my dad go really angry and told him off",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7373,8 +7877,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fin hay gevàr an sulon sunchi - gli ho dato una bella sgridata - I gave him a good scolding",
+        "notes": {
+          "it": {
+            "text": "fin hay gevàr an sulon sunchi - gli ho dato una bella sgridata - I gave him a good scolding",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7429,8 +7937,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetu an sunde velemion un pion - ha una grande opinione di sé - he has a high opinion of himself",
+        "notes": {
+          "it": {
+            "text": "shetu an sunde velemion un pion - ha una grande opinione di sé - he has a high opinion of himself",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7485,8 +7997,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùndachon",
+        "notes": {
+          "it": {
+            "text": "sùndachon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7535,8 +8051,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sundàis\n hay karevàr sundatan saman per - ho deciso di ingrandire la casa - I've decided to extend my house",
+        "notes": {
+          "it": {
+            "text": "sundàis\n hay karevàr sundatan saman per - ho deciso di ingrandire la casa - I've decided to extend my house",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7585,8 +8105,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùndapur, da sunda (grande) pur (città)",
+        "notes": {
+          "it": {
+            "text": "sùndapur, da sunda (grande) pur (città)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7636,8 +8160,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sundapùre she mita - leggende metropolitane - urban miths",
+        "notes": {
+          "it": {
+            "text": "sundapùre she mita - leggende metropolitane - urban miths",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -7687,8 +8215,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hay tomàr i (sunda)puri - ho preso la metropolitana - I took the underground",
+        "notes": {
+          "it": {
+            "text": "hay tomàr i (sunda)puri - ho preso la metropolitana - I took the underground",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7737,8 +8269,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sundatùma, da sunda (grande) tùma (onda)",
+        "notes": {
+          "it": {
+            "text": "sundatùma, da sunda (grande) tùma (onda)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7868,8 +8404,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hàl tomàr an sundedòsha a shetàl e gita nurasàr - ti sei preso un acquazzone e hai i vestiti bagnati - you've come from a shower, your clothes are wet",
+        "notes": {
+          "it": {
+            "text": "hàl tomàr an sundedòsha a shetàl e gita nurasàr - ti sei preso un acquazzone e hai i vestiti bagnati - you've come from a shower, your clothes are wet",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7918,8 +8458,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùndene",
+        "notes": {
+          "it": {
+            "text": "sùndene",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7968,8 +8512,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sundèneven",
+        "notes": {
+          "it": {
+            "text": "sundèneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -8018,8 +8566,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sundetèus",
+        "notes": {
+          "it": {
+            "text": "sundetèus",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8068,8 +8620,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kine keman an sungur - veloce come una lepre - quick like a bunny",
+        "notes": {
+          "it": {
+            "text": "kine keman an sungur - veloce come una lepre - quick like a bunny",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8118,8 +8674,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an chera sunna val - in un certo senso - in a way, in a certain sense",
+        "notes": {
+          "it": {
+            "text": "an chera sunna val - in un certo senso - in a way, in a certain sense",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8168,8 +8728,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùnnaval",
+        "notes": {
+          "it": {
+            "text": "sùnnaval",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8218,8 +8782,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùnnavian\n as an sunnavian gamar - è un ragazzo sensibile - he's a sensitive boy",
+        "notes": {
+          "it": {
+            "text": "sùnnavian\n as an sunnavian gamar - è un ragazzo sensibile - he's a sensitive boy",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8268,8 +8836,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùnnaviòn",
+        "notes": {
+          "it": {
+            "text": "sùnnaviòn",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8318,8 +8890,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùnneva",
+        "notes": {
+          "it": {
+            "text": "sùnneva",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8368,8 +8944,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sunnevàis",
+        "notes": {
+          "it": {
+            "text": "sunnevàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8418,8 +8998,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùnneval",
+        "notes": {
+          "it": {
+            "text": "sùnneval",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8484,8 +9068,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duà say tuan sunpàka - ti sono molto grato - I am very grateful to you",
+        "notes": {
+          "it": {
+            "text": "duà say tuan sunpàka - ti sono molto grato - I am very grateful to you",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8540,8 +9128,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sunpakàis",
+        "notes": {
+          "it": {
+            "text": "sunpakàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8596,8 +9188,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùnpakon",
+        "notes": {
+          "it": {
+            "text": "sùnpakon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8647,8 +9243,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùnpu",
+        "notes": {
+          "it": {
+            "text": "sùnpu",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8709,8 +9309,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ellen sunpuàn verèndi - contro possibili danni - against any possible damage",
+        "notes": {
+          "it": {
+            "text": "ellen sunpuàn verèndi - contro possibili danni - against any possible damage",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8759,8 +9363,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sunpuàne",
+        "notes": {
+          "it": {
+            "text": "sunpuàne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -8809,8 +9417,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sunpuàni",
+        "notes": {
+          "it": {
+            "text": "sunpuàni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8859,8 +9471,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sunpùnna",
+        "notes": {
+          "it": {
+            "text": "sunpùnna",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8915,8 +9531,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùntamil",
+        "notes": {
+          "it": {
+            "text": "sùntamil",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "alt"
@@ -8965,8 +9585,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "on fachu kanari i suntuan un kali kadirà - si rende necessaria l'adozione di misure di sicurezza - security measures will have to be adoptedsùntuan\n steroven suntuan - adozione a distanza - child sponsorship",
+        "notes": {
+          "it": {
+            "text": "on fachu kanari i suntuan un kali kadirà - si rende necessaria l'adozione di misure di sicurezza - security measures will have to be adoptedsùntuan\n steroven suntuan - adozione a distanza - child sponsorship",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9015,8 +9639,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suntuanàis",
+        "notes": {
+          "it": {
+            "text": "suntuanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9065,8 +9693,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suntuàne",
+        "notes": {
+          "it": {
+            "text": "suntuàne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9115,8 +9747,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùnveral",
+        "notes": {
+          "it": {
+            "text": "sùnveral",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9165,8 +9801,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sunveràis",
+        "notes": {
+          "it": {
+            "text": "sunveràis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9270,8 +9910,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "supàis",
+        "notes": {
+          "it": {
+            "text": "supàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9424,8 +10068,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "superon",
+        "notes": {
+          "it": {
+            "text": "superon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9572,8 +10220,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suplàis",
+        "notes": {
+          "it": {
+            "text": "suplàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9671,8 +10323,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "EMS entauanimannika suppa - DNA acido desossiribonucleico - DNA DeoxyriboNucleic Acid",
+        "notes": {
+          "it": {
+            "text": "EMS entauanimannika suppa - DNA acido desossiribonucleico - DNA DeoxyriboNucleic Acid",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9721,8 +10377,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suppàis",
+        "notes": {
+          "it": {
+            "text": "suppàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9820,8 +10480,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ancha konchini suppe - acido cloridrico - hydrochloric acid",
+        "notes": {
+          "it": {
+            "text": "ancha konchini suppe - acido cloridrico - hydrochloric acid",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9925,8 +10589,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anbi supun mikon - vendita su campione - sale on sample\n rena supun nedan - margine sul prezzo - mark-up",
+        "notes": {
+          "it": {
+            "text": "anbi supun mikon - vendita su campione - sale on sample\n rena supun nedan - margine sul prezzo - mark-up",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10021,8 +10689,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "supunàis",
+        "notes": {
+          "it": {
+            "text": "supunàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10132,8 +10804,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "supunkeràis, da supun (sopra) ker (sotto)",
+        "notes": {
+          "it": {
+            "text": "supunkeràis, da supun (sopra) ker (sotto)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10188,8 +10864,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "da supun (sopra) ker (sotto)",
+        "notes": {
+          "it": {
+            "text": "da supun (sopra) ker (sotto)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10238,8 +10918,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "supùnna",
+        "notes": {
+          "it": {
+            "text": "supùnna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10294,8 +10978,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "supunnàis, da supunna (sollevazione)",
+        "notes": {
+          "it": {
+            "text": "supunnàis, da supunna (sollevazione)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10344,8 +11032,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "supùnni",
+        "notes": {
+          "it": {
+            "text": "supùnni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10400,8 +11092,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "da supun (sopra) pamais (volare)",
+        "notes": {
+          "it": {
+            "text": "da supun (sopra) pamais (volare)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10456,8 +11152,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "supunpamàis, da supun (sopra) pamais (volare)",
+        "notes": {
+          "it": {
+            "text": "supunpamàis, da supun (sopra) pamais (volare)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10506,8 +11206,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "supunskùdeban, da supun (sopra) skùdeban (ciglia)",
+        "notes": {
+          "it": {
+            "text": "supunskùdeban, da supun (sopra) skùdeban (ciglia)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10556,8 +11260,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sheday supuntovi nirvesà - leggo soprattutto romanzi - I mainly read novels",
+        "notes": {
+          "it": {
+            "text": "sheday supuntovi nirvesà - leggo soprattutto romanzi - I mainly read novels",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"

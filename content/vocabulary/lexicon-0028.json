@@ -26,8 +26,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an chunte aksi, shetay an manka - è un brutto momento, ho una scadenza - you caught me at a rough moment, all right? I have a deadline",
+        "notes": {
+          "it": {
+            "text": "as an chunte aksi, shetay an manka - è un brutto momento, ho una scadenza - you caught me at a rough moment, all right? I have a deadline",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -76,8 +80,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mankàis",
+        "notes": {
+          "it": {
+            "text": "mankàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -126,8 +134,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "manke shenni - data di scadenza - expiry date",
+        "notes": {
+          "it": {
+            "text": "manke shenni - data di scadenza - expiry date",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -176,8 +188,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "jendeven shetàl an manker taza - hai davvero una mira scadente - you're a pretty poor shot",
+        "notes": {
+          "it": {
+            "text": "jendeven shetàl an manker taza - hai davvero una mira scadente - you're a pretty poor shot",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -226,8 +242,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an tomo kanari adivion u mankur - un'aggiunta quanto mai necessaria allo scadenziario - a much-needed addition to the step-by-step plan",
+        "notes": {
+          "it": {
+            "text": "an tomo kanari adivion u mankur - un'aggiunta quanto mai necessaria allo scadenziario - a much-needed addition to the step-by-step plan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -276,8 +296,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "she anke manna - centri vitali - vital organs\n kanger manna - centro di accoglienza - reception centre\n nurase manna - centro balneare - seaside resort\n vautemon manna - centro benessere - wellness centre\n fan manna - centro commerciale - shopping centre\n plaze manna - centro di costo - cost centre\n gevi bakona manna - centro elaborazione dati - data-processing unit\n sangre manna - centro industriale - business centre\n shinki manna - centro nervoso - nerve centre\n nozokòmion manna - centro ospedaliero - hospital complex\n lindon manna - centro ricerche - research centre\n jami manna - centro sociale - community centre\n viter manna - centro sportivo - sports centre\n kintore manna - centro storico - old town",
+        "notes": {
+          "it": {
+            "text": "she anke manna - centri vitali - vital organs\n kanger manna - centro di accoglienza - reception centre\n nurase manna - centro balneare - seaside resort\n vautemon manna - centro benessere - wellness centre\n fan manna - centro commerciale - shopping centre\n plaze manna - centro di costo - cost centre\n gevi bakona manna - centro elaborazione dati - data-processing unit\n sangre manna - centro industriale - business centre\n shinki manna - centro nervoso - nerve centre\n nozokòmion manna - centro ospedaliero - hospital complex\n lindon manna - centro ricerche - research centre\n jami manna - centro sociale - community centre\n viter manna - centro sportivo - sports centre\n kintore manna - centro storico - old town",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -326,8 +350,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tehen, mannàne, as chervekon un eskin - questo, semmai, è maltrattamento di anziano - now, if anything, that's elder abuse",
+        "notes": {
+          "it": {
+            "text": "tehen, mannàne, as chervekon un eskin - questo, semmai, è maltrattamento di anziano - now, if anything, that's elder abuse",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -376,8 +404,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "manne bannon - centromediano - centre half\n stin as i manne vashanallomas? - dov'è la stazione centrale? - where's the main station?",
+        "notes": {
+          "it": {
+            "text": "manne bannon - centromediano - centre half\n stin as i manne vashanallomas? - dov'è la stazione centrale? - where's the main station?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -426,8 +458,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mannemàur",
+        "notes": {
+          "it": {
+            "text": "mannemàur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -476,8 +512,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ten foni manni femu al fon manniplaus a fon kinnos - questo nucleo di carbonio è fatto da sei protoni e sei neutroni - this carbon nucleus is made up of 6 protons and 6 neutrons",
+        "notes": {
+          "it": {
+            "text": "ten foni manni femu al fon manniplaus a fon kinnos - questo nucleo di carbonio è fatto da sei protoni e sei neutroni - this carbon nucleus is made up of 6 protons and 6 neutrons",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -526,8 +566,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mànnian",
+        "notes": {
+          "it": {
+            "text": "mànnian",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -582,8 +626,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "manniankìnnos",
+        "notes": {
+          "it": {
+            "text": "manniankìnnos",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -632,8 +680,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mànnika",
+        "notes": {
+          "it": {
+            "text": "mànnika",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -682,8 +734,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tomì i mannial pon i galifon - prendi il centrino per il vassoio - get the doily for the tray",
+        "notes": {
+          "it": {
+            "text": "tomì i mannial pon i galifon - prendi il centrino per il vassoio - get the doily for the tray",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -732,8 +788,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "manniplàus",
+        "notes": {
+          "it": {
+            "text": "manniplàus",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -782,8 +842,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mannon bussuran - fisico nucleare - nuclear physicist",
+        "notes": {
+          "it": {
+            "text": "mannon bussuran - fisico nucleare - nuclear physicist",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -832,8 +896,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "diore mannor - centrale telefonica - (telephone) exchange\n jante mannor - centrale del latte - central dairy\n koban mannor - centrale di polizia - police headquarters\n mannon mannor - centrale nucleare - nuclear plant_(power station)",
+        "notes": {
+          "it": {
+            "text": "diore mannor - centrale telefonica - (telephone) exchange\n jante mannor - centrale del latte - central dairy\n koban mannor - centrale di polizia - police headquarters\n mannon mannor - centrale nucleare - nuclear plant_(power station)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -882,8 +950,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ventaune sho pan i mannur! - veniamo al nocciolo! - let's get to the point!",
+        "notes": {
+          "it": {
+            "text": "ventaune sho pan i mannur! - veniamo al nocciolo! - let's get to the point!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -932,8 +1004,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tabais doin manpùka - mangiare a sazietà - to eat one's fill",
+        "notes": {
+          "it": {
+            "text": "tabais doin manpùka - mangiare a sazietà - to eat one's fill",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -982,8 +1058,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "manpukàis",
+        "notes": {
+          "it": {
+            "text": "manpukàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1032,8 +1112,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en meventay mel i manpùke getion - non ricordo più la sensazione di sazietà - I don't remember what it feels like to be full",
+        "notes": {
+          "it": {
+            "text": "en meventay mel i manpùke getion - non ricordo più la sensazione di sazietà - I don't remember what it feels like to be full",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1082,8 +1166,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ehen, shomà, say manpùki - no grazie, sono sazio - no thanks, I've had enough",
+        "notes": {
+          "it": {
+            "text": "ehen, shomà, say manpùki - no grazie, sono sazio - no thanks, I've had enough",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1132,8 +1220,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "màntian",
+        "notes": {
+          "it": {
+            "text": "màntian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1182,8 +1274,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duz maltàl en as tuan mantiàne - quello che dici non è molto logico - what you're saying isn't very logical",
+        "notes": {
+          "it": {
+            "text": "duz maltàl en as tuan mantiàne - quello che dici non è molto logico - what you're saying isn't very logical",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1232,8 +1328,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mantiàneven",
+        "notes": {
+          "it": {
+            "text": "mantiàneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -1282,8 +1382,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "manvàute",
+        "notes": {
+          "it": {
+            "text": "manvàute",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -1332,8 +1436,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "manzàis",
+        "notes": {
+          "it": {
+            "text": "manzàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1382,8 +1490,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "say manzàr un i eremon - sono soddisfatto del risultato - I'm pleased with the result",
+        "notes": {
+          "it": {
+            "text": "say manzàr un i eremon - sono soddisfatto del risultato - I'm pleased with the result",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1432,8 +1544,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "daman meyan, ron,  siùs planneven manzemàr - il vostro onore, signore,  sarà pienamente soddisfatto - your honor, sir, shall be fully satisfied",
+        "notes": {
+          "it": {
+            "text": "daman meyan, ron,  siùs planneven manzemàr - il vostro onore, signore,  sarà pienamente soddisfatto - your honor, sir, shall be fully satisfied",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1482,8 +1598,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i peshi val Buràn pon i buràni sar novu chane manzer - la situazione in Europa per il cittadino europeo appare poco soddisfgacente - the situation for European citizens in Europe is unsatisfactory",
+        "notes": {
+          "it": {
+            "text": "i peshi val Buràn pon i buràni sar novu chane manzer - la situazione in Europa per il cittadino europeo appare poco soddisfgacente - the situation for European citizens in Europe is unsatisfactory",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1532,8 +1652,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mànzon",
+        "notes": {
+          "it": {
+            "text": "mànzon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1582,8 +1706,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mapàis",
+        "notes": {
+          "it": {
+            "text": "mapàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1638,8 +1766,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "avì dahan ferèan an mappa - lascia che ti porti un tovagliolo - Let me get you a towel",
+        "notes": {
+          "it": {
+            "text": "avì dahan ferèan an mappa - lascia che ti porti un tovagliolo - Let me get you a towel",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1688,8 +1820,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pon duz tuku ten marafon? - a cosa serve questo aggeggio? - what's this thing for?",
+        "notes": {
+          "it": {
+            "text": "pon duz tuku ten marafon? - a cosa serve questo aggeggio? - what's this thing for?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1738,8 +1874,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome maschile",
+        "notes": {
+          "it": {
+            "text": "nome maschile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -1788,8 +1928,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "maranàis\n maranus tundikàr val i karon - è rimasto sospeso nel vuoto - he was left hanging in mid-air",
+        "notes": {
+          "it": {
+            "text": "maranàis\n maranus tundikàr val i karon - è rimasto sospeso nel vuoto - he was left hanging in mid-air",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1884,8 +2028,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "maranàis\n maranaune val pochèka un vessan duone tayon - restiamo in attesa di Vostre ulteriori notizie - we look forward to hearing (further) from you",
+        "notes": {
+          "it": {
+            "text": "maranàis\n maranaune val pochèka un vessan duone tayon - restiamo in attesa di Vostre ulteriori notizie - we look forward to hearing (further) from you",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1950,8 +2098,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "marandàis\n karon marandatan - vuoto a rendere - returnable (bottle)",
+        "notes": {
+          "it": {
+            "text": "marandàis\n karon marandatan - vuoto a rendere - returnable (bottle)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2000,8 +2152,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "màrandi",
+        "notes": {
+          "it": {
+            "text": "màrandi",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2050,8 +2206,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "siuà gevì e marane suan dollar - dammi i tre dollari di resto - just give me $3 back",
+        "notes": {
+          "it": {
+            "text": "siuà gevì e marane suan dollar - dammi i tre dollari di resto - just give me $3 back",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2100,8 +2260,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dan ferì i vain, u maràni sumay san - tu porta il vino, al resto penso io - you bring the wine, and I’ll see to the rest",
+        "notes": {
+          "it": {
+            "text": "dan ferì i vain, u maràni sumay san - tu porta il vino, al resto penso io - you bring the wine, and I’ll see to the rest",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2150,8 +2314,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "marànna",
+        "notes": {
+          "it": {
+            "text": "marànna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2200,8 +2368,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "marannàis\n restare\n jubu a marannu - basta e avanza - that’s more than enough",
+        "notes": {
+          "it": {
+            "text": "marannàis\n restare\n jubu a marannu - basta e avanza - that’s more than enough",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2250,8 +2422,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "maràska",
+        "notes": {
+          "it": {
+            "text": "maràska",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2300,8 +2476,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mare she banti - parti per milione - parts per million",
+        "notes": {
+          "it": {
+            "text": "mare she banti - parti per milione - parts per million",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2350,8 +2530,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i marèna i ton tashiku i guìza - l’eccezione che conferma la regola - the exception which proves the rule",
+        "notes": {
+          "it": {
+            "text": "i marèna i ton tashiku i guìza - l’eccezione che conferma la regola - the exception which proves the rule",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2400,8 +2584,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "marenàis",
+        "notes": {
+          "it": {
+            "text": "marenàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2450,8 +2638,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tenshenna shetaune an marène valtemàr - oggi abbiamo un ospite d'eccezione - today we have a special guest with us",
+        "notes": {
+          "it": {
+            "text": "tenshenna shetaune an marène valtemàr - oggi abbiamo un ospite d'eccezione - today we have a special guest with us",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2501,8 +2693,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "du hazan sàr an marène daran - dev'essere stato un tipo straordinario - he must have been pretty amazing",
+        "notes": {
+          "it": {
+            "text": "du hazan sàr an marène daran - dev'essere stato un tipo straordinario - he must have been pretty amazing",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -2552,8 +2748,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "màrenil",
+        "notes": {
+          "it": {
+            "text": "màrenil",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -2602,8 +2802,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "val marèni peristazi - in circostanze eccezionali - in exceptional circumstances",
+        "notes": {
+          "it": {
+            "text": "val marèni peristazi - in circostanze eccezionali - in exceptional circumstances",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2652,8 +2856,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "marènna",
+        "notes": {
+          "it": {
+            "text": "marènna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "pre"
@@ -2702,8 +2910,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "marennàis",
+        "notes": {
+          "it": {
+            "text": "marennàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2752,8 +2964,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "marènnos",
+        "notes": {
+          "it": {
+            "text": "marènnos",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2802,8 +3018,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mares taipa - madre natura - Mother Nature\n vile mares - madre di famiglia - mother",
+        "notes": {
+          "it": {
+            "text": "mares taipa - madre natura - Mother Nature\n vile mares - madre di famiglia - mother",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2868,8 +3088,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "màresan\n vun saune kensatan i mares per - stiamo andando a controllare la casa della madre - we're on our way to check out his mother's home",
+        "notes": {
+          "it": {
+            "text": "màresan\n vun saune kensatan i mares per - stiamo andando a controllare la casa della madre - we're on our way to check out his mother's home",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2918,8 +3142,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "màresion\n maresion bumi - reparto maternità - maternity ward",
+        "notes": {
+          "it": {
+            "text": "màresion\n maresion bumi - reparto maternità - maternity ward",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2974,8 +3202,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sutu fòan an mari, jentan - vale almeno un milione, detective - it's worth a million at least, detective",
+        "notes": {
+          "it": {
+            "text": "sutu fòan an mari, jentan - vale almeno un milione, detective - it's worth a million at least, detective",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3036,8 +3268,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tan, shetay an mari divion men sitakun day val suankon perchan - sì, mi devo preparare per un mega appuntamento in trenta minuti - yeah, I have a mega appointment I have to prep for in thirty minutes",
+        "notes": {
+          "it": {
+            "text": "tan, shetay an mari divion men sitakun day val suankon perchan - sì, mi devo preparare per un mega appuntamento in trenta minuti - yeah, I have a mega appointment I have to prep for in thirty minutes",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3086,8 +3322,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "diamarun dèun gi i maron - dovremmo protestare con il sindaco - we should picket the mayor\n i kori maron - il vecchio sindaco - the old_former mayor",
+        "notes": {
+          "it": {
+            "text": "diamarun dèun gi i maron - dovremmo protestare con il sindaco - we should picket the mayor\n i kori maron - il vecchio sindaco - the old_former mayor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3136,8 +3376,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "màrone\n i marone danka - la figlia del sindaco - the daughter of the mayor",
+        "notes": {
+          "it": {
+            "text": "màrone\n i marone danka - la figlia del sindaco - the daughter of the mayor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3186,8 +3430,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "marovàis",
+        "notes": {
+          "it": {
+            "text": "marovàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3252,8 +3500,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suvarevahan val marùna - eravamo seduti in circolo  - we were sitting in a circle",
+        "notes": {
+          "it": {
+            "text": "suvarevahan val marùna - eravamo seduti in circolo  - we were sitting in a circle",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3302,8 +3554,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "marunàis",
+        "notes": {
+          "it": {
+            "text": "marunàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3352,8 +3608,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "lunchais i marùni - attivare la circolazione - to stimulate the circulation",
+        "notes": {
+          "it": {
+            "text": "lunchais i marùni - attivare la circolazione - to stimulate the circulation",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3402,8 +3662,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "marùnna",
+        "notes": {
+          "it": {
+            "text": "marùnna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3452,8 +3716,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Màrvahan, nome maschile",
+        "notes": {
+          "it": {
+            "text": "Màrvahan, nome maschile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -3502,8 +3770,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome femminile",
+        "notes": {
+          "it": {
+            "text": "nome femminile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -3552,8 +3824,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an maska grifun pùn fion shuna - una maschera potrebbe coprirgli il volto - i could wear a mask that covers his face",
+        "notes": {
+          "it": {
+            "text": "an maska grifun pùn fion shuna - una maschera potrebbe coprirgli il volto - i could wear a mask that covers his face",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3602,8 +3878,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "maskàis",
+        "notes": {
+          "it": {
+            "text": "maskàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3652,8 +3932,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "maskàvasar",
+        "notes": {
+          "it": {
+            "text": "maskàvasar",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3702,8 +3986,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i maskàve pezi - l'ufficio moscovita - the Moscow office",
+        "notes": {
+          "it": {
+            "text": "i maskàve pezi - l'ufficio moscovita - the Moscow office",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3752,8 +4040,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mashevàis\n su dakon uran mashevais nefer ten mon - è quindi imp'ortante descrivere bene questa fase - it is therefore important to clearly describe this stage",
+        "notes": {
+          "it": {
+            "text": "mashevàis\n su dakon uran mashevais nefer ten mon - è quindi imp'ortante descrivere bene questa fase - it is therefore important to clearly describe this stage",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3802,8 +4094,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "màshevion",
+        "notes": {
+          "it": {
+            "text": "màshevion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3852,8 +4148,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i taine masur - il senno di poi - hindsight, second guessing",
+        "notes": {
+          "it": {
+            "text": "i taine masur - il senno di poi - hindsight, second guessing",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3902,8 +4202,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "matàis",
+        "notes": {
+          "it": {
+            "text": "matàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3952,8 +4256,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nebar, maltevon, en su mate - signore, dicevano, non è giusto - sir, they said, that's not fair",
+        "notes": {
+          "it": {
+            "text": "nebar, maltevon, en su mate - signore, dicevano, non è giusto - sir, they said, that's not fair",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4058,8 +4366,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "màtena",
+        "notes": {
+          "it": {
+            "text": "màtena",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4108,8 +4420,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "matenàis",
+        "notes": {
+          "it": {
+            "text": "matenàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4158,8 +4474,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "matenemàr",
+        "notes": {
+          "it": {
+            "text": "matenemàr",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4208,8 +4528,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "màteni",
+        "notes": {
+          "it": {
+            "text": "màteni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4258,8 +4582,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "màtion",
+        "notes": {
+          "it": {
+            "text": "màtion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4308,8 +4636,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an tanna skunemàr al Necher u e mati - un segno concesso da Dio ai giusti - a sign bestowed by God upon the righteous",
+        "notes": {
+          "it": {
+            "text": "an tanna skunemàr al Necher u e mati - un segno concesso da Dio ai giusti - a sign bestowed by God upon the righteous",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4358,8 +4690,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nuva torinun day un ten mato - devo ancora sbarazzarmi di questo tappeto - I still have to get rid of this carpet",
+        "notes": {
+          "it": {
+            "text": "nuva torinun day un ten mato - devo ancora sbarazzarmi di questo tappeto - I still have to get rid of this carpet",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4408,8 +4744,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "matofàis",
+        "notes": {
+          "it": {
+            "text": "matofàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4458,8 +4798,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "matovàis",
+        "notes": {
+          "it": {
+            "text": "matovàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4508,8 +4852,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mattayma",
+        "notes": {
+          "it": {
+            "text": "mattayma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4558,8 +4906,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mattayman",
+        "notes": {
+          "it": {
+            "text": "mattayman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4608,8 +4960,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mattàis",
+        "notes": {
+          "it": {
+            "text": "mattàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4658,8 +5014,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "su an getion un matte vautemon - è una sensazione di estremo benessere - it's a sensation of extreme well-being",
+        "notes": {
+          "it": {
+            "text": "su an getion un matte vautemon - è una sensazione di estremo benessere - it's a sensation of extreme well-being",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4708,8 +5068,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "màtteven",
+        "notes": {
+          "it": {
+            "text": "màtteven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -4758,8 +5122,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vuzì shon vauka val ven spura matton - metti cinque uomini a quell'estremità del villaggio - put about five men that end of the village",
+        "notes": {
+          "it": {
+            "text": "vuzì shon vauka val ven spura matton - metti cinque uomini a quell'estremità del villaggio - put about five men that end of the village",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4808,8 +5176,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ellenì i mattona - controlla l'ortografia - check the spelling",
+        "notes": {
+          "it": {
+            "text": "ellenì i mattona - controlla l'ortografia - check the spelling",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4858,8 +5230,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mattòni flenter - correttore ortografico - spell checker",
+        "notes": {
+          "it": {
+            "text": "mattòni flenter - correttore ortografico - spell checker",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4908,8 +5284,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mattur mika_dara - estrema destra_sinistra, extreme right_left",
+        "notes": {
+          "it": {
+            "text": "mattur mika_dara - estrema destra_sinistra, extreme right_left",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4958,8 +5338,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "màtuan",
+        "notes": {
+          "it": {
+            "text": "màtuan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5008,8 +5392,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hèun dàr tabais po matur kuane pevahan - avremmo dovuto mangiare alla festa quando potevamo - we should have eaten at the party when we could",
+        "notes": {
+          "it": {
+            "text": "hèun dàr tabais po matur kuane pevahan - avremmo dovuto mangiare alla festa quando potevamo - we should have eaten at the party when we could",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5064,8 +5452,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "maturais",
+        "notes": {
+          "it": {
+            "text": "maturais",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5114,8 +5506,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "màture",
+        "notes": {
+          "it": {
+            "text": "màture",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5164,8 +5560,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "màturion",
+        "notes": {
+          "it": {
+            "text": "màturion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5214,8 +5614,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "maturkàma",
+        "notes": {
+          "it": {
+            "text": "maturkàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5265,8 +5669,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fais i karon mauàn pion - fare il vuoto intorno a sé - to alienate o.s. from everybody",
+        "notes": {
+          "it": {
+            "text": "fais i karon mauàn pion - fare il vuoto intorno a sé - to alienate o.s. from everybody",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv",
@@ -5316,8 +5724,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hu harventàr at on hu miràr mauàn - è entrato e si è guardato intorno - he came in and looked around_about him ",
+        "notes": {
+          "it": {
+            "text": "hu harventàr at on hu miràr mauàn - è entrato e si è guardato intorno - he came in and looked around_about him",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -5366,8 +5778,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mauanais",
+        "notes": {
+          "it": {
+            "text": "mauanais",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5416,8 +5832,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "màuja",
+        "notes": {
+          "it": {
+            "text": "màuja",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5466,8 +5886,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "maujàis",
+        "notes": {
+          "it": {
+            "text": "maujàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5516,8 +5940,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "màureven",
+        "notes": {
+          "it": {
+            "text": "màureven",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5572,8 +6000,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en vuàr maur gi i moka - non andrò avanti con il progetto - I'm not going forward with the project",
+        "notes": {
+          "it": {
+            "text": "en vuàr maur gi i moka - non andrò avanti con il progetto - I'm not going forward with the project",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5658,8 +6090,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "màura",
+        "notes": {
+          "it": {
+            "text": "màura",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5708,8 +6144,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mauràin",
+        "notes": {
+          "it": {
+            "text": "mauràin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5758,8 +6198,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mauràis",
+        "notes": {
+          "it": {
+            "text": "mauràis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5808,8 +6252,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "màure",
+        "notes": {
+          "it": {
+            "text": "màure",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5858,8 +6306,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "màuras\n maures - che va avanti (f) - forward\n mauris - che va avanti (m) - forward",
+        "notes": {
+          "it": {
+            "text": "màuras\n maures - che va avanti (f) - forward\n mauris - che va avanti (m) - forward",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5908,8 +6360,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "màuresian",
+        "notes": {
+          "it": {
+            "text": "màuresian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5958,8 +6414,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "maurevàis",
+        "notes": {
+          "it": {
+            "text": "maurevàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6008,8 +6468,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "màurevion",
+        "notes": {
+          "it": {
+            "text": "màurevion",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6064,8 +6528,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "màurisian",
+        "notes": {
+          "it": {
+            "text": "màurisian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6114,8 +6582,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "màuve",
+        "notes": {
+          "it": {
+            "text": "màuve",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6164,8 +6636,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dakon sunpu udi kereshun saune an mavàna - quindi forse stiamo cercando una strega - so, I'm thinking maybe we're looking for a witch",
+        "notes": {
+          "it": {
+            "text": "dakon sunpu udi kereshun saune an mavàna - quindi forse stiamo cercando una strega - so, I'm thinking maybe we're looking for a witch",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6220,8 +6696,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mavanàis",
+        "notes": {
+          "it": {
+            "text": "mavanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6270,8 +6750,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mavananèkon, da mavana (strega) nekon (gatto)",
+        "notes": {
+          "it": {
+            "text": "mavananèkon, da mavana (strega) nekon (gatto)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6320,8 +6804,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mavashàis\n mavasher mona - bussola (porta) - revolving door",
+        "notes": {
+          "it": {
+            "text": "mavashàis\n mavasher mona - bussola (porta) - revolving door",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6376,8 +6864,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fais i mavàsha - fare la ronda - to be on patrol\n sais un mavàsha - essere di ronda - to be on patrol duty",
+        "notes": {
+          "it": {
+            "text": "fais i mavàsha - fare la ronda - to be on patrol\n sais un mavàsha - essere di ronda - to be on patrol duty",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6426,8 +6918,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mavàsher\n mavasher geri - calcio rotante - spinning kick",
+        "notes": {
+          "it": {
+            "text": "mavàsher\n mavasher geri - calcio rotante - spinning kick",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6476,8 +6972,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bize mavàshi - giro di prova - dummy run\n neji mavàshi - giro di vite - turn of the screw",
+        "notes": {
+          "it": {
+            "text": "bize mavàshi - giro di prova - dummy run\n neji mavàshi - giro di vite - turn of the screw",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6526,8 +7026,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mavashivàis\n mavashivais an jaman_mondàn - aggirare un ostacolo_problema - to get round an obstacle_problem",
+        "notes": {
+          "it": {
+            "text": "mavashivàis\n mavashivais an jaman_mondàn - aggirare un ostacolo_problema - to get round an obstacle_problem",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6576,8 +7080,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "màvashon\n kinsimon un mavashon pan dara_mika - divieto di svolta a sinistra_destra - no left_right turn",
+        "notes": {
+          "it": {
+            "text": "màvashon\n kinsimon un mavashon pan dara_mika - divieto di svolta a sinistra_destra - no left_right turn",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6626,8 +7134,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mavashunàis\n en mavashunì i vitan - non prendere in giro il maestro - don't mock the master",
+        "notes": {
+          "it": {
+            "text": "mavashunàis\n en mavashunì i vitan - non prendere in giro il maestro - don't mock the master",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6676,8 +7188,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "prinne assevon mani forese daran mavashur - prima c'erano troppi tipi strani in giro - though there were a bunch of weird people walking around until recently",
+        "notes": {
+          "it": {
+            "text": "prinne assevon mani forese daran mavashur - prima c'erano troppi tipi strani in giro - though there were a bunch of weird people walking around until recently",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6726,8 +7242,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mave paragonerà - produttori di cartoni animati - cartoon producers",
+        "notes": {
+          "it": {
+            "text": "mave paragonerà - produttori di cartoni animati - cartoon producers",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6776,8 +7296,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mavenpàis",
+        "notes": {
+          "it": {
+            "text": "mavenpàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6826,8 +7350,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mirun sey an mavi - stanno guardando un cartone animato - they're watching an animated movie",
+        "notes": {
+          "it": {
+            "text": "mirun sey an mavi - stanno guardando un cartone animato - they're watching an animated movie",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6876,8 +7404,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mavutàis",
+        "notes": {
+          "it": {
+            "text": "mavutàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6926,8 +7458,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "màvutan",
+        "notes": {
+          "it": {
+            "text": "màvutan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6976,8 +7512,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tudàl, kuane seva mavutemàr sevuy kuan en ankun sheva - sai, quando ero depresso, dissi che non volevo vivere - you know, when I was depressed I said I didn't want to live",
+        "notes": {
+          "it": {
+            "text": "tudàl, kuane seva mavutemàr sevuy kuan en ankun sheva - sai, quando ero depresso, dissi che non volevo vivere - you know, when I was depressed I said I didn't want to live",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7026,8 +7566,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mayakàis",
+        "notes": {
+          "it": {
+            "text": "mayakàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7082,8 +7626,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mayàka dupin - spaccio di droga - drug dealing",
+        "notes": {
+          "it": {
+            "text": "mayàka dupin - spaccio di droga - drug dealing",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7132,8 +7680,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sunpu haune mo gemàr an travan don al i maza - forse abbiamo appena trovato una via d'uscita dal labirinto - we might have just found a way out of the maze",
+        "notes": {
+          "it": {
+            "text": "sunpu haune mo gemàr an travan don al i maza - forse abbiamo appena trovato una via d'uscita dal labirinto - we might have just found a way out of the maze",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7188,8 +7740,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mazàis\n hu fa mazàr - lo ha manipolato - she manipulated him",
+        "notes": {
+          "it": {
+            "text": "mazàis\n hu fa mazàr - lo ha manipolato - she manipulated him",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7244,8 +7800,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i guri hu shegàr u maze vega - il topo è arrivato alla fine del labirinto - this rat's reached the end of the maze",
+        "notes": {
+          "it": {
+            "text": "i guri hu shegàr u maze vega - il topo è arrivato alla fine del labirinto - this rat's reached the end of the maze",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7294,8 +7854,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duhha vedena aide i mazon at akaman un vedene glazur - protezione della respirazione durante la manipolazione e uso di occhiali protettivi - breathing protection during handling and safety glasses shall be used",
+        "notes": {
+          "it": {
+            "text": "duhha vedena aide i mazon at akaman un vedene glazur - protezione della respirazione durante la manipolazione e uso di occhiali protettivi - breathing protection during handling and safety glasses shall be used",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7344,8 +7908,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as i bone jungan un saman mepar - è l'anello matrimoniale di mio nonno materno - it's the wedding ring of my maternal grandfather",
+        "notes": {
+          "it": {
+            "text": "as i bone jungan un saman mepar - è l'anello matrimoniale di mio nonno materno - it's the wedding ring of my maternal grandfather",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7394,8 +7962,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "naman en tudèl me shetaune - allora non sapete che cosa abbiamo - then you don't know what we've got",
+        "notes": {
+          "it": {
+            "text": "naman en tudèl me shetaune - allora non sapete che cosa abbiamo - then you don't know what we've got",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7450,8 +8022,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dofàr 1 sain m - allegato 1 lettera m - annex 1 point (m)",
+        "notes": {
+          "it": {
+            "text": "dofàr 1 sain m - allegato 1 lettera m - annex 1 point (m)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7500,8 +8076,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "seniàr heta shetiùs meàna al ten seki - vedremo chi si copre di gloria su questo campo - we'll see who takes the glory from this field",
+        "notes": {
+          "it": {
+            "text": "seniàr heta shetiùs meàna al ten seki - vedremo chi si copre di gloria su questo campo - we'll see who takes the glory from this field",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7556,8 +8136,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i kipsi hu kipàr an meàni sheri - il mondo è diventato un posto glorioso - the world's become a glorious place",
+        "notes": {
+          "it": {
+            "text": "i kipsi hu kipàr an meàni sheri - il mondo è diventato un posto glorioso - the world's become a glorious place",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7606,8 +8190,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "medàis",
+        "notes": {
+          "it": {
+            "text": "medàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7667,8 +8255,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "medàis",
+        "notes": {
+          "it": {
+            "text": "medàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7728,8 +8320,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mì keze gi daman meda - sta pronta con il tuo bastone - get your staff ready",
+        "notes": {
+          "it": {
+            "text": "mì keze gi daman meda - sta pronta con il tuo bastone - get your staff ready",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7789,8 +8385,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mèdafion",
+        "notes": {
+          "it": {
+            "text": "mèdafion",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7845,8 +8445,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an mede puska - un barattolo di miele - a bottle of honey",
+        "notes": {
+          "it": {
+            "text": "an mede puska - un barattolo di miele - a bottle of honey",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7895,8 +8499,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "medevìza",
+        "notes": {
+          "it": {
+            "text": "medevìza",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7945,8 +8553,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chani un medi - un poco di miele - a bit of honey",
+        "notes": {
+          "it": {
+            "text": "chani un medi - un poco di miele - a bit of honey",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7995,8 +8607,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "medèlfi\n sorella di madre",
+        "notes": {
+          "it": {
+            "text": "medèlfi\n sorella di madre",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8045,8 +8661,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetay an mefren goda - ho una fame formidabile - I'm incredibly hungry",
+        "notes": {
+          "it": {
+            "text": "shetay an mefren goda - ho una fame formidabile - I'm incredibly hungry",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8095,8 +8715,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "megallàis\n kinsimon kamillatan - divieto di parcheggio - no parking",
+        "notes": {
+          "it": {
+            "text": "megallàis\n kinsimon kamillatan - divieto di parcheggio - no parking",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8145,8 +8769,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "megàlles",
+        "notes": {
+          "it": {
+            "text": "megàlles",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8195,8 +8823,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "megoràis\n megoràr karonival - conservato sotto vuoto - vacuum-packed",
+        "notes": {
+          "it": {
+            "text": "megoràis\n megoràr karonival - conservato sotto vuoto - vacuum-packed",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8245,8 +8877,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mègoran",
+        "notes": {
+          "it": {
+            "text": "mègoran",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8295,8 +8931,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "stanza",
+        "notes": {
+          "it": {
+            "text": "stanza",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8351,8 +8991,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chaui meguàn - rosa dei venti - wind rose",
+        "notes": {
+          "it": {
+            "text": "chaui meguàn - rosa dei venti - wind rose",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8407,8 +9051,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "meteo",
+        "notes": {
+          "it": {
+            "text": "meteo",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8457,8 +9105,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "su punpor gevisais duone she gevi matenatan i gishe meja - è possibile fornire ulteriori dati a giustificazione della specifica tecnica - additional supporting data may be provided to further justify the technical specification",
+        "notes": {
+          "it": {
+            "text": "su punpor gevisais duone she gevi matenatan i gishe meja - è possibile fornire ulteriori dati a giustificazione della specifica tecnica - additional supporting data may be provided to further justify the technical specification",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8507,8 +9159,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mejàis",
+        "notes": {
+          "it": {
+            "text": "mejàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8557,8 +9213,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mejavion kanti - complemento di specificazione - genitive case",
+        "notes": {
+          "it": {
+            "text": "mejavion kanti - complemento di specificazione - genitive case",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8607,8 +9267,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "akseven en fun pay an mel meje jendan - al momento non posso fare una diagnosi più specifica - can't give you a more specific diagnosis at the moment",
+        "notes": {
+          "it": {
+            "text": "akseven en fun pay an mel meje jendan - al momento non posso fare una diagnosi più specifica - can't give you a more specific diagnosis at the moment",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8657,8 +9321,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mèjilon",
+        "notes": {
+          "it": {
+            "text": "mèjilon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8707,8 +9375,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetiàr mel malta, mel pori, mel tovi - avremo più oro, più potere, più tutto - we will have more gold, more power, more everything",
+        "notes": {
+          "it": {
+            "text": "shetiàr mel malta, mel pori, mel tovi - avremo più oro, più potere, più tutto - we will have more gold, more power, more everything",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8919,8 +9591,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vidu kanari dais meldain ura u ten duzion - sembra necessario dare maggiore importanza a questo problema - it seems necessary to give greater importance to this subject",
+        "notes": {
+          "it": {
+            "text": "vidu kanari dais meldain ura u ten duzion - sembra necessario dare maggiore importanza a questo problema - it seems necessary to give greater importance to this subject",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8976,8 +9652,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "naman bejaune va mares pon melfo dezera - allora denunciamo la madre per abbandono di minore - then we'll charge the mother for abandonment of a minor",
+        "notes": {
+          "it": {
+            "text": "naman bejaune va mares pon melfo dezera - allora denunciamo la madre per abbandono di minore - then we'll charge the mother for abandonment of a minor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9026,8 +9706,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "doin mo ene hu do talàr, neshan an delfon pankon - finora nessuno ti ha chiamato, neppure una squadra minore - nobody has called you in, not even a minor team",
+        "notes": {
+          "it": {
+            "text": "doin mo ene hu do talàr, neshan an delfon pankon - finora nessuno ti ha chiamato, neppure una squadra minore - nobody has called you in, not even a minor team",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9076,8 +9760,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en gamanay i mela - non sopporto il caldo - I can’t stand the heat\n gi tehen mela - con questo caldo - in this heat\n mela voskètan - ceretta a caldo - hot stripwax",
+        "notes": {
+          "it": {
+            "text": "en gamanay i mela - non sopporto il caldo - I can’t stand the heat\n gi tehen mela - con questo caldo - in this heat\n mela voskètan - ceretta a caldo - hot stripwax",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9137,8 +9825,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "melàis\ns echi melatan - impianto di riscaldamento - heating system",
+        "notes": {
+          "it": {
+            "text": "melàis\ns echi melatan - impianto di riscaldamento - heating system",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9187,8 +9879,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "melane val - in_d' estate - in summer",
+        "notes": {
+          "it": {
+            "text": "melane val - in_d' estate - in summer",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9237,8 +9933,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuday kuan kereshun sàl an melàne bakon - so che sta cercando un lavoro estivo - I understand you've been looking for summer work",
+        "notes": {
+          "it": {
+            "text": "tuday kuan kereshun sàl an melàne bakon - so che sta cercando un lavoro estivo - I understand you've been looking for summer work",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9287,8 +9987,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tovanna melània - riscaldamento globale - global warming",
+        "notes": {
+          "it": {
+            "text": "tovanna melània - riscaldamento globale - global warming",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9337,8 +10041,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "melankàis",
+        "notes": {
+          "it": {
+            "text": "melankàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9387,8 +10095,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mèlavion",
+        "notes": {
+          "it": {
+            "text": "mèlavion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9443,8 +10155,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mele viza kaban - borsa dell'acqua calda - hot water bottle",
+        "notes": {
+          "it": {
+            "text": "mele viza kaban - borsa dell'acqua calda - hot water bottle",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9524,8 +10240,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vessen tahaniùs satan mel metuldune, mel apodian a mel diafan - vi consentirà di essere più democratici, più efficienti e più trasparenti - it will allow you to be more democratic, to be more efficient, and to be more transparent",
+        "notes": {
+          "it": {
+            "text": "vessen tahaniùs satan mel metuldune, mel apodian a mel diafan - vi consentirà di essere più democratici, più efficienti e più trasparenti - it will allow you to be more democratic, to be more efficient, and to be more transparent",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9574,8 +10294,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en assu semmi un meleròsa - non c'è nulla di peggio - there is nothing worse",
+        "notes": {
+          "it": {
+            "text": "en assu semmi un meleròsa - non c'è nulla di peggio - there is nothing worse",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9722,8 +10446,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "melevàis",
+        "notes": {
+          "it": {
+            "text": "melevàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9778,8 +10506,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mèleven",
+        "notes": {
+          "it": {
+            "text": "mèleven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -9828,8 +10560,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome maschile",
+        "notes": {
+          "it": {
+            "text": "nome maschile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -9878,8 +10614,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "melin vuri - colpo di calore - heat stroke",
+        "notes": {
+          "it": {
+            "text": "melin vuri - colpo di calore - heat stroke",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9934,8 +10674,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "melinkàma\n as an melinkama daran - è un tipo caloroso - he doesn't feel the cold\n melinkama kanga - accoglienza calorosa - a warm welcome",
+        "notes": {
+          "it": {
+            "text": "melinkàma\n as an melinkama daran - è un tipo caloroso - he doesn't feel the cold\n melinkama kanga - accoglienza calorosa - a warm welcome",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9990,8 +10734,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "melinkàme",
+        "notes": {
+          "it": {
+            "text": "melinkàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -10046,8 +10794,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "she melìva - gentilezze - acts of kindness\n mon - per gentilezza - please\n mon, zarvì i mona - fammi la gentilezza di chiudere la porta - be so kind as to close the door",
+        "notes": {
+          "it": {
+            "text": "she melìva - gentilezze - acts of kindness\n mon - per gentilezza - please\n mon, zarvì i mona - fammi la gentilezza di chiudere la porta - be so kind as to close the door",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10096,8 +10848,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mèlivan\n su tuan melivan al dan - è molto gentile da parte tua - it's very kind of you",
+        "notes": {
+          "it": {
+            "text": "mèlivan\n su tuan melivan al dan - è molto gentile da parte tua - it's very kind of you",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10244,8 +11000,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "melkàis",
+        "notes": {
+          "it": {
+            "text": "melkàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10300,8 +11060,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mellàis\n hey mellàr fini kari - gli hanno aumentato l’affitto - his rent’s gone up\n i gazorin nedan hu mellàr - il prezzo della benzina è aumentato - the price of petrol has gone up\n nonsafu mellais i rendora - occorre aumentare la vigilanza - we need to be more vigilant\n saman nezi hu mellàr - sono aumentato di peso - I put on weight",
+        "notes": {
+          "it": {
+            "text": "mellàis\n hey mellàr fini kari - gli hanno aumentato l’affitto - his rent’s gone up\n i gazorin nedan hu mellàr - il prezzo della benzina è aumentato - the price of petrol has gone up\n nonsafu mellais i rendora - occorre aumentare la vigilanza - we need to be more vigilant\n saman nezi hu mellàr - sono aumentato di peso - I put on weight",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10356,8 +11120,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mellàis",
+        "notes": {
+          "it": {
+            "text": "mellàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10455,8 +11223,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mellin nama - giudizio positivo - positive judgement",
+        "notes": {
+          "it": {
+            "text": "mellin nama - giudizio positivo - positive judgement",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10505,8 +11277,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mellinàyma",
+        "notes": {
+          "it": {
+            "text": "mellinàyma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10555,8 +11331,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mellinàyman",
+        "notes": {
+          "it": {
+            "text": "mellinàyman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"

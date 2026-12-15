@@ -26,8 +26,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tumanàis",
+        "notes": {
+          "it": {
+            "text": "tumanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -76,8 +80,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tenpùz essevin i kemetian tumàni - stasera c'era l'ondeggiamento egiziano - tonight was Egyptian undulation",
+        "notes": {
+          "it": {
+            "text": "tenpùz essevin i kemetian tumàni - stasera c'era l'ondeggiamento egiziano - tonight was Egyptian undulation",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -126,8 +134,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an tume derian - un mare ondoso - a moving sea",
+        "notes": {
+          "it": {
+            "text": "an tume derian - un mare ondoso - a moving sea",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -176,8 +188,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tumevàis",
+        "notes": {
+          "it": {
+            "text": "tumevàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -226,8 +242,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tùmevion",
+        "notes": {
+          "it": {
+            "text": "tùmevion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -276,8 +296,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dakon en savershun seves an tumi - quindi non stavi commettendo un peccato - so you weren't actually committing a sin",
+        "notes": {
+          "it": {
+            "text": "dakon en savershun seves an tumi - quindi non stavi commettendo un peccato - so you weren't actually committing a sin",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -332,8 +356,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "lon tonun dìan shar i tumin jamubian - dovresti scriverlo sulla lista della spesa - you should write it down on your shopping list",
+        "notes": {
+          "it": {
+            "text": "lon tonun dìan shar i tumin jamubian - dovresti scriverlo sulla lista della spesa - you should write it down on your shopping list",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -394,8 +422,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuminàis",
+        "notes": {
+          "it": {
+            "text": "tuminàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -450,8 +482,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "lauta, pochekun daune kin i tumìshi - gente, dobbiamo aspettare qui il cameriere - people, we're supposed to wait here for the waiter",
+        "notes": {
+          "it": {
+            "text": "lauta, pochekun daune kin i tumìshi - gente, dobbiamo aspettare qui il cameriere - people, we're supposed to wait here for the waiter",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -500,8 +536,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an jende tumon - è un vero peccato - it's a crying shame",
+        "notes": {
+          "it": {
+            "text": "as an jende tumon - è un vero peccato - it's a crying shame",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -556,8 +596,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sefon hay senàr an tunbra, vì lon chapatan - ieri ho visto una tenaglia, valla a prendere - I saw a pincer yesterday, go fetch it",
+        "notes": {
+          "it": {
+            "text": "sefon hay senàr an tunbra, vì lon chapatan - ieri ho visto una tenaglia, valla a prendere - I saw a pincer yesterday, go fetch it",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -606,8 +650,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tundikàis\n maranus tundikàr val i karon - è rimasto sospeso nel vuoto - he was left hanging in mid-air",
+        "notes": {
+          "it": {
+            "text": "tundikàis\n maranus tundikàr val i karon - è rimasto sospeso nel vuoto - he was left hanging in mid-air",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -662,8 +710,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tune-fonivizurà - polisaccaridi - polysaccharides",
+        "notes": {
+          "it": {
+            "text": "tune-fonivizurà - polisaccaridi - polysaccharides",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -712,8 +764,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetaune tuan bakon fatan tunka - abbiamo molto lavoro da fare insieme - we have a lot of work to do together",
+        "notes": {
+          "it": {
+            "text": "shetaune tuan bakon fatan tunka - abbiamo molto lavoro da fare insieme - we have a lot of work to do together",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -762,8 +818,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tunkàis",
+        "notes": {
+          "it": {
+            "text": "tunkàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -812,8 +872,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sheteva ten kemes a vatevahan mane aika tunke - avevo questa amica e passavamo troppo tempo insieme - I had this friend, and we just spent a little too much time together",
+        "notes": {
+          "it": {
+            "text": "sheteva ten kemes a vatevahan mane aika tunke - avevo questa amica e passavamo troppo tempo insieme - I had this friend, and we just spent a little too much time together",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -868,8 +932,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tunkefàis",
+        "notes": {
+          "it": {
+            "text": "tunkefàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -918,8 +986,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tùnkefan",
+        "notes": {
+          "it": {
+            "text": "tùnkefan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -968,8 +1040,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetaune tunkel at en videy forgalà - abbiamo compagnia e non sembrano turisti - we got company and they don't look like tourists",
+        "notes": {
+          "it": {
+            "text": "shetaune tunkel at en videy forgalà - abbiamo compagnia e non sembrano turisti - we got company and they don't look like tourists",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1018,8 +1094,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tenka tunker - compagno di classe - schoolmate",
+        "notes": {
+          "it": {
+            "text": "tenka tunker - compagno di classe - schoolmate",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1079,8 +1159,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tunkeràis",
+        "notes": {
+          "it": {
+            "text": "tunkeràis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1129,8 +1213,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hèl tunkeràr some dafanna men anne nane shetuàr - avete condiviso tante esperienze che io non avrò mai - you guys just have all these shared experiences that I'll never have",
+        "notes": {
+          "it": {
+            "text": "hèl tunkeràr some dafanna men anne nane shetuàr - avete condiviso tante esperienze che io non avrò mai - you guys just have all these shared experiences that I'll never have",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1179,8 +1267,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tùnkèrion",
+        "notes": {
+          "it": {
+            "text": "tùnkèrion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1229,8 +1321,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "meventè, en su jandan tunna - ricordate, non è semplice emozione - remember, it isn't just the emotion",
+        "notes": {
+          "it": {
+            "text": "meventè, en su jandan tunna - ricordate, non è semplice emozione - remember, it isn't just the emotion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1279,8 +1375,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tunnàis",
+        "notes": {
+          "it": {
+            "text": "tunnàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1329,8 +1429,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anne shèan ven tunne pain kuane say gi an seta - vorrei quel tipo di emozione quando sono con una donna - I want that type of emotion when I'm with a woman",
+        "notes": {
+          "it": {
+            "text": "anne shèan ven tunne pain kuane say gi an seta - vorrei quel tipo di emozione quando sono con una donna - I want that type of emotion when I'm with a woman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1379,8 +1483,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "olan dozan sumàl sùn tunner - solo perché pensi che sarebbe emozionante - that's only 'cause you think it'd be exciting",
+        "notes": {
+          "it": {
+            "text": "olan dozan sumàl sùn tunner - solo perché pensi che sarebbe emozionante - that's only 'cause you think it'd be exciting",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1429,8 +1537,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hu essàr an made tunpa - c'è stato un grosso sfondamento - there's been a big breakthrough",
+        "notes": {
+          "it": {
+            "text": "hu essàr an made tunpa - c'è stato un grosso sfondamento - there's been a big breakthrough",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1479,8 +1591,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suà maltì kuan tunpun pay i mona - dimmi che posso sfondare io la porta - please tell me I get to break down the door",
+        "notes": {
+          "it": {
+            "text": "suà maltì kuan tunpun pay i mona - dimmi che posso sfondare io la porta - please tell me I get to break down the door",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1535,8 +1651,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en din vimèan an tunur aksi - non ne cambierei un singolo momento - I would not trade a single moment of it",
+        "notes": {
+          "it": {
+            "text": "en din vimèan an tunur aksi - non ne cambierei un singolo momento - I would not trade a single moment of it",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1591,8 +1711,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tùnuran",
+        "notes": {
+          "it": {
+            "text": "tùnuran",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1641,8 +1765,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tùnurion",
+        "notes": {
+          "it": {
+            "text": "tùnurion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1691,8 +1819,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuòmi",
+        "notes": {
+          "it": {
+            "text": "tuòmi",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1741,8 +1873,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "no sey teme tùon chauka - ma sono dei bimbi così cari - but they are such dear children",
+        "notes": {
+          "it": {
+            "text": "no sey teme tùon chauka - ma sono dei bimbi così cari - but they are such dear children",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1791,8 +1927,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuòn",
+        "notes": {
+          "it": {
+            "text": "tuòn",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -1841,8 +1981,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as satin tuontudàr, veray, kuan jikkonil tove jengivion Serbia-val hu kipàr an azùka un eksùvi grabemàr sano i saigon Balkàne sul - è abbastanza risaputo, credo, che in pratica ogni fabbrica in Serbia sia diventata un deposito di armi saccheggiate sin dall'ultima guerra nei Balcani- it is fairly known, I think, that practically every farm in Serbia has become a dump for pilfered weapons since the last Balkan war",
+        "notes": {
+          "it": {
+            "text": "as satin tuontudàr, veray, kuan jikkonil tove jengivion Serbia-val hu kipàr an azùka un eksùvi grabemàr sano i saigon Balkàne sul - è abbastanza risaputo, credo, che in pratica ogni fabbrica in Serbia sia diventata un deposito di armi saccheggiate sin dall'ultima guerra nei Balcani- it is fairly known, I think, that practically every farm in Serbia has become a dump for pilfered weapons since the last Balkan war",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1891,8 +2035,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tupàis\n an jogan tupatan - una spedizione punitiva - a punitive raid",
+        "notes": {
+          "it": {
+            "text": "tupàis\n an jogan tupatan - una spedizione punitiva - a punitive raid",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1941,8 +2089,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tùpatan\n an jogan tupatan - una spedizione punitiva - a punitive raid",
+        "notes": {
+          "it": {
+            "text": "tùpatan\n an jogan tupatan - una spedizione punitiva - a punitive raid",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1991,8 +2143,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pon tupi - per punizione - as a punishment\n tupi chagi - calcio di punizione - free kick",
+        "notes": {
+          "it": {
+            "text": "pon tupi - per punizione - as a punishment\n tupi chagi - calcio di punizione - free kick",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2047,8 +2203,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "doval an tur - entro un mese - within a month\n doval ten for - entro il mese - before the end of the month",
+        "notes": {
+          "it": {
+            "text": "doval an tur - entro un mese - within a month\n doval ten for - entro il mese - before the end of the month",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2128,8 +2288,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "man say mane turan, lon avì tudèan - se sono troppo brusco, fammelo sapere - if I'm being too rough on you, just let me know",
+        "notes": {
+          "it": {
+            "text": "man say mane turan, lon avì tudèan - se sono troppo brusco, fammelo sapere - if I'm being too rough on you, just let me know",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2184,8 +2348,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as enpunpor dimais an turi duz - è impossibile dimostrare una cosa simile - it is impossible to prove such a thing",
+        "notes": {
+          "it": {
+            "text": "as enpunpor dimais an turi duz - è impossibile dimostrare una cosa simile - it is impossible to prove such a thing",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2240,8 +2408,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "turnàis",
+        "notes": {
+          "it": {
+            "text": "turnàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2290,8 +2462,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "da sàl turne - tu sei ribelle - you are rebellious",
+        "notes": {
+          "it": {
+            "text": "da sàl turne - tu sei ribelle - you are rebellious",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2340,8 +2516,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shanay sais an turnerian - amo essere una ribelle - I just love being a rebel",
+        "notes": {
+          "it": {
+            "text": "shanay sais an turnerian - amo essere una ribelle - I just love being a rebel",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2390,8 +2570,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "lupun shuvon i angor un i turnos - volevano uccidere il capo della ribellione - they tried to kill the leader of the rebellion",
+        "notes": {
+          "it": {
+            "text": "lupun shuvon i angor un i turnos - volevano uccidere il capo della ribellione - they tried to kill the leader of the rebellion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2440,8 +2624,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "saton turizon - canna da zucchero - sugar cane",
+        "notes": {
+          "it": {
+            "text": "saton turizon - canna da zucchero - sugar cane",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2490,8 +2678,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tùrizon",
+        "notes": {
+          "it": {
+            "text": "tùrizon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2540,8 +2732,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pere sa turon - padrone di casa - master of the house\n pere va turon - padrona di casa - mistress of the house",
+        "notes": {
+          "it": {
+            "text": "pere sa turon - padrone di casa - master of the house\n pere va turon - padrona di casa - mistress of the house",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2596,8 +2792,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tùrone\n turone per - casa  padronale - country house",
+        "notes": {
+          "it": {
+            "text": "tùrone\n turone per - casa  padronale - country house",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2646,8 +2846,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tùrukin",
+        "notes": {
+          "it": {
+            "text": "tùrukin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2696,8 +2900,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ushi i tussa - dietro il cespuglio - behind the bush",
+        "notes": {
+          "it": {
+            "text": "ushi i tussa - dietro il cespuglio - behind the bush",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2746,8 +2954,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dian tuska - zanna bianca - white fang",
+        "notes": {
+          "it": {
+            "text": "dian tuska - zanna bianca - white fang",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2802,8 +3014,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an azàra un shinpiran tuta - è una cerimonia di unificazione mistica - it's a mystical unification ceremony",
+        "notes": {
+          "it": {
+            "text": "as an azàra un shinpiran tuta - è una cerimonia di unificazione mistica - it's a mystical unification ceremony",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2852,8 +3068,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tutivàis",
+        "notes": {
+          "it": {
+            "text": "tutivàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2918,8 +3138,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tutàis",
+        "notes": {
+          "it": {
+            "text": "tutàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2968,8 +3192,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anne cherpeneva satan tutan klan - io soffrivo di essere figlio unico - I had always suffered being an only child",
+        "notes": {
+          "it": {
+            "text": "anne cherpeneva satan tutan klan - io soffrivo di essere figlio unico - I had always suffered being an only child",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3034,8 +3262,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hu sinepon tute pàr gevisais an tonemàr bunta - ha potuto pertanto fornire unicamente un contributo scritto - it therefore was only able to make a written contribution",
+        "notes": {
+          "it": {
+            "text": "hu sinepon tute pàr gevisais an tonemàr bunta - ha potuto pertanto fornire unicamente un contributo scritto - it therefore was only able to make a written contribution",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -3084,8 +3316,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i bone jungan ikuru an oire tuti - l'anello matrimoniale simboleggia un'unione eterna - a wedding ring's meant to symbolize an unending union",
+        "notes": {
+          "it": {
+            "text": "i bone jungan ikuru an oire tuti - l'anello matrimoniale simboleggia un'unione eterna - a wedding ring's meant to symbolize an unending union",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3134,8 +3370,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tutifàis",
+        "notes": {
+          "it": {
+            "text": "tutifàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3184,8 +3424,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tùtion",
+        "notes": {
+          "it": {
+            "text": "tùtion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3234,8 +3478,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sùn an sile biandan un tuton - sarebbe una forte espressione di unità - it would be a strong expression of unity",
+        "notes": {
+          "it": {
+            "text": "sùn an sile biandan un tuton - sarebbe una forte espressione di unità - it would be a strong expression of unity",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3284,8 +3532,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "diò gautùhus pon an budine tuva - ci accordammo per una località alternativa - we had agreed to rendezvous at an alternative location",
+        "notes": {
+          "it": {
+            "text": "diò gautùhus pon an budine tuva - ci accordammo per una località alternativa - we had agreed to rendezvous at an alternative location",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3334,8 +3586,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sevu kuan i neker shetu an tuza - dice che l'assassino ha un asso - she says the killer's holding an ace",
+        "notes": {
+          "it": {
+            "text": "sevu kuan i neker shetu an tuza - dice che l'assassino ha un asso - she says the killer's holding an ace",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3384,8 +3640,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chene seniver, gi i tuzeràn po montesèni - pochi visitatori, col calcio in televisione - very few visitors, what with the football on telly",
+        "notes": {
+          "it": {
+            "text": "chene seniver, gi i tuzeràn po montesèni - pochi visitatori, col calcio in televisione - very few visitors, what with the football on telly",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3434,8 +3694,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sefon, pelvaisur al i tuzeràne jamma - ieri, di ritorno dalla partita di calcio - yesterday, when I got back from football",
+        "notes": {
+          "it": {
+            "text": "sefon, pelvaisur al i tuzeràne jamma - ieri, di ritorno dalla partita di calcio - yesterday, when I got back from football",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3484,8 +3748,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tùzerian",
+        "notes": {
+          "it": {
+            "text": "tùzerian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3534,8 +3802,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vun day, tomè i tuzi - devo andare, prendete la palla - I have to go, here's the ball",
+        "notes": {
+          "it": {
+            "text": "vun day, tomè i tuzi - devo andare, prendete la palla - I have to go, here's the ball",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3584,8 +3856,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sais kama un pion - essere un pallone gonfiato - to be full of o.s.\n tuzon vanja - gioco del pallone - football",
+        "notes": {
+          "it": {
+            "text": "sais kama un pion - essere un pallone gonfiato - to be full of o.s.\n tuzon vanja - gioco del pallone - football",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3634,8 +3910,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuzonàis",
+        "notes": {
+          "it": {
+            "text": "tuzonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3684,8 +3964,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tùzone",
+        "notes": {
+          "it": {
+            "text": "tùzone",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3740,8 +4024,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tùzuka",
+        "notes": {
+          "it": {
+            "text": "tùzuka",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3790,8 +4078,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuzukàis\n i pochèka tuzukus nageven - l’attesa durò a lungo - it was a long wait",
+        "notes": {
+          "it": {
+            "text": "tuzukàis\n i pochèka tuzukus nageven - l’attesa durò a lungo - it was a long wait",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3840,8 +4132,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuzùkerian",
+        "notes": {
+          "it": {
+            "text": "tuzùkerian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4032,8 +4328,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "on takais uan - alzarsi tyardi - to get up late",
+        "notes": {
+          "it": {
+            "text": "on takais uan - alzarsi tyardi - to get up late",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4104,8 +4404,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en uanun paune - non possiamo far tardi - we can't be late",
+        "notes": {
+          "it": {
+            "text": "en uanun paune - non possiamo far tardi - we can't be late",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4160,8 +4464,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "lon sumenì an uane avimàtur akavìl - consideralo un tardivo regalo di compleanno - consider it a belated birthday present",
+        "notes": {
+          "it": {
+            "text": "lon sumenì an uane avimàtur akavìl - consideralo un tardivo regalo di compleanno - consider it a belated birthday present",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4216,8 +4524,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "she aburi sey uàneven hopemàr - le olive sono raccolte tardivamente - the olives are harvested late",
+        "notes": {
+          "it": {
+            "text": "she aburi sey uàneven hopemàr - le olive sono raccolte tardivamente - the olives are harvested late",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -4266,8 +4578,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fòan elukaune sho uban u Buddha - almeno offriamo incenso a Buddha - let's at least offer incense to Buddha",
+        "notes": {
+          "it": {
+            "text": "fòan elukaune sho uban u Buddha - almeno offriamo incenso a Buddha - let's at least offer incense to Buddha",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4316,8 +4632,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ubanàis",
+        "notes": {
+          "it": {
+            "text": "ubanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4366,8 +4686,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kibay en as uchulan po vunbi - spero non sia allergico alla polvere - I hope youy're not allergic to dust\n say uchulan po ichigò - sono allergico alle fragole - I'm allergic to strawberries",
+        "notes": {
+          "it": {
+            "text": "kibay en as uchulan po vunbi - spero non sia allergico alla polvere - I hope youy're not allergic to dust\n say uchulan po ichigò - sono allergico alle fragole - I'm allergic to strawberries",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4416,8 +4740,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "huashin uchulon - allergia alle arachidi - allergy to peanuts",
+        "notes": {
+          "it": {
+            "text": "huashin uchulon - allergia alle arachidi - allergy to peanuts",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4472,8 +4800,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "compl. ogg. con te",
+        "notes": {
+          "it": {
+            "text": "compl. ogg. con te",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4677,8 +5009,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "con te",
+        "notes": {
+          "it": {
+            "text": "con te",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4755,8 +5091,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "con te",
+        "notes": {
+          "it": {
+            "text": "con te",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4827,8 +5167,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "con te",
+        "notes": {
+          "it": {
+            "text": "con te",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -4883,8 +5227,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "con te",
+        "notes": {
+          "it": {
+            "text": "con te",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4945,8 +5293,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "con te",
+        "notes": {
+          "it": {
+            "text": "con te",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "pro"
@@ -4999,8 +5351,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "come in italiano - se vuoi escludere gli interlocutori, usa 'uni'\n udi saune - noi siamo - we are\n udi funsaune - noi stiamo facendo - we are doing\n udi sevahan - noi eravamo - we were\n udi sùhus - noi fummo - we were\n udi siàr - noi saremo - we'll be\n udi sèun - noi saremmo - we'd be\n udi seùnna - che noi siamo - that we are",
+        "notes": {
+          "it": {
+            "text": "come in italiano - se vuoi escludere gli interlocutori, usa 'uni'\n udi saune - noi siamo - we are\n udi funsaune - noi stiamo facendo - we are doing\n udi sevahan - noi eravamo - we were\n udi sùhus - noi fummo - we were\n udi siàr - noi saremo - we'll be\n udi sèun - noi saremmo - we'd be\n udi seùnna - che noi siamo - that we are",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5062,8 +5418,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ufo fuzanna - salvo complicazioni - unless any difficulties arise, unless there are any difficulties",
+        "notes": {
+          "it": {
+            "text": "ufo fuzanna - salvo complicazioni - unless any difficulties arise, unless there are any difficulties",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "pre"
@@ -5112,8 +5472,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "uhho vuloman - tappi per le orecchie - earplugs",
+        "notes": {
+          "it": {
+            "text": "uhho vuloman - tappi per le orecchie - earplugs",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5278,8 +5642,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "liman ujer - comandante del porto - harbour master\n vinti ujer - comandante in seconda - second-in-command",
+        "notes": {
+          "it": {
+            "text": "liman ujer - comandante del porto - harbour master\n vinti ujer - comandante in seconda - second-in-command",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5334,8 +5702,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i deri taishon do senun shu, ujerian - l'ammiraglio vuole vedervi, comandante - the admiral wants to see you, commander",
+        "notes": {
+          "it": {
+            "text": "i deri taishon do senun shu, ujerian - l'ammiraglio vuole vedervi, comandante - the admiral wants to see you, commander",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5390,8 +5762,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vingol uji - doppi comandi - dual controls",
+        "notes": {
+          "it": {
+            "text": "vingol uji - doppi comandi - dual controls",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5501,8 +5877,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetay an repente uìn deza - ho un'improvvisa voglia di quaglia - I have a sudden craving for quail",
+        "notes": {
+          "it": {
+            "text": "shetay an repente uìn deza - ho un'improvvisa voglia di quaglia - I have a sudden craving for quail",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5648,8 +6028,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "maltun shèan, ul vega - vorrei dire, infine - finally I would like to say",
+        "notes": {
+          "it": {
+            "text": "maltun shèan, ul vega - vorrei dire, infine - finally I would like to say",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5710,8 +6094,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tena sin hey tanpàr ul ashìra - questi devono essere scappati di corsa - these people must have left in a hurry",
+        "notes": {
+          "it": {
+            "text": "tena sin hey tanpàr ul ashìra - questi devono essere scappati di corsa - these people must have left in a hurry",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -5766,8 +6154,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "haune maltàr ul nage - abbiamo parlato a lungo - we talked for a long time",
+        "notes": {
+          "it": {
+            "text": "haune maltàr ul nage - abbiamo parlato a lungo - we talked for a long time",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -5822,8 +6214,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "val an kipsi ul hekseran, sunpu bentun sèun - in un mondo alla rovescia, forse staremmo facendo colazione - in the world upside down, we'd be having breakfast",
+        "notes": {
+          "it": {
+            "text": "val an kipsi ul hekseran, sunpu bentun sèun - in un mondo alla rovescia, forse staremmo facendo colazione - in the world upside down, we'd be having breakfast",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -5878,8 +6274,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sakebevin ul planne noda - gridava a squarciagola - he was shouting at the top of his voice",
+        "notes": {
+          "it": {
+            "text": "sakebevin ul planne noda - gridava a squarciagola - he was shouting at the top of his voice",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -5934,8 +6334,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "umarvenàis",
+        "notes": {
+          "it": {
+            "text": "umarvenàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5990,8 +6394,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rufè san ole gi i dalur a umarvèni - lasciami solo con la vergogna e la mortificazione - leave me nothing but the shame and mortification",
+        "notes": {
+          "it": {
+            "text": "rufè san ole gi i dalur a umarvèni - lasciami solo con la vergogna e la mortificazione - leave me nothing but the shame and mortification",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6046,8 +6454,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "lon hay vuzàr pan i stechi umma - l'ho messo nella tasca della giacca - I put it in my jacket pocket",
+        "notes": {
+          "it": {
+            "text": "lon hay vuzàr pan i stechi umma - l'ho messo nella tasca della giacca - I put it in my jacket pocket",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6373,8 +6785,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "compl. ogg. senza te",
+        "notes": {
+          "it": {
+            "text": "compl. ogg. senza te",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6490,8 +6906,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "con te",
+        "notes": {
+          "it": {
+            "text": "con te",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "pro"
@@ -6546,8 +6966,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ferun shèan i unima eton Gallia pan Anglekan - vorrei portare l'essenza dalla Francia all'Inghilterra - I wish to bring the essence of France to England",
+        "notes": {
+          "it": {
+            "text": "ferun shèan i unima eton Gallia pan Anglekan - vorrei portare l'essenza dalla Francia all'Inghilterra - I wish to bring the essence of France to England",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6663,8 +7087,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "unimàis",
+        "notes": {
+          "it": {
+            "text": "unimàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6730,8 +7158,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tudaune un seman unimon eton kon fonta - sappiamo della loro esistenza da dieci anni - we've known of their existence for a decade",
+        "notes": {
+          "it": {
+            "text": "tudaune un seman unimon eton kon fonta - sappiamo della loro esistenza da dieci anni - we've known of their existence for a decade",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6786,8 +7218,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "unvegì! - smettila! - stop it!\n unvegì kiallatan! - smettila di urlare! - stop shouting!",
+        "notes": {
+          "it": {
+            "text": "unvegì! - smettila! - stop it!\n unvegì kiallatan! - smettila di urlare! - stop shouting!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6842,8 +7278,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mil",
+        "notes": {
+          "it": {
+            "text": "mil",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6898,8 +7338,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "upazan pan ban - dividere a metà - split in half",
+        "notes": {
+          "it": {
+            "text": "upazan pan ban - dividere a metà - split in half",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6966,8 +7410,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i annarkune shestion upe po  Dreyfus zakonna- il pubblico americano diviso sulla legge Dreyfus - the American public is divided on the Dreyfus Act",
+        "notes": {
+          "it": {
+            "text": "i annarkune shestion upe po  Dreyfus zakonna- il pubblico americano diviso sulla legge Dreyfus - the American public is divided on the Dreyfus Act",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -7023,8 +7471,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ùpion\n mat",
+        "notes": {
+          "it": {
+            "text": "ùpion\n mat",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7079,8 +7531,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "uppàis",
+        "notes": {
+          "it": {
+            "text": "uppàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7135,8 +7591,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hey venàr i koban uppan - hanno chiesto l'intervento della polizia - they asked for police assistance, they asked the police to intervene",
+        "notes": {
+          "it": {
+            "text": "hey venàr i koban uppan - hanno chiesto l'intervento della polizia - they asked for police assistance, they asked the police to intervene",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7191,8 +7651,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "uppanàyma",
+        "notes": {
+          "it": {
+            "text": "uppanàyma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7247,8 +7711,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "uppanàyman",
+        "notes": {
+          "it": {
+            "text": "uppanàyman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7303,8 +7771,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an fari po saikon ura - un fatto della massima importanza - a matter of the greatest importance",
+        "notes": {
+          "it": {
+            "text": "an fari po saikon ura - un fatto della massima importanza - a matter of the greatest importance",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7359,8 +7831,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "uràis",
+        "notes": {
+          "it": {
+            "text": "uràis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7446,8 +7922,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an uran persan - un personaggio di rilievo - an important person",
+        "notes": {
+          "it": {
+            "text": "an uran persan - un personaggio di rilievo - an important person",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7528,8 +8008,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ùranshan",
+        "notes": {
+          "it": {
+            "text": "ùranshan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7584,8 +8068,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ùriva",
+        "notes": {
+          "it": {
+            "text": "ùriva",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7640,8 +8128,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "urivàis",
+        "notes": {
+          "it": {
+            "text": "urivàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7696,8 +8188,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "urìvion",
+        "notes": {
+          "it": {
+            "text": "urìvion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7752,8 +8248,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "urivùnpor",
+        "notes": {
+          "it": {
+            "text": "urivùnpor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7808,8 +8308,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "urivùnpora",
+        "notes": {
+          "it": {
+            "text": "urivùnpora",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7864,8 +8368,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "urùdion",
+        "notes": {
+          "it": {
+            "text": "urùdion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7920,8 +8428,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chunte urusan! - brutto cattivo! - you naughty boy!",
+        "notes": {
+          "it": {
+            "text": "chunte urusan! - brutto cattivo! - you naughty boy!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7976,8 +8488,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chudais an uruse tall - farsi un cattivo nome - to earn a bad reputation for oneself",
+        "notes": {
+          "it": {
+            "text": "chudais an uruse tall - farsi un cattivo nome - to earn a bad reputation for oneself",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8032,8 +8548,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "usàin",
+        "notes": {
+          "it": {
+            "text": "usàin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8088,8 +8608,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an usèrdian tanuzer - uno studente diligente - a hard-working student",
+        "notes": {
+          "it": {
+            "text": "an usèrdian tanuzer - uno studente diligente - a hard-working student",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8144,8 +8668,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "day saman anka u i usèrdion at i kugan un e vessan ",
+        "notes": {
+          "it": {
+            "text": "day saman anka u i usèrdion at i kugan un e vessan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8310,8 +8838,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ùsheven",
+        "notes": {
+          "it": {
+            "text": "ùsheven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -8421,8 +8953,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ushil fenban - tempesta solare - sun flare\n ushil genta - energia solare - solar power\n ushil plocha - pannelli solari - solar panels\n ushil tindi - luce solare - sunlight\n ushil vuron - colpi di sole - highlights",
+        "notes": {
+          "it": {
+            "text": "ushil fenban - tempesta solare - sun flare\n ushil genta - energia solare - solar power\n ushil plocha - pannelli solari - solar panels\n ushil tindi - luce solare - sunlight\n ushil vuron - colpi di sole - highlights",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8488,8 +9024,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ushilkàma",
+        "notes": {
+          "it": {
+            "text": "ushilkàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8544,8 +9084,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ùshilon",
+        "notes": {
+          "it": {
+            "text": "ùshilon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8600,8 +9144,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ùshina",
+        "notes": {
+          "it": {
+            "text": "ùshina",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8656,8 +9204,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ushinàis",
+        "notes": {
+          "it": {
+            "text": "ushinàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8723,8 +9275,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ushinàis\n ushinemàr achi pezi - ufficio oggetti smarriti - lost property office (lost and found)",
+        "notes": {
+          "it": {
+            "text": "ushinàis\n ushinemàr achi pezi - ufficio oggetti smarriti - lost property office (lost and found)",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8785,8 +9341,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ùshini",
+        "notes": {
+          "it": {
+            "text": "ùshini",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8841,8 +9401,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ushiràis",
+        "notes": {
+          "it": {
+            "text": "ushiràis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8897,8 +9461,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an aulin vauka - una persona solare - a sunny-natured person\n ushìle gushi - sistema solare - solar system\n ushìle ruya - crema solare - sun cream",
+        "notes": {
+          "it": {
+            "text": "an aulin vauka - una persona solare - a sunny-natured person\n ushìle gushi - sistema solare - solar system\n ushìle ruya - crema solare - sun cream",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8953,8 +9521,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pon tenshenna koresenemu aulin a ushìli sora - per oggi è previsto cielo limpido e soleggiato - the weather today will be clear and sunny",
+        "notes": {
+          "it": {
+            "text": "pon tenshenna koresenemu aulin a ushìli sora - per oggi è previsto cielo limpido e soleggiato - the weather today will be clear and sunny",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9003,8 +9575,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "melan ushìlion - solstizio estivo - Summer Solstice\n studion ushìlion - solstizio invernale - Winter Solstice",
+        "notes": {
+          "it": {
+            "text": "melan ushìlion - solstizio estivo - Summer Solstice\n studion ushìlion - solstizio invernale - Winter Solstice",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9059,8 +9635,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nonsèr an ushìra - avrai bisogno di una rincorsa - you'll need a running start",
+        "notes": {
+          "it": {
+            "text": "nonsèr an ushìra - avrai bisogno di una rincorsa - you'll need a running start",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9109,8 +9689,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ushivàis",
+        "notes": {
+          "it": {
+            "text": "ushivàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9159,8 +9743,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ùshivan",
+        "notes": {
+          "it": {
+            "text": "ùshivan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9209,8 +9797,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "usòda grifemàr - piscina scoperta - indoor swimming-pool\n usòda pelgrifemàr - piscona coperta- open-air_outdoor swimming poolpiscina scoperta - ",
+        "notes": {
+          "it": {
+            "text": "usòda grifemàr - piscina scoperta - indoor swimming-pool\n usòda pelgrifemàr - piscona coperta- open-air_outdoor swimming poolpiscina scoperta -",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9259,8 +9851,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "utule suppe - acido acetico - acetic acid",
+        "notes": {
+          "it": {
+            "text": "utule suppe - acido acetico - acetic acid",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9309,8 +9905,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "lon vuzun dì ker utùl - devi metterla sotto aceto - you just got to pickle it",
+        "notes": {
+          "it": {
+            "text": "lon vuzun dì ker utùl - devi metterla sotto aceto - you just got to pickle it",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9365,8 +9965,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "say tuan ayashikama uvazil ven vendeglon - sono molto sospettoso riguardo a quel ristorante - I'm very suspicious about that restaurant",
+        "notes": {
+          "it": {
+            "text": "say tuan ayashikama uvazil ven vendeglon - sono molto sospettoso riguardo a quel ristorante - I'm very suspicious about that restaurant",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9427,8 +10031,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "uvazàis",
+        "notes": {
+          "it": {
+            "text": "uvazàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9498,8 +10106,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ùvazil",
+        "notes": {
+          "it": {
+            "text": "ùvazil",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9560,8 +10172,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "no, olan as an uza, ron - ma è solo un cucciolo, signore - but he's only a puppy, sir",
+        "notes": {
+          "it": {
+            "text": "no, olan as an uza, ron - ma è solo un cucciolo, signore - but he's only a puppy, sir",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9616,8 +10232,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "uzàis",
+        "notes": {
+          "it": {
+            "text": "uzàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9672,8 +10292,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hu plafumàr i uzan pon i anti gol - ha assaggiato il pesto per la prima volta - she tried pesto for the first time\n shetàl an uzan glaz, no en manimàl - hai un occhio pesto, ma non muori - do you have a black eye, but do not die",
+        "notes": {
+          "it": {
+            "text": "hu plafumàr i uzan pon i anti gol - ha assaggiato il pesto per la prima volta - she tried pesto for the first time\n shetàl an uzan glaz, no en manimàl - hai un occhio pesto, ma non muori - do you have a black eye, but do not die",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9728,8 +10352,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "uzanais",
+        "notes": {
+          "it": {
+            "text": "uzanais",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9784,8 +10412,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ùzane\n su uzane ponùrian, lon tudèl - è buio pesto, lo sapete - it's pitch black, you know",
+        "notes": {
+          "it": {
+            "text": "ùzane\n su uzane ponùrian, lon tudèl - è buio pesto, lo sapete - it's pitch black, you know",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9895,8 +10527,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sun pu i tauanti un an uzi - potrebbe essere l'ottavo di una cucciolata - he might have been born eighth in the litter",
+        "notes": {
+          "it": {
+            "text": "sun pu i tauanti un an uzi - potrebbe essere l'ottavo di una cucciolata - he might have been born eighth in the litter",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10006,8 +10642,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "art fem sing\n usato anche come semplice indicatore di sesso femminile, senza significato di articolo",
+        "notes": {
+          "it": {
+            "text": "art fem sing\n usato anche come semplice indicatore di sesso femminile, senza significato di articolo",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10067,8 +10707,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hay hissmur falàr gi daman va tanjèmi - ho appena parlato con tua cugina - I've just been chatting to your cousin",
+        "notes": {
+          "it": {
+            "text": "hay hissmur falàr gi daman va tanjèmi - ho appena parlato con tua cugina - I've just been chatting to your cousin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10117,8 +10761,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i seli nagàr an va temur hu kerevàr pan i vati gi suan uza - la notte scorsa una leonessa è scesa al passo con tre cuccioli - last night a lioness came down to the pass with three of her cubs",
+        "notes": {
+          "it": {
+            "text": "i seli nagàr an va temur hu kerevàr pan i vati gi suan uza - la notte scorsa una leonessa è scesa al passo con tre cuccioli - last night a lioness came down to the pass with three of her cubs",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10173,8 +10821,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shibo vabatan - grasso per cucinare - cooking fat",
+        "notes": {
+          "it": {
+            "text": "shibo vabatan - grasso per cucinare - cooking fat",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10235,8 +10887,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vabàis",
+        "notes": {
+          "it": {
+            "text": "vabàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10285,8 +10941,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vabàrion\n i vabarion polon - il pavimento della cucina - the kitchen floor",
+        "notes": {
+          "it": {
+            "text": "vabàrion\n i vabarion polon - il pavimento della cucina - the kitchen floor",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10341,8 +11001,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "say i melvaute vaber - sono il cuoco migliore - I am the best cook",
+        "notes": {
+          "it": {
+            "text": "say i melvaute vaber - sono il cuoco migliore - I am the best cook",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10397,8 +11061,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vàberian",
+        "notes": {
+          "it": {
+            "text": "vàberian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10447,8 +11115,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en ankun delay val i vabìshi - non mi piace vivere nello squallore - I just don't like to live in squalor",
+        "notes": {
+          "it": {
+            "text": "en ankun delay val i vabìshi - non mi piace vivere nello squallore - I just don't like to live in squalor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10497,8 +11169,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vabishikàma",
+        "notes": {
+          "it": {
+            "text": "vabishikàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10547,8 +11223,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vabishikàme",
+        "notes": {
+          "it": {
+            "text": "vabishikàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -10597,8 +11277,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flama vacha - macchia di caffè - coffee stain\n vain vacha - macchia di vino - wine stain\n verin vacha - macchia di sangue - bloodstain",
+        "notes": {
+          "it": {
+            "text": "flama vacha - macchia di caffè - coffee stain\n vain vacha - macchia di vino - wine stain\n verin vacha - macchia di sangue - bloodstain",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10647,8 +11331,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vachàis",
+        "notes": {
+          "it": {
+            "text": "vachàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10697,8 +11385,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vachakàma",
+        "notes": {
+          "it": {
+            "text": "vachakàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10747,8 +11439,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flavimevun dàl un ten va chauka - devi prenderti cura di questa bimba - you have to take care of this kid",
+        "notes": {
+          "it": {
+            "text": "flavimevun dàl un ten va chauka - devi prenderti cura di questa bimba - you have to take care of this kid",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10797,8 +11493,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an vachin gisa -  una foglia d’alloro - a bay leaf",
+        "notes": {
+          "it": {
+            "text": "an vachin gisa -  una foglia d’alloro - a bay leaf",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10847,8 +11547,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vadàis",
+        "notes": {
+          "it": {
+            "text": "vadàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10897,8 +11601,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "gere a vaute kerò! - zitto e a cuccia! - shut up and lie down!",
+        "notes": {
+          "it": {
+            "text": "gere a vaute kerò! - zitto e a cuccia! - shut up and lie down!",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10953,8 +11661,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "veru satan va kipse melvauta? - crede di essere Miss Mondo? - does she think she's Miss World?",
+        "notes": {
+          "it": {
+            "text": "veru satan va kipse melvauta? - crede di essere Miss Mondo? - does she think she's Miss World?",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -11009,8 +11721,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vadàlla\n sais an vadalla - essere una bestia - to be an animal",
+        "notes": {
+          "it": {
+            "text": "vadàlla\n sais an vadalla - essere una bestia - to be an animal",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -11059,8 +11775,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vadàlletan",
+        "notes": {
+          "it": {
+            "text": "vadàlletan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -11109,8 +11829,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vadàlli\n bakais keman an vadalli - lavorare come una bestia - to work like a dog\n verèski vadalli - bestia feroce - wild beast_animal",
+        "notes": {
+          "it": {
+            "text": "vadàlli\n bakais keman an vadalli - lavorare come una bestia - to work like a dog\n verèski vadalli - bestia feroce - wild beast_animal",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -11165,8 +11889,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vadàllivar",
+        "notes": {
+          "it": {
+            "text": "vadàllivar",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -11215,8 +11943,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vader goluban - piccione viaggiatore - carrier pigeon\n vader nepunas - commesso viaggiatore - travel(l)ing salesman",
+        "notes": {
+          "it": {
+            "text": "vader goluban - piccione viaggiatore - carrier pigeon\n vader nepunas - commesso viaggiatore - travel(l)ing salesman",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -11271,8 +12003,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hay fàr an enpanne vadion - ho fatto un viaggio a vuoto - I have had a wasted journey\n vadion kaban - borsa da viaggio - travelling bag\n vadion keston - cestino da viaggio - packed lunch\n vadion tovari - articoli da viaggio - travel items",
+        "notes": {
+          "it": {
+            "text": "hay fàr an enpanne vadion - ho fatto un viaggio a vuoto - I have had a wasted journey\n vadion kaban - borsa da viaggio - travelling bag\n vadion keston - cestino da viaggio - packed lunch\n vadion tovari - articoli da viaggio - travel items",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -11332,8 +12068,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "deni yubin vadomon - messaggio di posta elettronica - e-mail\n keri vadomon - messaggio di errore - error message",
+        "notes": {
+          "it": {
+            "text": "deni yubin vadomon - messaggio di posta elettronica - e-mail\n keri vadomon - messaggio di errore - error message",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",

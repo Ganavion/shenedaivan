@@ -32,8 +32,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fiòri",
+        "notes": {
+          "it": {
+            "text": "fiòri",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -143,8 +147,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an en fishe panion un dapson - una somma non disprezzabile - a not inconsiderable sum of money",
+        "notes": {
+          "it": {
+            "text": "an en fishe panion un dapson - una somma non disprezzabile - a not inconsiderable sum of money",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -193,8 +201,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fìsheper, da fishe (disprezzabile) per (casa)",
+        "notes": {
+          "it": {
+            "text": "fìsheper, da fishe (disprezzabile) per (casa)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -243,8 +255,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fishevàuka, da fishe (disprezzabile) vauka (persona)",
+        "notes": {
+          "it": {
+            "text": "fishevàuka, da fishe (disprezzabile) vauka (persona)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -342,8 +358,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fitontàber, da fiton (vegetale) taber (mangiatore)",
+        "notes": {
+          "it": {
+            "text": "fitontàber, da fiton (vegetale) taber (mangiatore)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -392,8 +412,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fitontàbe",
+        "notes": {
+          "it": {
+            "text": "fitontàbe",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -448,8 +472,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fìvena",
+        "notes": {
+          "it": {
+            "text": "fìvena",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -498,8 +526,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fivenàis",
+        "notes": {
+          "it": {
+            "text": "fivenàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -597,8 +629,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "che è stato",
+        "notes": {
+          "it": {
+            "text": "che è stato",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -647,8 +683,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fisa",
+        "notes": {
+          "it": {
+            "text": "fisa",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -697,8 +737,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fizàis\n fizais gi taipa - pagare in natura - to pay in kind",
+        "notes": {
+          "it": {
+            "text": "fizàis\n fizais gi taipa - pagare in natura - to pay in kind",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -773,8 +817,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fizàis\n pena",
+        "notes": {
+          "it": {
+            "text": "fizàis\n pena",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -823,8 +871,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "andevin tovi i fizan u pion puya - dava tutta la paga alla moglie - he gave all his wages to his wife\n i fizan en as tuan takàn - la paga non è molto alta - the pay’s not very good\n fizan shenna - giorno di paga - payday",
+        "notes": {
+          "it": {
+            "text": "andevin tovi i fizan u pion puya - dava tutta la paga alla moglie - he gave all his wages to his wife\n i fizan en as tuan takàn - la paga non è molto alta - the pay’s not very good\n fizan shenna - giorno di paga - payday",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -873,8 +925,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fìzatan",
+        "notes": {
+          "it": {
+            "text": "fìzatan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -923,8 +979,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fizenàis",
+        "notes": {
+          "it": {
+            "text": "fizenàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -979,8 +1039,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "falaune sho un i fizion - parliamo del compenso - let's talk compensation",
+        "notes": {
+          "it": {
+            "text": "falaune sho un i fizion - parliamo del compenso - let's talk compensation",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1029,8 +1093,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an stauan fizon - uno stipendio fisso - a regular income",
+        "notes": {
+          "it": {
+            "text": "an stauan fizon - uno stipendio fisso - a regular income",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1079,8 +1147,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fìzur",
+        "notes": {
+          "it": {
+            "text": "fìzur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1178,8 +1250,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flabamàis",
+        "notes": {
+          "it": {
+            "text": "flabamàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1228,8 +1304,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flàbaman",
+        "notes": {
+          "it": {
+            "text": "flàbaman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1278,8 +1358,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flàin",
+        "notes": {
+          "it": {
+            "text": "flàin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1328,8 +1412,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flàine",
+        "notes": {
+          "it": {
+            "text": "flàine",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1378,8 +1466,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flàineven",
+        "notes": {
+          "it": {
+            "text": "flàineven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -1428,8 +1520,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flainvàis",
+        "notes": {
+          "it": {
+            "text": "flainvàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1478,8 +1574,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flàinvon",
+        "notes": {
+          "it": {
+            "text": "flàinvon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1528,8 +1628,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flàinvon",
+        "notes": {
+          "it": {
+            "text": "flàinvon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1578,8 +1682,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flàis",
+        "notes": {
+          "it": {
+            "text": "flàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1639,8 +1747,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flàjita",
+        "notes": {
+          "it": {
+            "text": "flàjita",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1689,8 +1801,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flajitàis",
+        "notes": {
+          "it": {
+            "text": "flajitàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1739,8 +1855,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flàjiton",
+        "notes": {
+          "it": {
+            "text": "flàjiton",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1789,8 +1909,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an sile flama - un caffè carico - a strong coffee",
+        "notes": {
+          "it": {
+            "text": "an sile flama - un caffè carico - a strong coffee",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1871,8 +1995,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flàmafan, da flama (caffè) fan (negozio)",
+        "notes": {
+          "it": {
+            "text": "flàmafan, da flama (caffè) fan (negozio)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1921,8 +2049,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flamàyna",
+        "notes": {
+          "it": {
+            "text": "flamàyna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2026,8 +2158,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flamùka",
+        "notes": {
+          "it": {
+            "text": "flamùka",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2076,8 +2212,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flanàis",
+        "notes": {
+          "it": {
+            "text": "flanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2126,8 +2266,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flanchàis",
+        "notes": {
+          "it": {
+            "text": "flanchàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2274,8 +2418,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "gepe flani - arancia meccanica - A Clockwork Orange",
+        "notes": {
+          "it": {
+            "text": "gepe flani - arancia meccanica - A Clockwork Orange",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2341,8 +2489,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flanipùna",
+        "notes": {
+          "it": {
+            "text": "flanipùna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2391,8 +2543,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flanipùnavar",
+        "notes": {
+          "it": {
+            "text": "flanipùnavar",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2441,8 +2597,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flanetàis\n flanetais gi an juvi - trastullarsi con un'idea - to flirt with an idea",
+        "notes": {
+          "it": {
+            "text": "flanetàis\n flanetais gi an juvi - trastullarsi con un'idea - to flirt with an idea",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2491,8 +2651,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flànetan",
+        "notes": {
+          "it": {
+            "text": "flànetan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2541,8 +2705,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flànion",
+        "notes": {
+          "it": {
+            "text": "flànion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2591,8 +2759,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flanivàis",
+        "notes": {
+          "it": {
+            "text": "flanivàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2653,8 +2825,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flapevendàis",
+        "notes": {
+          "it": {
+            "text": "flapevendàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2758,8 +2934,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome maschile",
+        "notes": {
+          "it": {
+            "text": "nome maschile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -2808,8 +2988,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flauanfàrkos",
+        "notes": {
+          "it": {
+            "text": "flauanfàrkos",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2858,8 +3042,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flàus",
+        "notes": {
+          "it": {
+            "text": "flàus",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2963,8 +3151,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flàvima",
+        "notes": {
+          "it": {
+            "text": "flàvima",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3013,8 +3205,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flavimàis",
+        "notes": {
+          "it": {
+            "text": "flavimàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3074,8 +3270,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flavìmatan per",
+        "notes": {
+          "it": {
+            "text": "flavìmatan per",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3124,8 +3324,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flavìmerian",
+        "notes": {
+          "it": {
+            "text": "flavìmerian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3174,8 +3378,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flavimevàis",
+        "notes": {
+          "it": {
+            "text": "flavimevàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3273,8 +3481,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flàvina",
+        "notes": {
+          "it": {
+            "text": "flàvina",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3323,8 +3535,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flavìnna\n med",
+        "notes": {
+          "it": {
+            "text": "flavìnna\n med",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3373,8 +3589,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bizanna flenta - correzione di bozze - proofreading",
+        "notes": {
+          "it": {
+            "text": "bizanna flenta - correzione di bozze - proofreading",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3429,8 +3649,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flentàis",
+        "notes": {
+          "it": {
+            "text": "flentàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3479,8 +3703,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "(che ha)",
+        "notes": {
+          "it": {
+            "text": "(che ha)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3578,8 +3806,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "(che è stato)",
+        "notes": {
+          "it": {
+            "text": "(che è stato)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3628,8 +3860,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pionfe flenter - correttore automatico - auto-correct, spellchecker",
+        "notes": {
+          "it": {
+            "text": "pionfe flenter - correttore automatico - auto-correct, spellchecker",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3678,8 +3914,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flènteven",
+        "notes": {
+          "it": {
+            "text": "flènteven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -3728,8 +3968,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "su duzion un flentùza - è questione di correttezza - it's a question of propriety_(good manners)",
+        "notes": {
+          "it": {
+            "text": "su duzion un flentùza - è questione di correttezza - it's a question of propriety_(good manners)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3778,8 +4022,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suà hu ventàr an flepa - mi è venuto un tremito - I started to tremble",
+        "notes": {
+          "it": {
+            "text": "suà hu ventàr an flepa - mi è venuto un tremito - I started to tremble",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3828,8 +4076,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flepàis\n flepais keman an gisa - tremare come una foglia - to shake like a leaf",
+        "notes": {
+          "it": {
+            "text": "flepàis\n flepais keman an gisa - tremare come una foglia - to shake like a leaf",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3878,8 +4130,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "she flepe seji - politici tremebondi - trembling politicians",
+        "notes": {
+          "it": {
+            "text": "she flepe seji - politici tremebondi - trembling politicians",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3928,8 +4184,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sevin suvàri tian, kovetankama a fleper; maltevin kuan en sevin kezi - era seduto là, timoroso e tremante, diceva ' non è pronta ' - he just sat there, withdrawn and trembling, saying ' it isn't ready '",
+        "notes": {
+          "it": {
+            "text": "sevin suvàri tian, kovetankama a fleper; maltevin kuan en sevin kezi - era seduto là, timoroso e tremante, diceva ' non è pronta ' - he just sat there, withdrawn and trembling, saying ' it isn't ready '",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3978,8 +4238,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en stamatun dekeva i shall flepi - non riuscivo a fermare il tremore delle mani - I could barely keep my hands from shaking",
+        "notes": {
+          "it": {
+            "text": "en stamatun dekeva i shall flepi - non riuscivo a fermare il tremore delle mani - I could barely keep my hands from shaking",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4028,8 +4292,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fletùza",
+        "notes": {
+          "it": {
+            "text": "fletùza",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4084,8 +4352,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fletuzàis",
+        "notes": {
+          "it": {
+            "text": "fletuzàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4134,8 +4406,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fletuzàrion",
+        "notes": {
+          "it": {
+            "text": "fletuzàrion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4184,8 +4460,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fletùzerian",
+        "notes": {
+          "it": {
+            "text": "fletùzerian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4234,8 +4514,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flevitàis\n senàl i tindi flevitemàr al i tabakeshamur maur i ski? - vedi la luce riflessa dal cirrostrato davanti alla luna? - see the light reflecting off the cirrostratus in front of the moon?",
+        "notes": {
+          "it": {
+            "text": "flevitàis\n senàl i tindi flevitemàr al i tabakeshamur maur i ski? - vedi la luce riflessa dal cirrostrato davanti alla luna? - see the light reflecting off the cirrostratus in front of the moon?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4284,8 +4568,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flèvite",
+        "notes": {
+          "it": {
+            "text": "flèvite",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4335,8 +4623,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flèviter",
+        "notes": {
+          "it": {
+            "text": "flèviter",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver",
@@ -4386,8 +4678,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flèvitian",
+        "notes": {
+          "it": {
+            "text": "flèvitian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4436,8 +4732,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flèvition\n tain jukone flevition - dopo matura riflessione - after due consideration",
+        "notes": {
+          "it": {
+            "text": "flèvition\n tain jukone flevition - dopo matura riflessione - after due consideration",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4486,8 +4786,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flèvitur",
+        "notes": {
+          "it": {
+            "text": "flèvitur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4536,8 +4840,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en frennè pan i flita - non disperdere nell'ambiente - please recycle",
+        "notes": {
+          "it": {
+            "text": "en frennè pan i flita - non disperdere nell'ambiente - please recycle",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4586,8 +4894,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flitàis",
+        "notes": {
+          "it": {
+            "text": "flitàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4636,8 +4948,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flitalìnda",
+        "notes": {
+          "it": {
+            "text": "flitalìnda",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4686,8 +5002,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flitalìnde",
+        "notes": {
+          "it": {
+            "text": "flitalìnde",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4736,8 +5056,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flitàyma",
+        "notes": {
+          "it": {
+            "text": "flitàyma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4786,8 +5110,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flitàyman",
+        "notes": {
+          "it": {
+            "text": "flitàyman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4836,8 +5164,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flitaymàne",
+        "notes": {
+          "it": {
+            "text": "flitaymàne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4886,8 +5218,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "du sutenemais i flite chongi un turi moka - deve essere valutato l'impatto ambientale di tali progetti- the enviromentale impact of such projects must be assessed",
+        "notes": {
+          "it": {
+            "text": "du sutenemais i flite chongi un turi moka - deve essere valutato l'impatto ambientale di tali progetti- the enviromentale impact of such projects must be assessed",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4985,8 +5321,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "naman eremu kuan shetaune an flokipsàr val pleyan - allora risulta che abbiamo un antenato in comune - it turns out we have a common forefather",
+        "notes": {
+          "it": {
+            "text": "naman eremu kuan shetaune an flokipsàr val pleyan - allora risulta che abbiamo un antenato in comune - it turns out we have a common forefather",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5035,8 +5375,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "saman mel habel flopa - il mio antenato più illustre - my most honoured ancestor",
+        "notes": {
+          "it": {
+            "text": "saman mel habel flopa - il mio antenato più illustre - my most honoured ancestor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5085,8 +5429,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flora a fauna - la flora e la fauna - flora and fauna",
+        "notes": {
+          "it": {
+            "text": "flora a fauna - la flora e la fauna - flora and fauna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5135,8 +5483,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tomo inkon - bistecca alla fiorentina - sirloin steak",
+        "notes": {
+          "it": {
+            "text": "tomo inkon - bistecca alla fiorentina - sirloin steak",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5185,8 +5537,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flumàis",
+        "notes": {
+          "it": {
+            "text": "flumàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5235,8 +5591,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as i fluman, maltaune, un e vauka - è la mitezza, diciamo, delle persone - it's the blandness, let's say, of the people",
+        "notes": {
+          "it": {
+            "text": "as i fluman, maltaune, un e vauka - è la mitezza, diciamo, delle persone - it's the blandness, let's say, of the people",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5334,8 +5694,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flùpona",
+        "notes": {
+          "it": {
+            "text": "flùpona",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5384,8 +5748,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fluponàis",
+        "notes": {
+          "it": {
+            "text": "fluponàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5434,8 +5802,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flushàis",
+        "notes": {
+          "it": {
+            "text": "flushàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5533,8 +5905,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flùtura",
+        "notes": {
+          "it": {
+            "text": "flùtura",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5583,8 +5959,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "flùture",
+        "notes": {
+          "it": {
+            "text": "flùture",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5633,8 +6013,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fluvumàis",
+        "notes": {
+          "it": {
+            "text": "fluvumàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5744,8 +6128,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fofàis",
+        "notes": {
+          "it": {
+            "text": "fofàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5866,8 +6254,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "foàvion",
+        "notes": {
+          "it": {
+            "text": "foàvion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -6064,8 +6456,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fobàis",
+        "notes": {
+          "it": {
+            "text": "fobàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6114,8 +6510,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fobàis",
+        "notes": {
+          "it": {
+            "text": "fobàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6311,8 +6711,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fodàis",
+        "notes": {
+          "it": {
+            "text": "fodàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6412,8 +6816,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fòdina\n malta_fonpian fodina - miniera di oro_carbone - gold_coal mine",
+        "notes": {
+          "it": {
+            "text": "fòdina\n malta_fonpian fodina - miniera di oro_carbone - gold_coal mine",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6462,8 +6870,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fòdiner",
+        "notes": {
+          "it": {
+            "text": "fòdiner",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6512,8 +6924,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ya, timevun daune pan i fodur - dai, dobbiamo tornare al rifugio - come on, we got to get back to the safe house",
+        "notes": {
+          "it": {
+            "text": "ya, timevun daune pan i fodur - dai, dobbiamo tornare al rifugio - come on, we got to get back to the safe house",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6562,8 +6978,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fofàis",
+        "notes": {
+          "it": {
+            "text": "fofàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6612,8 +7032,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fògale",
+        "notes": {
+          "it": {
+            "text": "fògale",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6662,8 +7086,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fogàleven",
+        "notes": {
+          "it": {
+            "text": "fogàleven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -6712,8 +7140,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fògali",
+        "notes": {
+          "it": {
+            "text": "fògali",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6762,8 +7194,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fògalon",
+        "notes": {
+          "it": {
+            "text": "fògalon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6818,8 +7254,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fogalonkàma",
+        "notes": {
+          "it": {
+            "text": "fogalonkàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6868,8 +7308,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fogalonkàme",
+        "notes": {
+          "it": {
+            "text": "fogalonkàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -6918,8 +7362,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fohàis",
+        "notes": {
+          "it": {
+            "text": "fohàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6979,8 +7427,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuday kuan hàl fohàr i bunshor pan zola - so che hai ridotto il documento in cenere - I understand that you've reduced that document to ashes",
+        "notes": {
+          "it": {
+            "text": "tuday kuan hàl fohàr i bunshor pan zola - so che hai ridotto il documento in cenere - I understand that you've reduced that document to ashes",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7029,8 +7481,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "din kuyanàl dozan say fohemàr shar ten suvàra - ne approfitta perché sono ridotto su questa sedia - you take advantage of me because I am reduced to this chair",
+        "notes": {
+          "it": {
+            "text": "din kuyanàl dozan say fohemàr shar ten suvàra - ne approfitta perché sono ridotto su questa sedia - you take advantage of me because I am reduced to this chair",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7079,8 +7535,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fohon un paragonùr - diminuzione di produttività - fall in productivity\n i kion su val fohon - la temperatura è in diminuzione\n kionà val fohon - temperature in diminuzione - drop in temperatures\n nezi fohon - diminuzione di peso - loss of wight\n sais val fohon - essere in diminuzione - to be dropping\n val fohon - in diminuzione - on the decrease",
+        "notes": {
+          "it": {
+            "text": "fohon un paragonùr - diminuzione di produttività - fall in productivity\n i kion su val fohon - la temperatura è in diminuzione\n kionà val fohon - temperature in diminuzione - drop in temperatures\n nezi fohon - diminuzione di peso - loss of wight\n sais val fohon - essere in diminuzione - to be dropping\n val fohon - in diminuzione - on the decrease",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7129,8 +7589,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "al naman hey sàr tovi an fokon - da allora sono stati tutto un bollore - they've been hot and heavy ever since",
+        "notes": {
+          "it": {
+            "text": "al naman hey sàr tovi an fokon - da allora sono stati tutto un bollore - they've been hot and heavy ever since",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7179,8 +7643,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fokonàis",
+        "notes": {
+          "it": {
+            "text": "fokonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7229,8 +7697,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "badanun saune ten fol al she fara - stiamo esaminando questa pagina da ore - we've been looking at this page for hours",
+        "notes": {
+          "it": {
+            "text": "badanun saune ten fol al she fara - stiamo esaminando questa pagina da ore - we've been looking at this page for hours",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7328,8 +7800,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "folàis",
+        "notes": {
+          "it": {
+            "text": "folàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7378,8 +7854,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "folda val - in piega - in the fold\n hu tomàr an chunte purion - ha preso una brutta piega - it took a turn for the worse\n as tovi mate - non fa una piega - it’s faultless",
+        "notes": {
+          "it": {
+            "text": "folda val - in piega - in the fold\n hu tomàr an chunte purion - ha preso una brutta piega - it took a turn for the worse\n as tovi mate - non fa una piega - it’s faultless",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7428,8 +7908,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "foldàis",
+        "notes": {
+          "it": {
+            "text": "foldàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7478,8 +7962,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "folde janeshuna pain - tipo di profilo della piega - fold profile type",
+        "notes": {
+          "it": {
+            "text": "folde janeshuna pain - tipo di profilo della piega - fold profile type",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7534,8 +8022,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "foldùnpor",
+        "notes": {
+          "it": {
+            "text": "foldùnpor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7584,8 +8076,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "foldùnpora",
+        "notes": {
+          "it": {
+            "text": "foldùnpora",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7634,8 +8130,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shomà hatan makàr samen foliàna matan kin - grazie di aver permesso alla mia nidiata di stare qui - thanks for letting my brood stay here",
+        "notes": {
+          "it": {
+            "text": "shomà hatan makàr samen foliàna matan kin - grazie di aver permesso alla mia nidiata di stare qui - thanks for letting my brood stay here",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7684,8 +8184,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fòlian",
+        "notes": {
+          "it": {
+            "text": "fòlian",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7740,8 +8244,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "folianfàis",
+        "notes": {
+          "it": {
+            "text": "folianfàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7790,8 +8298,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sunpu kereshun say an folla sunna - forse sto cercando un senso di appartenenza - guess I'm searching for a sense of belonging",
+        "notes": {
+          "it": {
+            "text": "sunpu kereshun say an folla sunna - forse sto cercando un senso di appartenenza - guess I'm searching for a sense of belonging",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7840,8 +8352,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "follàis",
+        "notes": {
+          "it": {
+            "text": "follàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7896,8 +8412,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fòlmeran",
+        "notes": {
+          "it": {
+            "text": "fòlmeran",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7946,8 +8466,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "folmeràneven",
+        "notes": {
+          "it": {
+            "text": "folmeràneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -7996,8 +8520,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fòlmeron",
+        "notes": {
+          "it": {
+            "text": "fòlmeron",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8046,8 +8574,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "folvàis",
+        "notes": {
+          "it": {
+            "text": "folvàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8196,8 +8728,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fomàis",
+        "notes": {
+          "it": {
+            "text": "fomàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8246,8 +8782,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hay sadàr tian fon shennon a fon geran - sono stato lì sei giorni e sei notti - stayed there six days and six nights",
+        "notes": {
+          "it": {
+            "text": "hay sadàr tian fon shennon a fon geran - sono stato lì sei giorni e sei notti - stayed there six days and six nights",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8307,8 +8847,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "pochekay dan fona bekan fara kon - l'aspetto qui sabato mattina alle 10 - I want you to meet me here Saturday morning at 10 am",
+        "notes": {
+          "it": {
+            "text": "pochekay dan fona bekan fara kon - l'aspetto qui sabato mattina alle 10 - I want you to meet me here Saturday morning at 10 am",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8358,8 +8902,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fonàvis",
+        "notes": {
+          "it": {
+            "text": "fonàvis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -8409,8 +8957,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "lon fun pèan fone gol pon tana - potrei farlo sei volte alla settimana - I could do that about six times a week",
+        "notes": {
+          "it": {
+            "text": "lon fun pèan fone gol pon tana - potrei farlo sei volte alla settimana - I could do that about six times a week",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "num"
@@ -8459,8 +9011,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fònekon",
+        "notes": {
+          "it": {
+            "text": "fònekon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "num"
@@ -8509,8 +9065,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "060",
+        "notes": {
+          "it": {
+            "text": "060",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8565,8 +9125,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "foneshènna",
+        "notes": {
+          "it": {
+            "text": "foneshènna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8615,8 +9179,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "foneshènne",
+        "notes": {
+          "it": {
+            "text": "foneshènne",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8671,8 +9239,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fòneven",
+        "notes": {
+          "it": {
+            "text": "fòneven",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8727,8 +9299,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "essey fonkon vintion val an perchan - ci sono sessanta secondi in un minuto - there are sixty seconds in a minute",
+        "notes": {
+          "it": {
+            "text": "essey fonkon vintion val an perchan - ci sono sessanta secondi in un minuto - there are sixty seconds in a minute",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8783,8 +9359,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "061",
+        "notes": {
+          "it": {
+            "text": "061",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8839,8 +9419,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "064",
+        "notes": {
+          "it": {
+            "text": "064",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8895,8 +9479,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "067",
+        "notes": {
+          "it": {
+            "text": "067",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8951,8 +9539,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "066",
+        "notes": {
+          "it": {
+            "text": "066",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9007,8 +9599,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "069",
+        "notes": {
+          "it": {
+            "text": "069",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9063,8 +9659,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fraz",
+        "notes": {
+          "it": {
+            "text": "fraz",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "num"
@@ -9113,8 +9713,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "063",
+        "notes": {
+          "it": {
+            "text": "063",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9169,8 +9773,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "065",
+        "notes": {
+          "it": {
+            "text": "065",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9225,8 +9833,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "068",
+        "notes": {
+          "it": {
+            "text": "068",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9281,8 +9893,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ord",
+        "notes": {
+          "it": {
+            "text": "ord",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "num"
@@ -9331,8 +9947,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "062",
+        "notes": {
+          "it": {
+            "text": "062",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9387,8 +10007,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "siùs an neviter fonfor frentes - sarà una meravigliosa sposa di giugno - she'll be a beautiful June bride",
+        "notes": {
+          "it": {
+            "text": "siùs an neviter fonfor frentes - sarà una meravigliosa sposa di giugno - she'll be a beautiful June bride",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9438,8 +10062,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fònfore",
+        "notes": {
+          "it": {
+            "text": "fònfore",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg",
@@ -9489,8 +10117,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "006",
+        "notes": {
+          "it": {
+            "text": "006",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9545,8 +10177,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fònian",
+        "notes": {
+          "it": {
+            "text": "fònian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9595,8 +10231,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fonibàker",
+        "notes": {
+          "it": {
+            "text": "fonibàker",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9645,8 +10285,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an mele tomo derian vidavu foni vin tauàni, tadàshil keman fu an mele kokakòla\n un oceano più caldo rilascia CO2, esattamente come una coca-cola calda - a warmer ocean releases CO2, just as a warm coca-cola does",
+        "notes": {
+          "it": {
+            "text": "an mele tomo derian vidavu foni vin tauàni, tadàshil keman fu an mele kokakòla\n un oceano più caldo rilascia CO2, esattamente come una coca-cola calda - a warmer ocean releases CO2, just as a warm coca-cola does",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9695,8 +10339,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fonivìzur",
+        "notes": {
+          "it": {
+            "text": "fonivìzur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9745,8 +10393,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fraz",
+        "notes": {
+          "it": {
+            "text": "fraz",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "num"
@@ -9795,8 +10447,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sanpen so kepu fonno - mi tiene sempre sul chi vive - keeps me always on my toes",
+        "notes": {
+          "it": {
+            "text": "sanpen so kepu fonno - mi tiene sempre sul chi vive - keeps me always on my toes",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -9845,8 +10501,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kerevun day tomatan dion fonpian - devo scendere a prendere altro carbone - I must go downstairs and get some new charcoal",
+        "notes": {
+          "it": {
+            "text": "kerevun day tomatan dion fonpian - devo scendere a prendere altro carbone - I must go downstairs and get some new charcoal",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9895,8 +10555,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hey vatàr fon shennon - sono passati sei giorni - it's been six days",
+        "notes": {
+          "it": {
+            "text": "hey vatàr fon shennon - sono passati sei giorni - it's been six days",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9945,8 +10609,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ten fonta - quest’anno - this year",
+        "notes": {
+          "it": {
+            "text": "ten fonta - quest’anno - this year",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10031,8 +10699,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as i mate fonte pirvon - è il periodo giusto dell'anno - it's the right time of year",
+        "notes": {
+          "it": {
+            "text": "as i mate fonte pirvon - è il periodo giusto dell'anno - it's the right time of year",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10081,8 +10753,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chilfe fontemàtur - fiera dell'artigianato - craft fair\n i bainekonti desanderion un i Milan fontemàtur - la quarantesima edizione della Fiera di Milano - the fortieth Milan Trade Fair",
+        "notes": {
+          "it": {
+            "text": "chilfe fontemàtur - fiera dell'artigianato - craft fair\n i bainekonti desanderion un i Milan fontemàtur - la quarantesima edizione della Fiera di Milano - the fortieth Milan Trade Fair",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10131,8 +10807,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ord",
+        "notes": {
+          "it": {
+            "text": "ord",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "num"
@@ -10230,8 +10910,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kereshey ten kapion eton fontur - cercano questo tizio da sei mesi - they've been looking for this guy for six months",
+        "notes": {
+          "it": {
+            "text": "kereshey ten kapion eton fontur - cercano questo tizio da sei mesi - they've been looking for this guy for six months",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10280,8 +10964,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fònture",
+        "notes": {
+          "it": {
+            "text": "fònture",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10330,8 +11018,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "femu un chinkonbaina fonur - è fatto di carburo di tungsteno - it's made of tungsten carbide",
+        "notes": {
+          "it": {
+            "text": "femu un chinkonbaina fonur - è fatto di carburo di tungsteno - it's made of tungsten carbide",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"

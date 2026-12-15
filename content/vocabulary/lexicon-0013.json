@@ -26,8 +26,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dozan fareven tudaune keman lon keshinais tuan jandanil - perché di fatto sappiamo come risolverlo molto semplicemente - because actually we know how to fix it very simply",
+        "notes": {
+          "it": {
+            "text": "dozan fareven tudaune keman lon keshinais tuan jandanil - perché di fatto sappiamo come risolverlo molto semplicemente - because actually we know how to fix it very simply",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -82,8 +86,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i tesuàn chaksemus al an jendoneven fashàr fari - il regista ha preso spunto da un fatto realmente accaduto - the director took his inspiration from a real life story",
+        "notes": {
+          "it": {
+            "text": "i tesuàn chaksemus al an jendoneven fashàr fari - il regista ha preso spunto da un fatto realmente accaduto - the director took his inspiration from a real life story",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -143,8 +151,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "farikèr al tessa keman an bushenni sabàka - schiatterai come un cane rabbioso - you'll explode, just like a dog with rabies",
+        "notes": {
+          "it": {
+            "text": "farikèr al tessa keman an bushenni sabàka - schiatterai come un cane rabbioso - you'll explode, just like a dog with rabies",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -193,8 +205,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "farkàis\n con mezzo",
+        "notes": {
+          "it": {
+            "text": "farkàis\n con mezzo",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -243,8 +259,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "con mezzo",
+        "notes": {
+          "it": {
+            "text": "con mezzo",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -293,8 +313,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "farkes - viaggiatrice - traveller\n farkis - viaggiatore - traveller",
+        "notes": {
+          "it": {
+            "text": "farkes - viaggiatrice - traveller\n farkis - viaggiatore - traveller",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -349,8 +373,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "con mezzo\n ole farkon kippon - biglietto di sola andata - single ticket\n kippon pon farkon a pelvion - biglietto di andata e ritorno - return ticket",
+        "notes": {
+          "it": {
+            "text": "con mezzo\n ole farkon kippon - biglietto di sola andata - single ticket\n kippon pon farkon a pelvion - biglietto di andata e ritorno - return ticket",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -416,8 +444,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "treno, nave ecc.\n saliton farkos - mezzo di trasporto - a means of transport",
+        "notes": {
+          "it": {
+            "text": "treno, nave ecc.\n saliton farkos - mezzo di trasporto - a means of transport",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -466,8 +498,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fartàis",
+        "notes": {
+          "it": {
+            "text": "fartàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -537,8 +573,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàl an fartan! - sei un genio! - you're a genius!\n shetais an fartan vuri - avere un lampo di genio - to have a brainwave",
+        "notes": {
+          "it": {
+            "text": "sàl an fartan! - sei un genio! - you're a genius!\n shetais an fartan vuri - avere un lampo di genio - to have a brainwave",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -593,8 +633,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i shene fartàna - la nuova generazione - the new_younger generation",
+        "notes": {
+          "it": {
+            "text": "i shene fartàna - la nuova generazione - the new_younger generation",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -643,8 +687,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fartanàis",
+        "notes": {
+          "it": {
+            "text": "fartanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -693,8 +741,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nefer, en siùs fartàne, no - okay, non sarà geniale, ma - ok, so, it's not brilliant, but",
+        "notes": {
+          "it": {
+            "text": "nefer, en siùs fartàne, no - okay, non sarà geniale, ma - ok, so, it's not brilliant, but",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -743,8 +795,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en senay fartàni val ten koton - non vedo genialità in questa storia - I just can't see the brilliance in all this",
+        "notes": {
+          "it": {
+            "text": "en senay fartàni val ten koton - non vedo genialità in questa storia - I just can't see the brilliance in all this",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -793,8 +849,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetais i shenga farton - avere il genio degli affari - to have a genius:flair for business",
+        "notes": {
+          "it": {
+            "text": "shetais i shenga farton - avere il genio degli affari - to have a genius:flair for business",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -843,8 +903,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fàrvion\n i moka farvion vidu enponpur - l'attuazione del progetto sembra impossibile - it seems an impossible plan to carry out",
+        "notes": {
+          "it": {
+            "text": "fàrvion\n i moka farvion vidu enponpur - l'attuazione del progetto sembra impossibile - it seems an impossible plan to carry out",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -893,8 +957,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "farvàis\n duan_zor farvatan - di facile_difficile attuazione - easy_difficult to carry out",
+        "notes": {
+          "it": {
+            "text": "farvàis\n duan_zor farvatan - di facile_difficile attuazione - easy_difficult to carry out",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -943,8 +1011,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "anbi farvan - atto di vendita - bill of sale\n kipson farvan - atto di nascita - birth certificate\n manima farvan - atto di morte - death certificate\n shesti farvan - atto pubblico - official document\n shetan farvan - atto di proprietà - title deed",
+        "notes": {
+          "it": {
+            "text": "anbi farvan - atto di vendita - bill of sale\n kipson farvan - atto di nascita - birth certificate\n manima farvan - atto di morte - death certificate\n shesti farvan - atto pubblico - official document\n shetan farvan - atto di proprietà - title deed",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -993,8 +1065,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "e kanari farvion dishivion - le necessarie modalità di attuazione - the necessary implementing arrangements",
+        "notes": {
+          "it": {
+            "text": "e kanari farvion dishivion - le necessarie modalità di attuazione - the necessary implementing arrangements",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1043,8 +1119,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fasàrian",
+        "notes": {
+          "it": {
+            "text": "fasàrian",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1109,8 +1189,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fasòn akka - agenzia di spedizione - forwarding agency\n fasòn plaza - spese di spedizione - postal (mail) charges",
+        "notes": {
+          "it": {
+            "text": "fasòn akka - agenzia di spedizione - forwarding agency\n fasòn plaza - spese di spedizione - postal (mail) charges",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1159,8 +1243,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fasonais\n fasonatan pezi - ufficio spedizioni - post room",
+        "notes": {
+          "it": {
+            "text": "fasonais\n fasonatan pezi - ufficio spedizioni - post room",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1209,8 +1297,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fasònerian\n i fasonerian as Hasaan Waleed, no en tudaune stin as - the shipper is Hasaan Waleed, but we don't know where he is",
+        "notes": {
+          "it": {
+            "text": "fasònerian\n i fasonerian as Hasaan Waleed, no en tudaune stin as - the shipper is Hasaan Waleed, but we don't know where he is",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1259,8 +1351,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fashàis",
+        "notes": {
+          "it": {
+            "text": "fashàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1325,8 +1421,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fashàis\n i tesuàn chaksemus al an jendoneven fashàr fari - il regista ha preso spunto da un fatto realmente accaduto - the director took his inspiration from a real life story",
+        "notes": {
+          "it": {
+            "text": "fashàis\n i tesuàn chaksemus al an jendoneven fashàr fari - il regista ha preso spunto da un fatto realmente accaduto - the director took his inspiration from a real life story",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1391,8 +1491,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ten fur vidu fashàre - questo laboratorio sembra intatto - this lab looks untouched",
+        "notes": {
+          "it": {
+            "text": "ten fur vidu fashàre - questo laboratorio sembra intatto - this lab looks untouched",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -1441,8 +1545,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fàshena",
+        "notes": {
+          "it": {
+            "text": "fàshena",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1491,8 +1599,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fashenàis",
+        "notes": {
+          "it": {
+            "text": "fashenàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1541,8 +1653,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fashivàis",
+        "notes": {
+          "it": {
+            "text": "fashivàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1597,8 +1713,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i fari fashivion - lo svolgimento dei fatti - the sequence of events\n i zigur un i programma val fashivion - l’esecuzione del programma in corso - the implementation of the current programme",
+        "notes": {
+          "it": {
+            "text": "i fari fashivion - lo svolgimento dei fatti - the sequence of events\n i zigur un i programma val fashivion - l’esecuzione del programma in corso - the implementation of the current programme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1647,8 +1767,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en falun saune un an fashon adanàr - non stiamo parlando di un accadimento isolato - this is not an isolated case",
+        "notes": {
+          "it": {
+            "text": "en falun saune un an fashon adanàr - non stiamo parlando di un accadimento isolato - this is not an isolated case",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1703,8 +1827,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "la risposta è\n shomà",
+        "notes": {
+          "it": {
+            "text": "la risposta è\n shomà",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1753,8 +1881,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fatigàis",
+        "notes": {
+          "it": {
+            "text": "fatigàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1809,8 +1941,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fàtigan",
+        "notes": {
+          "it": {
+            "text": "fàtigan",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1865,8 +2001,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fàtiganeven",
+        "notes": {
+          "it": {
+            "text": "fàtiganeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -1915,8 +2055,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fàtigon",
+        "notes": {
+          "it": {
+            "text": "fàtigon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1965,8 +2109,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fàtora",
+        "notes": {
+          "it": {
+            "text": "fàtora",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2015,8 +2163,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fatoràis",
+        "notes": {
+          "it": {
+            "text": "fatoràis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2065,8 +2217,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "siùs ponekàr satan jandanil fatoremàr - sarà fortunato ad essere semplicemente dimesso - he'll be lucky to be just discharged",
+        "notes": {
+          "it": {
+            "text": "siùs ponekàr satan jandanil fatoremàr - sarà fortunato ad essere semplicemente dimesso - he'll be lucky to be just discharged",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2115,8 +2271,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ehen, hay sevàr kuan hu fatoràr - no, ho detto che si è dimesso - no, I said he resigned",
+        "notes": {
+          "it": {
+            "text": "ehen, hay sevàr kuan hu fatoràr - no, ho detto che si è dimesso - no, I said he resigned",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2165,8 +2325,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fàuka\n fuanì tehen fauka - traduci questa frase - translate this sentence\n fauka femàr - frase fatta - set phrase\n i fauka men sevus en deluy - non mi è piaciuta la frase che ha detto - I didn't like what he said",
+        "notes": {
+          "it": {
+            "text": "fàuka\n fuanì tehen fauka - traduci questa frase - translate this sentence\n fauka femàr - frase fatta - set phrase\n i fauka men sevus en deluy - non mi è piaciuta la frase che ha detto - I didn't like what he said",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2221,8 +2385,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fàuke",
+        "notes": {
+          "it": {
+            "text": "fàuke",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2271,8 +2439,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fàukon",
+        "notes": {
+          "it": {
+            "text": "fàukon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2321,8 +2493,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fàula",
+        "notes": {
+          "it": {
+            "text": "fàula",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2371,8 +2547,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "faulàis",
+        "notes": {
+          "it": {
+            "text": "faulàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2421,8 +2601,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fugon un i porine fauna - addomesticamento della fauna selvatica - domestication of wildlife",
+        "notes": {
+          "it": {
+            "text": "fugon un i porine fauna - addomesticamento della fauna selvatica - domestication of wildlife",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2471,8 +2655,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "faundàis",
+        "notes": {
+          "it": {
+            "text": "faundàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2521,8 +2709,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fàunde",
+        "notes": {
+          "it": {
+            "text": "fàunde",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2571,8 +2763,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fàundil\n adakan faundil - viale, in fondo al - up the road",
+        "notes": {
+          "it": {
+            "text": "fàundil\n adakan faundil - viale, in fondo al - up the road",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -2621,8 +2817,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fàundi",
+        "notes": {
+          "it": {
+            "text": "fàundi",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2671,8 +2871,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fàundor",
+        "notes": {
+          "it": {
+            "text": "fàundor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2721,8 +2925,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fàvahuan",
+        "notes": {
+          "it": {
+            "text": "fàvahuan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -2771,8 +2979,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tehen as udan favahuàne vegi ponderon un ten fonta - questo è il nostro bilancio effettivo finale di quest'anno - here are our final actual costs for this year",
+        "notes": {
+          "it": {
+            "text": "tehen as udan favahuàne vegi ponderon un ten fonta - questo è il nostro bilancio effettivo finale di quest'anno - here are our final actual costs for this year",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -2821,8 +3033,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "favàis",
+        "notes": {
+          "it": {
+            "text": "favàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2877,8 +3093,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetàl an enverunpor favin supun i lauta - hai un effetto incredibile sulla gente - you have the most amazing effect on people",
+        "notes": {
+          "it": {
+            "text": "shetàl an enverunpor favin supun i lauta - hai un effetto incredibile sulla gente - you have the most amazing effect on people",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2927,8 +3147,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "getay tuan favul pon dan - provo molta tenerezza per te - I have a great feeling of tenderness for you",
+        "notes": {
+          "it": {
+            "text": "getay tuan favul pon dan - provo molta tenerezza per te - I have a great feeling of tenderness for you",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2977,8 +3201,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fàvule",
+        "notes": {
+          "it": {
+            "text": "fàvule",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3027,8 +3255,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "favulefàis\n favulefais i falagon - dissodare il terreno - to till the soil",
+        "notes": {
+          "it": {
+            "text": "favulefàis\n favulefais i falagon - dissodare il terreno - to till the soil",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3077,8 +3309,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "favùleven",
+        "notes": {
+          "it": {
+            "text": "favùleven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -3127,8 +3363,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fàyon",
+        "notes": {
+          "it": {
+            "text": "fàyon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3177,8 +3417,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fayonàis\n i diòr èn fayònu - il telefono non funziona - the telephone is ot of order\n i kereshàri èn fayònu - l'ascensore non funziona - the lift isn't working\n fayònu gi gazorin - funziona a benzina - it runs on petrol",
+        "notes": {
+          "it": {
+            "text": "fayonàis\n i diòr èn fayònu - il telefono non funziona - the telephone is ot of order\n i kereshàri èn fayònu - l'ascensore non funziona - the lift isn't working\n fayònu gi gazorin - funziona a benzina - it runs on petrol",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3238,8 +3482,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shine fayoner, astinòmi - piccolo funzionario, questurino - you petty_small clerk, copper_policeman",
+        "notes": {
+          "it": {
+            "text": "shine fayoner, astinòmi - piccolo funzionario, questurino - you petty_small clerk, copper_policeman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3337,8 +3585,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nefer, mo vataune ya u ten febban - bene, ora passiamo a questo obbrobrio - all right, now on to this monstrosity",
+        "notes": {
+          "it": {
+            "text": "nefer, mo vataune ya u ten febban - bene, ora passiamo a questo obbrobrio - all right, now on to this monstrosity",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3393,8 +3645,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "febbankàma",
+        "notes": {
+          "it": {
+            "text": "febbankàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3449,8 +3705,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "febbankàme",
+        "notes": {
+          "it": {
+            "text": "febbankàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -3499,8 +3759,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i fecha en shetu tassa shar i kimèna - la soppressione non ha conseguenze sul testo - this deletion has no repercussions on the content of the text",
+        "notes": {
+          "it": {
+            "text": "i fecha en shetu tassa shar i kimèna - la soppressione non ha conseguenze sul testo - this deletion has no repercussions on the content of the text",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3549,8 +3813,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fechàis",
+        "notes": {
+          "it": {
+            "text": "fechàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3605,8 +3873,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tonsuni su, hiùs gemàr saman fechan - chiunque sia, avrà trovato il mio covo - whoever he is, he must have found my lair",
+        "notes": {
+          "it": {
+            "text": "tonsuni su, hiùs gemàr saman fechan - chiunque sia, avrà trovato il mio covo - whoever he is, he must have found my lair",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3661,8 +3933,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "doval ten shenni, it anion hiùs fechemàr - entro questa data il monopolio sarà soppresso - by this date, the monopoly is to be abolished",
+        "notes": {
+          "it": {
+            "text": "doval ten shenni, it anion hiùs fechemàr - entro questa data il monopolio sarà soppresso - by this date, the monopoly is to be abolished",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3711,8 +3987,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fechevàis",
+        "notes": {
+          "it": {
+            "text": "fechevàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3761,8 +4041,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fècheviòn",
+        "notes": {
+          "it": {
+            "text": "fècheviòn",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3866,8 +4150,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fejakàma\n fejakama tovari - articoli religiosi - religious items",
+        "notes": {
+          "it": {
+            "text": "fejakàma\n fejakama tovari - articoli religiosi - religious items",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3916,8 +4204,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fejakàme",
+        "notes": {
+          "it": {
+            "text": "fejakàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -3967,8 +4259,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fèije",
+        "notes": {
+          "it": {
+            "text": "fèije",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -4018,8 +4314,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "feizàis",
+        "notes": {
+          "it": {
+            "text": "feizàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4074,8 +4374,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fèizan",
+        "notes": {
+          "it": {
+            "text": "fèizan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4124,8 +4428,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fèizer",
+        "notes": {
+          "it": {
+            "text": "fèizer",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4174,8 +4482,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "felbàis",
+        "notes": {
+          "it": {
+            "text": "felbàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4371,8 +4683,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fèlizan",
+        "notes": {
+          "it": {
+            "text": "fèlizan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4470,8 +4786,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fèllin",
+        "notes": {
+          "it": {
+            "text": "fèllin",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4536,8 +4856,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fellinàis",
+        "notes": {
+          "it": {
+            "text": "fellinàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4586,8 +4910,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fellìneven",
+        "notes": {
+          "it": {
+            "text": "fellìneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -4685,8 +5013,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fèluma",
+        "notes": {
+          "it": {
+            "text": "fèluma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4735,8 +5067,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "felumàis",
+        "notes": {
+          "it": {
+            "text": "felumàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4785,8 +5121,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fèluman\n feluman pur - città universitaria - university campus",
+        "notes": {
+          "it": {
+            "text": "fèluman\n feluman pur - città universitaria - university campus",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4841,8 +5181,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dottore",
+        "notes": {
+          "it": {
+            "text": "dottore",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4897,8 +5241,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fèlume",
+        "notes": {
+          "it": {
+            "text": "fèlume",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4947,8 +5295,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fèlumion",
+        "notes": {
+          "it": {
+            "text": "fèlumion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5046,8 +5398,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "doin an chera fen - fino ad un certo punto - up to a point",
+        "notes": {
+          "it": {
+            "text": "doin an chera fen - fino ad un certo punto - up to a point",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5102,8 +5458,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fenàis",
+        "notes": {
+          "it": {
+            "text": "fenàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5201,8 +5561,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fenblumàis",
+        "notes": {
+          "it": {
+            "text": "fenblumàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5300,8 +5664,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fenbàis",
+        "notes": {
+          "it": {
+            "text": "fenbàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5405,8 +5773,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ushil fenban - tempesta solare - sun flare",
+        "notes": {
+          "it": {
+            "text": "ushil fenban - tempesta solare - sun flare",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5455,8 +5827,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fenbanàis",
+        "notes": {
+          "it": {
+            "text": "fenbanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5609,8 +5985,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fèncheven",
+        "notes": {
+          "it": {
+            "text": "fèncheven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -5659,8 +6039,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome femminile",
+        "notes": {
+          "it": {
+            "text": "nome femminile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -5709,8 +6093,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome maschile",
+        "notes": {
+          "it": {
+            "text": "nome maschile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -5863,8 +6251,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fènelen",
+        "notes": {
+          "it": {
+            "text": "fènelen",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -5913,8 +6305,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fèneran",
+        "notes": {
+          "it": {
+            "text": "fèneran",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5964,8 +6360,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fènas\n fenes - feniana - girl from Faena\n fenis - feniano - man from Faena",
+        "notes": {
+          "it": {
+            "text": "fènas\n fenes - feniana - girl from Faena\n fenis - feniano - man from Faena",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -6015,8 +6415,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mitonun nonsafu kuan shetu fenga - bisogna ammettere che ha stile - you have to admit he's got style",
+        "notes": {
+          "it": {
+            "text": "mitonun nonsafu kuan shetu fenga - bisogna ammettere che ha stile - you have to admit he's got style",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6120,8 +6524,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an fenge vima - un cambio di stile - a change of tone",
+        "notes": {
+          "it": {
+            "text": "an fenge vima - un cambio di stile - a change of tone",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6170,8 +6578,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fènesar",
+        "notes": {
+          "it": {
+            "text": "fènesar",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "alt"
@@ -6220,8 +6632,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "feni fan - negozio di fiori, fioraio - flower shop, florist",
+        "notes": {
+          "it": {
+            "text": "feni fan - negozio di fiori, fioraio - flower shop, florist",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6270,8 +6686,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fèni kàpusian",
+        "notes": {
+          "it": {
+            "text": "fèni kàpusian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6320,8 +6740,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fènikon",
+        "notes": {
+          "it": {
+            "text": "fènikon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6470,8 +6894,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fenkuanàis",
+        "notes": {
+          "it": {
+            "text": "fenkuanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6520,8 +6948,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fènkuanchon",
+        "notes": {
+          "it": {
+            "text": "fènkuanchon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6735,8 +7167,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fenkuankàma",
+        "notes": {
+          "it": {
+            "text": "fenkuankàma",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6796,8 +7232,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fenkuankàme",
+        "notes": {
+          "it": {
+            "text": "fenkuankàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -6846,8 +7286,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fenkuàneven",
+        "notes": {
+          "it": {
+            "text": "fenkuàneven",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6902,8 +7346,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fenkuàneven",
+        "notes": {
+          "it": {
+            "text": "fenkuàneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -7001,8 +7449,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fenkuanikàma",
+        "notes": {
+          "it": {
+            "text": "fenkuanikàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7051,8 +7503,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fenkuanìvion",
+        "notes": {
+          "it": {
+            "text": "fenkuanìvion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7395,8 +7851,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fenshàis",
+        "notes": {
+          "it": {
+            "text": "fenshàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7462,8 +7922,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fenshakàma",
+        "notes": {
+          "it": {
+            "text": "fenshakàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7512,8 +7976,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fenshakàme",
+        "notes": {
+          "it": {
+            "text": "fenshakàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -7562,8 +8030,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fenshevàis",
+        "notes": {
+          "it": {
+            "text": "fenshevàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7612,8 +8084,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fènsheven",
+        "notes": {
+          "it": {
+            "text": "fènsheven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -7662,8 +8138,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fentàmivor",
+        "notes": {
+          "it": {
+            "text": "fentàmivor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7767,8 +8247,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "feràis\n ferais an ronda - addurre un argomento - to put forward an argument\n ferun pay an kemis? taneven! - posso portare un amico? ma certo! - may I bring a friend? Yes, of course!\n ferun pu saikoneven shon vauka - può portare al massimo cinque persone - it can take five people at the most\n sorefarkos feras - nave portaerei - aircraft carrier",
+        "notes": {
+          "it": {
+            "text": "feràis\n ferais an ronda - addurre un argomento - to put forward an argument\n ferun pay an kemis? taneven! - posso portare un amico? ma certo! - may I bring a friend? Yes, of course!\n ferun pu saikoneven shon vauka - può portare al massimo cinque persone - it can take five people at the most\n sorefarkos feras - nave portaerei - aircraft carrier",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7927,8 +8411,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fèrasan",
+        "notes": {
+          "it": {
+            "text": "fèrasan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7977,8 +8465,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fèrase",
+        "notes": {
+          "it": {
+            "text": "fèrase",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8027,8 +8519,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fèrasil",
+        "notes": {
+          "it": {
+            "text": "fèrasil",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -8077,8 +8573,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fèrasul",
+        "notes": {
+          "it": {
+            "text": "fèrasul",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8176,8 +8676,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ferefàis\n altri",
+        "notes": {
+          "it": {
+            "text": "ferefàis\n altri",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8226,8 +8730,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ferèna",
+        "notes": {
+          "it": {
+            "text": "ferèna",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8297,8 +8805,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ferenàis",
+        "notes": {
+          "it": {
+            "text": "ferenàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8347,8 +8859,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ferèneven",
+        "notes": {
+          "it": {
+            "text": "ferèneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -8397,8 +8913,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ferèni",
+        "notes": {
+          "it": {
+            "text": "ferèni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8447,8 +8967,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ferènna",
+        "notes": {
+          "it": {
+            "text": "ferènna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8497,8 +9021,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ferennàis",
+        "notes": {
+          "it": {
+            "text": "ferennàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8547,8 +9075,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ferènni",
+        "notes": {
+          "it": {
+            "text": "ferènni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8597,8 +9129,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "feresèni",
+        "notes": {
+          "it": {
+            "text": "feresèni",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8647,8 +9183,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ferevàis\n diventare bianco",
+        "notes": {
+          "it": {
+            "text": "ferevàis\n diventare bianco",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8748,8 +9288,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fermènta",
+        "notes": {
+          "it": {
+            "text": "fermènta",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8798,8 +9342,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fermentàis",
+        "notes": {
+          "it": {
+            "text": "fermentàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8848,8 +9396,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fermènton",
+        "notes": {
+          "it": {
+            "text": "fermènton",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8953,8 +9505,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ferùnpor",
+        "notes": {
+          "it": {
+            "text": "ferùnpor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9003,8 +9559,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "feumikàis",
+        "notes": {
+          "it": {
+            "text": "feumikàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9053,8 +9613,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fèumikon\n shetais pelvaute feumikon - avere l'alito cattivo - to have bad breath\n en essu an chaui feumikon - non c'è un alito di vento - there isn't a breath of wind",
+        "notes": {
+          "it": {
+            "text": "fèumikon\n shetais pelvaute feumikon - avere l'alito cattivo - to have bad breath\n en essu an chaui feumikon - non c'è un alito di vento - there isn't a breath of wind",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9103,8 +9667,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fèuza",
+        "notes": {
+          "it": {
+            "text": "fèuza",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9153,8 +9721,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fèuze",
+        "notes": {
+          "it": {
+            "text": "fèuze",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9209,8 +9781,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fi su - lui è - he is\n fi funsu - lui sta facendo - he's doing\n fi sevin - lui era - he was\n fi sus - lui fu - he was\n fi siùs - lui sarà - he'll be\n fi sùn - lui sarebbe - he would be\n fi suìnna - (che) lui sia - that he is",
+        "notes": {
+          "it": {
+            "text": "fi su - lui è - he is\n fi funsu - lui sta facendo - he's doing\n fi sevin - lui era - he was\n fi sus - lui fu - he was\n fi siùs - lui sarà - he'll be\n fi sùn - lui sarebbe - he would be\n fi suìnna - (che) lui sia - that he is",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9340,8 +9916,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fiatàis",
+        "notes": {
+          "it": {
+            "text": "fiatàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9396,8 +9976,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fiàtos",
+        "notes": {
+          "it": {
+            "text": "fiàtos",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9446,8 +10030,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fibentàis",
+        "notes": {
+          "it": {
+            "text": "fibentàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9496,8 +10084,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fìdia",
+        "notes": {
+          "it": {
+            "text": "fìdia",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9552,8 +10144,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fìhin",
+        "notes": {
+          "it": {
+            "text": "fìhin",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9623,8 +10219,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kimèna fil - file di solo testo - text file",
+        "notes": {
+          "it": {
+            "text": "kimèna fil - file di solo testo - text file",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9673,8 +10273,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "file daina_tall - grandezza_nome del file - size_name of the file",
+        "notes": {
+          "it": {
+            "text": "file daina_tall - grandezza_nome del file - size_name of the file",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9723,8 +10327,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fìlion\n filion kaban - borsa degli utensili - toolbag",
+        "notes": {
+          "it": {
+            "text": "fìlion\n filion kaban - borsa degli utensili - toolbag",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9773,8 +10381,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fìlikon",
+        "notes": {
+          "it": {
+            "text": "fìlikon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9872,8 +10484,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fillàis",
+        "notes": {
+          "it": {
+            "text": "fillàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9922,8 +10538,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fimèridon",
+        "notes": {
+          "it": {
+            "text": "fimèridon",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10143,8 +10763,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "di lui",
+        "notes": {
+          "it": {
+            "text": "di lui",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10204,8 +10828,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "di lui",
+        "notes": {
+          "it": {
+            "text": "di lui",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10265,8 +10893,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "finchàis",
+        "notes": {
+          "it": {
+            "text": "finchàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10321,8 +10953,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "finchì",
+        "notes": {
+          "it": {
+            "text": "finchì",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10377,8 +11013,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ten vanion shetu tuena finchi - questo libro ha molte figure - this book has lots of pictures",
+        "notes": {
+          "it": {
+            "text": "ten vanion shetu tuena finchi - questo libro ha molte figure - this book has lots of pictures",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10433,8 +11073,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "finème\n di lui",
+        "notes": {
+          "it": {
+            "text": "finème\n di lui",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10483,8 +11127,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fìnika\n ker an finika - sotto una palma - under a palm tree",
+        "notes": {
+          "it": {
+            "text": "fìnika\n ker an finika - sotto una palma - under a palm tree",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10533,8 +11181,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "di lui\n hey mellàr fion kari - gli hanno aumentato l’affitto - his rent’s gone up",
+        "notes": {
+          "it": {
+            "text": "di lui\n hey mellàr fion kari - gli hanno aumentato l’affitto - his rent’s gone up",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",

@@ -26,8 +26,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "KT bantian",
+        "notes": {
+          "it": {
+            "text": "KT bantian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "alt"
@@ -76,8 +80,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetiès vegeven an chauka - avrete finalmente un bimbo - you guys are finally getting a child",
+        "notes": {
+          "it": {
+            "text": "shetiès vegeven an chauka - avrete finalmente un bimbo - you guys are finally getting a child",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -132,8 +140,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ankey jikkonaisur i sache zakonna - vivono seguendo la legge della giungla - they live by the law of the jungle",
+        "notes": {
+          "it": {
+            "text": "ankey jikkonaisur i sache zakonna - vivono seguendo la legge della giungla - they live by the law of the jungle",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -188,8 +200,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vaukefarkos sada - fermata dell'autobus - bus stop\n venatan sada - fermata facoltativa - request stop",
+        "notes": {
+          "it": {
+            "text": "vaukefarkos sada - fermata dell'autobus - bus stop\n venatan sada - fermata facoltativa - request stop",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -244,8 +260,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sadàis",
+        "notes": {
+          "it": {
+            "text": "sadàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -335,8 +355,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sadàis",
+        "notes": {
+          "it": {
+            "text": "sadàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -391,8 +415,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sadamàis",
+        "notes": {
+          "it": {
+            "text": "sadamàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -441,8 +469,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "(chi si ferma)",
+        "notes": {
+          "it": {
+            "text": "(chi si ferma)",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -497,8 +529,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sadàrion",
+        "notes": {
+          "it": {
+            "text": "sadàrion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -547,8 +583,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "olan an tuenàise numusùn an sadin - solo un pagano ruberebbe una reliquia - only a heathen would steal a holy relic",
+        "notes": {
+          "it": {
+            "text": "olan an tuenàise numusùn an sadin - solo un pagano ruberebbe una reliquia - only a heathen would steal a holy relic",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -597,8 +637,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàduan!",
+        "notes": {
+          "it": {
+            "text": "sàduan!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -647,8 +691,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vingol sagon - doppio mento - double chin",
+        "notes": {
+          "it": {
+            "text": "vingol sagon - doppio mento - double chin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -703,8 +751,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en sahan shindanu - non mi compete - it’s not my responsability",
+        "notes": {
+          "it": {
+            "text": "en sahan shindanu - non mi compete - it’s not my responsability",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -919,8 +971,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàiban",
+        "notes": {
+          "it": {
+            "text": "sàiban",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -969,8 +1025,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "saibanàis",
+        "notes": {
+          "it": {
+            "text": "saibanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1019,8 +1079,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàibon\n shinki saibon - cellula nervosa - neuron, nerve cell",
+        "notes": {
+          "it": {
+            "text": "sàibon\n shinki saibon - cellula nervosa - neuron, nerve cell",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1069,8 +1133,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "saibònna",
+        "notes": {
+          "it": {
+            "text": "saibònna",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1125,8 +1193,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "keman saibor, mochèr i ekken - come magistrato, terrete l'udienza - as magistrate, you'll have hearing of the case",
+        "notes": {
+          "it": {
+            "text": "keman saibor, mochèr i ekken - come magistrato, terrete l'udienza - as magistrate, you'll have hearing of the case",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1175,8 +1247,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "po she rina dianchun su i saiborùma, val ton shetaune planne tumain - sulle violenze sta indagando la magistratura, in cui abbiamo piena fiducia - the violence is being investigated by the magistracy, in whom we should have every faith",
+        "notes": {
+          "it": {
+            "text": "po she rina dianchun su i saiborùma, val ton shetaune planne tumain - sulle violenze sta indagando la magistratura, in cui abbiamo piena fiducia - the violence is being investigated by the magistracy, in whom we should have every faith",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1225,8 +1301,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàigon\n ketton do manima - duello all'ultimo sangue - duel to the death\n vanjais i saigon kami - giocare l'ultima carta - to play one's last card",
+        "notes": {
+          "it": {
+            "text": "sàigon\n ketton do manima - duello all'ultimo sangue - duel to the death\n vanjais i saigon kami - giocare l'ultima carta - to play one's last card",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1306,8 +1386,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en hey vanjàr nefer saigonàika - non hanno giocato bene ultimamente - they haven't been playing well lately",
+        "notes": {
+          "it": {
+            "text": "en hey vanjàr nefer saigonàika - non hanno giocato bene ultimamente - they haven't been playing well lately",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1362,8 +1446,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Sàikan",
+        "notes": {
+          "it": {
+            "text": "Sàikan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "alt"
@@ -1461,8 +1549,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "saike ninda - pane saikanese - saikan bread",
+        "notes": {
+          "it": {
+            "text": "saike ninda - pane saikanese - saikan bread",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1511,8 +1603,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàikeven",
+        "notes": {
+          "it": {
+            "text": "sàikeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -1561,8 +1657,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an manimunfer saikin - un bacillo mortale - a deadly bacillus",
+        "notes": {
+          "it": {
+            "text": "an manimunfer saikin - un bacillo mortale - a deadly bacillus",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1611,8 +1711,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàikon",
+        "notes": {
+          "it": {
+            "text": "sàikon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1667,8 +1771,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "saikonàis",
+        "notes": {
+          "it": {
+            "text": "saikonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1717,8 +1825,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "saikòneven\n baku saikoneven - lavora al massimo - he works flat out\n chudais i saikon un e topiàn - ottenere il massimo dei voti - to get full marks\n ferun pu saikoneven shon vauka - può portare al massimo cinque persone - it can take five people at the most\n fospovì lon u saikon - sfruttalo al massimo - make full use of it\n kereshay on veronatan saikoneven - cerco di impegnarmi al massimo - I try to do my best\n plazun pu saikoneven kon gur - costerà al massimo dieci euro - it’ll cost ten euros at most\n shegiùs saikoneven fon fara - arriverà al massimo alle sei - she’ll arrive at six at the latest\n vegaune fona saikoneven - al massimo finiamo sabato - we’ll finish on Saturday at the outside",
+        "notes": {
+          "it": {
+            "text": "saikòneven\n baku saikoneven - lavora al massimo - he works flat out\n chudais i saikon un e topiàn - ottenere il massimo dei voti - to get full marks\n ferun pu saikoneven shon vauka - può portare al massimo cinque persone - it can take five people at the most\n fospovì lon u saikon - sfruttalo al massimo - make full use of it\n kereshay on veronatan saikoneven - cerco di impegnarmi al massimo - I try to do my best\n plazun pu saikoneven kon gur - costerà al massimo dieci euro - it’ll cost ten euros at most\n shegiùs saikoneven fon fara - arriverà al massimo alle sei - she’ll arrive at six at the latest\n vegaune fona saikoneven - al massimo finiamo sabato - we’ll finish on Saturday at the outside",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -1767,8 +1879,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàimin",
+        "notes": {
+          "it": {
+            "text": "sàimin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1817,8 +1933,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "saiminàis",
+        "notes": {
+          "it": {
+            "text": "saiminàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1867,8 +1987,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàimine",
+        "notes": {
+          "it": {
+            "text": "sàimine",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1917,8 +2041,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàin\n alfabeto",
+        "notes": {
+          "it": {
+            "text": "sàin\n alfabeto",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1973,8 +2101,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàin",
+        "notes": {
+          "it": {
+            "text": "sàin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2023,8 +2155,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sainàis",
+        "notes": {
+          "it": {
+            "text": "sainàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2079,8 +2215,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàis\n presente\n say\n sàl\n su\n saune\n sèl\n sey\n \n imperfetto\n seva\n seves\n sevin\n sevahan\n sevies\n sevon\n \n passato remoto\n suy\n suès\n sus\n sùhus\n sùis\n suvon\n \n futuro\n suàr\n sèr\n siùs\n siàr\n siès\n sauni (sòr)\n \n condizionale\n sèan\n sìan\n sùn\n sèun\n sèin\n seren\n congiuntivo seànna\n siànna\n suìnna\n seùnna \n seìnna \n seyenna",
+        "notes": {
+          "it": {
+            "text": "sàis\n presente\n say\n sàl\n su\n saune\n sèl\n sey\n \n imperfetto\n seva\n seves\n sevin\n sevahan\n sevies\n sevon\n \n passato remoto\n suy\n suès\n sus\n sùhus\n sùis\n suvon\n \n futuro\n suàr\n sèr\n siùs\n siàr\n siès\n sauni (sòr)\n \n condizionale\n sèan\n sìan\n sùn\n sèun\n sèin\n seren\n congiuntivo seànna\n siànna\n suìnna\n seùnna \n seìnna \n seyenna",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2641,8 +2781,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàisur",
+        "notes": {
+          "it": {
+            "text": "sàisur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2691,8 +2835,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sakànafan",
+        "notes": {
+          "it": {
+            "text": "sakànafan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2747,8 +2895,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sakanàis",
+        "notes": {
+          "it": {
+            "text": "sakanàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2803,8 +2955,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sakanakàma",
+        "notes": {
+          "it": {
+            "text": "sakanakàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2859,8 +3015,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sakànatan\n sakanatan jomon - rete da pesca - fishing net",
+        "notes": {
+          "it": {
+            "text": "sakànatan\n sakanatan jomon - rete da pesca - fishing net",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2909,8 +3069,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "saman paris hu apentàr an sakanànbi - mio padre ha aperto una pescheria - my father opened a fish shop",
+        "notes": {
+          "it": {
+            "text": "saman paris hu apentàr an sakanànbi - mio padre ha aperto una pescheria - my father opened a fish shop",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2959,8 +3123,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàkaner",
+        "notes": {
+          "it": {
+            "text": "sàkaner",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3009,8 +3177,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "adevenun pàl san pan an sakansèta? - mi puoi trasformare in una sirena? - you can turn me into a mermaid?",
+        "notes": {
+          "it": {
+            "text": "adevenun pàl san pan an sakansèta? - mi puoi trasformare in una sirena? - you can turn me into a mermaid?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3114,8 +3286,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sakashàis",
+        "notes": {
+          "it": {
+            "text": "sakashàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3164,8 +3340,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "delàl i sakàna ? - ti piace il pesce ? - do you like fish?\n essevon tuena sakàna - c’erano molti pesci - there were a lot of fish\n hay sakanàr vin sakàna - ho pescato due pesci - I caught two fish",
+        "notes": {
+          "it": {
+            "text": "delàl i sakàna ? - ti piace il pesce ? - do you like fish?\n essevon tuena sakàna - c’erano molti pesci - there were a lot of fish\n hay sakanàr vin sakàna - ho pescato due pesci - I caught two fish",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3214,8 +3394,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàkane\n sakane tigàna - frittura di pesce - mixed fried fish\n tan, i sakane kauli su duonplèyan - sì, la zuppa di pesce è straordinaria - yes, the fish soup is extraordinary",
+        "notes": {
+          "it": {
+            "text": "sàkane\n sakane tigàna - frittura di pesce - mixed fried fish\n tan, i sakane kauli su duonplèyan - sì, la zuppa di pesce è straordinaria - yes, the fish soup is extraordinary",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3264,8 +3448,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sakànerian\n an sakanerian shine spur - un paesino di pescatori - a fishing village",
+        "notes": {
+          "it": {
+            "text": "sakànerian\n an sakanerian shine spur - un paesino di pescatori - a fishing village",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3320,8 +3508,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tomay vin sakànta kippon - prendo due biglietti a caso - I do two lucky dips",
+        "notes": {
+          "it": {
+            "text": "tomay vin sakànta kippon - prendo due biglietti a caso - I do two lucky dips",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3370,8 +3562,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàkanur\n ehen, duvan vay sakanatan - no, domani vado a pesca - no, I'm going fishing tomorrow\n shanay i sakanur - amo la pesca - I love fishing",
+        "notes": {
+          "it": {
+            "text": "sàkanur\n ehen, duvan vay sakanatan - no, domani vado a pesca - no, I'm going fishing tomorrow\n shanay i sakanur - amo la pesca - I love fishing",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3426,8 +3622,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sakebàis",
+        "notes": {
+          "it": {
+            "text": "sakebàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3476,8 +3676,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàkeban",
+        "notes": {
+          "it": {
+            "text": "sàkeban",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3526,8 +3730,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "suà videvin tizatan an sakebètan - mi era sembrato di sentire un gridolino - I thought I heard squealing",
+        "notes": {
+          "it": {
+            "text": "suà videvin tizatan an sakebètan - mi era sembrato di sentire un gridolino - I thought I heard squealing",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3576,8 +3784,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Dore saki - Capo Verde - Cape Verde\n Horn saki - Capo Horn - Cape Horn\n Vaute Kiba saki - Capo di Buona Speranza - Cape of Good Hope",
+        "notes": {
+          "it": {
+            "text": "Dore saki - Capo Verde - Cape Verde\n Horn saki - Capo Horn - Cape Horn\n Vaute Kiba saki - Capo di Buona Speranza - Cape of Good Hope",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3626,8 +3838,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàkubon",
+        "notes": {
+          "it": {
+            "text": "sàkubon",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3688,8 +3904,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sakunakàma",
+        "notes": {
+          "it": {
+            "text": "sakunakàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3744,8 +3964,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sakunakàme",
+        "notes": {
+          "it": {
+            "text": "sakunakàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -3794,8 +4018,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàkushe\n sakushe tanacher - consigliere comunale - town councillor",
+        "notes": {
+          "it": {
+            "text": "sàkushe\n sakushe tanacher - consigliere comunale - town councillor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3844,8 +4072,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàkushon\n vun dì pan sakushon flajitauan i navèri - devi andare al comune per richiedere il certificato - you have to go to the town hall to get the certificate",
+        "notes": {
+          "it": {
+            "text": "sàkushon\n vun dì pan sakushon flajitauan i navèri - devi andare al comune per richiedere il certificato - you have to go to the town hall to get the certificate",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3894,8 +4126,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "e sakùna delenemàr al i jegesa - i disastri dovuti alla grandine - the damage caused by the hailstorm",
+        "notes": {
+          "it": {
+            "text": "e sakùna delenemàr al i jegesa - i disastri dovuti alla grandine - the damage caused by the hailstorm",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3944,8 +4180,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "olan jelentu kuan vimiàr i sakùra - significa solo che cambieremo la strategia - all it means it's a change of strategy",
+        "notes": {
+          "it": {
+            "text": "olan jelentu kuan vimiàr i sakùra - significa solo che cambieremo la strategia - all it means it's a change of strategy",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3994,8 +4234,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fi as an blister sakùran - è un brillante stratega - he's a brilliant tactician_strategist",
+        "notes": {
+          "it": {
+            "text": "fi as an blister sakùran - è un brillante stratega - he's a brilliant tactician_strategist",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4044,8 +4288,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an sakùre bunshor - un documento strategico - a strategic document",
+        "notes": {
+          "it": {
+            "text": "an sakùre bunshor - un documento strategico - a strategic document",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4100,8 +4348,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sakùreven",
+        "notes": {
+          "it": {
+            "text": "sakùreven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -4150,8 +4402,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tovi sevin polàr, an sakùron - era tutto calcolato, uno stratagemma - it was all a set-up, a ploy",
+        "notes": {
+          "it": {
+            "text": "tovi sevin polàr, an sakùron - era tutto calcolato, uno stratagemma - it was all a set-up, a ploy",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4200,8 +4456,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "salàmi teàr - panino al salame - salami sub",
+        "notes": {
+          "it": {
+            "text": "salàmi teàr - panino al salame - salami sub",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4250,8 +4510,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "salàmifan",
+        "notes": {
+          "it": {
+            "text": "salàmifan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4300,8 +4564,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "salingàri jeppa - scala a chiocciola - spiral staircase",
+        "notes": {
+          "it": {
+            "text": "salingàri jeppa - scala a chiocciola - spiral staircase",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4350,8 +4618,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "salitàis",
+        "notes": {
+          "it": {
+            "text": "salitàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4406,8 +4678,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàliter",
+        "notes": {
+          "it": {
+            "text": "sàliter",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4462,8 +4738,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàliton\n saliton bankon - mezzi di trasporto - means of transport\n saliton derifarkos - nave da trasporto - cargo ship\n saliton farkos - mezzo di trasporto - a means of transport",
+        "notes": {
+          "it": {
+            "text": "sàliton\n saliton bankon - mezzi di trasporto - means of transport\n saliton derifarkos - nave da trasporto - cargo ship\n saliton farkos - mezzo di trasporto - a means of transport",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4518,8 +4798,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "salitùnpor",
+        "notes": {
+          "it": {
+            "text": "salitùnpor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4574,8 +4858,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sallodàis",
+        "notes": {
+          "it": {
+            "text": "sallodàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4624,8 +4912,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an plazakama sallodan - un albergo costoso - an expensive hotel\n i sallodan as tuan manne - l'albeergo è molto centrale - the hotel is very central",
+        "notes": {
+          "it": {
+            "text": "an plazakama sallodan - un albergo costoso - an expensive hotel\n i sallodan as tuan manne - l'albeergo è molto centrale - the hotel is very central",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4700,8 +4992,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sallode fanna - scuola alberghiera - catering college",
+        "notes": {
+          "it": {
+            "text": "sallode fanna - scuola alberghiera - catering college",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4750,8 +5046,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàlloder",
+        "notes": {
+          "it": {
+            "text": "sàlloder",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4800,8 +5100,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "feruàr e bunshor pan i salòn, tenpùz - porterò i documenti al saloon, stasera - I'll bring the paperwork to the saloon tonight",
+        "notes": {
+          "it": {
+            "text": "feruàr e bunshor pan i salòn, tenpùz - porterò i documenti al saloon, stasera - I'll bring the paperwork to the saloon tonight",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4850,8 +5154,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "mirì sam - guardami - look at me",
+        "notes": {
+          "it": {
+            "text": "mirì sam - guardami - look at me",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4900,8 +5208,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Sàmahar, nome maschile",
+        "notes": {
+          "it": {
+            "text": "Sàmahar, nome maschile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -4950,8 +5262,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "samè tove fol - numerate ogni pagina - number each page",
+        "notes": {
+          "it": {
+            "text": "samè tove fol - numerate ogni pagina - number each page",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5011,8 +5327,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàmajan",
+        "notes": {
+          "it": {
+            "text": "sàmajan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5061,8 +5381,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "frenche samàki - salmone fresco - fresh salmon",
+        "notes": {
+          "it": {
+            "text": "frenche samàki - salmone fresco - fresh salmon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5111,8 +5435,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tenème, saman shor su nuva saman - in questo modo, il mio futuro è ancora mio - and this way, my future is still mine",
+        "notes": {
+          "it": {
+            "text": "tenème, saman shor su nuva saman - in questo modo, il mio futuro è ancora mio - and this way, my future is still mine",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5297,8 +5625,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sais an samata - essere un impedimento - to stand in the way",
+        "notes": {
+          "it": {
+            "text": "sais an samata - essere un impedimento - to stand in the way",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5353,8 +5685,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "samatàis\n sevin samatemàr al i nage gita - era impedita dal vestito lungo - she was hampered by her long dress",
+        "notes": {
+          "it": {
+            "text": "samatàis\n sevin samatemàr al i nage gita - era impedita dal vestito lungo - she was hampered by her long dress",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5403,8 +5739,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetevin an samaji goda - he was awfully_teribly hungry",
+        "notes": {
+          "it": {
+            "text": "shetevin an samaji goda - he was awfully_teribly hungry",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5453,8 +5793,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome femminile",
+        "notes": {
+          "it": {
+            "text": "nome femminile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -5503,8 +5847,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome maschile",
+        "notes": {
+          "it": {
+            "text": "nome maschile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -5553,8 +5901,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "same suta - valore numerico - numerical value",
+        "notes": {
+          "it": {
+            "text": "same suta - valore numerico - numerical value",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5609,8 +5961,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "timevay samen shinda - torno al mio allenamento - I'll get back to my practicing",
+        "notes": {
+          "it": {
+            "text": "timevay samen shinda - torno al mio allenamento - I'll get back to my practicing",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5659,8 +6015,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bakan daina - numero di scarpe - shoe size",
+        "notes": {
+          "it": {
+            "text": "bakan daina - numero di scarpe - shoe size",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5735,8 +6095,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "hu savershàr an samitan keri - ha commesso un errore aritmetico - he made an arithmetic mistake",
+        "notes": {
+          "it": {
+            "text": "hu savershàr an samitan keri - ha commesso un errore aritmetico - he made an arithmetic mistake",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -5785,8 +6149,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "samitàneven",
+        "notes": {
+          "it": {
+            "text": "samitàneven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -5835,8 +6203,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàmiton",
+        "notes": {
+          "it": {
+            "text": "sàmiton",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5885,8 +6257,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome maschile",
+        "notes": {
+          "it": {
+            "text": "nome maschile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -5935,8 +6311,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nome femminile",
+        "notes": {
+          "it": {
+            "text": "nome femminile",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "nom"
@@ -5985,8 +6365,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tizì, man shangùn al san, mìan po san tove tane geran - senti, se dipendesse da me, staresti da me ogni notte della settimana - look, if it were up to me, you'd be staying at my place every night of the week",
+        "notes": {
+          "it": {
+            "text": "tizì, man shangùn al san, mìan po san tove tane geran - senti, se dipendesse da me, staresti da me ogni notte della settimana - look, if it were up to me, you'd be staying at my place every night of the week",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6131,8 +6515,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sanba-pon - per estensione - by extension, in a wider sense\n val tovi i birton sanba - in tutta l'estensione del termine - in the widest sense of the word",
+        "notes": {
+          "it": {
+            "text": "sanba-pon - per estensione - by extension, in a wider sense\n val tovi i birton sanba - in tutta l'estensione del termine - in the widest sense of the word",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6181,8 +6569,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sanbàis",
+        "notes": {
+          "it": {
+            "text": "sanbàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6231,8 +6623,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an skauan sanchil supun derian - una roccia a picco sul mare - a sheer cliff\n faundais - colare a picco - to sink",
+        "notes": {
+          "it": {
+            "text": "an skauan sanchil supun derian - una roccia a picco sul mare - a sheer cliff\n faundais - colare a picco - to sink",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -6281,8 +6677,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tokibay an agron sancho un kione luncha - registro un enorme picco di attività termica - I'm registering an enormous spike in thermal activity",
+        "notes": {
+          "it": {
+            "text": "tokibay an agron sancho un kione luncha - registro un enorme picco di attività termica - I'm registering an enormous spike in thermal activity",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6332,8 +6732,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ehen, sane suma sey sane - no, i miei pensieri sono miei - no, my thoughts are mine",
+        "notes": {
+          "it": {
+            "text": "ehen, sane suma sey sane - no, i miei pensieri sono miei - no, my thoughts are mine",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6409,8 +6813,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "zarvuàr i duzion sanème - chiuderò la faccenda a modo mio - I'll settle this on my own terms",
+        "notes": {
+          "it": {
+            "text": "zarvuàr i duzion sanème - chiuderò la faccenda a modo mio - I'll settle this on my own terms",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6465,8 +6873,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sànemian\n sanemian fi on kandonus - perfino lui si è commosso - even he was moved",
+        "notes": {
+          "it": {
+            "text": "sànemian\n sanemian fi on kandonus - perfino lui si è commosso - even he was moved",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6521,8 +6933,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sànemon",
+        "notes": {
+          "it": {
+            "text": "sànemon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -6571,8 +6987,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sangàis",
+        "notes": {
+          "it": {
+            "text": "sangàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6621,8 +7041,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i sangàra kipus an udan siferdian mosha - la formica divenne un nostro modello morale - the ant became our moral model",
+        "notes": {
+          "it": {
+            "text": "i sangàra kipus an udan siferdian mosha - la formica divenne un nostro modello morale - the ant became our moral model",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6671,8 +7095,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sangaràin",
+        "notes": {
+          "it": {
+            "text": "sangaràin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6721,8 +7149,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sangàrion\n ven kuma as an sangarion - quella spiaggia è un formicaio - that beach is always swarming with people",
+        "notes": {
+          "it": {
+            "text": "sangàrion\n ven kuma as an sangarion - quella spiaggia è un formicaio - that beach is always swarming with people",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6771,8 +7203,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an sanger - è un industriale - he is an industrialist",
+        "notes": {
+          "it": {
+            "text": "as an sanger - è un industriale - he is an industrialist",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6821,8 +7257,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "desànde sangor - l’industria editoriale - the publishing industry\n fukson sangor - industria dell’abbigliamento - clothing industry",
+        "notes": {
+          "it": {
+            "text": "desànde sangor - l’industria editoriale - the publishing industry\n fukson sangor - industria dell’abbigliamento - clothing industry",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6871,8 +7311,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàngora",
+        "notes": {
+          "it": {
+            "text": "sàngora",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6921,8 +7365,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sangre manna - centro industriale - business centre",
+        "notes": {
+          "it": {
+            "text": "sangre manna - centro industriale - business centre",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6971,8 +7419,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an tomo zalèti sanja - una sponsorizzazione vantaggiosissima - a very lucrative sponsorship",
+        "notes": {
+          "it": {
+            "text": "an tomo zalèti sanja - una sponsorizzazione vantaggiosissima - a very lucrative sponsorship",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7021,8 +7473,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sanjàis",
+        "notes": {
+          "it": {
+            "text": "sanjàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7071,8 +7527,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "prinne un tovi, tenasun shaune udan sanjer - prima di tutto, vogliamo presentare il nostro sponsor - first of all, we'd like to take a moment to welcome our sponsor",
+        "notes": {
+          "it": {
+            "text": "prinne un tovi, tenasun shaune udan sanjer - prima di tutto, vogliamo presentare il nostro sponsor - first of all, we'd like to take a moment to welcome our sponsor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7121,8 +7581,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sankàis",
+        "notes": {
+          "it": {
+            "text": "sankàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7177,8 +7641,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sanki duna - governo militare - military government\n sanki tukon - servizio militare - military service\n sanki pezon -ufficiale militare - army officer\n sanki karin - addetto militare - military attaché",
+        "notes": {
+          "it": {
+            "text": "sanki duna - governo militare - military government\n sanki tukon - servizio militare - military service\n sanki pezon -ufficiale militare - army officer\n sanki karin - addetto militare - military attaché",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7227,8 +7695,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en fuy i sankur - non ho fatto il militare - I didn't do the military service",
+        "notes": {
+          "it": {
+            "text": "en fuy i sankur - non ho fatto il militare - I didn't do the military service",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7277,8 +7749,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "saune kemasà sano kodomon - siamo amici fin da bambini - we have been friends since we were little kids",
+        "notes": {
+          "it": {
+            "text": "saune kemasà sano kodomon - siamo amici fin da bambini - we have been friends since we were little kids",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7338,8 +7814,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ventu sanpen fara shon - viene sempre alle 5 - she always comes at 5 o'clock",
+        "notes": {
+          "it": {
+            "text": "ventu sanpen fara shon - viene sempre alle 5 - she always comes at 5 o'clock",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7424,8 +7904,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sànpene\n as an sanpene pinger, kuan menu - è uno scommettitore cronico, che perde - he’s a chronic gambler, who loses",
+        "notes": {
+          "it": {
+            "text": "sànpene\n as an sanpene pinger, kuan menu - è uno scommettitore cronico, che perde - he’s a chronic gambler, who loses",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7474,8 +7958,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sarà - abitanti - inhabitants",
+        "notes": {
+          "it": {
+            "text": "sarà - abitanti - inhabitants",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7530,8 +8018,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetu gavare sara - ha la cittadinanza russa - he has Russian citizenship",
+        "notes": {
+          "it": {
+            "text": "shetu gavare sara - ha la cittadinanza russa - he has Russian citizenship",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7580,8 +8072,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "saràis",
+        "notes": {
+          "it": {
+            "text": "saràis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7641,8 +8137,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàrashan",
+        "notes": {
+          "it": {
+            "text": "sàrashan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7691,8 +8191,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "say i sarashàne vauka gi i raude kurùma - sono l'uomo biondo con la macchina rossa - I'm the blonde guy with the red car",
+        "notes": {
+          "it": {
+            "text": "say i sarashàne vauka gi i raude kurùma - sono l'uomo biondo con la macchina rossa - I'm the blonde guy with the red car",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7741,8 +8245,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sharvun dàl shar i sarchin - devi salire sul furgone - you got to get in the truck",
+        "notes": {
+          "it": {
+            "text": "sharvun dàl shar i sarchin - devi salire sul furgone - you got to get in the truck",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7797,8 +8305,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "say sardàna, rekay i sekes keman ves - sono sardo, conosco il paese come voi - I am Sardinian, I know the country like you do",
+        "notes": {
+          "it": {
+            "text": "say sardàna, rekay i sekes keman ves - sono sardo, conosco il paese come voi - I am Sardinian, I know the country like you do",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7847,8 +8359,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "haune falàr un i sardàne sie, nageven - abbiamo parlato di formaggio sardo, a lungo - we talked about Sardinian cheese, at length",
+        "notes": {
+          "it": {
+            "text": "haune falàr un i sardàne sie, nageven - abbiamo parlato di formaggio sardo, a lungo - we talked about Sardinian cheese, at length",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7897,8 +8413,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nomasemàr keman sardi - pigiati come sardine - packed like sardines",
+        "notes": {
+          "it": {
+            "text": "nomasemàr keman sardi - pigiati come sardine - packed like sardines",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7948,8 +8468,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an sargan vejin - una sciarpa gialla - a yellow scarf",
+        "notes": {
+          "it": {
+            "text": "an sargan vejin - una sciarpa gialla - a yellow scarf",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -7999,8 +8523,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàrgastan",
+        "notes": {
+          "it": {
+            "text": "sàrgastan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8049,8 +8577,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sargastànne",
+        "notes": {
+          "it": {
+            "text": "sargastànne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8099,8 +8631,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duvan bekan duà sitakay sargon gi medi - domattina ti preparo del limone col miele - I'll get you some lemon and honey in the morning",
+        "notes": {
+          "it": {
+            "text": "duvan bekan duà sitakay sargon gi medi - domattina ti preparo del limone col miele - I'll get you some lemon and honey in the morning",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8161,8 +8697,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sargonpùna, da sargon (limone) puna (albero)",
+        "notes": {
+          "it": {
+            "text": "sargonpùna, da sargon (limone) puna (albero)",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8217,8 +8757,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sargonpùnavar, da sargon (limone) puna (albero) var",
+        "notes": {
+          "it": {
+            "text": "sargonpùnavar, da sargon (limone) puna (albero) var",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8267,8 +8811,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kereshay ron Dufan sari - cerco l'abitazione del signor Dufan - I'm looking for the home of Mr Dufan",
+        "notes": {
+          "it": {
+            "text": "kereshay ron Dufan sari - cerco l'abitazione del signor Dufan - I'm looking for the home of Mr Dufan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8317,8 +8865,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàrian\n an sarian rejo - un quartiere residenziale - a residential area",
+        "notes": {
+          "it": {
+            "text": "sàrian\n an sarian rejo - un quartiere residenziale - a residential area",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8367,8 +8919,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàrion\n ton as daman sarion? - qual è il suo domicilio? - where is your place of residence?\n vimais sarishèri - cambiare domicilio - to change one's address\n seniva sarion val - visita a domicilio - house call\n sarion chinfan - violazione di domicilio - unlawful entry",
+        "notes": {
+          "it": {
+            "text": "sàrion\n ton as daman sarion? - qual è il suo domicilio? - where is your place of residence?\n vimais sarishèri - cambiare domicilio - to change one's address\n seniva sarion val - visita a domicilio - house call\n sarion chinfan - violazione di domicilio - unlawful entry",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8423,8 +8979,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetun pay daman sarishèri? - mi dai il tuo indirizzo? - can I have your address?",
+        "notes": {
+          "it": {
+            "text": "shetun pay daman sarishèri? - mi dai il tuo indirizzo? - can I have your address?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8473,8 +9033,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàrtagon",
+        "notes": {
+          "it": {
+            "text": "sàrtagon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8523,8 +9087,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "olan cheri keman an sata - solo qualcosa come un pasticcino - just some kind of pastry",
+        "notes": {
+          "it": {
+            "text": "olan cheri keman an sata - solo qualcosa come un pasticcino - just some kind of pastry",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8573,8 +9141,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàtafan",
+        "notes": {
+          "it": {
+            "text": "sàtafan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8623,8 +9195,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàtafur",
+        "notes": {
+          "it": {
+            "text": "sàtafur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8673,8 +9249,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "la forma in -atan traduce tutta una serie di preposizioni con l'infinito",
+        "notes": {
+          "it": {
+            "text": "la forma in -atan traduce tutta una serie di preposizioni con l'infinito",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8723,8 +9303,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "satandishi, da sais (essere) dishi (modo)",
+        "notes": {
+          "it": {
+            "text": "satandishi, da sais (essere) dishi (modo)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8773,8 +9357,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i sate ishan - il medico di guardia - the doctor on call\n sais sate - essere di guardia - to be on duty",
+        "notes": {
+          "it": {
+            "text": "i sate ishan - il medico di guardia - the doctor on call\n sais sate - essere di guardia - to be on duty",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8823,8 +9411,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "satedàchi, da sati (guardia) dachi (posizione)",
+        "notes": {
+          "it": {
+            "text": "satedàchi, da sati (guardia) dachi (posizione)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8873,8 +9465,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "satekà-is",
+        "notes": {
+          "it": {
+            "text": "satekà-is",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8923,8 +9519,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "satèlles - guardia del corpo f - satèllis - bodyguard\n guardia del corpo m - bodyguard",
+        "notes": {
+          "it": {
+            "text": "satèlles - guardia del corpo f - satèllis - bodyguard\n guardia del corpo m - bodyguard",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8979,8 +9579,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "satèllas - guardia del corpo - bodyguard\n fangivion satèllas - guardia carceraria - (prison) warder\n ariànnas - guardia di finanza - customs officer\n mori satèllas - guardia forestale - forest ranger\n kali satèllas - guardia giurata - security guard\n chiran sati - guardia medica - emergency doctor service\n pleyanùme sati - guardia municipale - town policeman\n seli satèllas - guardia notturna - night security guard\n kobàni - guardia di pubblica sicurezza - policeman",
+        "notes": {
+          "it": {
+            "text": "satèllas - guardia del corpo - bodyguard\n fangivion satèllas - guardia carceraria - (prison) warder\n ariànnas - guardia di finanza - customs officer\n mori satèllas - guardia forestale - forest ranger\n kali satèllas - guardia giurata - security guard\n chiran sati - guardia medica - emergency doctor service\n pleyanùme sati - guardia municipale - town policeman\n seli satèllas - guardia notturna - night security guard\n kobàni - guardia di pubblica sicurezza - policeman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9029,8 +9633,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en as satin tami pon tovan - non c’è spazio sufficiente per tutti - there is not enough room for everyone",
+        "notes": {
+          "it": {
+            "text": "en as satin tami pon tovan - non c’è spazio sufficiente per tutti - there is not enough room for everyone",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -9079,8 +9687,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "satisavàuka, da sati (guardia) sa (m) vauka (persona)",
+        "notes": {
+          "it": {
+            "text": "satisavàuka, da sati (guardia) sa (m) vauka (persona)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9129,8 +9741,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "satisèta, da sati (guardia) seta (donna)",
+        "notes": {
+          "it": {
+            "text": "satisèta, da sati (guardia) seta (donna)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9179,8 +9795,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sativàuka, da sati (guardia) vauka (persona)",
+        "notes": {
+          "it": {
+            "text": "sativàuka, da sati (guardia) vauka (persona)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9229,8 +9849,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sativùka, da satìva",
+        "notes": {
+          "it": {
+            "text": "sativùka, da satìva",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9279,8 +9903,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "satìva shala - insalata di riso - rice salad",
+        "notes": {
+          "it": {
+            "text": "satìva shala - insalata di riso - rice salad",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9335,8 +9963,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàtivon",
+        "notes": {
+          "it": {
+            "text": "sàtivon",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9385,8 +10017,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "borùchi saton - zucchero a velo -icing sugar, confectioner's sugar\n saton turizon - canna da zucchero - sugar cane\n vunbi saton - zucchero in polvere - caster sugar",
+        "notes": {
+          "it": {
+            "text": "borùchi saton - zucchero a velo -icing sugar, confectioner's sugar\n saton turizon - canna da zucchero - sugar cane\n vunbi saton - zucchero in polvere - caster sugar",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9441,8 +10077,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "satònna",
+        "notes": {
+          "it": {
+            "text": "satònna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9491,8 +10131,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sauagàis",
+        "notes": {
+          "it": {
+            "text": "sauagàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9547,8 +10191,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "aide ven vadion, Chaplin eshan sauagàshe kangemus val Parìzion a Berlin - durante quel viaggio, Chaplin venne anche accolto tumultuosamente a Parigi e berlino - on this trip, Chaplin was also tumultuously welcomed in Paris and Berlin",
+        "notes": {
+          "it": {
+            "text": "aide ven vadion, Chaplin eshan sauagàshe kangemus val Parìzion a Berlin - durante quel viaggio, Chaplin venne anche accolto tumultuosamente a Parigi e berlino - on this trip, Chaplin was also tumultuously welcomed in Paris and Berlin",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -9597,8 +10245,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an aida tuan sauagàshi - è un periodo molto tumultuoso - that's a very tumultuous time",
+        "notes": {
+          "it": {
+            "text": "as an aida tuan sauagàshi - è un periodo molto tumultuoso - that's a very tumultuous time",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -9647,8 +10299,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shetais i tamàshan sauàga-val - avere l'animo in tumulto - to be in a turmoil",
+        "notes": {
+          "it": {
+            "text": "shetais i tamàshan sauàga-val - avere l'animo in tumulto - to be in a turmoil",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9697,8 +10353,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en vereva sìan an saudàje pain - non credevo fossi un tipo nostalgico - I never took you for the nostalgic type",
+        "notes": {
+          "it": {
+            "text": "en vereva sìan an saudàje pain - non credevo fossi un tipo nostalgico - I never took you for the nostalgic type",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9747,8 +10407,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "olan hu sadàr i shan at i saudàji - è rimasto solo l'amore e la nostalgia - what remained was the love and the longing",
+        "notes": {
+          "it": {
+            "text": "olan hu sadàr i shan at i saudàji - è rimasto solo l'amore e la nostalgia - what remained was the love and the longing",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9797,8 +10461,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàula",
+        "notes": {
+          "it": {
+            "text": "sàula",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9858,8 +10526,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàula sakàna",
+        "notes": {
+          "it": {
+            "text": "sàula sakàna",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9908,8 +10580,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàulan",
+        "notes": {
+          "it": {
+            "text": "sàulan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9958,8 +10634,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàule",
+        "notes": {
+          "it": {
+            "text": "sàule",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10008,8 +10688,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "on chorokàl un saman saulèta fenur ? - ti accontenti della punta del mio spadino? - would you settle for the point of my cutlass?",
+        "notes": {
+          "it": {
+            "text": "on chorokàl un saman saulèta fenur ? - ti accontenti della punta del mio spadino? - would you settle for the point of my cutlass?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10058,8 +10742,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "da saula (spada)",
+        "notes": {
+          "it": {
+            "text": "da saula (spada)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10108,8 +10796,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Sauron she huzùrna koshiney pan Minas Tirith, ten lon tudàl - gli eserciti di Sauron marciano su Minas Tirith, questo lo sai - Sauron's armies march on Minas Tirith, this you know",
+        "notes": {
+          "it": {
+            "text": "Sauron she huzùrna koshiney pan Minas Tirith, ten lon tudàl - gli eserciti di Sauron marciano su Minas Tirith, questo lo sai - Sauron's armies march on Minas Tirith, this you know",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10164,8 +10856,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "savershàis\n savershais an keri - commettere un errore - to make a mistake",
+        "notes": {
+          "it": {
+            "text": "savershàis\n savershais an keri - commettere un errore - to make a mistake",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10214,8 +10910,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sayàma",
+        "notes": {
+          "it": {
+            "text": "sayàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10264,8 +10964,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàyàman",
+        "notes": {
+          "it": {
+            "text": "sàyàman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10320,8 +11024,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàzan\n anche nel senso di verbo sostantivato",
+        "notes": {
+          "it": {
+            "text": "sàzan\n anche nel senso di verbo sostantivato",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10370,8 +11078,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sàye",
+        "notes": {
+          "it": {
+            "text": "sàye",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10420,8 +11132,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en sì! - non essere! - don't be!",
+        "notes": {
+          "it": {
+            "text": "en sì! - non essere! - don't be!",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10476,8 +11192,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "usato anche come semplice indicatore di sesso maschile plurale, senza significato di articolo",
+        "notes": {
+          "it": {
+            "text": "usato anche come semplice indicatore di sesso maschile plurale, senza significato di articolo",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10575,8 +11295,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fion seba micha - il suo metodo di insegnamento - his way of teaching\n lon akamì keman seba - che ti serva d'insegnamento - let this be a lesson to you\n tanuzais al an dafanna - trarre insegnamento da nun'esperienza - to learn from an experience",
+        "notes": {
+          "it": {
+            "text": "fion seba micha - il suo metodo di insegnamento - his way of teaching\n lon akamì keman seba - che ti serva d'insegnamento - let this be a lesson to you\n tanuzais al an dafanna - trarre insegnamento da nun'esperienza - to learn from an experience",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10625,8 +11349,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sebàis",
+        "notes": {
+          "it": {
+            "text": "sebàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10675,8 +11403,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sebàrion",
+        "notes": {
+          "it": {
+            "text": "sebàrion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10725,8 +11457,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "olan kaivonun saune daksan sebe sumèria - stiamo solo discutendo diverse filosofie d'insegnamento - we were just discussing different teaching philosophies",
+        "notes": {
+          "it": {
+            "text": "olan kaivonun saune daksan sebe sumèria - stiamo solo discutendo diverse filosofie d'insegnamento - we were just discussing different teaching philosophies",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10776,8 +11512,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an seber - fa l'insegnante - she's a teacher",
+        "notes": {
+          "it": {
+            "text": "as an seber - fa l'insegnante - she's a teacher",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos",
@@ -10827,8 +11567,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sèberian",
+        "notes": {
+          "it": {
+            "text": "sèberian",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10883,8 +11627,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sèberian",
+        "notes": {
+          "it": {
+            "text": "sèberian",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10939,8 +11687,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sebitàis",
+        "notes": {
+          "it": {
+            "text": "sebitàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -11000,8 +11752,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sèbitan\n il ridere",
+        "notes": {
+          "it": {
+            "text": "sèbitan\n il ridere",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -11050,8 +11806,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sebitetàis\n il ridere",
+        "notes": {
+          "it": {
+            "text": "sebitetàis\n il ridere",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -11100,8 +11860,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sèbiton",
+        "notes": {
+          "it": {
+            "text": "sèbiton",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -11150,8 +11914,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sechàis",
+        "notes": {
+          "it": {
+            "text": "sechàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -11200,8 +11968,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dene sechi - impianto eletrico - wiring\n litishàne sechi - impianto stereo - stereo system\n sanger sechi - impianto industriale - plant\n sechi studatan_melatan - impianto di raffreddamento_riscaldamento - cooling_heating system\n sechi tuminà - spese d'impianto - installation costs\n timesharva sechi - impianti di risalita - ski lifts\n vite sechi - impianto sportivo - sports complex",
+        "notes": {
+          "it": {
+            "text": "dene sechi - impianto eletrico - wiring\n litishàne sechi - impianto stereo - stereo system\n sanger sechi - impianto industriale - plant\n sechi studatan_melatan - impianto di raffreddamento_riscaldamento - cooling_heating system\n sechi tuminà - spese d'impianto - installation costs\n timesharva sechi - impianti di risalita - ski lifts\n vite sechi - impianto sportivo - sports complex",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -11250,8 +12022,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sefe kina - il giornale di ieri - yesterday's paper",
+        "notes": {
+          "it": {
+            "text": "sefe kina - il giornale di ieri - yesterday's paper",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -11306,8 +12082,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sèfe pùzan",
+        "notes": {
+          "it": {
+            "text": "sèfe pùzan",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -11362,8 +12142,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "en hay kipsàr sefon - non sono nato ieri - I wasn't born yesterday\n sefon geran_bekan - ieri notte_mattina - last night, yesterday morning",
+        "notes": {
+          "it": {
+            "text": "en hay kipsàr sefon - non sono nato ieri - I wasn't born yesterday\n sefon geran_bekan - ieri notte_mattina - last night, yesterday morning",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -11448,8 +12232,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vima-val, olan venay i vessan siller segàfa - in cambio, chiedo solo l'abdicazione del vostro presidente - all I need inn return is the abdication of your president",
+        "notes": {
+          "it": {
+            "text": "vima-val, olan venay i vessan siller segàfa - in cambio, chiedo solo l'abdicazione del vostro presidente - all I need inn return is the abdication of your president",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"

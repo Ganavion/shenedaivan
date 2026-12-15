@@ -26,8 +26,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nàvikan",
+        "notes": {
+          "it": {
+            "text": "nàvikan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -76,8 +80,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "navìkeven",
+        "notes": {
+          "it": {
+            "text": "navìkeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -126,8 +134,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nàvikur",
+        "notes": {
+          "it": {
+            "text": "nàvikur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -176,8 +188,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nàvoda",
+        "notes": {
+          "it": {
+            "text": "nàvoda",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -226,8 +242,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nàvode\n navode falagon - terreno alluvionale - alluvial soil",
+        "notes": {
+          "it": {
+            "text": "nàvode\n navode falagon - terreno alluvionale - alluvial soil",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -374,8 +394,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an jende neba - è una vera signora - she's a real lady\n as an tuan shilive neba - è una signora molto simpatica - she's a very nice lady\n kereshevin dan an neba - ti cercava una signora - there was a lady looking for you",
+        "notes": {
+          "it": {
+            "text": "as an jende neba - è una vera signora - she's a real lady\n as an tuan shilive neba - è una signora molto simpatica - she's a very nice lady\n kereshevin dan an neba - ti cercava una signora - there was a lady looking for you",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -424,8 +448,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nobile",
+        "notes": {
+          "it": {
+            "text": "nobile",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -539,8 +567,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "da nebar (signore) nècher (dio)",
+        "notes": {
+          "it": {
+            "text": "da nebar (signore) nècher (dio)",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -650,8 +682,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i gazorin nedan hu mellàr - il prezzo della benzina è aumentato - the price of petrol has gone up\n rena supun nedan - margine sul prezzo - mark-up\n stauan nedan - prezzo fisso - fixed price",
+        "notes": {
+          "it": {
+            "text": "i gazorin nedan hu mellàr - il prezzo della benzina è aumentato - the price of petrol has gone up\n rena supun nedan - margine sul prezzo - mark-up\n stauan nedan - prezzo fisso - fixed price",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -706,8 +742,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nedokàis",
+        "notes": {
+          "it": {
+            "text": "nedokàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -762,8 +802,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nèdokon\n kume nedokon - lettino da spiaggia - sunbed\n sevin aplòne shar i nedokon - era distesa sul letto - she was lying on the bed",
+        "notes": {
+          "it": {
+            "text": "nèdokon\n kume nedokon - lettino da spiaggia - sunbed\n sevin aplòne shar i nedokon - era distesa sul letto - she was lying on the bed",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -848,8 +892,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "da nedokon (letto) tachàn (divano)",
+        "notes": {
+          "it": {
+            "text": "da nedokon (letto) tachàn (divano)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -898,8 +946,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bizay nefatan a chervefay - provo a far bene e faccio male - I try and do good, I do bad\n pun en nefais u i kodomon - potrebbe non far bene al bambino - it might not be good for the baby\n teme somo flama en pu nefais - così tanto caffè non può far bene - so much coffee can't be good",
+        "notes": {
+          "it": {
+            "text": "bizay nefatan a chervefay - provo a far bene e faccio male - I try and do good, I do bad\n pun en nefais u i kodomon - potrebbe non far bene al bambino - it might not be good for the baby\n teme somo flama en pu nefais - così tanto caffè non può far bene - so much coffee can't be good",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -948,8 +1000,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "di zio",
+        "notes": {
+          "it": {
+            "text": "di zio",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1004,8 +1060,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nefer, dill - va bene, affare fatto - all right, you have a deal",
+        "notes": {
+          "it": {
+            "text": "nefer, dill - va bene, affare fatto - all right, you have a deal",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1237,8 +1297,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "néferpul",
+        "notes": {
+          "it": {
+            "text": "néferpul",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -1293,8 +1357,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "néferpul\n i puze taban hu sàr neferpul - la cena è stata ottima - the dinner was delicious\n neferpul eremonà - risultati ottimi - excellent results",
+        "notes": {
+          "it": {
+            "text": "néferpul\n i puze taban hu sàr neferpul - la cena è stata ottima - the dinner was delicious\n neferpul eremonà - risultati ottimi - excellent results",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1349,8 +1417,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "f (di zio)",
+        "notes": {
+          "it": {
+            "text": "f (di zio)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1399,8 +1471,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nèfia\n di zio",
+        "notes": {
+          "it": {
+            "text": "nèfia\n di zio",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1449,8 +1525,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "m (di zio)",
+        "notes": {
+          "it": {
+            "text": "m (di zio)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1499,8 +1579,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "no ven as olan i nefon pon cher dion duz - ma quello è solo lo sfondo per qualche altra cosa - but that's only a backdrop to something else",
+        "notes": {
+          "it": {
+            "text": "no ven as olan i nefon pon cher dion duz - ma quello è solo lo sfondo per qualche altra cosa - but that's only a backdrop to something else",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1549,8 +1633,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nèja",
+        "notes": {
+          "it": {
+            "text": "nèja",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1605,8 +1693,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nejàis",
+        "notes": {
+          "it": {
+            "text": "nejàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -1655,8 +1747,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "vuzì i nejan pan i pechon - metti la torta nel forno - put the cake in the oven",
+        "notes": {
+          "it": {
+            "text": "vuzì i nejan pan i pechon - metti la torta nel forno - put the cake in the oven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1705,8 +1801,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "frenvay i neje fal un i fuinshò - diffondo la dolce parola del Vangelo - just spreading the sweet word of the gospel",
+        "notes": {
+          "it": {
+            "text": "frenvay i neje fal un i fuinshò - diffondo la dolce parola del Vangelo - just spreading the sweet word of the gospel",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1815,8 +1915,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nèjeven",
+        "notes": {
+          "it": {
+            "text": "nèjeven",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -1871,8 +1975,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "bevèga neji - vite senza fine - endless screw\n neji hemis - maschio della vite - screw tap\n neji mavàshi - giro di vite - turn of the screw\n neji vuloman - tappo a vite - screw(-on) cap_top",
+        "notes": {
+          "it": {
+            "text": "bevèga neji - vite senza fine - endless screw\n neji hemis - maschio della vite - screw tap\n neji mavàshi - giro di vite - turn of the screw\n neji vuloman - tappo a vite - screw(-on) cap_top",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -1921,8 +2029,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nejiràis",
+        "notes": {
+          "it": {
+            "text": "nejiràis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2020,8 +2132,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an nejirion kurushi - una smorfia di dolore - a grimace of pain",
+        "notes": {
+          "it": {
+            "text": "an nejirion kurushi - una smorfia di dolore - a grimace of pain",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2076,8 +2192,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "neka val i Orient-Express - assassinio sull'Orient-Express - murder on the Orient-Express",
+        "notes": {
+          "it": {
+            "text": "neka val i Orient-Express - assassinio sull'Orient-Express - murder on the Orient-Express",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2126,8 +2246,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nekàis",
+        "notes": {
+          "it": {
+            "text": "nekàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2225,8 +2349,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nèkerian",
+        "notes": {
+          "it": {
+            "text": "nèkerian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2275,8 +2403,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "dianne nekon - gatto delle nevi - snowcat\n nekon da jon kaula - gatto a nove code - cat-o’-nine-tails\n sa nekon - gatto - tomcat\n va nekon - gatta - she-cat\n yabane nekon - gatto selvatico - wildcat",
+        "notes": {
+          "it": {
+            "text": "dianne nekon - gatto delle nevi - snowcat\n nekon da jon kaula - gatto a nove code - cat-o’-nine-tails\n sa nekon - gatto - tomcat\n va nekon - gatta - she-cat\n yabane nekon - gatto selvatico - wildcat",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -2385,8 +2517,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nekonàis",
+        "notes": {
+          "it": {
+            "text": "nekonàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2435,8 +2571,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "per gatti",
+        "notes": {
+          "it": {
+            "text": "per gatti",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2485,8 +2625,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nekonsàliter, da nekon (gatto) saliter (trasportino)",
+        "notes": {
+          "it": {
+            "text": "nekonsàliter, da nekon (gatto) saliter (trasportino)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2535,8 +2679,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nekonvàis",
+        "notes": {
+          "it": {
+            "text": "nekonvàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2585,8 +2733,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nekonvàza",
+        "notes": {
+          "it": {
+            "text": "nekonvàza",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2635,8 +2787,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nekonvazàis",
+        "notes": {
+          "it": {
+            "text": "nekonvazàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -2783,8 +2939,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kipsi neksi - campione del mondo - world champion",
+        "notes": {
+          "it": {
+            "text": "kipsi neksi - campione del mondo - world champion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -2833,8 +2993,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nèkuan",
+        "notes": {
+          "it": {
+            "text": "nèkuan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -2932,8 +3096,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nendàis",
+        "notes": {
+          "it": {
+            "text": "nendàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3031,8 +3199,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nendechàin, da nende (umido) chain (misuratore)",
+        "notes": {
+          "it": {
+            "text": "nendechàin, da nende (umido) chain (misuratore)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3179,8 +3351,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nepàis\n fisico",
+        "notes": {
+          "it": {
+            "text": "nepàis\n fisico",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3235,8 +3411,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "kerevais pan i nepsi - scendere nel cratere - to descend into the crater",
+        "notes": {
+          "it": {
+            "text": "kerevais pan i nepsi - scendere nel cratere - to descend into the crater",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3285,8 +3465,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nepunes - commessa - sales girl\n nepunis - commesso - shop assistant",
+        "notes": {
+          "it": {
+            "text": "nepunes - commessa - sales girl\n nepunis - commesso - shop assistant",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3335,8 +3519,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fisico",
+        "notes": {
+          "it": {
+            "text": "fisico",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3434,8 +3622,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nera foron - tasso di crescita - growth rate",
+        "notes": {
+          "it": {
+            "text": "nera foron - tasso di crescita - growth rate",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3484,8 +3676,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "neràis",
+        "notes": {
+          "it": {
+            "text": "neràis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -3545,8 +3741,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nèransan",
+        "notes": {
+          "it": {
+            "text": "nèransan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3595,8 +3795,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nèranse",
+        "notes": {
+          "it": {
+            "text": "nèranse",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3743,8 +3947,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "neseràis",
+        "notes": {
+          "it": {
+            "text": "neseràis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3793,8 +4001,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "neserùnpor",
+        "notes": {
+          "it": {
+            "text": "neserùnpor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -3894,8 +4106,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "neskuvàis",
+        "notes": {
+          "it": {
+            "text": "neskuvàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -3944,8 +4160,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nèskuvan",
+        "notes": {
+          "it": {
+            "text": "nèskuvan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -3994,8 +4214,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nèsor",
+        "notes": {
+          "it": {
+            "text": "nèsor",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4044,8 +4268,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nèspera",
+        "notes": {
+          "it": {
+            "text": "nèspera",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4198,8 +4426,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "netenbàis",
+        "notes": {
+          "it": {
+            "text": "netenbàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4248,8 +4480,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nètenber",
+        "notes": {
+          "it": {
+            "text": "nètenber",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4304,8 +4540,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "netimàis",
+        "notes": {
+          "it": {
+            "text": "netimàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4403,8 +4643,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "duz assu un neva? - cosa c'è di nuovo? - what's new?",
+        "notes": {
+          "it": {
+            "text": "duz assu un neva? - cosa c'è di nuovo? - what's new?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4453,8 +4697,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an per un neve cheruzion - una casa di nuova costruzione - a newly-built house",
+        "notes": {
+          "it": {
+            "text": "an per un neve cheruzion - una casa di nuova costruzione - a newly-built house",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4503,8 +4751,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nèvita",
+        "notes": {
+          "it": {
+            "text": "nèvita",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -4553,8 +4805,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nevitàis",
+        "notes": {
+          "it": {
+            "text": "nevitàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -4603,8 +4859,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nèvite",
+        "notes": {
+          "it": {
+            "text": "nèvite",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4653,8 +4913,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nèviter",
+        "notes": {
+          "it": {
+            "text": "nèviter",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -4703,8 +4967,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nevìteven",
+        "notes": {
+          "it": {
+            "text": "nevìteven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -4814,8 +5082,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nezàis",
+        "notes": {
+          "it": {
+            "text": "nezàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -4925,8 +5197,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nèzeven",
+        "notes": {
+          "it": {
+            "text": "nèzeven",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -4981,8 +5257,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nezi vanchi - lancio del peso - the shot put\n saman nezi hu mellàr - sono aumentato di peso - I put on weight",
+        "notes": {
+          "it": {
+            "text": "nezi vanchi - lancio del peso - the shot put\n saman nezi hu mellàr - sono aumentato di peso - I put on weight",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5037,8 +5317,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nezivàis",
+        "notes": {
+          "it": {
+            "text": "nezivàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5087,8 +5371,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Nibìruan",
+        "notes": {
+          "it": {
+            "text": "Nibìruan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "geo"
@@ -5247,8 +5535,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nìkafion",
+        "notes": {
+          "it": {
+            "text": "nìkafion",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5308,8 +5600,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nikàis",
+        "notes": {
+          "it": {
+            "text": "nikàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5358,8 +5654,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "no varon lon talàl nikial? - ma perché lo chiami inginocchiatoio? - but why do you call it a kneeler",
+        "notes": {
+          "it": {
+            "text": "no varon lon talàl nikial? - ma perché lo chiami inginocchiatoio? - but why do you call it a kneeler",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5408,8 +5708,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nìkuyan",
+        "notes": {
+          "it": {
+            "text": "nìkuyan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5458,8 +5762,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nìkuyanfàn\n vuy pan nikuyanfan - sono andato in macelleria - I went to the butcher's",
+        "notes": {
+          "it": {
+            "text": "nìkuyanfàn\n vuy pan nikuyanfan - sono andato in macelleria - I went to the butcher's",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5508,8 +5816,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an uran nimma - un incarico importante - an important job\n pon nimma un chere - per incarico di qn - on sb’s behalf",
+        "notes": {
+          "it": {
+            "text": "an uran nimma - un incarico importante - an important job\n pon nimma un chere - per incarico di qn - on sb’s behalf",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5558,8 +5870,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nimmafàis",
+        "notes": {
+          "it": {
+            "text": "nimmafàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5608,8 +5924,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nimmavàis",
+        "notes": {
+          "it": {
+            "text": "nimmavàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -5658,8 +5978,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "val shor shetèr an uran nimon - in futuro giocherai un ruolo importante - you’ve an important part to play in the futur",
+        "notes": {
+          "it": {
+            "text": "val shor shetèr an uran nimon - in futuro giocherai un ruolo importante - you’ve an important part to play in the futur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5708,8 +6032,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nimotàrion",
+        "notes": {
+          "it": {
+            "text": "nimotàrion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5758,8 +6086,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nìmotual\n vuzun pàl i shanta pan i nimotual - puoi mettere la valigia nel bagagliaio - you can put your case in the boot",
+        "notes": {
+          "it": {
+            "text": "nìmotual\n vuzun pàl i shanta pan i nimotual - puoi mettere la valigia nel bagagliaio - you can put your case in the boot",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5808,8 +6140,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "najika nimòti - bagaglio in eccedenza - excess baggage\n shalle nimòti - bagaglio a mano - hand luggage",
+        "notes": {
+          "it": {
+            "text": "najika nimòti - bagaglio in eccedenza - excess baggage\n shalle nimòti - bagaglio a mano - hand luggage",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5879,8 +6215,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sumàl kuan i ninda sùn juba? - pensi che il pane sia sufficiente? - do you think there’s enough bread?",
+        "notes": {
+          "it": {
+            "text": "sumàl kuan i ninda sùn juba? - pensi che il pane sia sufficiente? - do you think there’s enough bread?",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -5935,8 +6275,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nìndafan",
+        "notes": {
+          "it": {
+            "text": "nìndafan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -5985,8 +6329,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nìndafan",
+        "notes": {
+          "it": {
+            "text": "nìndafan",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6035,8 +6383,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ninde ganjini - scarpetta - bread-dipping",
+        "notes": {
+          "it": {
+            "text": "ninde ganjini - scarpetta - bread-dipping",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6085,8 +6437,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nindemàksa",
+        "notes": {
+          "it": {
+            "text": "nindemàksa",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6135,8 +6491,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "falun shèan gi i ninder - vorrei parlare col panettiere - I need to talk to the baker",
+        "notes": {
+          "it": {
+            "text": "falun shèan gi i ninder - vorrei parlare col panettiere - I need to talk to the baker",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6185,8 +6545,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ninka sami - numero di omologazione - approval number",
+        "notes": {
+          "it": {
+            "text": "ninka sami - numero di omologazione - approval number",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6235,8 +6599,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ninkàis",
+        "notes": {
+          "it": {
+            "text": "ninkàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -6285,8 +6653,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ma, suà jallì an ninva - mamma, cantami una ninna nanna - mum, sing for me lullaby",
+        "notes": {
+          "it": {
+            "text": "ma, suà jallì an ninva - mamma, cantami una ninna nanna - mum, sing for me lullaby",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6335,8 +6707,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nipàis",
+        "notes": {
+          "it": {
+            "text": "nipàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6391,8 +6767,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i chaui niper - l'inseguitore del vento - the wind chaser",
+        "notes": {
+          "it": {
+            "text": "i chaui niper - l'inseguitore del vento - the wind chaser",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6441,8 +6821,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nipon ashìra - gara di inseguimento - pursuit (race)",
+        "notes": {
+          "it": {
+            "text": "nipon ashìra - gara di inseguimento - pursuit (race)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6491,8 +6875,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "viàr pan Nippon tehen melan - andremo in Giappone quest'estate - we're going to japan thios summer",
+        "notes": {
+          "it": {
+            "text": "viàr pan Nippon tehen melan - andremo in Giappone quest'estate - we're going to japan thios summer",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6541,8 +6929,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nìppone",
+        "notes": {
+          "it": {
+            "text": "nìppone",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6591,8 +6983,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "lingua",
+        "notes": {
+          "it": {
+            "text": "lingua",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6641,8 +7037,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nìpponi",
+        "notes": {
+          "it": {
+            "text": "nìpponi",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6691,8 +7091,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nìprian",
+        "notes": {
+          "it": {
+            "text": "nìprian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6741,8 +7145,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "niprianàis",
+        "notes": {
+          "it": {
+            "text": "niprianàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6791,8 +7199,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nipriankàma",
+        "notes": {
+          "it": {
+            "text": "nipriankàma",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -6841,8 +7253,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nipriankàme",
+        "notes": {
+          "it": {
+            "text": "nipriankàme",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -6891,8 +7307,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "feni nirva - cuscino di fiori - wreath",
+        "notes": {
+          "it": {
+            "text": "feni nirva - cuscino di fiori - wreath",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -6947,8 +7367,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sheday supuntovi nirvesà - leggo soprattutto romanzi - I mainly read novels",
+        "notes": {
+          "it": {
+            "text": "sheday supuntovi nirvesà - leggo soprattutto romanzi - I mainly read novels",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -6997,8 +7421,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nirvesàis",
+        "notes": {
+          "it": {
+            "text": "nirvesàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -7047,8 +7475,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nìrveser",
+        "notes": {
+          "it": {
+            "text": "nìrveser",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7097,8 +7529,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "niska un anti jambo - scarsezza di materie prime - scarcity of raw materials ",
+        "notes": {
+          "it": {
+            "text": "niska un anti jambo - scarsezza di materie prime - scarcity of raw materials",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7147,8 +7583,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "niskàis",
+        "notes": {
+          "it": {
+            "text": "niskàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7197,8 +7637,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chumeven_niskeven metulemàr",
+        "notes": {
+          "it": {
+            "text": "chumeven_niskeven metulemàr",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "avv"
@@ -7247,8 +7691,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "niski senunpora - scarsa visibilità - poor visibility",
+        "notes": {
+          "it": {
+            "text": "niski senunpora - scarsa visibilità - poor visibility",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7297,8 +7745,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "cho venchel hevin fàr i nivajan - da giovane aveva fatto il muratore - he'd been a mason when he was young",
+        "notes": {
+          "it": {
+            "text": "cho venchel hevin fàr i nivajan - da giovane aveva fatto il muratore - he'd been a mason when he was young",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7347,8 +7799,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "no jendeven? - ma davvero? - really?",
+        "notes": {
+          "it": {
+            "text": "no jendeven? - ma davvero? - really?",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -7448,8 +7904,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Nobel haksoni - premio Nobel - Nobel prize",
+        "notes": {
+          "it": {
+            "text": "Nobel haksoni - premio Nobel - Nobel prize",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7504,8 +7964,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "noche lauta - gente di campagna - rural people",
+        "notes": {
+          "it": {
+            "text": "noche lauta - gente di campagna - rural people",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7560,8 +8024,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "ankais nochi val - vivere in campagna - to live in the country\n vais pan nocha - andare in campagna - to go to the country",
+        "notes": {
+          "it": {
+            "text": "ankais nochi val - vivere in campagna - to live in the country\n vais pan nocha - andare in campagna - to go to the country",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7610,8 +8078,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nochisavàuka, da nochi (campagna) sa (maschile) vauka (persona)",
+        "notes": {
+          "it": {
+            "text": "nochisavàuka, da nochi (campagna) sa (maschile) vauka (persona)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7666,8 +8138,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nochivàuka, da nochi (campagna) seta (donna)",
+        "notes": {
+          "it": {
+            "text": "nochivàuka, da nochi (campagna) seta (donna)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7722,8 +8198,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nochivàuka, da nochi (campagna) vauka (persona)",
+        "notes": {
+          "it": {
+            "text": "nochivàuka, da nochi (campagna) vauka (persona)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7778,8 +8258,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "saman noda as suko - la mia gola è secca - my throat is dry",
+        "notes": {
+          "it": {
+            "text": "saman noda as suko - la mia gola è secca - my throat is dry",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7834,8 +8318,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nòdachur",
+        "notes": {
+          "it": {
+            "text": "nòdachur",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7890,8 +8378,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "node chervian - mal di gola - sore throat",
+        "notes": {
+          "it": {
+            "text": "node chervian - mal di gola - sore throat",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -7940,8 +8432,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "eton nodòre vakala - per delega notarile - through a solicitor\n nodòre benkarion - studio notarile - notary’s office\n nodòre bunshor - atto notarile - legal document",
+        "notes": {
+          "it": {
+            "text": "eton nodòre vakala - per delega notarile - through a solicitor\n nodòre benkarion - studio notarile - notary’s office\n nodòre bunshor - atto notarile - legal document",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -7990,8 +8486,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an klarakama nodòri - un famoso notaio - a famous notary",
+        "notes": {
+          "it": {
+            "text": "an klarakama nodòri - un famoso notaio - a famous notary",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8040,8 +8540,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nokoràis",
+        "notes": {
+          "it": {
+            "text": "nokoràis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8090,8 +8594,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nòkore",
+        "notes": {
+          "it": {
+            "text": "nòkore",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8140,8 +8648,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nòkori",
+        "notes": {
+          "it": {
+            "text": "nòkori",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8190,8 +8702,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nolimàis\n spirito",
+        "notes": {
+          "it": {
+            "text": "nolimàis\n spirito",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8246,8 +8762,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nòliman\n spirito",
+        "notes": {
+          "it": {
+            "text": "nòliman\n spirito",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8296,8 +8816,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nòlimon\n spirito",
+        "notes": {
+          "it": {
+            "text": "nòlimon\n spirito",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8346,8 +8870,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nòlimonfàn",
+        "notes": {
+          "it": {
+            "text": "nòlimonfàn",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8396,8 +8924,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "fais an (sulon) noma - farde una (bella) bevuta - to have a booze-up",
+        "notes": {
+          "it": {
+            "text": "fais an (sulon) noma - farde una (bella) bevuta - to have a booze-up",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8446,8 +8978,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "cheri nomatan? - vuoi bere qc? - would you like sth to drink?",
+        "notes": {
+          "it": {
+            "text": "cheri nomatan? - vuoi bere qc? - would you like sth to drink?",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -8502,8 +9038,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "noman chendòra - musica sacra - church music",
+        "notes": {
+          "it": {
+            "text": "noman chendòra - musica sacra - church music",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8552,8 +9092,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nomanfàis",
+        "notes": {
+          "it": {
+            "text": "nomanfàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8602,8 +9146,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nòmanfion",
+        "notes": {
+          "it": {
+            "text": "nòmanfion",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8652,8 +9200,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nomànne",
+        "notes": {
+          "it": {
+            "text": "nomànne",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8702,8 +9254,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nomànta",
+        "notes": {
+          "it": {
+            "text": "nomànta",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8752,8 +9308,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nomantàis",
+        "notes": {
+          "it": {
+            "text": "nomantàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -8802,8 +9362,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nomànte",
+        "notes": {
+          "it": {
+            "text": "nomànte",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -8852,8 +9416,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nomànti",
+        "notes": {
+          "it": {
+            "text": "nomànti",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8902,8 +9470,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nomàntian",
+        "notes": {
+          "it": {
+            "text": "nomàntian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -8952,8 +9524,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nomanvàis",
+        "notes": {
+          "it": {
+            "text": "nomanvàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9002,8 +9578,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nomasàis",
+        "notes": {
+          "it": {
+            "text": "nomasàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9052,8 +9632,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nòmasan",
+        "notes": {
+          "it": {
+            "text": "nòmasan",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9108,8 +9692,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nomasanchàin, da nomasan (pressione) chain (misuratore)",
+        "notes": {
+          "it": {
+            "text": "nomasanchàin, da nomasan (pressione) chain (misuratore)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9158,8 +9746,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nòmase",
+        "notes": {
+          "it": {
+            "text": "nòmase",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9208,8 +9800,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "rekay an vaute nomarion - conosco un buco dove si beve bene - I know a good watering hole",
+        "notes": {
+          "it": {
+            "text": "rekay an vaute nomarion - conosco un buco dove si beve bene - I know a good watering hole",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9258,8 +9854,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "tuday kuan en sàl an nomer, dakon kibay kuan i viza vu nefer - so che non sei un bevitore, quindi spero che l'acqua vada bene - I know you're not a drinking man, so I hope water's okay",
+        "notes": {
+          "it": {
+            "text": "tuday kuan en sàl an nomer, dakon kibay kuan i viza vu nefer - so che non sei un bevitore, quindi spero che l'acqua vada bene - I know you're not a drinking man, so I hope water's okay",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9308,8 +9908,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nòmerian",
+        "notes": {
+          "it": {
+            "text": "nòmerian",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9358,8 +9962,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nometàis",
+        "notes": {
+          "it": {
+            "text": "nometàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -9408,8 +10016,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "shàl an nomètan? - vuoi un sorso? - do you want a sip?",
+        "notes": {
+          "it": {
+            "text": "shàl an nomètan? - vuoi un sorso? - do you want a sip?",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9458,8 +10070,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nomi sora! - santo cielo! - good Heavens!",
+        "notes": {
+          "it": {
+            "text": "nomi sora! - santo cielo! - good Heavens!",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9524,8 +10140,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "an Nomi Anthar kruz - una croce di Sant'Andrea - a St Andrew's cross",
+        "notes": {
+          "it": {
+            "text": "an Nomi Anthar kruz - una croce di Sant'Andrea - a St Andrew's cross",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9580,8 +10200,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "zaponovè an voskon pon Nomi Antuan - mettete un cero a Sant'Antonio - light a candle to St. Anthony",
+        "notes": {
+          "it": {
+            "text": "zaponovè an voskon pon Nomi Antuan - mettete un cero a Sant'Antonio - light a candle to St. Anthony",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9636,8 +10260,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "avay keperìan keman Nomi Jahan i atàma sekemàr - vi faccio diventare come San Giovanni Decollato - I'll make you become like St. John the beaheaded",
+        "notes": {
+          "it": {
+            "text": "avay keperìan keman Nomi Jahan i atàma sekemàr - vi faccio diventare come San Giovanni Decollato - I'll make you become like St. John the beaheaded",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9692,8 +10320,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "Nomi Rokko, uda stuvì, vedenì, lautì al tove vesel - San Rocco, difendici, protehggici, liberaci da ogni pericolo - San Rocco, defend, protect, deliver us from all danger",
+        "notes": {
+          "it": {
+            "text": "Nomi Rokko, uda stuvì, vedenì, lautì al tove vesel - San Rocco, difendici, protehggici, liberaci da ogni pericolo - San Rocco, defend, protect, deliver us from all danger",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9748,8 +10380,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nòmian\n beponbi nomian - bibita analcolica - soft drink",
+        "notes": {
+          "it": {
+            "text": "nòmian\n beponbi nomian - bibita analcolica - soft drink",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9798,8 +10434,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "sa nomin - contadino - countryman\n va nomin - contadina - countrywoman",
+        "notes": {
+          "it": {
+            "text": "sa nomin - contadino - countryman\n va nomin - contadina - countrywoman",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9848,8 +10488,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nòmion",
+        "notes": {
+          "it": {
+            "text": "nòmion",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -9904,8 +10548,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "i laber un e nomo - il re degli gnomi - the king of the gnomes",
+        "notes": {
+          "it": {
+            "text": "i laber un e nomo - il re degli gnomi - the king of the gnomes",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -9954,8 +10602,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nomùnpor\n nomunpor viza - acqua potabile - drinking water",
+        "notes": {
+          "it": {
+            "text": "nomùnpor\n nomunpor viza - acqua potabile - drinking water",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10004,8 +10656,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nondàis",
+        "notes": {
+          "it": {
+            "text": "nondàis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10054,8 +10710,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "assu nonsa un dan kin - c'è bisogno di te qui - we need you here",
+        "notes": {
+          "it": {
+            "text": "assu nonsa un dan kin - c'è bisogno di te qui - we need you here",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10104,8 +10764,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nonsafàis\n nonsafu mellais i rendora - occorre aumentare la vigilanza - we need to be more vigilant",
+        "notes": {
+          "it": {
+            "text": "nonsafàis\n nonsafu mellais i rendora - occorre aumentare la vigilanza - we need to be more vigilant",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10160,8 +10824,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "nonsàis",
+        "notes": {
+          "it": {
+            "text": "nonsàis",
+            "status": "reviewed"
+          }
+        },
         "references": [
           {
             "type": "phrase",
@@ -10266,8 +10934,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "noron - nazioni - nations",
+        "notes": {
+          "it": {
+            "text": "noron - nazioni - nations",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10316,8 +10988,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "noràis",
+        "notes": {
+          "it": {
+            "text": "noràis",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "ver"
@@ -10366,8 +11042,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "chàl tizatan an nore shetena - stai per sentire un segreto nazionale - you're about to hear a national secret",
+        "notes": {
+          "it": {
+            "text": "chàl tizatan an nore shetena - stai per sentire un segreto nazionale - you're about to hear a national secret",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10416,8 +11096,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "norepànkon, da nore (nazionale) pankon (squadra)",
+        "notes": {
+          "it": {
+            "text": "norepànkon, da nore (nazionale) pankon (squadra)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10466,8 +11150,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "as an norman vile juban - è un antico gioiello di famiglia - it's an ancient heirloom of my family",
+        "notes": {
+          "it": {
+            "text": "as an norman vile juban - è un antico gioiello di famiglia - it's an ancient heirloom of my family",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"
@@ -10516,8 +11204,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "normanelìnda, da norman (antico) linda (scienza)",
+        "notes": {
+          "it": {
+            "text": "normanelìnda, da norman (antico) linda (scienza)",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "sos"
@@ -10566,8 +11258,12 @@
           }
         },
         "examples": [],
-        "notes": {},
-        "legacyNotes": "normanelìnde",
+        "notes": {
+          "it": {
+            "text": "normanelìnde",
+            "status": "reviewed"
+          }
+        },
         "references": [],
         "legacyCategoryCodes": [
           "agg"

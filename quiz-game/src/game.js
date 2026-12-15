@@ -95,7 +95,7 @@
         it: translations("it"),
         en: translations("en"),
         falsevion: (entry.variants ?? []).map((variant) => variant.text).filter(Boolean).join(", "),
-        pinji: entry.senses.map((sense) => sense.legacyNotes ?? "").filter(Boolean).join("\n"),
+        pinji: entry.senses.map((sense) => sense.notes?.it?.text ?? "").filter(Boolean).join("\n"),
         grammarTypes: [...new Set(entry.senses.flatMap((sense) => sense.legacyCategoryCodes ?? []))],
         faukon: entry.senses.flatMap((sense) => sense.references.map((reference) => reference.legacyNumber).filter(Number.isInteger)),
       };

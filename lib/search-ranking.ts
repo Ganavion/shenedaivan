@@ -1,11 +1,11 @@
 import type { ContentLocale, PhraseEntry, VocabularyEntry } from "@/lib/content-model";
-import { categoryIds, entryLegacyNotes, entryTranslation, entryVariants, normalizeContentSearch } from "@/lib/content-model";
+import { categoryIds, entryNotes, entryTranslation, entryVariants, normalizeContentSearch } from "@/lib/content-model";
 
 export const normalizeForSearch = normalizeContentSearch;
 
 export function vocabularyRank(entry: VocabularyEntry, query: string, locale: string) {
   const q = normalizeForSearch(query, locale);
-  const fields = [entry.lemma.text, entryVariants(entry), entryTranslation(entry, locale), entryLegacyNotes(entry), ...categoryIds(entry)];
+  const fields = [entry.lemma.text, entryVariants(entry), entryTranslation(entry, locale), entryNotes(entry, locale), ...categoryIds(entry)];
   const scores = fields.map((field, index) => {
     const value = normalizeForSearch(field, locale);
     if (!value) return Number.POSITIVE_INFINITY;
