@@ -90,6 +90,7 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
 .detail-heading h2 { margin: 0; color: var(--forest-900); font-family: var(--serif); font-size: 29px; font-weight: 500; letter-spacing: -.025em; line-height: 1.1; }
 .detail-heading code { margin-top: 17px; color: #98a092; font-size: 9px; }
 .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 17px 18px; }
+.record-status-grid { margin-top: 24px; }
 .field { min-width: 0; display: grid; gap: 7px; color: #647064; font-size: 10px; font-weight: 650; }
 .field > span { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
 .field > span small { color: #98a194; font-size: 9px; font-weight: 450; }
@@ -174,6 +175,7 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
   .detail-heading h2 { font-size: 25px; }
   .detail-heading code { font-size: 8px; }
   .form-grid { grid-template-columns: 1fr; gap: 13px; }
+  .record-status-grid { margin-top: 19px; }
   .field.wide { grid-column: auto; }
   .article-detail { min-height: 550px; }
   .markdown-field textarea { min-height: 285px; }
