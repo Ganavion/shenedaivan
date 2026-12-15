@@ -97,6 +97,17 @@ export async function readDirectory(directory: string): Promise<{ path: string; 
   }));
 }
 
+export async function readFile(filePath: string): Promise<string> {
+  const token = await installationToken();
+  const { branch } = repositorySettings();
+  const file = await request<{ content: string; encoding: string }>(
+    token,
+    `${repoPath(`contents/${filePath}`)}?ref=${encodeURIComponent(branch)}`,
+  );
+  if (file.encoding !== "base64") throw new Error("GITHUB_REQUEST_FAILED");
+  return Buffer.from(file.content.replace(/\s/g, ""), "base64").toString("utf8");
+}
+
 export type ProposedFile = { path: string; content: string };
 
 export async function publishFiles(files: ProposedFile[], message: string): Promise<{ sha: string; url: string }> {
