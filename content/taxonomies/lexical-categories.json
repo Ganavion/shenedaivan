@@ -9,5 +9,6 @@
   { "id": "article", "labels": { "it": "Articolo", "en": "Article", "de": "Artikel", "es": "Artículo", "ru": "Артикль", "ar": "أداة تعريف", "ja": "冠詞" } },
   { "id": "proper_noun", "labels": { "it": "Nome proprio", "en": "Proper noun", "de": "Eigenname", "es": "Nombre propio", "ru": "Имя собственное", "ar": "اسم علم", "ja": "固有名詞" } },
   { "id": "numeral", "labels": { "it": "Numerale", "en": "Numeral", "de": "Zahlwort", "es": "Numeral", "ru": "Числительное", "ar": "عدد", "ja": "数詞" } },
-  { "id": "interjection", "labels": { "it": "Interiezione", "en": "Interjection", "de": "Interjektion", "es": "Interjección", "ru": "Междометие", "ar": "صيغة تعجب", "ja": "間投詞" } }
+  { "id": "interjection", "labels": { "it": "Interiezione", "en": "Interjection", "de": "Interjektion", "es": "Interjección", "ru": "Междометие", "ar": "صيغة تعجب", "ja": "間投詞" } },
+  { "id": "other", "labels": { "it": "Altro", "en": "Other", "de": "Andere", "es": "Otro", "ru": "Другое", "ar": "أخرى", "ja": "その他" } }
 ]
